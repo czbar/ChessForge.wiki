@@ -1,5 +1,3 @@
-# Engine Service States
-
 The Engine Service will be in one of the following states:
 * NOT_READY
 * IDLE
