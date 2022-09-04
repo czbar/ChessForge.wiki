@@ -8,6 +8,7 @@ A Workbook is a text file containing a variation tree in the CHF format which is
 
 ## Technical Notes
 
+* [Learning Modes](Learning-Modes)
 * [Engine Service States](Engine-Service-States)
 * [Engine Evaluation Modes and Contexts](Engine-Evaluation-Modes-and-Contexts)
-* [Learning Modes](Learning-Modes)
+* [UI Controls for Engine Evaluation](UI-Controls-for-Engine-Evaluation)
