@@ -6,6 +6,10 @@ The following controls relate to the current mode and context of Engine Evaluati
 1. Engine Evaluation On/Off **Toggle** Image
 1. Engine **Lines Text Box**
 
+The following application level timer needs to be put in the correct state for each mode and context:
+* **Evaluation Lines Display** - when enabled, engine messages are being processed and displayed in the Lines Text Box
+
+
 ## Progress Bar
 The Progress Bar indicates how much time the engine has been evaluating a move as a percentage of the configured time per move.
 
@@ -29,8 +33,10 @@ The state, visibility and behavior of each control depends on the combination of
 When there is no evaluation in progress (e.g. upon entering the MANUAL REVIEW mode), all of the above controls are inactive. 
 * Progress Bar - `hidden`
 * Move Label - `hidden`
-* Lines Text Box - `hidden` (behind the Hints Box)
+* Lines Text Box - `hidden` (however, `visible` if returned from another Evaluation mode and move selection has not changed yet)
 * Toggle - `visible in the OFF state`.
+
+* Evaluation Lines Display  - `disabled`
 
 ### Continuous Evaluation
 
@@ -40,6 +46,8 @@ The user can request a continuous evaluation by selecting Position Evaluation fr
 * Lines Text Box - `visible`
 * Toggle - `visible in the ON state`.
 
+* Evaluation Lines Display  - `enabled`
+
 The user can return to the "No evaluation in progress" by clicking on the toggle, selecting Line Evaluation or transitioning to another Learning Mode (Training or Game).
 
 ### Line Evaluation
@@ -48,6 +56,8 @@ The user can request a continuous evaluation by selecting Line Evaluation from t
 * Move Label - `visible`
 * Lines Text Box - `visible`
 * Toggle - `visible in the ON state`.
+
+* Evaluation Lines Display  - `enabled`
 
 
 ## TRAINING mode
@@ -61,8 +71,10 @@ Just like in the MANUAL REVIEW, the user can request evaluation of a move or a l
 All of the controls are hidden, including the Toggle. 
 * Progress Bar - `hidden`
 * Move Label - `hidden`
-* Lines Text Box - `hidden` 
+* Lines Text Box - `hidden` (however, `visible` if returned from another Evaluation mode and move selection has not changed yet)
 * Toggle - `hidden`.
+
+* Evaluation Lines Display  - `disabled`
 
 ### Continuous Evaluation
 
@@ -72,6 +84,8 @@ The user can request a continuous evaluation by selecting Position Evaluation fr
 * Lines Text Box - `visible`
 * Toggle - `visible in the ON state`.
 
+* Evaluation Lines Display  - `enabled`
+
 The user can return to the "No evaluation in progress" by clicking on the toggle, selecting Line Evaluation or transitioning to another Learning Mode (Manual Review or Game).
 
 ### Line Evaluation
@@ -80,6 +94,8 @@ The user can request a continuous evaluation by selecting Line Evaluation from t
 * Move Label - `visible`
 * Lines Text Box - `visible`
 * Toggle - `visible in the ON state`.
+
+* Evaluation Lines Display  - `enabled`
 
 ## GAME mode
 In the GAME mode the Evaluation mode will switch between ENGINE GAME, when the engine is working out its move, and IDLE when it is the user's turn.  
@@ -91,10 +107,16 @@ In the GAME mode the Evaluation mode will switch between ENGINE GAME, when the e
 * Lines Text Box - `hidden` (behind the Hints Box)
 * Toggle - `hidden`
 
+* Evaluation Lines Display  - `disabled`
+
+
 ### Engine thinking
 * Progress Bar - `visible` 
 * Move Label - `hidden` (the Hints box shows the latest move instead)
 * Lines Text Box - `hidden`
 * Toggle - `hidden`.
+
+* Evaluation Lines Display  - `disabled`
+
 
 
