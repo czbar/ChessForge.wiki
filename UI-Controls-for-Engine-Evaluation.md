@@ -22,7 +22,7 @@ The Toggle indicates whether the engine is currently evaluating or not. In some 
 ## Lines Text Box
 This Text Box displays the lines that are currently being evaluated or have been evaluated most recently. It shares the location in the GUI with the Hints Rich Text Box under the main chessboard. One or the other is always displayed and the context determines which one.
 
-Usually the Lines Text Box is visibly when the application is in the CONTINUOUS or LINE evaluation mode and disabled otherwise. However, when those evaluations are finished, the Box will remain visible until the user changes the move selection or take some other action changing the application state. That way the user gets a chance to ponder over the engine's results.
+Usually, the Lines Text Box is visible when the application is in the CONTINUOUS or LINE evaluation mode and disabled otherwise. However, when those evaluations are finished, the Box will remain visible until the user changes the move selection or take some other action changing the application state. That way the user gets a chance to ponder over the engine's results.
 
 ## Evaluation Line Display
 This timer's events invoke processing of the evaluation lines produced by the Engine. Those lines are displayed in the Lines Text Box. 
