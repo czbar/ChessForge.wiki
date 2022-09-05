@@ -24,8 +24,10 @@ This Text Box displays the lines that are currently being evaluated or have been
 
 Usually, the Lines Text Box is visible when the application is in the CONTINUOUS or LINE evaluation mode and disabled otherwise. However, when those evaluations are finished, the Box will remain visible until the user changes the move selection or take some other action changing the application state. That way the user gets a chance to ponder over the engine's results.
 
-## Evaluation Line Display
+## Evaluation Line Display Timer
 This timer's events invoke processing of the evaluation lines produced by the Engine. Those lines are displayed in the Lines Text Box. 
+
+The Timer is enabled in the CONTINUOUS and LINE modes, and disabled otherwise.
 
 # State and Behavior
 
