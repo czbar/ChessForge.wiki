@@ -1,33 +1,33 @@
 # Test Cases
 
-This document lists the operations that needs to be checked before each release. The instructions are not strictly worded so that they require a tester familiar with the program. The instructions do not explain every step in detail, in part to avoid the need for editiong when minor changes in the GUI occur.
+This document lists the operations that need to be checked before each release. The instructions are not strictly worded so that they require a tester familiar with the program. The instructions do not explain every step in detail, in part to avoid the need for editing when minor changes in the GUI occur.
 
-The tester is frequently asked to "check the state of the application and UI elements". As a minimum, this means checking the visibility and state of the GUI controls but also include application timers as well as Learning, Training, Evaluation, Game modes/states under the term UI elements. Checking those aspects requires using the debug build of the program and requesting debug data to be written out to a file. That is achived by selecting Debug -> Dump Timers and States from the main menu.  
+The tester is frequently asked to **check GUI and states**. As a minimum, this means checking the visibility and state of the GUI controls but also include application timers as well as Learning, Training, Evaluation and Game modes/states. Checking those aspects requires using the debug build of the program and requesting debug data to be written out to a file. That is achieved by selecting Debug -> Dump Timers and States from the main menu.  
 
 ## Overall State and Mode Transitions
 
 ### Start ChessForge
 If it automatically opens the latest workbook, close it.
-The program is now in the IDLE learning mode. Check the controls as per UI Controls for LearningModes
+The program is now in the IDLE learning mode. **Check GUI and states**.
 
 ### Open a CHF workbook.
-The program is now in the MANUAL REVIEW learning mode and IDLE evaluation mode. Check the controls as per UI Controls per Mode and State matrix.
+The program is now in the MANUAL REVIEW learning mode and IDLE evaluation mode. **Check GUI and states**.
 
 ### Use the context menu to start a position evaluation. 
 Check the UI controls while evaluation is running.
 Click on another move and check that the states have not change. Evaluation will continue.
-Stop evaluation by clicking on the Evaluation Toggle. Check the state of UI elements.
+Stop evaluation by clicking on the Evaluation Toggle. **Check GUI and states**.
 
 ### Use the context menu to start a line evaluation. 
 Check the UI controls while evaluation is running.
-The evaluation should stop once it reasches the of the line under evaluation. Check the state of UI elements.
+The evaluation should stop once it reaches the of the line under evaluation. **Check GUI and states**.
 
-### Play a game aginst the engine
+### Play a game against the engine
 
 Select Play the Engine menu option.
 
 ### Start a Training session
-Start a training session by right clicking on an move and selecting Start Training from Here. Check the states.
+Start a training session by right clicking on an move and selecting Start Training from Here. **Check GUI and states**.
 
 Make a move that is in the Workbook. Verify the "coach's response".
 Repeat at least once so that there at least 2 full (yours and engine's) moves made according to the Workbook.
@@ -46,9 +46,11 @@ Replace your move with the coach's suggestion.
 
 ### Exit Training
 
-The program is now in the IDLE learning mode. Check the controls as per UI Controls for LearningModes
+The program is now in the IDLE learning mode. **Check GUI and states**.
 
+### Close the Workbook
 
+**Check GUI and states**.
 
 ## Idle Mode
 
