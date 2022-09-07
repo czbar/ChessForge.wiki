@@ -6,9 +6,19 @@ Here, we are focusing on the TRAINING mode only. In this mode there is no engine
 
 ## Starting the Training session.
 
-The training session always starts in a position selected by the user. The program enters the `Await User Move` state and starts the `Check for User Move` timer.
+The training session always starts in a position selected by the user. The program enters the `Await User Move` state.
 
-Once the user makes the move, an appropriate flag is raised, and timer's event moves the program to the `Await Workbook Response` state. The `Check for User Move` timer is disabled and the `Check for Workbook Response` timer is enabled.  
+## User's Move
+
+Once the user makes the move, an appropriate flag is raised and the `Check for User Move` timer is enabled. On its first event, the timer's event handler will advance the program to the `Await Workbook Response` state. The `Check for User Move` timer will be disabled. 
+
+## Workbook's Move
 
 The program compares the user move against the content of the Workbook.
 1. If the user's move was not found in the Workbook, it will transition from the TRAINING to the GAME state. 
+2. If the user's move was found in the Workbook, it will report whether it was the only move or if there were alternatives. At the same time, the program will make a move in response, randomly choosing an option if there is more than one move in the Workbook to choose from.  
+
+In the second case, the program remains in the TRAINING mode. A flag is raised indicating completion of the Workbook response and the `Check for Workbook Response` timer is now enabled. It is set to relatively slow interval so that there is a fraction of second delay in response to improve the user's experience.
+
+The timer will find the flag raise on its very first event, it will call a method to display the move, appropriate comments and disable the timer.
+
