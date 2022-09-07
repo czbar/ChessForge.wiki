@@ -33,7 +33,10 @@ The evaluation should stop once it reaches the end of the line under evaluation.
 
 ### Play a game against the engine
 
-Select Play the Engine menu option.
+Select Play against Computer/Engine from the context menu. While the engine is working out its move, **check GUI and states**. To make it easier, you may want to increase engine's thinking time via `View->Application Options` menu: option `Engine Time per Move / In Game`.
+
+**Check GUI and states** after the engine made its move and is awaiting user's move.
+
 
 ### Start a Training session
 Start a training session by right clicking on a move and selecting Start Training from Here. 
