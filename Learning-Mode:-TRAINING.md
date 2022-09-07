@@ -16,9 +16,11 @@ Once the user makes the move, an appropriate flag is raised and the `Check for U
 
 The program compares the user move against the content of the Workbook.
 1. If the user's move was not found in the Workbook, it will transition from the TRAINING to the GAME state. 
-2. If the user's move was found in the Workbook, it will report whether it was the only move or if there were alternatives. At the same time, the program will make a move in response, randomly choosing an option if there is more than one move in the Workbook to choose from.  
+2. If the user's move was found in the Workbook, it will report whether it was the only move or if there were alternatives. 
 
-In the second case, the program remains in the TRAINING mode. A flag is raised indicating completion of the Workbook response and the `Check for Workbook Response` timer is now enabled. It is set to relatively slow interval so that there is a fraction of second delay in response to improve the user's experience.
+In the second case, the program remains in the TRAINING mode. A `Request Workbook Move` timer is started. On the first event for the timer, the program will make a move in response, randomly choosing an option if there is more than one move in the Workbook to choose from.  
+ 
+A flag is raised indicating completion of the Workbook response and the `Check for Workbook Response` timer is now enabled. It is set to relatively slow interval so that there is a fraction of second delay in response to improve the user's experience.
 
-The timer will find the flag raise on its very first event, it will call a method to display the move, appropriate comments and disable the timer.
+The timer will find the flag raised on its very first event, it will call a method to display the move, appropriate comments and disable the timer.
 
