@@ -1,17 +1,17 @@
-# Test Cases
+This document lists operations that need to be checked before each release. The instructions are not strictly worded so that they require a tester familiar with the program. The instructions do not explain every step in detail, in part to avoid the need for editing when minor changes in the GUI occur.
 
-This document lists the operations that need to be checked before each release. The instructions are not strictly worded so that they require a tester familiar with the program. The instructions do not explain every step in detail, in part to avoid the need for editing when minor changes in the GUI occur.
+The tester is frequently asked to **check GUI and states**. As a minimum, this means checking the visibility and state of the GUI controls but also includes application timers as well as Learning, Training, Evaluation and Game modes/states. Checking those aspects requires using the debug build of the program and requesting debug data to be written out to a file. That is achieved by selecting Debug -> Dump Timers and States from the main menu.  
 
-The tester is frequently asked to **check GUI and states**. As a minimum, this means checking the visibility and state of the GUI controls but also include application timers as well as Learning, Training, Evaluation and Game modes/states. Checking those aspects requires using the debug build of the program and requesting debug data to be written out to a file. That is achieved by selecting Debug -> Dump Timers and States from the main menu.  
-
-The tester should verify the states against the spreadsheet [States and Modes Matrix](https://github.com/czbar/ChessForge/tree/master/Documentation)
+The tester should verify the states against the [States and Modes Matrix](https://github.com/czbar/ChessForge/tree/master/Documentation) spreadsheet. 
 
 Here's a screenshot of the current version for convenience.
 
 ![image](https://user-images.githubusercontent.com/7270924/188813935-bd4b9daa-842b-4152-901c-46980f5e6e18.png)
 
 
-## Overall State and Mode Transitions
+# Overall State and Mode Transitions Verification
+
+This test case is intended for verification that the program's basic functionality has not regressed.
 
 ### Start Chess Forge application
 If it automatically opens the latest workbook, close it.
@@ -58,6 +58,10 @@ The program is now in the IDLE learning mode. **Check GUI and states**.
 ### Close the Workbook
 
 **Check GUI and states**.
+
+# Intra Learning Modes tests
+
+The following test cases are designed to verify detailed operations within each Learning Mode.
 
 ## Idle Mode
 
