@@ -39,7 +39,8 @@ Select Play against Computer/Engine from the context menu. While the engine is w
 
 
 ### Start a Training session
-Start a training session by right clicking on a move and selecting Start Training from Here. 
+Start a training session by right clicking on a move and selecting `Start Training from Here` in the context menu. (Choose any response you like if/when prompted to save the selected position as a Bookmark.)
+
 **Check GUI and states**.
 
 Make a move that is in the Workbook. Verify the "coach's response".
