@@ -6,7 +6,7 @@ The tester is frequently asked to **check GUI and states**. As a minimum, this m
 
 ## Overall State and Mode Transitions
 
-### Start ChessForge
+### Start Chess Forge application
 If it automatically opens the latest workbook, close it.
 The program is now in the IDLE learning mode. **Check GUI and states**.
 
