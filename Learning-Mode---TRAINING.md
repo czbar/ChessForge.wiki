@@ -2,7 +2,7 @@ When the user chooses to start training, Chess Forge enters the **TRAINING** lea
 
 Note that for the user, the switch to the engine game, while in TRAINING mode, is smooth and the user still considers themselves to be in a training session. However, internally, the application leaves the TRAINING mode and switches to the GAME learning mode. 
 
-Here, we are focusing on the TRAINING mode only. In this mode there is no engine activity, except when the user chooses to run evaluations before making their move, and the program's operations are based on comparing user's moves against the Workbook and replying accordingly.
+Here, we are focusing on the TRAINING mode only. In this mode there is no engine activity, except when the user chooses to run evaluations before making their move (see [Evaluation Modes](Engine-Evaluation-Modes-and-Contexts)). The program's operations are based on comparing user's moves against the Workbook and replying accordingly.
 
 ### Training States and Timers
 
