@@ -98,16 +98,22 @@ The following test cases are designed to verify detailed operations within each 
 
 ## Manual Review Learning Mode
 
-- Move selection
-  - Evaluate single move
-  - Evaluate line
-  - Interrupt evaluation
-- Auto replay
-  - interrupt auto-replay
-- Start game against computer
-  - Interrupt evaluation
-- Stop game against engine
-- Start training
+### Move selection
+* Evaluate single move
+* Evaluate line
+* Interrupt evaluation
+* Auto replay
+* Interrupt auto-replay
+* Start game against computer
+* Interrupt evaluation
+* Stop game against engine
+* Start training
+
+### Editing Moves
+* Make a new move
+  * Observe that it is added to the Active Line and Workbook views.
+* Make a move that already exists in the Workbook
+  * Observe that there is no duplicate created and that selections in the Active Line and Workbook views are updated accordingly.
 
 ### Save Workbook
 - Save New Workbook
