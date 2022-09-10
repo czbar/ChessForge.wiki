@@ -2,7 +2,7 @@ This document lists operations that need to be checked before each release. The 
 
 The tester is frequently asked to **check GUI and states**. As a minimum, this means checking the visibility and state of the GUI controls but also includes application timers as well as Learning, Training, Evaluation and Game modes/states. Checking those aspects requires using the debug build of the program and requesting debug data to be written out to a file. That is achieved by selecting `Debug -> Dump Timers and States` from the main menu.  
 
-The tester should verify the states against the [States and Modes Matrix](https://github.com/czbar/ChessForge/tree/master/Documentation) spreadsheet. 
+The tester should verify the states against the [States and Modes Matrix](https://github.com/czbar/ChessForge/blob/master/Documentation/MainScreen.pptx) spreadsheet. 
 
 Here's a screenshot of the current version for convenience.
 
