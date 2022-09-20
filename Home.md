@@ -6,6 +6,9 @@ Its key differentiating feature is a special training mode where users can test 
 
 A Workbook is a text file containing a variation tree in the CHF format which is an extension of the PGN format. Workbooks can be prepared by 3rd parties (e.g. chess coaches) or by the users themselves. A PGN file can be used as an initial input that Chess Forge will convert to its CHF format allowing the Workbook's author to insert Chess Forge specific commands and comments.
 
+## Manuals
+* [User's Manual](User's-Manual)
+
 ## Technical Notes
 
 * [Learning Modes](Learning-Modes)
