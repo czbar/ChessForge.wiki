@@ -1,5 +1,7 @@
 Chess Forge stores its workbooks in files with the .pgn extension, one workbook per file. It uses the standard PGN syntax with additional headers and keywords. Therefore, any PGN reader/viewer software should be able to open Chess Forge workbooks while ignoring the Chess Forge specific extensions that it will not be able to interpret. 
 
+Where possible, Chess Forges uses the same PGN extensions as the lichess.org web site. For example, `Event` is interpreted as the chapter's title similar to chapters in lichess's studies, keywords `%cal` and `%csl` are used to describe locations or arrows and circles painted on the board.
+
 # Workbook PGN File Structure
 
 A Chess Forge workbook file consists of multiple PGN "games". A game may represent:
@@ -76,13 +78,33 @@ A chapter may or may not include Model Games. These are regular PGN games with s
     [Event "Intro Chapter"]
     [Chapter "1"]
     [Content "Model Game"]
-    [White "Chess Forge"]
-    [Black "Study Tree"]
+    [White "Player 1"]
+    [Black "Player 2"]
     [Result "1-0"]
     
     1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
     (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 1-0
 
-The meaning of the 'Event` and `Chapter` headers is the same as in the Study Tree. Their values serve to combine together components of the same chapter.
+The meaning of the `Event` and `Chapter` headers is the same as in the Study Tree. Their values serve to combine together components of the same chapter.
 
-The value of `Content` must be set to "Model Game".
+The value of `Content` must be set to `Model Game`.
+
+### Exercises 
+
+A chapter may or may not include Exercises. An exercise uses the same format as a regular PGN game except that it may start from any position.
+
+The starting position is defined by the `FEN` header.
+
+    [Event "Intro Chapter"]
+    [Chapter "1"]
+    [Content "Exercise"]
+    [White "Player 1"]
+    [Black "Player 2"]
+    [FEN "rnbqkbnr/pppp1ppp/8/4p3/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 2"]
+    [Result "0-1"]
+    
+    1. ... Qh4# 0-1
+
+The meaning of the `Event` and `Chapter` headers is the same as in the Study Tree and Model Game. 
+
+The value of `Content` must be set to `Exercise`.
