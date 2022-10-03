@@ -2,4 +2,26 @@ Chess Forge stores its workbooks in files with the .pgn extension, one workbook 
 
 # Workbook PGN File Structure
 
-A Chess Forge workbook file consists of multiple PGN "games". 
+A Chess Forge workbook file consists of multiple PGN "games". A game may represent:
+* The workbook preface.
+* A study tree.
+* A model game.
+* An exercise.
+
+## Workbook Preface
+
+This a dummy "game" with headers that identify the file as a Chess Forge workbook.
+The game does not contain any moves but may contain a comment.
+
+    [ChessForgeWorkbook "My Favorite Opening"]
+    [TrainingSide "Black"]
+    [Date "2022.10.03"]
+    [White "Chess Forge"]
+    [Black "Workbook File"]
+    [Result "*"]
+    
+    {This is a Chess Forge training workbook for your favorite opening}
+    
+    *
+
+All the above headers, except `Date` are mandatory. The `ChessForgeWorkbook` header must be the non-empty line in the file, for it to be recognized as a Chess Forge workbook.
