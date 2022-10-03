@@ -119,4 +119,10 @@ See the sections above for the extension headers. There are a number of new ones
 
 In the case of the `Event` header it is the interpretation of the value that changed from the original intent. As already noted above, it is interpreted as the chapter's title. 
   
+## Keywords
 
+Chess Forge uses some special keywords/commands that follow the general guidance of enclosing them with square brackets and prefixing with the `%` character. 
+* `%cal` as used by lichess.org, indicates an arrow on the board e.g. `[%cal Gd8d1,Re1d1]`.
+* `%csl` as used by lichess.org, indicates a circle over a square on the board e.g. `[%csl Rf2]`.
+* `%eval` as used by lichess.org, indicates engine evaluation e.g. `[%eval 0.23]`.
+* `%bkm` Chess Forge specific, indicates a bookmarked position. 
