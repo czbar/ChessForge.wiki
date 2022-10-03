@@ -41,9 +41,9 @@ The values for `White` and `Black` are not interpreted. They serve to satisfy re
 The rest of the file comprises 1 or more Chapters.  
 
 Each chapter contains
-* One study tree.
-* Zero or more model games.
-* Zero or more exercises.
+* Zero or one study tree.
+* Zero, one or multiple model games.
+* Zero, one or multiple exercises.
 
 There is no separate "game" to start a chapter like there is for the workbook. The chapter's title will be included in the headers for each of the chapter's components.
 
