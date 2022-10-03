@@ -108,3 +108,15 @@ The starting position is defined by the `FEN` header.
 The meaning of the `Event` and `Chapter` headers is the same as in the Study Tree and Model Game. 
 
 The value of `Content` must be set to `Exercise`.
+
+# PGN Format Extensions
+
+Chess Forge uses the standard PGN as much as possible to maintain compatibility with other PGN viewers/editors. Some PGN extensions needed in Chess Forge have already been implemented elsewhere in which case the program used them in the same manner as they were implemented in lichess.org. That feels appropriate as lichess.org is also an Open Source project.
+
+## Headers
+
+See the sections above for the extension headers. There are a number of new ones that serve Chess Forge's unique needs.
+
+In the case of the `Event` header it is the interpretation of the value that changed from the original intent. As already noted above, it is interpreted as the chapter's title. 
+  
+
