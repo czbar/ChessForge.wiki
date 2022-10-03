@@ -117,7 +117,7 @@ Chess Forge uses the standard PGN as much as possible to maintain compatibility 
 
 See the sections above for the extension headers. There are a number of new ones that serve Chess Forge's unique needs.
 
-In the case of the `Event` header it is the interpretation of the value that changed from the original intent. As already noted above, it is interpreted as the chapter's title. 
+In the case of the `Event` header it is the interpretation of the value that has changed from the original intent. As already noted above, it is interpreted as the chapter's title. 
   
 ## Keywords
 
