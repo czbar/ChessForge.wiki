@@ -26,7 +26,7 @@ The game does not contain any moves but may contain a comment.
     
     *
 
-All the above headers, except `Date` are mandatory. The `ChessForgeWorkbook` header must be the non-empty line in the file, for it to be recognized as a Chess Forge workbook.
+All the above headers, except `Date` are mandatory. The `ChessForgeWorkbook` header must be the first non-empty line in the file, for it to be recognized as a Chess Forge workbook.
 
 The value in the `ChessForgeWorkbook` header will be considered the title of the workbook and displayed in Chess Forge's interface.
 
