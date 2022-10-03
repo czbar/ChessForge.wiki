@@ -31,3 +31,37 @@ The value in the `ChessForgeWorkbook` header will be considered the title of the
 The value for `TrainingSide` could be `White`, `Black` or `None`.
 
 The value for `Result` as well as the result in the game's body should be `*`. Other values do not make sense there but as long as they are PGN-legal they won't break anything.  
+
+The values for `White` and `Black` are not interpreted. They serve to satisfy requirements of other PGN viewers.
+
+## Chapters
+
+The rest of the file comprises 1 or more Chapters.  
+
+Each chapter contains
+* One study tree.
+* Zero or more model games.
+* Zero or more exercises.
+
+There is no separate "game" to start a chapter like there is for the workbook. The chapter's title will be included in the headers for each of the chapter's components.
+
+### Study Tree 
+
+The Study Tree is a PGN "game" with the chapter's training variation tree.
+
+    [Event "Intro Chapter"]
+    [Chapter "1"]
+    [Content "Study Tree"]
+    [White "Chess Forge"]
+    [Black "Study Tree"]
+    [Result "*"]
+    
+    1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
+    (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 *
+
+The value of the `Event` header will be interpreted as the Chapter's title. Since this is a standard PGN header, it should be shown in other PGN viewers too which is why no special Chess Forge specific header was introduced for this purpose.
+
+The value of the `Chapter` header is the number of the chapter with the first chapter assigned number `1`. The number is not permanent, and it may change as chapters are inserted or removed. The chapters' numbers are maintained internally by the program.
+
+The values for `White` and `Black` are not interpreted. They serve to satisfy requirements of other PGN viewers.
+
