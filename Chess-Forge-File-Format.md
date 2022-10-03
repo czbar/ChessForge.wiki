@@ -25,3 +25,9 @@ The game does not contain any moves but may contain a comment.
     *
 
 All the above headers, except `Date` are mandatory. The `ChessForgeWorkbook` header must be the non-empty line in the file, for it to be recognized as a Chess Forge workbook.
+
+The value in the `ChessForgeWorkbook` header will be considered the title of the workbook and displayed in Chess Forge's interface.
+
+The value for `TrainingSide` could be `White`, `Black` or `None`.
+
+The value for `Result` as well as the result in the game's body should be `*`. Other values do not make sense there but as long as they are PGN-legal they won't break anything.  
