@@ -11,6 +11,7 @@ A Workbook is a text file containing a variation tree in the CHF format which is
 
 ## Technical Notes
 
+* [Chess Forge File Format](Chess-Forge-File-Format)
 * [Learning Modes](Learning-Modes)
   * [Learning Mode - TRAINING](Learning-Mode---TRAINING)
 * [Engine Service States](Engine-Service-States)
