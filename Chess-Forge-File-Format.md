@@ -63,5 +63,26 @@ The value of the `Event` header will be interpreted as the Chapter's title. Sinc
 
 The value of the `Chapter` header is the number of the chapter with the first chapter assigned number `1`. The number is not permanent, and it may change as chapters are inserted or removed. The chapters' numbers are maintained internally by the program.
 
+The value of `Content` must be set to "Study Tree".
+
 The values for `White` and `Black` are not interpreted. They serve to satisfy requirements of other PGN viewers.
 
+The value for `Result` as well as the result in the game's body should be `*`. Other values do not make sense there but as long as they are PGN-legal they can be used.  
+
+### Model Games 
+
+A chapter may or may not include Model Games. These are regular PGN games with some additional headers.
+
+    [Event "Intro Chapter"]
+    [Chapter "1"]
+    [Content "Model Game"]
+    [White "Chess Forge"]
+    [Black "Study Tree"]
+    [Result "1-0"]
+    
+    1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
+    (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 1-0
+
+The meaning of the 'Event` and `Chapter` headers is the same as in the Study Tree. Their values serve to combine together components of the same chapter.
+
+The value of `Content` must be set to "Model Game".
