@@ -53,7 +53,7 @@ The Study Tree is a PGN "game" with the chapter's training variation tree.
 
     [Event "Intro Chapter"]
     [Chapter "1"]
-    [Content "Study Tree"]
+    [ContentType "Study Tree"]
     [White "Chess Forge"]
     [Black "Study Tree"]
     [Result "*"]
@@ -77,7 +77,7 @@ A chapter may or may not include Model Games. These are regular PGN games with s
 
     [Event "Intro Chapter"]
     [Chapter "1"]
-    [Content "Model Game"]
+    [ContentType "Model Game"]
     [White "Player 1"]
     [Black "Player 2"]
     [Result "1-0"]
@@ -97,7 +97,7 @@ The starting position is defined by the `FEN` header.
 
     [Event "Intro Chapter"]
     [Chapter "1"]
-    [Content "Exercise"]
+    [ContentType "Exercise"]
     [White "Player 1"]
     [Black "Player 2"]
     [FEN "rnbqkbnr/pppp1ppp/8/4p3/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 2"]
