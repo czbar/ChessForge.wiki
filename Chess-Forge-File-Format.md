@@ -51,8 +51,9 @@ There is no separate "game" to start a chapter like there is for the workbook. T
 
 The Study Tree is a PGN "game" with the chapter's training variation tree.
 
+    [ChapterId "1"]
+    [ChapterTitle "Intro Chapter"]
     [Event "Intro Chapter"]
-    [Chapter "1"]
     [ContentType "Study Tree"]
     [White "Chess Forge"]
     [Black "Study Tree"]
@@ -61,9 +62,9 @@ The Study Tree is a PGN "game" with the chapter's training variation tree.
     1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
     (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 *
 
-The value of the `Event` header will be interpreted as the Chapter's title. Since this is a standard PGN header, it should be shown in other PGN viewers too which is why no special Chess Forge specific header was introduced for this purpose.
+For compatibility with lichess.org, the `Event` header is set the same value as `ChapterTitle`.
 
-The value of the `Chapter` header is the number of the chapter with the first chapter assigned number `1`. The number is not permanent, and it may change as chapters are inserted or removed. The chapters' numbers are maintained internally by the program.
+The value of the `ChapterId` header is the number of the chapter with the first chapter assigned number `1`. The number is not permanent, and it may change as chapters are inserted or removed. The chapters' numbers are maintained internally by the program.
 
 The value of `Content` must be set to "Study Tree".
 
@@ -75,8 +76,9 @@ The value for `Result` as well as the result in the game's body should be `*`. O
 
 A chapter may or may not include Model Games. These are regular PGN games with some additional headers.
 
-    [Event "Intro Chapter"]
-    [Chapter "1"]
+    [ChapterId "1"]
+    [ChapterTitle "Intro Chapter"]
+    [Event "Some Place"]
     [ContentType "Model Game"]
     [White "Player 1"]
     [Black "Player 2"]
@@ -84,8 +86,6 @@ A chapter may or may not include Model Games. These are regular PGN games with s
     
     1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
     (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 1-0
-
-The meaning of the `Event` and `Chapter` headers is the same as in the Study Tree. Their values serve to bring together components of the same chapter.
 
 The value of `Content` must be set to `Model Game`.
 
@@ -95,8 +95,9 @@ A chapter may or may not include Exercises. An exercise uses the same format as 
 
 The starting position is defined by the `FEN` header.
 
+    [ChapterId "1"]
+    [ChapterTitle "Intro Chapter"]
     [Event "Intro Chapter"]
-    [Chapter "1"]
     [ContentType "Exercise"]
     [White "Player 1"]
     [Black "Player 2"]
@@ -105,7 +106,7 @@ The starting position is defined by the `FEN` header.
     
     1. ... Qh4# 0-1
 
-The meaning of the `Event` and `Chapter` headers is the same as in the Study Tree and Model Game. 
+The meaning of the `Event` and `ChapterTitle` headers is the same as in the Study Tree. 
 
 The value of `Content` must be set to `Exercise`.
 
