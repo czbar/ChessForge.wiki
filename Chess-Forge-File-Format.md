@@ -41,11 +41,11 @@ The values for `White` and `Black` are not interpreted. They serve to satisfy re
 The rest of the file comprises 1 or more Chapters.  
 
 Each chapter contains
-* Zero or one study tree.
+* Exactly one study tree.
 * Zero, one or multiple model games.
 * Zero, one or multiple exercises.
 
-There is no separate "game" to start a chapter like there is for the workbook. The chapter's title will be included in the headers for each of the chapter's components.
+The first "game" in the chapter must be of type "Study Tree" (see below). The chapter's title should be included in its headers.
 
 ### Study Tree 
 
@@ -53,7 +53,6 @@ The Study Tree is a PGN "game" with the chapter's training variation tree.
 
     [ChapterId "1"]
     [ChapterTitle "Intro Chapter"]
-    [Event "Intro Chapter"]
     [ContentType "Study Tree"]
     [White "Chess Forge"]
     [Black "Study Tree"]
@@ -61,8 +60,6 @@ The Study Tree is a PGN "game" with the chapter's training variation tree.
     
     1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
     (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 *
-
-For compatibility with lichess.org, the `Event` header is set the same value as `ChapterTitle`.
 
 The value of the `ChapterId` header is the number of the chapter with the first chapter assigned number `1`. The number is not permanent, and it may change as chapters are inserted or removed. The chapters' numbers are maintained internally by the program.
 
