@@ -14,10 +14,11 @@ Here's a screenshot of the current version for convenience.
 This test case is intended for verification that the program's basic functionality has not regressed.
 
 ### Start Chess Forge application
-If it automatically opens the latest workbook, close it (`File -> Close`).
-The program is now in the IDLE learning mode. **Check GUI and states**.
+* Remove config.txt 
+* Start the application
+* The program is now in the IDLE learning mode. **Check GUI and states**.
 
-### Open a CHF workbook (`File->Open Workbook`).
+### Open a PGN workbook (`File->Open Workbook`).
 The program is now in the MANUAL REVIEW Learning Mode and in the IDLE Evaluation Mode. **Check GUI and states**.
 
 ### Use the context menu to start a Position Evaluation. 
