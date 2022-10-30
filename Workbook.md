@@ -1,0 +1,31 @@
+Workbook is the topmost entity in the Chess Forge's data hierarchy. It is stored as a single file (see [Chess Forge File Format](Chess-Forge-File-Format)).
+
+Chess Forge operates on one Workbook at a time. Each Workbook contains one or more Chapters. A Chapter will have one Study Tree and any number of Model Games and Exercises.
+
+# Chapters
+
+![image](https://user-images.githubusercontent.com/7270924/198872838-79d69876-4c19-46af-b912-ee62df451803.png)
+
+
+# Study Tree
+
+Study Tree, referred to simply as Study, is a mandatory component of a Chapter. Even if a Chapter makes no use of it (because, say, it only includes Exercises), the Study will exist there, albeit empty. 
+
+![image](https://user-images.githubusercontent.com/7270924/198872960-a27d251b-c62a-4adf-9915-7f21d046c789.png)
+
+# Model Games
+
+Model Games, referred to simply as Games, are an optional part of a Chapter. There could be no Games in a Chapter or there could be many.
+
+![image](https://user-images.githubusercontent.com/7270924/198873023-078f30fb-7eed-4b8d-9b60-2c40c00804da.png)
+
+# Exercises
+
+Exercises are also optional. Technically, the difference between Exercises and Games is that the former can start from any position.
+
+![image](https://user-images.githubusercontent.com/7270924/198873085-51187d55-2db1-4469-bd8b-d3c5ff04aadb.png)
+
+In Chess Forge, Exercises are presented differently to Games. Unlike Games, they are shown with the starting diagram and the text of the game is hidden until the `Show Solution` button is clicked.
+
+
+     
