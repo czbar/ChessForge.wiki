@@ -1,6 +1,6 @@
 Chess Forge stores its workbooks in files with the .pgn extension, one workbook per file. It uses the standard PGN syntax with additional headers and keywords. Therefore, any PGN reader/viewer software should be able to open Chess Forge workbooks while ignoring the Chess Forge specific extensions that it will not be able to interpret. 
 
-Where possible, Chess Forges uses the same PGN extensions as the lichess.org web site. For example, `Event` is interpreted as the chapter's title similar to chapters in lichess's studies, keywords `%cal` and `%csl` are used to describe locations of arrows and circles drawn on the board.
+Where possible, Chess Forges uses the same PGN extensions as the lichess.org web site. For example, the keywords `%cal` and `%csl` are used to describe locations of arrows and circles drawn on the board.
 
 # Workbook PGN File Structure
 
@@ -57,17 +57,24 @@ The Study Tree is a PGN "game" with the chapter's training variation tree.
     [White "Chess Forge"]
     [Black "Study Tree"]
     [Result "*"]
+    [Preamble "Line 1"]
+     ...
+    [Preamble "Line N"]
     
     1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
     (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 *
 
-The value of the `ChapterId` header is the number of the chapter with the first chapter assigned number `1`. The number is not permanent, and it may change as chapters are inserted or removed. The chapters' numbers are maintained internally by the program.
+The chapter Id's are maintained internally by the program and may change from session to session. They are saved by the program in the file purely to help with human readability. They are ignored by the program when reading the file.
+
+The value of `ChapterTitle` will be displayed in the program's GUI.
 
 The value of `Content` must be set to "Study Tree".
 
 The values for `White` and `Black` are not interpreted. They serve to satisfy requirements of other PGN viewers.
 
 The value for `Result` as well as the result in the game's body should be `*`. Other values do not make sense there but as long as they are PGN-legal they can be used.  
+
+The header may contain multiple `Preamble` lines. They will be combined into a single text and shown in the GUI in the Study Tree's description.
 
 ### Model Games 
 
@@ -80,11 +87,18 @@ A chapter may or may not include Model Games. These are regular PGN games with s
     [White "Player 1"]
     [Black "Player 2"]
     [Result "1-0"]
+    [Preamble "Line 1"]
+     ...
+    [Preamble "Line N"]
     
     1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
     (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 1-0
 
 The value of `Content` must be set to `Model Game`.
+
+The `ChapterTitle` is only included for human readability and will be ignored by the program.  Only the value from the Study Tree is used by the program. 
+
+As in the Study Tree, the header may contain multiple `Preamble` lines. They will be combined into a single text and shown in the GUI in the Games's description.
 
 ### Exercises 
 
@@ -100,12 +114,16 @@ The starting position is defined by the `FEN` header.
     [Black "Player 2"]
     [FEN "rnbqkbnr/pppp1ppp/8/4p3/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 2"]
     [Result "0-1"]
+    [Preamble "Line 1"]
+     ...
+    [Preamble "Line N"]
     
     1. ... Qh4# 0-1
 
-The meaning of the `Event` and `ChapterTitle` headers is the same as in the Study Tree. 
-
 The value of `Content` must be set to `Exercise`.
+
+As in the Study Tree, the header may contain multiple `Preamble` lines. They will be combined into a single text and shown in the GUI in the Exercise's description.
+
 
 # PGN Format Extensions
 
@@ -113,10 +131,8 @@ Chess Forge uses the standard PGN as much as possible to maintain compatibility 
 
 ## Headers
 
-See the sections above for the extension headers. There are a number of new ones that serve Chess Forge's unique needs.
+See the sections above for discussion of the extension headers. There are a number of new ones that serve Chess Forge's unique needs.
 
-In the case of the `Event` header it is the interpretation of the value that has changed from the original intent. As already noted above, it is interpreted as the chapter's title. 
-  
 ## Keywords
 
 Chess Forge uses some special keywords/commands that follow the general guidance of enclosing them with square brackets and prefixing with the `%` character. 
