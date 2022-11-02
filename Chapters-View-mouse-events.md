@@ -57,7 +57,9 @@ If the `Mouse Drag Process` was `Started`:
 
 If the `Mouse Drag Process` was not `Started`:
 
-If the event occurred over the last left-clicked entity 
+If the event occurred over the last left-clicked entity, the view appropriate for the type of the clicked entity (i.e. the Games Tab or the Exercises Tab) will open.
+
+If the event occurred over another entity it will be ignored. Multi-selection will be cleared.
 
 The `Mouse Drag Process` will be marked as `Started` for the clicked entity.
 
