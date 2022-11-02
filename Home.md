@@ -17,6 +17,7 @@ A Workbook is a text file containing a variation tree in the CHF format which is
 * [Engine Service States](Engine-Service-States)
 * [Engine Evaluation Modes and Contexts](Engine-Evaluation-Modes-and-Contexts)
 * [UI Controls for Engine Evaluation](UI-Controls-for-Engine-Evaluation)
+* [Chapters View - Mouse Events](Chapters-View-mouse-events)
 
 ## Testing
 * [Test Cases](Test-Cases)
