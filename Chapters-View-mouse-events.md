@@ -72,5 +72,5 @@ If `Mouse Left Button` is not pressed, the Mouse Drag Process will be marked as 
 
 ## Mouse Leave
 
-The Mouse Drag Process will be marked as `Stopped`. All multi-selections will be cleared, and view will be restored to the state from before the last Mouse Left Button Down event.
+The Mouse Drag Process will be marked as `Stopped`. All multi-selections will be cleared, and the view will be restored to the state from before the last Mouse Left Button Down event.
 
