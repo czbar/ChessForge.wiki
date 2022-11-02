@@ -49,21 +49,19 @@ If the SHIFT key is held
 
 ## Mouse Left Button Up
 
-If the event occurred over an entity of a different type than the last Mouse Left Button Down event, all multi-selections will be cleared, and the view will be restored to the state from before the last Mouse Left Button Down event.
+If the event occurred over an entity of a different type than the last Mouse Left Button Down event, all multi-selections will be cleared, and the view will be restored to the state from before the last Mouse Left Button Down event. The `Mouse Drag Process` will be marked as `Stopped`.
 
 Otherwise:
 
 If the `Mouse Drag Process` was `Started`:
-* If the Mouse Button Up event occurred in a non-Active chapter, the Active entity and all entities from the multi-select list will be moved to the clicked chapter. Note that the Active Chapter will not change. The "source" chapter will remain Active.
+* If the Mouse Button Up event occurred in a non-Active chapter, the Active entity and all entities from the multi-select list will be moved to the chapter over which the event occurred. Note that the Active Chapter will not change. The "source" chapter will remain Active.
 * If the Mouse Button Up event occurred in the Active Chapter, the Active entity and all entities from the multi-select list will be inserted in front of the entity over which the Mouse Button Up event occurred.
 
 If the `Mouse Drag Process` was not `Started`:
+* If the event occurred over the last left-clicked entity, the view appropriate for the type of the clicked entity (i.e. the Games Tab or the Exercises Tab) will open.
+* If the event occurred over another entity it will be ignored. Multi-selection will be cleared.
 
-If the event occurred over the last left-clicked entity, the view appropriate for the type of the clicked entity (i.e. the Games Tab or the Exercises Tab) will open.
-
-If the event occurred over another entity it will be ignored. Multi-selection will be cleared.
-
-The `Mouse Drag Process` will be marked as `Started` for the clicked entity.
+The `Mouse Drag Process` will be marked as `Stopped`.
 
 
 ## Mouse Move
