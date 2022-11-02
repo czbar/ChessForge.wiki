@@ -20,15 +20,15 @@ The reference to the clicked entity will be saved as it will be checked against 
 
 The `Mouse Drag Process` will be marked as `started` for the clicked entity.
 
-If neither SHIFT nor CTRL keys are held.
+If neither SHIFT nor CTRL keys are held:
 * Any stored multi-selections will be cleared.
 * The Active Entity will change to the clicked entity. 
 
-If the CTRL key is held
+If the CTRL key is held:
 * The Active Entity will not change (unless there was none in which case the clicked entity will become Active).
 * The clicked entity will be added to the multi-selection list.
 
-If the SHIFT key is held
+If the SHIFT key is held:
 * The Active Entity will not change (unless there was none in which case the clicked entity will become Active).
 * All entities between the Active Entity and the clicked entity will be added to the multi-selection list.
 
