@@ -6,7 +6,7 @@ The purpose of declaring the `Training Side` is to conveniently orient the chess
 
 This setting is just a convenience and has no other significance. In any Workbook you can train from any position as White or Black, create exercises for White and Black etc.
 
-And of course, you can always flip the board by pressing CTRL-F or using the `View -> Flip Board` menu.  
+And of course, you can always flip the board by pressing `CTRL-F` or using the `View -> Flip Board` menu.  
 
 If you don't like the defaults, you can change them in this dialog.  For each of the three views, you can choose to have either the Training Side or White as the side displayed at the bottom. 
 
