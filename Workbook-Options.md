@@ -1,0 +1,1 @@
+You can edit the Workbook's title and set the initial chess board orientation in the Workbook Options dialog. 
