@@ -3,4 +3,5 @@
 * [Workbook Structure](Workbook)
 * [Workbook Options](Workbook-Options)
 * [Game Header Editor](Game-Header-Editor)
+* [Annotation Editor](Annotation-Editor)
 * [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
