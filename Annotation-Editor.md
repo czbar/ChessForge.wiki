@@ -2,4 +2,4 @@ A move annotation comprises a free text comment and up to 2 so-called NAGs (Nume
 
 ![image](https://user-images.githubusercontent.com/7270924/201834132-2895e606-85b7-4071-a1b6-0a482632d56a.png)
 
-Additionally, you can enter a numeric value for `Quiz Points` that will be used when assessing solutions to exercises.
+Additionally, you can enter a numeric value for `Quiz Points` that will be used when assessing solutions to exercises. The value must be an integer between -100 and 100.
