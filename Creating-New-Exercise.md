@@ -13,3 +13,7 @@ In a Position Setup dialog box:
 
 
 When ready press OK. System will do basic check and may return an error if the position you trying to setup is illegal, e.g. there is no White king or Black has 2 kings.
+
+System will open Exercise Header where you can enter instruction for an Exercise (red below) as well as basic information on the players, event and date:
+
+![image](https://user-images.githubusercontent.com/110824781/202833293-17789d7f-65e5-4310-b101-eeffdc6469c3.png)
