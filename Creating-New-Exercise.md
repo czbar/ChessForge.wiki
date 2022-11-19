@@ -4,7 +4,7 @@ Select the Chapter you want to create Exercise for, click on Exercises and selec
 
 
 In a Position Setup dialog box:
-* select the piece and drag it to the square it is to be placed (red below)
+* select the piece and drag it to the square it is to be placed on (red below)
 * use tick boxes if specific side has a right to specific castle (green below)
 * use drop down list to select en passant (blue below). System will list all en passants available
 * use toggle button select which side is to move (purple below)
