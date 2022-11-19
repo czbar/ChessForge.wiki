@@ -1,6 +1,6 @@
 You can draw arrows and circles on the main chessboard. They will be saved in the Workbook file.
 
-Right click on any square and drag the mouse to another square or keep it on the one you clicked. If the first case, an arrow will be drawn, in the second a circle on the selected square will appear.
+Right click on any square and drag the mouse to another square to draw an arrow. Right click on any square and keep the mouse on that square to draw a circle.
 
 You can choose one of the 4 available colors by keeping the SHIFT (yellow), CTRL (red) or ALT (blue) key pressed while moving the mouse. The fourth color (green) is selected if no special key is pressed.
 
