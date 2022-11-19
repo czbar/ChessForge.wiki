@@ -8,7 +8,7 @@ Select this mode if you want to play for the side that is on the move (blue abov
 
 ![image](https://user-images.githubusercontent.com/110824781/202834289-7c2194c5-759e-4662-ad6d-a6cb6f224448.png)
 
-If your move is not part of the Exercise solution, the system will notify you. For example, below a user made move 1.Rgh2 and system instantly notified that this move is not correct (red below): 
+If your move is not part of the Exercise solution, the system will notify you. For example, below a user made move 1.Rgh2 and system instantly notified us that this move is not correct (red below): 
 
 ![image](https://user-images.githubusercontent.com/110824781/202834673-8334cc09-b61a-4a43-a022-52378d6716cf.png)
 
