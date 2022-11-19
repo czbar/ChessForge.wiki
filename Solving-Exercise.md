@@ -23,4 +23,14 @@ When you guess all moves in the solution, the system will notify you that the ex
 
 ## 2. Enter your analysis and submit mode
 
-Select this mode if you want to enter full solution with moves for both sides. If Quiz Points were setup (see [Entering Exercise Solution](Entering-Exercise-Solution)) for the Exercise, teh system will notify you how many points you scored.
+Select this mode (red below) if you want to enter full solution with moves for both sides:
+
+![image](https://user-images.githubusercontent.com/110824781/202834949-56481fec-5e9c-43aa-82ab-9e094aa9a4bc.png)
+
+Follow the system instructions (red below) and guess moves by making them on the main board. If Quiz Points were setup (see [Entering Exercise Solution](Entering-Exercise-Solution)) for the Exercise, the system will notify you how many points are available (blue below). At any point of time you can use Submit or Exit buttons to finish the Exercise (green below):
+
+![image](https://user-images.githubusercontent.com/110824781/202835219-cc00d842-aec0-4a76-8ba5-8866e63a5657.png)
+
+When you submit your analysis the system will notify you how many points you scored and which moves were part of the solution (tick) and which were not (cross):
+
+![image](https://user-images.githubusercontent.com/110824781/202835416-9747eb4a-7c23-49ed-8466-c38d5a8f9bb6.png)
