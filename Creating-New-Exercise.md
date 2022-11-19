@@ -23,4 +23,4 @@ Exercise was created:
 ![image](https://user-images.githubusercontent.com/110824781/202833346-6d4f65a0-2c9f-4d6d-af0c-d089c12234e5.png)
 
 
-Next step is to enter Exercise solution
+See Entering-Exercise-Solution for the next step.
