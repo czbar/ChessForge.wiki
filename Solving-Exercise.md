@@ -2,7 +2,7 @@ Chess Forge provides 2 different modes for solving an exercise. Open the relevan
 
 ![image](https://user-images.githubusercontent.com/110824781/202834256-2445c6a9-327b-48a2-8cb8-092200b039e5.png)
 
-## # ## 1. Guess the next move mode
+## 1. Guess the next move mode
 
 Select this mode if you want to play for the side that is on the move (blue above). Follow the system instructions (red below) and guess moves by making them on the main board. At any point of time you can use Exit button to finish the Exercise (blue below)
 
@@ -23,4 +23,4 @@ When you guess all moves in the solution, the system will notify you that the ex
 
 ## 2. Enter your analysis and submit mode
 
-
+Select this mode if you want to enter full solution with moves for both sides. If Quiz Points were setup (see [Entering Exercise Solution](Entering-Exercise-Solution)) for the Exercise, teh system will notify you how many points you scored.
