@@ -4,5 +4,5 @@ Note that your Windows system will likely warn you that you are running an appli
 
 * Download Chess Forge zip package from [the Source Forge site ](https://sourceforge.net/projects/chessforge/) or from [GitHub](https://github.com/czbar/ChessForge/releases).
 * The package named SourceForgeFull.zip contains all required components including the Stockfish engine.
-* The package named SourceForge.zip has the same content except for the engine is many times smaller. 
+* The package named SourceForge.zip has the same content except for the engine so is many times smaller. 
 * Unzip the package in a folder of your choice and run ChessForge.exe. The application is portable and requires no installation.   
