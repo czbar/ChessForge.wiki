@@ -4,8 +4,14 @@ Once the Exercise Position is setup, click Show/Edit Solution (red below):
 
 Make the solution moves on the main board including any alternative variations and Chess Forge will record it (red below):
 
-![image](https://user-images.githubusercontent.com/110824781/202833715-5a876805-a2a7-49eb-906d-133f67442880.png)
+![image](https://user-images.githubusercontent.com/110824781/202833761-f3906bff-8022-4342-b03e-fb7559c0505b.png)
 
-If needed, you can assign quiz points for each move of the solution by double clicking on it and populating Quiz Points in the Annotations dialog box (red below). The points will only be used in Enter Your Analysis and Submit mode (blue above):
+If needed, you can assign quiz points for each move of the solution by double clicking on it and populating Quiz Points in the Annotations dialog box (red below). The points will only be used in Enter Your Analysis and Submit mode (blue below):
 
-![image](https://user-images.githubusercontent.com/110824781/202833677-8b3e54cd-9784-4831-8d98-5e12ba48fe3b.png)
+![image](https://user-images.githubusercontent.com/110824781/202833799-fdf57980-082e-436e-b44e-1e75ee3bf224.png)
+
+When system is in Show/Edit Solution mode (blue below), you can see all Quiz Points assigned to particular moves (red below):
+
+![image](https://user-images.githubusercontent.com/110824781/202833856-4d0f0e68-a15c-431d-bb0a-f72d61b0ec6e.png)
+
+Next step Solving Exercises
