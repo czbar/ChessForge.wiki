@@ -1,4 +1,4 @@
-You can draw arrows and circles on the main chessboard. They will be persisted in the Workbook file.
+You can draw arrows and circles on the main chessboard. They will be saved in the Workbook file.
 
 Right click on any square and drag the mouse to another square or keep it on the one you clicked. If the first case, an arrow will be drawn, in the second a circle on the selected square will appear.
 
