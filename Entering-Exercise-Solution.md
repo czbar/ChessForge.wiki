@@ -15,3 +15,5 @@ When system is in Show/Edit Solution mode (blue below), you can see all Quiz Poi
 ![image](https://user-images.githubusercontent.com/110824781/202833856-4d0f0e68-a15c-431d-bb0a-f72d61b0ec6e.png)
 
 Next step Solving Exercises
+
+See [Solving Exercise](Solving-Exercise) for the next step.
