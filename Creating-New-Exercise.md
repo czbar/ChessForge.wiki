@@ -2,3 +2,14 @@ Select the Chapter you want to create Exercise for, click on Exercises and selec
 
 ![image](https://user-images.githubusercontent.com/110824781/202832330-c1abc218-8e62-4502-a40b-5776685b94a3.png)
 
+
+In a Position Setup dialog box:
+* select the piece and drag it to the square it is to be placed (red below)
+* use tick boxes if specific side has a right to specific castle (green below)
+* use drop down list to select en passant (blue below). System will list all en passants available
+* use toggle button select which side is to move (purple below)
+
+![image](https://user-images.githubusercontent.com/110824781/202832907-566d3c59-bb87-4fbf-89ac-50f757482c82.png)
+
+
+When ready press OK. System will do basic check and may return an error if the position you trying to setup is illegal, e.g. there is no White king or Black has 2 kings.
