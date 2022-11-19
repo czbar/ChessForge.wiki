@@ -1,4 +1,4 @@
-Chess Forge provides 2 different modes for completing an exercise. Open the relevant exercise and select the appropriate mode (red below):
+Chess Forge provides 2 different modes for completing an exercise. Open the relevant exercise and select the appropriate solving mode (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/202834256-2445c6a9-327b-48a2-8cb8-092200b039e5.png)
 
