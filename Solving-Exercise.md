@@ -12,7 +12,7 @@ If your move is not part of the Exercise solution, the system will notify you. F
 
 ![image](https://user-images.githubusercontent.com/110824781/202834673-8334cc09-b61a-4a43-a022-52378d6716cf.png)
 
-If your move is part of the Exercise solution system will notify you and make the move for the other side. For example, below a user made move en passant 1.gh6+ and system instantly ticked this move as correct and replied for Black 1... Kf6 (red below): 
+If your move is part of the Exercise solution, system will notify you and make the move for the other side. For example, below a user made move en passant 1.gh6+ and system instantly ticked this move as correct and replied for Black 1... Kf6 (red below): 
 
 ![image](https://user-images.githubusercontent.com/110824781/202834622-1b443282-a29d-49fb-9b79-5dffe11ab0a2.png)
 
