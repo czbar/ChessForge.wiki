@@ -23,9 +23,9 @@ Model Games, referred to simply as Games, are an optional part of a Chapter. The
 
 Exercises are also optional. Technically, the difference between Exercises and Games is that the former can start from any position.
 
-![image](https://user-images.githubusercontent.com/7270924/198873085-51187d55-2db1-4469-bd8b-d3c5ff04aadb.png)
+![image](https://user-images.githubusercontent.com/110824781/202825054-4dfb4861-0d42-42f0-995d-9423e7f56951.png)
 
-In Chess Forge, Exercises are presented differently to Games. Unlike Games, they are shown with the starting diagram and the text of the game is hidden until the `Show Solution` button is clicked.
+In Chess Forge, Exercises are presented differently to Games. Unlike Games, they are shown with the starting diagram and the text of the game is hidden until the `Show/Edit Solution` link is clicked.
 
 
      
