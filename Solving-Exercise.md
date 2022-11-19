@@ -1,0 +1,1 @@
+Chess Forge provides 2 different modes for solving an exercise
