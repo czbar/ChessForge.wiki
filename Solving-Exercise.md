@@ -1,22 +1,24 @@
-Chess Forge provides 2 different modes for completing an exercise. Open the relevant exercise and select the appropriate solving mode (red below):
+Chess Forge provides 2 different exercise modes. One is to simply guess the next move of the solution while the other requires the user to enter a solution and submit it for verification against the one provided by the author.  
+
+Choose the mode by clicking on one of the `Select Solving Mode` buttons (in the red frame below):
 
 ![image](https://user-images.githubusercontent.com/110824781/202834256-2445c6a9-327b-48a2-8cb8-092200b039e5.png)
 
-## 1. Guess the next move mode
+## 1. Guess the Next Move mode
 
-Select this mode if you want to play for the side that is on the move (blue above). Follow the system instructions (red below) and guess moves by making them on the main board. At any point of time you can use Exit button to finish the Exercise (blue below)
+Select this mode if you want to play for the side that is on the move (blue above). Follow the system instructions (red below) and guess moves by making them on the main board. At any point you can use `Exit` button to finish the Exercise (blue below)
 
 ![image](https://user-images.githubusercontent.com/110824781/202834289-7c2194c5-759e-4662-ad6d-a6cb6f224448.png)
 
-If your move is not part of the Exercise solution, the system will notify you. For example, below a user made move 1.Rgh2 and system instantly notified us that this move is not correct (red below): 
+If your move is not in the Exercise solution, the program will notify you. For example, in the image below, Chess Forge notes (see the red frame) that the user's move 1.Rgh2 is not in the solution or, at least, not in the main line. If the sound is on, a buzz indicating an error will be played too.
 
 ![image](https://user-images.githubusercontent.com/110824781/202834673-8334cc09-b61a-4a43-a022-52378d6716cf.png)
 
-If your move is part of the Exercise solution, system will notify you and make the move for the other side. For example, below a user made move en passant 1.gh6+ and system instantly ticked this move as correct and replied for Black 1... Kf6 (red below): 
+If your move is in the solution, Chess Forge will notify you and immediately make the move for the other side, if there are any left. For example, in the image below, the user made en passant capture 1.gxh6+ prompting the program to mark it as correct and to reply with 1... Kf6 (red below): 
 
 ![image](https://user-images.githubusercontent.com/110824781/202834622-1b443282-a29d-49fb-9b79-5dffe11ab0a2.png)
 
-When you guess all moves in the solution, the system will notify you that the exercise is completed (red below):
+Once you have guessed all the moves in the main line of the solution, the program will notify you that the exercise is completed (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/202834740-b58ba8d1-827a-4471-bac8-5f07816bf8f5.png)
 
