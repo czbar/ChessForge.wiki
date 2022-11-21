@@ -1,6 +1,6 @@
 Select the `Exercises` tab (green frame below) and then `Create New Exercise` from the right click menu. Alternatively, right click the Exercises heading in the Chapters tab and select Create New Exercise from the contect menu there. 
 
-![image](https://user-images.githubusercontent.com/110824781/202832330-c1abc218-8e62-4502-a40b-5776685b94a3.png)
+<img src="https://user-images.githubusercontent.com/110824781/202832330-c1abc218-8e62-4502-a40b-5776685b94a3.png" Width=600 />
 
 
 In the Position Setup dialog box:
@@ -9,18 +9,18 @@ In the Position Setup dialog box:
 * use the drop down list to select the en passant square (blue below). System will list all potentially legal en passant squares.
 * use the toggle button to select which side is to move (purple below)
 
-![image](https://user-images.githubusercontent.com/110824781/202832907-566d3c59-bb87-4fbf-89ac-50f757482c82.png)
+<img src="https://user-images.githubusercontent.com/110824781/202832907-566d3c59-bb87-4fbf-89ac-50f757482c82.png" Width=600 />
 
 
 When ready press OK. The program will perform basic checks and may return an error if the position you trying to setup is illegal, e.g. there is no White king or Black has 2 kings.
 
 Chess Forge will now open the Exercise Header editor where you can optionally enter instructions for the Exercise (red below) as well as details of the players, event and date:
 
-![image](https://user-images.githubusercontent.com/110824781/202833293-17789d7f-65e5-4310-b101-eeffdc6469c3.png)
+<img src="https://user-images.githubusercontent.com/110824781/202833293-17789d7f-65e5-4310-b101-eeffdc6469c3.png" Width=600 />
 
 The exercise has been created:
 
-![image](https://user-images.githubusercontent.com/110824781/202833346-6d4f65a0-2c9f-4d6d-af0c-d089c12234e5.png)
+<img src="https://user-images.githubusercontent.com/110824781/202833346-6d4f65a0-2c9f-4d6d-af0c-d089c12234e5.png" Width=600 />
 
 
 See [Entering Exercise Solution](Entering-Exercise-Solution) for the next step.
