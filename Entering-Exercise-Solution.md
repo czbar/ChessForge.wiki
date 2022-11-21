@@ -1,12 +1,12 @@
-Once the Exercise Position is setup, click Show/Edit Solution (red below):
+Once the Exercise Position has been set up, click Show/Edit Solution (in the red frame below):
 
 ![image](https://user-images.githubusercontent.com/110824781/202833531-5f864ce6-21ad-4f29-ac1c-e112465dc6bd.png)
 
-Make the solution moves on the main board including any alternative variations and Chess Forge will record it (red below):
+Make the solution moves on the main board including any alternative variations or side lines (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/202833761-f3906bff-8022-4342-b03e-fb7559c0505b.png)
 
-If needed, you can assign quiz points for each move of the solution by double clicking on it and populating Quiz Points in the Annotations dialog box (red below). The points will only be used in Enter Your Analysis and Submit mode (blue below):
+Optionally, you can assign quiz points for each move of the solution by double clicking on it and populating Quiz Points in the Annotations dialog box (red below). The points will only be used in the `Enter Your Analysis and Submit` mode (blue below):
 
 ![image](https://user-images.githubusercontent.com/110824781/202833799-fdf57980-082e-436e-b44e-1e75ee3bf224.png)
 
