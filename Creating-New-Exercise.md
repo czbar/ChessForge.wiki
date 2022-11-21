@@ -1,24 +1,24 @@
-Select the Chapter you want to create Exercise for, click on Exercises and select Create New Exercise from the menu (red below). Alternatively, you can select Exercises tab (green below) and select Create New Exercise from the right click menu:
+Select the `Exercises` tab (green frame below) and then `Create New Exercise` from the right click menu. Alternatively, right click the Exercises heading in the Chapters tab and select Create New Exercise from the contect menu there. 
 
 ![image](https://user-images.githubusercontent.com/110824781/202832330-c1abc218-8e62-4502-a40b-5776685b94a3.png)
 
 
-In a Position Setup dialog box:
-* select the piece and drag it to the square it is to be placed on (red below)
-* use the tick boxes if a specific side has a right to a specific castle (green below)
-* use the drop down list to select en passant (blue below). System will list all en passants available
-* use toggle button to select which side is to move (purple below)
+In the Position Setup dialog box:
+* select a piece and drag it to the square it is to be placed on (red below)
+* use the check boxes to specify castling rights (green below)
+* use the drop down list to select the en passant square (blue below). System will list all potentially legal en passant squares.
+* use the toggle button to select which side is to move (purple below)
 
 ![image](https://user-images.githubusercontent.com/110824781/202832907-566d3c59-bb87-4fbf-89ac-50f757482c82.png)
 
 
-When ready press OK. System will do basic check and may return an error if the position you trying to setup is illegal, e.g. there is no White king or Black has 2 kings.
+When ready press OK. The program will perform basic checks and may return an error if the position you trying to setup is illegal, e.g. there is no White king or Black has 2 kings.
 
-System will open Exercise Header where you can enter instruction for an Exercise (red below) as well as basic information on the players, event and date:
+Chess Forge will now open the Exercise Header editor where you can optionally enter instructions for the Exercise (red below) as well as details of the players, event and date:
 
 ![image](https://user-images.githubusercontent.com/110824781/202833293-17789d7f-65e5-4310-b101-eeffdc6469c3.png)
 
-Exercise was created:
+The exercise has been created:
 
 ![image](https://user-images.githubusercontent.com/110824781/202833346-6d4f65a0-2c9f-4d6d-af0c-d089c12234e5.png)
 
