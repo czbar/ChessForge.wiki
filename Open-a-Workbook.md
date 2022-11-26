@@ -8,8 +8,7 @@ Most of the time, you will want to open a regular Chess Forge Workbook.  A Chess
 
 If you selected a non-ChessForge, "generic" PGN file, the program would identify all games in the file and display them in a selectable list. 
 
-<img src="https://user-images.githubusercontent.com/7270924/195861204-79343819-21fc-4208-b612-154b0fb34c4d.png" Width=600 />
-![image](https://user-images.githubusercontent.com/7270924/195861204-79343819-21fc-4208-b612-154b0fb34c4d.png")
+<img src="![image](https://user-images.githubusercontent.com/110824781/204092531-5e6c269a-7520-4a56-8c9f-222a18446601.png)" Width=600 />
 
 The games that you select will be merged into a single Study variation tree. A Workbook will be created with one chapter containing the just created Study tree.
 
