@@ -23,4 +23,4 @@ The exercise has been created:
 <img src="https://user-images.githubusercontent.com/110824781/202833346-6d4f65a0-2c9f-4d6d-af0c-d089c12234e5.png" Width=600 />
 
 
-See [Enter Exercise Solution](Entering-Exercise-Solution) for the next step.
+See [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise) for the next step.
