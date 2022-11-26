@@ -1,5 +1,5 @@
 * [Installation](Installation)
-* [Opening a Workbook](Opening-a-Workbook)
+* [Open a Workbook](Open-a-Workbook)
 * [Workbook Structure](Workbook)
 * [Workbook Options](Workbook-Options)
 * [Game and Exercise Header Editor](Game-and-Exercise-Header-Editor)
