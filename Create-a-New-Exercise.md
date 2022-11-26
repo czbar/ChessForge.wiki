@@ -16,7 +16,7 @@ When ready press OK. The program will perform basic checks and may return an err
 
 Chess Forge will now open the Exercise Header editor where you can optionally enter instructions for the Exercise (red below) as well as details of the players, event and date:
 
-<img src="https://user-images.githubusercontent.com/110824781/202833293-17789d7f-65e5-4310-b101-eeffdc6469c3.png" Width=600 />
+<img src="https://user-images.githubusercontent.com/110824781/202833293-17789d7f-65e5-4310-b101-eeffdc6469c3.png" Width=500 />
 
 The exercise has been created:
 
