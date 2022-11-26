@@ -1,10 +1,6 @@
 The Game Header Editor allows you to edit the Model Game's header.
 
-![image](https://user-images.githubusercontent.com/110824781/202827956-a14e18d8-3b10-4d49-90e3-a53d8a8a0fb1.png)
-
-![image](https://user-images.githubusercontent.com/110824781/204091627-d5cb2d3c-a3f7-4c14-ba6b-65d3953806cb.png)
-
-
+<img src=![image](https://user-images.githubusercontent.com/110824781/202827956-a14e18d8-3b10-4d49-90e3-a53d8a8a0fb1.png)" Width=600 />
 
 The `White`, `Black` and `Event` properties take any strings while `Round` must be an integer number.
 
