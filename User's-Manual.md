@@ -6,5 +6,5 @@
 * [Annotation Editor](Annotation-Editor)
 * [Create a New Exercise](Creating-New-Exercise)
 * [Enter Solution for the Exercise](Entering-Exercise-Solution)
-* [Solving an Exercise](Solving-Exercise)
+* [Solve an Exercise](Solve-an-Exercise)
 * [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
