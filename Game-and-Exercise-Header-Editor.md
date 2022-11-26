@@ -2,6 +2,8 @@ The Game Header Editor allows you to edit the Model Game's header.
 
 <img src=![image](https://user-images.githubusercontent.com/110824781/202827956-a14e18d8-3b10-4d49-90e3-a53d8a8a0fb1.png)" Width=600 />
 
+<img src=![image](https://user-images.githubusercontent.com/110824781/202827956-a14e18d8-3b10-4d49-90e3-a53d8a8a0fb1.png)" Width=600 />
+
 The `White`, `Black` and `Event` properties take any strings while `Round` must be an integer number.
 
 You can enter the `Date` value using the Date Picker control or via the Text Box that handles the date in the PGN style format `yyyy.mm.dd`.  
