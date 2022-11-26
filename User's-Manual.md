@@ -5,6 +5,6 @@
 * [Game and Exercise Header Editor](Game-and-Exercise-Header-Editor)
 * [Annotation Editor](Annotation-Editor)
 * [Create a New Exercise](Creating-New-Exercise)
-* [Enter Solution for the Exercise](Entering-Exercise-Solution)
+* [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise)
 * [Solve an Exercise](Solve-an-Exercise)
 * [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
