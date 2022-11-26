@@ -12,6 +12,6 @@ The `Preamble` text box allows you to enter text that will be shown as the descr
 
 <img src="https://user-images.githubusercontent.com/110824781/204091950-bba67de6-6884-48b3-9881-7d5f95d47ec0.png" Width=700 />
 
-<img src="https://user-images.githubusercontent.com/110824781/202827960-d89c5d0e-6e88-4e11-8a56-7aabbfd7ca27.png)" Width=700 />
+<img src="https://user-images.githubusercontent.com/110824781/202827960-d89c5d0e-6e88-4e11-8a56-7aabbfd7ca27.png" Width=700 />
 
 
