@@ -4,7 +4,7 @@
 * [Workbook Options](Workbook-Options)
 * [Game and Exercise Header Editor](Game-and-Exercise-Header-Editor)
 * [Annotation Editor](Annotation-Editor)
-* [Create a New Exercise](Create-a-New-Exercise)
+* [Create a New Exercise](Create-New-Exercise)
 * [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise)
 * [Solve an Exercise](Solve-an-Exercise)
 * [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
