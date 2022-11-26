@@ -10,12 +10,8 @@ Radio buttons allow you to record result of the game or exercise
 
 The `Preamble` text box allows you to enter text that will be shown as the description of the Game or Exercise.
 
-<img src="https://user-images.githubusercontent.com/110824781/204091950-bba67de6-6884-48b3-9881-7d5f95d47ec0.png" Width=600 />
+<img src="https://user-images.githubusercontent.com/110824781/204091950-bba67de6-6884-48b3-9881-7d5f95d47ec0.png" Width=700 />
 
-
-![image](https://user-images.githubusercontent.com/110824781/204092061-a4c304b1-1616-4c44-8691-e3e389962168.png)
-
-
-![image](https://user-images.githubusercontent.com/110824781/202827960-d89c5d0e-6e88-4e11-8a56-7aabbfd7ca27.png)
+<img src="https://user-images.githubusercontent.com/110824781/202827960-d89c5d0e-6e88-4e11-8a56-7aabbfd7ca27.png)" Width=700 />
 
 
