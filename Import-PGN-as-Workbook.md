@@ -23,3 +23,15 @@ Then, the radio buttons below, let you choose whether to just create a `Study Tr
 
 ### Single Chapter
 
+If the `Chapter per Game` option is left unchecked, all items will be imported into one chapter:
+* A Study Tree will be created by merging all selected Games or it will be created empty if you chose the `Games Only` option.
+* All selected Games will be placed in the Games section of the Chapter unless you selected the 'Study Tree only" option.
+* All selected Exercises will be placed in the Exercises section of the Chapter.
+
+### Multiple Chapters
+
+If you select the `Chapter per Game` option, a Chapter will be created for each selected game:
+* A Study Tree in each chapter will be created from the single game for which the chapter was created or it will be left empty if you chose the `Games Only` option.
+* The Chapter's Game will be added in the Games section of the Chapter unless you selected the 'Study Tree only" option.
+* Each selected Game will be placed in the Chapter created for the last Game before the given Exercise in the items list.
+
