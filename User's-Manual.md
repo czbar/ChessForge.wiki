@@ -2,6 +2,7 @@
 * [Download and Installation](Installation)
 ## Workbooks
 * [Open a Workbook](Open-a-Workbook)
+* [Import a Workbook](Import-PGN-as-Workbook)
 * [Workbook Structure](Workbook)
 * [Workbook Options](Workbook-Options)
 ## Main Views
