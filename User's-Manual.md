@@ -1,5 +1,5 @@
 ## Installation
-* [Installation](Installation)
+* [Download and Installation](Installation)
 ## Workbooks
 * [Open a Workbook](Open-a-Workbook)
 * [Workbook Structure](Workbook)
