@@ -3,15 +3,15 @@ A Chess Forge workbook can be easily created from a PGN file. Chess Forge will h
 ## Open PGN File
 Open a PGN file the same way you would open a Chess Forge workbook i.e. by selecting `File -> Open Workbook` from the main menu. If the program detects that the file is not a Chess Forge workbook, it will present you with a dialog listing the content of the file.
 
-In Chess Forge terminology, the program recognizes `Games` and `Exercises` where the former is a regular PGN entity, namely a game starting from the initial position while the latter is a commonly used extension of the PGN standard, allowing game fragments starting from any position.
+In Chess Forge terminology, the program recognizes `Games` and `Exercises` where the former is a regular PGN entity, namely a game starting from the initial position, while the latter is a commonly used extension of the PGN standard, allowing game fragments starting from any position.
 
-As an example, lichess.org studies often comprise `Exercises` sometimes mixed with `Games`. Such studies can be downloaded from lichess.org and opened in Chess Forge.
+As an example, lichess.org studies often comprise `Exercises`, sometimes mixed with `Games`. Such studies can be downloaded from lichess.org and opened in Chess Forge as described here.
    
 ## Select Items to Import
 
-![image](https://user-images.githubusercontent.com/7270924/212293524-f018d41c-f83b-4c22-a9f5-7ebf8e241a3e.png)
-
 Chess Forge opens a dialog listing all `Games` and `Exercises` found in the file. Select the items that you would like to import into the new workbook.
+
+![image](https://user-images.githubusercontent.com/7270924/212293524-f018d41c-f83b-4c22-a9f5-7ebf8e241a3e.png)
 
 ## Options for Creating the Workbook
 
@@ -23,15 +23,15 @@ Then, the radio buttons below, let you choose whether to just create a `Study Tr
 
 ### Single Chapter
 
-If the `Chapter per Game` option is left unchecked, all items will be imported into one chapter:
-* A Study Tree will be created by merging all selected Games or it will be created empty if you chose the `Games Only` option.
-* All selected Games will be placed in the Games section of the Chapter unless you selected the 'Study Tree only" option.
+If the `Create Chapter per Game` option is left unchecked, all items will be imported into one chapter:
+* A Study Tree will be created by merging all selected Games or it will be created empty if you chose the `Copy Games into Games Section Only` option.
+* All selected Games will be placed in the Games section of the Chapter unless you selected the `Merge Games into Study Tree only` option.
 * All selected Exercises will be placed in the Exercises section of the Chapter.
 
 ### Multiple Chapters
 
-If you select the `Chapter per Game` option, a Chapter will be created for each selected game:
-* A Study Tree in each chapter will be created from the single game for which the chapter was created or it will be left empty if you chose the `Games Only` option.
-* The Chapter's Game will be added in the Games section of the Chapter unless you selected the 'Study Tree only" option.
+If you select the `Create Chapter per Game` option, a Chapter will be created for each selected game:
+* A Study Tree in each chapter will be created from the single game for which the chapter was created, or it will be left empty if you chose the `Copy Games into Games Section Only` option.
+* The Chapter's Game will be added in the Games section of the Chapter unless you selected the 'Merge Games into Study Tree only" option.
 * Each selected Exercise will be placed in the Chapter created for the last Game before the given Exercise in the items list.
 
