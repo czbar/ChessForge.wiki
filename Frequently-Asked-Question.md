@@ -15,3 +15,7 @@ There are 3 ways in which you can test your knowledge.
 Firstly, you can switch to the Training mode from any position in the Study Tree or a Game. In this mode, you can make moves and have them checked against the source Study or Game. Chess Forge will tell you if your move was in the source and what the alternatives were, if any. If your move was in the source, it will automatically start a game against the engine from the current position. You can then roll back your training to any earlier position and start over. 
 
 The other 2 ways use Exercises. In any exercise, be it a combination, endgame or any other kind of position, you can choose to test yourself in either the Guess Next Move or the Submit Analysis mode.
+
+## I want to test myself in the Guess Next Move or the Submit Analysis mode in a position from a Study Tree or a Game. How do I do that?
+
+Create an exercise for the position you want to test yourself in. Simply right click on the position and choose `Select Exercise from Here`. The Exercise will be instantly created and you can run the test there. 
