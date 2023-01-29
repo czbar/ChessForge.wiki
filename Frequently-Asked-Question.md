@@ -18,4 +18,19 @@ The other 2 ways use Exercises. In any exercise, be it a combination, endgame or
 
 ## I want to test myself in the Guess Next Move or the Submit Analysis mode in a position from a Study Tree or a Game. How do I do that?
 
-Create an exercise for the position you want to test yourself in. Simply right click on the position and choose `Select Exercise from Here`. The Exercise will be instantly created and you can run the test there. 
+Create an exercise for the position you want to test yourself in. Simply right click on the position and choose `Select Exercise from Here`. The Exercise will be instantly created, and you can run the test there. 
+
+## Ok, the program looks great but how do I get interesting content for it?
+
+Chess Forge imports PGN files and converts them to the workbook format (in essence, it just adds some Chess Forge specific headers). Therefore, you can use any PGN source like lichess.org's studies or exports from Chessbase to load them into the program and work with.
+
+Of course, you can create the content yourself or extend the existing one. Chess Forge has rich editing capabilities, can merge multiple sources together, whole or per line, etc.
+
+Last but not least, there is a curated collection of Chess Forge workbooks at [the Chess Forge web site](https://chessforge.sourceforge.io/). 
+
+## Is Chess Forge a games database?
+
+No, Chess Forge is not a database. You can have workbooks with large numbers of games but the program is not designed for storage and search through large collection.
+
+When online, the program does connect to lichess.org's database and use the site's API to retrieve opening statistics for the current position in Chess Forge, as well as Top Games played from that position. You can import any of those games into Chess Forge with a couple of mouse clicks. 
+ 
