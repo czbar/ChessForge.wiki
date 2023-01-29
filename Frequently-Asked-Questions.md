@@ -30,7 +30,7 @@ Last but not least, there is a curated collection of Chess Forge workbooks at [t
 
 ## Is Chess Forge a database of chess games?
 
-No, Chess Forge is not a database. You can have workbooks with large numbers of games but the program is not designed for storage and search through large collection.
+No, Chess Forge is not a database. You can have workbooks with large numbers of games but the program is not designed for storage and search through large games collections.
 
 When online, the program does connect to lichess.org's database and use the site's API to retrieve opening statistics for the current position in Chess Forge, as well as Top Games played from that position. You can import any of those games into Chess Forge with a couple of mouse clicks. 
  
