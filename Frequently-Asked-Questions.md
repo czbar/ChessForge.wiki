@@ -34,6 +34,6 @@ No, Chess Forge is not a database. You can have workbooks with large numbers of 
 
 When online, the program does connect to lichess.org's database and use the site's API to retrieve opening statistics for the current position in Chess Forge, as well as Top Games played from that position. You can import any of those games into Chess Forge with a couple of mouse clicks. 
 
-## Can I play or analyze with the engine?
+## Can I play or analyze with a chess engine?
 
 Absolutely, the Stockfish engine is included in the distribution. You can turn it on and off at any point, even during training or when solving exercise. This could be construed as cheating by your coach, though ;)   
