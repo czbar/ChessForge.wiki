@@ -1,0 +1,15 @@
+# Licensing and Use
+## What license is Chess Forge distributed under?
+Chess Forge is Free and Open Source Software that can be freely used and shared.
+## What platforms does Chess Forge run on?
+Chess Forge is a Microsoft Windows application. 
+
+# Functionality
+## What is the main purpose of Chess Forge?
+The goal of developing Chess Forge was to allow chess players to combine the ability to build or collect opening repertoires, study tactics, endgames and be able to test the acquired knowledge using a single program.
+
+## How does Chess Forge test my knowledge?
+
+There are 3 ways in which you can test your knowledge. 
+
+Firstly, you can switch to the Training mode from any position in the Study Tree or a Game. In this mode, you can make moves and have them checked against the source Study or Game. Chess Forge will tell you if your move was in the source and what the alternatives were, if any. If your move was in the source, it will automatically start a game against the engine from the current position. You can then roll back your training to any earlier position and start over. 
