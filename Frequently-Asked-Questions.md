@@ -28,7 +28,7 @@ Of course, you can create the content yourself or extend the existing one. Chess
 
 Last but not least, there is a curated collection of Chess Forge workbooks at [the Chess Forge web site](https://chessforge.sourceforge.io/). 
 
-## Is Chess Forge a games database?
+## Is Chess Forge a database of chess games?
 
 No, Chess Forge is not a database. You can have workbooks with large numbers of games but the program is not designed for storage and search through large collection.
 
