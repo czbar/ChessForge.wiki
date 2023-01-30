@@ -14,12 +14,11 @@ In the dialog box select the PGN file with your games and open it (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215411711-7b42947d-d159-4095-801a-7271d51b4f2e.png" Width=650 />
    
-Select games you want to import using tick boxes on the left hand side of the window (red below):
+Select games you want to import using tick boxes on the left hand side of the window and press OK (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/204286503-86720a5c-9c47-471b-af5f-75fbfa0f2923.png" Width=650 />
+<img src="https://user-images.githubusercontent.com/110824781/215412637-56a44c0f-c898-4ede-affd-930aa86a668b.png" Width=650 />
 
-
-All selected exercises are imported (red below):
+All selected games are imported (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png" Width=500 />
 
