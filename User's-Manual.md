@@ -8,13 +8,13 @@
 ## Main Views
 * [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
+## Games
+* [Game Header Editor](Game-Header-Editor)
+* [Create a New Game](Create-a-New-Game)
+* [Import Games](Import-Games)
 ## Exercises
 * [Exercise Header Editor](Exercise-Header-Editor)
 * [Create a New Exercise](Create-a-New-Exercise)
 * [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise)
 * [Solve an Exercise](Solve-an-Exercise)
 * [Import Exercises](Import-Exercises)
-## Games
-* [Game Header Editor](Game-Header-Editor)
-* [Create a New Game](Create-a-New-Game)
-* [Import Games](Import-Games)
