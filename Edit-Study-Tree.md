@@ -61,7 +61,7 @@ If a current position is in the ending stage with up to 7 pieces on the board, t
 
 When working with large chapters and going to previous moves, it is easy to get lost among multitude of sub-variations. The Scoresheet window shows you a simple view of the variation you are in without any sub-variations and comments (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215477885-78a451fa-8241-431c-9f1a-88bc8dc0d64e.png" Width=1000 />
+<img src="https://user-images.githubusercontent.com/110824781/215480113-d32aa27b-be89-45d1-9d25-329e35ffdbd4.png" Width=1000 />
 
 ### Evaluate Position and Line
 
