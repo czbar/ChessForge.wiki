@@ -2,14 +2,10 @@ You can create Study Tree by importing external PGN file into a New Chapter in C
 
 <img src="https://user-images.githubusercontent.com/110824781/215454133-d90eef1e-78ee-4886-baa2-bda5d2ff92b5.png" Width=900 />
 
-You can also access this menu (red below) by going into Games tab (green below) of the relevant chapter:
+In the dialog box select the PGN file with games from which you want to build your study and open it (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215411008-ef4417d2-5f1c-4dfb-9ae2-7717207f31de.png" Width=550 />
-   
-In the dialog box select the PGN file with your games and open it (red below):
+<img src="https://user-images.githubusercontent.com/110824781/215454786-04487978-4767-4b5c-bf62-a33552a0e057.png" Width=650 />
 
-<img src="https://user-images.githubusercontent.com/110824781/215411711-7b42947d-d159-4095-801a-7271d51b4f2e.png" Width=650 />
-   
 Select games you want to import using tick boxes on the left hand side of the window and press OK (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215412637-56a44c0f-c898-4ede-affd-930aa86a668b.png" Width=750 />
