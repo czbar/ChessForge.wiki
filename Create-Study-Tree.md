@@ -4,6 +4,6 @@ Create a new Chapter and click on Study Tree line to go into the Study page (red
 
 Start making moves on the chess board and the system will write down your lines (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215423461-6821f704-dd6e-4c39-95a2-6c716b6de4c6.png" Width=600 />
+<img src="https://user-images.githubusercontent.com/110824781/215423461-6821f704-dd6e-4c39-95a2-6c716b6de4c6.png" Width=700 />
 
 ![image](https://user-images.githubusercontent.com/110824781/215423461-6821f704-dd6e-4c39-95a2-6c716b6de4c6.png)
