@@ -25,11 +25,9 @@ In Create New Chapter dialog box fill in Chapter Title (red below) and select re
 
 <img src="https://user-images.githubusercontent.com/110824781/215465074-d0a34f12-3f17-4f76-acbf-827be433dad4.png" Width=1000 />
 
-In our example above, system created a new Chapter (red below)
+In our example above, system created a new Chapter (red below) and deleted 1.e4 line from the original Chapter.
 
 ![image](https://user-images.githubusercontent.com/110824781/215465798-cfa48d3d-d90c-480a-bfe9-cc84387d503b.png)
-
-and deleted 1.e4 line from the original Chapter (green below)
 
 ### Annotation Editor 
 
