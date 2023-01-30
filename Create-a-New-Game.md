@@ -45,14 +45,13 @@ System will create an exercise with the solution (red below) copied from the mov
 
 ![image](https://user-images.githubusercontent.com/110824781/215370741-3c7d583b-48b0-4f24-8396-a415c5ce198e.png)
 
-# Importing Game from Lichess Top Games list using Game Preview box:
+# Importing Game from Lichess Top Games list:
 
 To use this option, make sure that Explorers mode is turned on (red below) as only then Chess Forge will connect with Lichess and display Tope Games box (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/215373773-c53c6579-8ae8-42a3-bf8e-b6aaba8b36d5.png)
 
-Click on any of the listed games (green above) to open the Game Viewer. System will start to replay the game you selected on the board (yellow below). By default, the Replay Speed is Fast however you can change this if required (green below). You can also stop a replay and go through the game at your own pace using arrows below the chess board (blue below). You can also use the Top Games list (purple below) to select any of the 12 games provided 
+Click on any of the listed games (green above) to open the Game Preview box. System will start to replay the game you selected on the board (yellow below). By default, the Replay Speed is Fast however you can change this if required (green below). You can also stop a replay and go through the game at your own pace using arrows below the chess board (blue below). You can also use the Top Games list (purple below) to select any of the 12 games provided 
 
 
 ![image](https://user-images.githubusercontent.com/110824781/215374493-ddb55e76-d646-4550-851e-4dc8396a01e9.png)
-
