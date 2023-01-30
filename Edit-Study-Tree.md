@@ -18,7 +18,9 @@ In the above example, system converted sub-variation 3...g5 to main line (red be
 
 You can use Annotation Editor to insert text comment (red below) and NAGs (Numeric Annotation Glyphs) to evaluate a move or a position (green below), see [Annotation Editor](Annotation-Editor)
 
-<img src="https://user-images.githubusercontent.com/110824781/215462290-a9b33af1-29fa-41f6-a16c-584367257247.png" Width=1000 />
+<img src="" Width=1000 />
+
+![Uploading image.png…]()
 
 
 When creating Study Tree you can turn on 2 very useful tools:
