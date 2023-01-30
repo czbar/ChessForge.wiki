@@ -1,6 +1,6 @@
 You can import exercises in pgn format into Chess Forge. To do this, go to Chapters list (green below), bring the right click menu on Exercises of the relevant Chapter (blue below) and select Import Exercises (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/204285323-ac182166-aabb-4726-a31f-867f4f6340a5.png" Width=600 />
+<img src="https://user-images.githubusercontent.com/110824781/204285323-ac182166-aabb-4726-a31f-867f4f6340a5.png" Width=700 />
 
 ![image](https://user-images.githubusercontent.com/110824781/204285323-ac182166-aabb-4726-a31f-867f4f6340a5.png)
 
