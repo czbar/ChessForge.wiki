@@ -17,3 +17,4 @@
 ## Games
 * [Game Header Editor](Game-Header-Editor)
 * [Create a New Game](Create-a-New-Game)
+* [Import Games](Import-Games)
