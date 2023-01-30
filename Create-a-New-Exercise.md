@@ -34,7 +34,7 @@ See [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise) for the n
 
 To create an Exercise automatically, go to Study Tree or a specific Game and find the position you want to create Exercise from. Then using right click menu select Create Exercise from here option.
 
-<img src="https://user-images.githubusercontent.com/110824781/215370243-d695ca12-ca16-4c3e-b6bf-1afd0365c3e8.png" Width=1100 />
+<img src="https://user-images.githubusercontent.com/110824781/215370243-d695ca12-ca16-4c3e-b6bf-1afd0365c3e8.png" Width=1300 />
 
 ![image](https://user-images.githubusercontent.com/110824781/215370243-d695ca12-ca16-4c3e-b6bf-1afd0365c3e8.png)
 
