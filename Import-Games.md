@@ -4,10 +4,14 @@ You can import Games from external PGN file or from Lichess Top Games list:
 
 You can import Games in PGN format into Chess Forge. To do this, go to Chapters list (green below), bring the right click menu on Games of the relevant Chapter (blue below) and select Import Games (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/204285323-ac182166-aabb-4726-a31f-867f4f6340a5.png" Width=700 />
+<img src="https://user-images.githubusercontent.com/110824781/215410356-489246c3-ec0a-4ae7-9192-07235b2a9ceb.png" Width=700 />
 
 
-You can also access this menu (red below) by going into Exercises tab (green below) of the relevant chapter:
+![image](https://user-images.githubusercontent.com/110824781/215410356-489246c3-ec0a-4ae7-9192-07235b2a9ceb.png)
+
+
+
+You can also access this menu (red below) by going into Games tab (green below) of the relevant chapter:
 
 <img src="https://user-images.githubusercontent.com/110824781/204286217-cee18bbc-119f-4d5a-b0b1-c2c015290612.png" Width=400 />
 
