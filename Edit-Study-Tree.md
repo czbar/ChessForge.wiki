@@ -35,12 +35,15 @@ You can use Annotation Editor to insert text comment (red below) and NAGs (Numer
 
 <img src="https://user-images.githubusercontent.com/110824781/215462542-a47ac70b-539a-48cb-aa97-d35465c936ee.png" Width=1000 />
 
+### Engine
 
+You can turn on Engine button to use Stockfish Engine to analyse a position on the chess board. The engine return 5 best lines for the side that is on the move (red below)
 
-When creating Study Tree you can turn on 2 very useful tools:
+![image](https://user-images.githubusercontent.com/110824781/215466878-071234bd-4f15-49f2-a58e-e29d681dac85.png)
 
-* Explorers - this connects with Lichess and displays opening details with result statistics and up to 15 Top Games (green below)
-* Engine - this analyses the current position displayed on a chessboard using Stockfish engine (red below)
+### Explorers
+
+Connects with Lichess and displays opening details with result statistics and up to 15 Top Games (green below)
 
 <img src="https://user-images.githubusercontent.com/110824781/215445849-6d488546-9422-4d88-a079-900e9ddb9f5d.png" Width=1000 />
 
