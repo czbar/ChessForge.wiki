@@ -17,9 +17,14 @@ In the above example, system converted sub-variation 3...g5 to main line (red be
 
 ### Moving Line to another Chapter
 
-In big chapters you may decide to move a specific line into a new Chapter. To do this, go to the move you want to transfer to a new chapter and using right click menu select Create New Chapter from Line (red below):
+If want to move a specific line into a new Chapter, go to the relevant move and using right click menu select Create New Chapter from Line (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215464045-b7a600ae-e508-4641-af3d-6dd49d7a2adb.png" Width=1000 />
+
+In Create New Chapter dialog box fill in Chapter Title (red below) and select required option to delete/keep line in the original chapter and to open new chapter (green below):
+
+<img src="https://user-images.githubusercontent.com/110824781/215465074-d0a34f12-3f17-4f76-acbf-827be433dad4.png" Width=1000 />
+
 
 ### Annotation Editor 
 
