@@ -2,10 +2,6 @@ Select the `Games` tab (green frame below) and then `Create New Game` from the r
 
 <img src="https://user-images.githubusercontent.com/110824781/215400567-9378b86f-27a6-4dc1-84b6-54f803f13061.png" Width=1000 />
 
-
-![image](https://user-images.githubusercontent.com/110824781/215400567-9378b86f-27a6-4dc1-84b6-54f803f13061.png)
-
-
 In the Position Setup dialog box:
 * select a piece and drag it to the square it is to be placed on (red below)
 * use the check boxes to specify castling rights (green below)
