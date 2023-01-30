@@ -1,4 +1,5 @@
 * [Chess Forge File Format](Chess-Forge-File-Format)
+* Translation Process (Translation-Process)
 * [Learning Modes](Learning-Modes)
   * [Learning Mode - TRAINING](Learning-Mode---TRAINING)
 * [Engine Service States](Engine-Service-States)
