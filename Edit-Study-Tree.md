@@ -37,14 +37,25 @@ You can use Annotation Editor to insert text comment (red below) and NAGs (Numer
 
 ### Engine
 
-You can turn on Engine button to use Stockfish Engine to analyse a position on the chess board. The engine return 5 best lines for the side that is on the move (red below)
+You can turn on the Engine button to use Stockfish Engine to analyse the position on the chess board. The engine return 5 best lines for the side that is on the move (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/215466878-071234bd-4f15-49f2-a58e-e29d681dac85.png)
 
 ### Explorers
 
-Connects with Lichess and displays opening details with result statistics and up to 15 Top Games (green below)
+You can turn on the Explorers button to connect with Lichess.
+
+If a current position is in the opening stage, the system displays the opening details including result statistics and up to 15 top rated players Games (red below)
 
 <img src="https://user-images.githubusercontent.com/110824781/215445849-6d488546-9422-4d88-a079-900e9ddb9f5d.png" Width=1000 />
+
+If a current position is in the ending stage with up to 7 pieces on the board, the system displays wining, drawing and losing moves from Tablebase. For winning moves, the additional information is displayed in 2 columns (blue below):
+* DTZ - Depth to Zeroing representing the number of moves till a Pawn is pushed or a capture is made
+* DTM - Depth to Mate representing the number of moves to Mate) columns:
+
+<img src="https://user-images.githubusercontent.com/110824781/215476676-026d9b0b-5e7f-4c86-b603-389293a5e5ab.png" Width=1000 />
+
+
+
 
 When working on your Study, the Scoresheet window displays current variation you are working on (blue above) 
