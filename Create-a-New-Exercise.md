@@ -1,4 +1,4 @@
-You can create Exercise in Chess Forge manually or automatically from Study or Game.
+You can create Exercise in Chess Forge manually or automatically from a Study or a Game.
 
 # Creating Exercise Manually
 
