@@ -1,6 +1,9 @@
 Select the `Games` tab (green frame below) and then `Create New Game` from the right click menu. Alternatively, right click the Games heading in the Chapters tab and select Create New Exercise from the context menu there (red below). 
 
-<img src="https://user-images.githubusercontent.com/110824781/202832330-c1abc218-8e62-4502-a40b-5776685b94a3.png" Width=600 />
+<img src="https://user-images.githubusercontent.com/110824781/215400567-9378b86f-27a6-4dc1-84b6-54f803f13061.png" Width=600 />
+
+
+![image](https://user-images.githubusercontent.com/110824781/215400567-9378b86f-27a6-4dc1-84b6-54f803f13061.png)
 
 
 In the Position Setup dialog box:
