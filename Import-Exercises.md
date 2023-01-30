@@ -22,11 +22,12 @@ All selected exercises are imported (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png" Width=550 />
 
-![image](https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png)
 
 Note that if solutions are included in the exercises file they will also be imported. In our 2 sample exercises:
 
 * Checkmate in 1 had a solution and it can be viewed in Show Solution Mode (green below) in Chess Forge (red below)
+
+<img src="https://user-images.githubusercontent.com/110824781/204287508-19b2d4d5-ef60-44a9-bcf5-341f53dfbd8e.png" Width=500 />
 
 ![image](https://user-images.githubusercontent.com/110824781/204287508-19b2d4d5-ef60-44a9-bcf5-341f53dfbd8e.png)
 
