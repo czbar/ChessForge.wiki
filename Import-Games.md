@@ -20,12 +20,7 @@ Select games you want to import using tick boxes on the left hand side of the wi
 
 All selected games are imported (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png" Width=500 />
-
-
-
-
-
+<img src="https://user-images.githubusercontent.com/110824781/215413353-dcfd315e-d29f-410c-a632-63a082c57dc0.png" Width=700 />
 
 # Importing Game from Lichess Top Games list:
 
