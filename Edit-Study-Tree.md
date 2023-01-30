@@ -12,7 +12,9 @@ If you want to make a specific alternative move a main line, go to the move and 
 
 In the above example, system converted sub-variation 3...g5 to main line (red below) and demoted sub-variation 3...d6 to alternative line (green below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215459828-744b0d25-d88d-4097-805d-0fde11c916f0.png" Width=1000 />
+<img src="https://user-images.githubusercontent.com/110824781/215479407-5b5ccd24-0813-4ed2-b55b-a321ca75cf61.png" Width=1000 />
+
+
 
 
 ### Moving Line to another Chapter
