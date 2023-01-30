@@ -1,6 +1,6 @@
 You can import Games from external PGN file or from Lichess Top Games list:
 
-# importing Game from external PGN file
+# Importing Game from external PGN file
 
 Open a PGN file the same way you would open a Chess Forge workbook i.e. by selecting File -> Open Workbook from the main menu. If the program detects that the file is not a Chess Forge workbook, it will present you with a dialog listing the content of the file.
 
@@ -24,7 +24,7 @@ System will create an exercise with the solution (red below) copied from the mov
 
 # Importing Game from Lichess Top Games list:
 
-To use this option, make sure that Explorers mode is turned on (red below) as only then Chess Forge will connect with Lichess and display Tope Games box (red below):
+To use this option, make sure that Explorers mode is turned on (red below) as only then Chess Forge will connect with Lichess and display Top Games box (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/215373773-c53c6579-8ae8-42a3-bf8e-b6aaba8b36d5.png)
 
