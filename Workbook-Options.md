@@ -1,6 +1,6 @@
 You can edit the Workbook's title and set the initial chess board orientation in the Workbook Options dialog. 
 
-![image](https://user-images.githubusercontent.com/7270924/200105672-464bc7e7-5056-4936-b71e-a8cc188bb668.png)
+![image](https://user-images.githubusercontent.com/110824781/215365308-5d9b4ac4-b0df-4ada-ab97-191d2e22d330.png)
 
 The purpose of declaring the `Training Side` is to conveniently orient the chessboard by default. If not changed via this dialog, the color declared as the Training Side, White or Black, will be shown at the bottom of the chessboard in all views.
 
