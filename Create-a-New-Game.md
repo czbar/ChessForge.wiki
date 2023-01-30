@@ -1,10 +1,3 @@
-You can create Game in Chess Forge in 3 ways:
-* manually
-* by importing from external PGN file
-* by importing from Lichess Top Games List using Game Preview box:
-
-# Creating Game Manually
-
 Select the `Games` tab (green frame below) and then `Create New Game` from the right click menu. Alternatively, right click the Exercises heading in the Chapters tab and select Create New Exercise from the contect menu there. 
 
 <img src="https://user-images.githubusercontent.com/110824781/202832330-c1abc218-8e62-4502-a40b-5776685b94a3.png" Width=600 />
