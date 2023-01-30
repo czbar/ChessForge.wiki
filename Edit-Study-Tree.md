@@ -6,10 +6,9 @@ If you want to make a specific alternative move a main line, go to the move and 
 
 <img src="https://user-images.githubusercontent.com/110824781/215459179-7bb6420b-5d96-4131-9097-fa92606c7505.png" Width=1000 />
 
-In teh above example, system converted sub-variation 3...g5 to main line (red below) and demoted sub-variation 3...d6 to alternative line (green below):
+In the above example, system converted sub-variation 3...g5 to main line (red below) and demoted sub-variation 3...d6 to alternative line (green below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215459828-744b0d25-d88d-4097-805d-0fde11c916f0.png" Width=1000 />
-
 
 
 You can use Annotation Editor to insert text comment and NAGs (Numeric Annotation Glyphs) to evaluate a move or a position (purple above), see [Annotation Editor](Annotation-Editor)
