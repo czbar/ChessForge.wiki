@@ -18,4 +18,4 @@ Click on Study Tree (green above) to open Study window (green below):
 
 ![image](https://user-images.githubusercontent.com/110824781/215457637-8ab98245-9782-4688-832d-2bd4fe8c6e2d.png)
 
-If needed, you can edit the Study Tree (see)
+If needed, you can edit the Study Tree (see [Edit Study Tree](Edit-Study-Tree))
