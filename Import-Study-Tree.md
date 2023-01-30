@@ -6,9 +6,11 @@ In the dialog box select the PGN file with games from which you want to build yo
 
 <img src="https://user-images.githubusercontent.com/110824781/215454786-04487978-4767-4b5c-bf62-a33552a0e057.png" Width=650 />
 
-Select games you want to import using tick boxes on the left hand side of the window and press OK (red below):
+Select games you want to use when building your study tree using tick boxes on the left hand side of the window (red below). Decide if you want to creat Chapter with Study Tree only, Games only or both (green below). When ready, press OK (blue below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215412637-56a44c0f-c898-4ede-affd-930aa86a668b.png" Width=750 />
+<img src="https://user-images.githubusercontent.com/110824781/215455760-78b58bf2-5693-4cde-a05b-5309810739c2.png" Width=750 />
+
+
 
 All selected games are imported (red below):
 
