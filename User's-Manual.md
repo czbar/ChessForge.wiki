@@ -15,3 +15,4 @@
 * [Solve an Exercise](Solve-an-Exercise)
 * [Import Exercises](Import-Exercises)
 ## Games
+* [Game Header Editor](Game-Heather-Editor)
