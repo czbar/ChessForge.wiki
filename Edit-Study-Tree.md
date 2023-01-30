@@ -14,6 +14,13 @@ In the above example, system converted sub-variation 3...g5 to main line (red be
 
 <img src="https://user-images.githubusercontent.com/110824781/215459828-744b0d25-d88d-4097-805d-0fde11c916f0.png" Width=1000 />
 
+
+### Moving Line to another Chapter
+
+In big chapters you may decide to move a specific line into a new Chapter. To do this, go to the move you want to transfer to a new chapter and using right click menu select Create New Chapter from Line (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/215464045-b7a600ae-e508-4641-af3d-6dd49d7a2adb.png" Width=1000 />
+
 ### Annotation Editor 
 
 You can use Annotation Editor to insert text comment (red below) and NAGs (Numeric Annotation Glyphs) to evaluate a move or a position (green below), see [Annotation Editor](Annotation-Editor)
