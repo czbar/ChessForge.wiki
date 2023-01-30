@@ -1,3 +1,7 @@
+You can create Exercise in Chess Forge manually or automatically from Study or Game.
+
+# Creating Exercise Manually
+
 Select the `Exercises` tab (green frame below) and then `Create New Exercise` from the right click menu. Alternatively, right click the Exercises heading in the Chapters tab and select Create New Exercise from the contect menu there. 
 
 <img src="https://user-images.githubusercontent.com/110824781/202832330-c1abc218-8e62-4502-a40b-5776685b94a3.png" Width=600 />
@@ -24,3 +28,8 @@ The exercise has been created:
 
 
 See [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise) for the next step.
+
+
+# Creating Exercise Automatically
+
+
