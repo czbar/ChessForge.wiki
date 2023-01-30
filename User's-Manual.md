@@ -9,8 +9,9 @@
 * [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
 ## Exercises
-* [Game and Exercise Header Editor](Game-and-Exercise-Header-Editor)
+* [Game Header Editor](Game-and-Exercise-Header-Editor)
 * [Create a New Exercise](Create-a-New-Exercise)
 * [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise)
 * [Solve an Exercise](Solve-an-Exercise)
 * [Import Exercises](Import-Exercises)
+## Games
