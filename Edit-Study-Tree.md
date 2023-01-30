@@ -61,3 +61,10 @@ When working with large chapters and going to previous moves, it is easy to get 
 
 ![image](https://user-images.githubusercontent.com/110824781/215477885-78a451fa-8241-431c-9f1a-88bc8dc0d64e.png)
 
+### Evaluate Position and Line
+
+You can go to a specific position in your Study Tree (red below) and usign right click menu run Evaluate Position (green above) or Evaluate Line (purple below):
+
+![image](https://user-images.githubusercontent.com/110824781/215478964-34e038a4-123e-483b-8091-03006634ecb2.png)
+
+
