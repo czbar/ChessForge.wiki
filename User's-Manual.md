@@ -8,6 +8,10 @@
 ## Main Views
 * [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
+## Study Tree
+* Create Study Tree
+* Import Study Tree
+* Edit Study Tree
 ## Games
 * [Game Header Editor](Game-Header-Editor)
 * [Create a New Game](Create-a-New-Game)
