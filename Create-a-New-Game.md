@@ -1,6 +1,6 @@
 Select the `Games` tab (green frame below) and then `Create New Game` from the right click menu. Alternatively, right click the Games heading in the Chapters tab and select Create New Exercise from the context menu there (red below). 
 
-<img src="https://user-images.githubusercontent.com/110824781/215400567-9378b86f-27a6-4dc1-84b6-54f803f13061.png" Width=800 />
+<img src="https://user-images.githubusercontent.com/110824781/215400567-9378b86f-27a6-4dc1-84b6-54f803f13061.png" Width=1000 />
 
 
 ![image](https://user-images.githubusercontent.com/110824781/215400567-9378b86f-27a6-4dc1-84b6-54f803f13061.png)
