@@ -65,8 +65,8 @@ When working with large chapters and going to previous moves, it is easy to get 
 
 ### Evaluate Position and Line
 
-You can go to a specific position in your Study Tree (red below) and usign right click menu run Evaluate Position (green above) or Evaluate Line (purple below):
+You can go to a specific position in your Study Tree (red below) and using right click menu run Evaluate Position (green above) or Evaluate Line (purple below) functions:
 
 <img src="https://user-images.githubusercontent.com/110824781/215479600-3b1dbd05-33d3-4a60-8543-c36bf1509636.png" Width=1000 />
 
-
+This will populate Ev column of the Scoresheet 
