@@ -16,11 +16,11 @@ In the dialog box select the PGN file with your games and open it (red below):
    
 Select games you want to import using tick boxes on the left hand side of the window and press OK (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215412637-56a44c0f-c898-4ede-affd-930aa86a668b.png" Width=700 />
+<img src="https://user-images.githubusercontent.com/110824781/215412637-56a44c0f-c898-4ede-affd-930aa86a668b.png" Width=750 />
 
 All selected games are imported (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215413353-dcfd315e-d29f-410c-a632-63a082c57dc0.png" Width=900 />
+<img src="https://user-images.githubusercontent.com/110824781/215413353-dcfd315e-d29f-410c-a632-63a082c57dc0.png" Width=950 />
 
 # Importing Game from Lichess Top Games list:
 
