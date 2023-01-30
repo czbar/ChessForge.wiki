@@ -8,7 +8,7 @@ You can import Games in PGN format into Chess Forge. To do this, go to Chapters 
 
 You can also access this menu (red below) by going into Games tab (green below) of the relevant chapter:
 
-<img src="https://user-images.githubusercontent.com/110824781/215411008-ef4417d2-5f1c-4dfb-9ae2-7717207f31de.png" Width=600 />
+<img src="https://user-images.githubusercontent.com/110824781/215411008-ef4417d2-5f1c-4dfb-9ae2-7717207f31de.png" Width=500 />
    
 In the dialog box select the PGN file with your games and open it (red below):
 
