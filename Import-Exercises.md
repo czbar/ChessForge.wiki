@@ -2,9 +2,9 @@ You can import exercises in pgn format into Chess Forge. To do this, go to Chapt
 
 <img src="https://user-images.githubusercontent.com/110824781/204285323-ac182166-aabb-4726-a31f-867f4f6340a5.png" Width=700 />
 
-![image](https://user-images.githubusercontent.com/110824781/204285323-ac182166-aabb-4726-a31f-867f4f6340a5.png)
-
 You can also access this menu (red below) by going into Exercises tab (green below) of the relevant chapter:
+
+<img src="https://user-images.githubusercontent.com/110824781/204286217-cee18bbc-119f-4d5a-b0b1-c2c015290612.png" Width=700 />
 
 ![image](https://user-images.githubusercontent.com/110824781/204286217-cee18bbc-119f-4d5a-b0b1-c2c015290612.png)
 
