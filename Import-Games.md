@@ -12,10 +12,9 @@ You can also access this menu (red below) by going into Games tab (green below) 
    
 In the dialog box select the PGN file with your games and open it (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/204285848-67e6156b-8e09-45ee-ad00-d7d810f68d04.png" Width=650 />
-
+<img src="https://user-images.githubusercontent.com/110824781/215411711-7b42947d-d159-4095-801a-7271d51b4f2e.png" Width=650 />
    
-Select exercises you want to import using tick boxes on the left hand side of the window (red below):
+Select games you want to import using tick boxes on the left hand side of the window (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/204286503-86720a5c-9c47-471b-af5f-75fbfa0f2923.png" Width=650 />
 
