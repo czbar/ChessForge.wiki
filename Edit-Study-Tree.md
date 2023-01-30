@@ -14,8 +14,15 @@ In the above example, system converted sub-variation 3...g5 to main line (red be
 
 <img src="https://user-images.githubusercontent.com/110824781/215479407-5b5ccd24-0813-4ed2-b55b-a321ca75cf61.png" Width=1000 />
 
+### Deleting Moves
 
+To delete a move, highlight it and using right click menu select Delete Moves from Here option (red below)
 
+<img src="https://user-images.githubusercontent.com/110824781/215482265-6bc7976e-0698-4ae5-a611-65cff1482876.png" Width=1000 />
+
+System will delete the selected move and all moves following it. In our example above, the sub-variation 3...d5 was deleted (red below)
+
+<img src="https://user-images.githubusercontent.com/110824781/215483196-abfd905d-cb30-4fb5-86b1-4f2f5fe18114.png" Width=1000 />
 
 ### Moving Line to another Chapter
 
