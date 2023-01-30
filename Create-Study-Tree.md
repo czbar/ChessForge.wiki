@@ -15,6 +15,6 @@ When creating Study Tree you can turn on 2 very useful tools:
 * Explorers - this connects with Lichess and displays opening details with result statistics and up to 15 Top Games (green below)
 * Engine - this analyses the current position displayed on a chessboard using Stockfish engine (red below)
 
-<img src="https://user-images.githubusercontent.com/110824781/215445849-6d488546-9422-4d88-a079-900e9ddb9f5d.png" Width=600 />
+<img src="https://user-images.githubusercontent.com/110824781/215445849-6d488546-9422-4d88-a079-900e9ddb9f5d.png" Width=1000 />
 
 When working on your Study, the Scoresheet window displays current variation you are working on (blue above) 
