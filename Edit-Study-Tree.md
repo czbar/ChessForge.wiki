@@ -5,6 +5,8 @@ To add alternative moves to the Study Tree, go to a specific position on a chess
 
 <img src="https://user-images.githubusercontent.com/110824781/215440242-e868237d-8d33-4b25-8288-721081077cba.png" Width=1000 />
 
+**Promoting Line**
+
 If you want to make a specific alternative move a main line, go to the move and using right click menu select Promote Line option (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215459179-7bb6420b-5d96-4131-9097-fa92606c7505.png" Width=1000 />
