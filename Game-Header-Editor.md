@@ -8,7 +8,7 @@ The check boxes allow you to clear the month and/or day fields if you only want 
 
 Radio buttons allow you to record result of the game or exercise
 
-The `Preamble` text box allows you to enter text that will be shown as the description of the Game or Exercise.
+The `Preamble` text box allows you to enter text that will be shown as the description of the Game.
 
 <img src="https://user-images.githubusercontent.com/110824781/204091950-bba67de6-6884-48b3-9881-7d5f95d47ec0.png" Width=800 />
 
