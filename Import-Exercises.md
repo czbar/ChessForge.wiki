@@ -27,7 +27,7 @@ Note that if solutions are included in the exercises file they will also be impo
 
 * Checkmate in 1 had a solution and it can be viewed in Show Solution Mode (green below) in Chess Forge (red below)
 
-<img src="https://user-images.githubusercontent.com/110824781/204287508-19b2d4d5-ef60-44a9-bcf5-341f53dfbd8e.png" Width=500 />
+<img src="https://user-images.githubusercontent.com/110824781/204287508-19b2d4d5-ef60-44a9-bcf5-341f53dfbd8e.png" Width=600 />
 
 ![image](https://user-images.githubusercontent.com/110824781/204287508-19b2d4d5-ef60-44a9-bcf5-341f53dfbd8e.png)
 
