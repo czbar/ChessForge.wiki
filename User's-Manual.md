@@ -3,7 +3,7 @@
 ## Workbooks
 * [Open a Workbook](Open-a-Workbook)
 * [Import a Workbook](Import-PGN-as-Workbook)
-* [Workbook Structure](Workbook:-Structure-Chapters,-Study,-Games,-Exercises)
+* [Workbook Structure](Workbook":"-Structure-Chapters,-Study,-Games,-Exercises)
 * [Workbook Options](Workbook-Options)
 ## Main Views
 * [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
