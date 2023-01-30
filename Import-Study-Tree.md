@@ -10,6 +10,12 @@ Select games you want to use when building your study tree using tick boxes on t
 
 <img src="https://user-images.githubusercontent.com/110824781/215456634-88d4a40c-8060-4557-88b8-a3feff302749.png" Width=750 />
 
-All selected games are imported (red below):
+New Chapter was created from all selected games (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215413353-dcfd315e-d29f-410c-a632-63a082c57dc0.png" Width=950 />
+<img src="https://user-images.githubusercontent.com/110824781/215457165-a81f492f-371b-4ab9-b1f5-6b7dd2e9c87d.png" Width=950 />
+
+Click on Study Tree (green above) to open Study window (green below):
+
+![image](https://user-images.githubusercontent.com/110824781/215457637-8ab98245-9782-4688-832d-2bd4fe8c6e2d.png)
+
+If needed, you can edit the Study Tree (see)
