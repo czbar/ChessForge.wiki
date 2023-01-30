@@ -55,7 +55,9 @@ If a current position is in the ending stage with up to 7 pieces on the board, t
 
 <img src="https://user-images.githubusercontent.com/110824781/215476676-026d9b0b-5e7f-4c86-b603-389293a5e5ab.png" Width=1000 />
 
+### Scoresheet 
 
+When working with large chapters and going to previous moves, it is easy to get lost among multitude of sub-variations. The Scoresheet window shows you a simple view of the variation you are in without any sub-variations and comments (red below):
 
+![image](https://user-images.githubusercontent.com/110824781/215477885-78a451fa-8241-431c-9f1a-88bc8dc0d64e.png)
 
-When working on your Study, the Scoresheet window displays current variation you are working on (blue above) 
