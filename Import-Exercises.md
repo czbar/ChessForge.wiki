@@ -29,9 +29,10 @@ Note that if solutions are included in the exercises file they will also be impo
 
 <img src="https://user-images.githubusercontent.com/110824781/204287508-19b2d4d5-ef60-44a9-bcf5-341f53dfbd8e.png" Width=700 />
 
-![image](https://user-images.githubusercontent.com/110824781/204287508-19b2d4d5-ef60-44a9-bcf5-341f53dfbd8e.png)
 
 * Checkmate in 2 did not have a solution (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/204287878-69e7deec-d30c-40a0-aeab-08aec3dab056.png" Width=700 />
 
 ![image](https://user-images.githubusercontent.com/110824781/204287878-69e7deec-d30c-40a0-aeab-08aec3dab056.png)
 
