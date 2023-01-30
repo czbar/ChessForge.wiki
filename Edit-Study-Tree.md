@@ -61,12 +61,12 @@ If a current position is in the ending stage with up to 7 pieces on the board, t
 
 When working with large chapters and going to previous moves, it is easy to get lost among multitude of sub-variations. The Scoresheet window shows you a simple view of the variation you are in without any sub-variations and comments (red below):
 
-![image](https://user-images.githubusercontent.com/110824781/215477885-78a451fa-8241-431c-9f1a-88bc8dc0d64e.png)
+<img src="https://user-images.githubusercontent.com/110824781/215477885-78a451fa-8241-431c-9f1a-88bc8dc0d64e.png" Width=1000 />
 
 ### Evaluate Position and Line
 
 You can go to a specific position in your Study Tree (red below) and usign right click menu run Evaluate Position (green above) or Evaluate Line (purple below):
 
-![image](https://user-images.githubusercontent.com/110824781/215478964-34e038a4-123e-483b-8091-03006634ecb2.png)
+<img src="https://user-images.githubusercontent.com/110824781/215479600-3b1dbd05-33d3-4a60-8543-c36bf1509636.png" Width=1000 />
 
 
