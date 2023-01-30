@@ -17,9 +17,10 @@ Select exercises you want to import using tick boxes on the left hand side of th
 
 <img src="https://user-images.githubusercontent.com/110824781/204286503-86720a5c-9c47-471b-af5f-75fbfa0f2923.png" Width=650 />
 
-![image](https://user-images.githubusercontent.com/110824781/204286503-86720a5c-9c47-471b-af5f-75fbfa0f2923.png)
 
 All selected exercises are imported (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png" Width=600 />
 
 ![image](https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png)
 
