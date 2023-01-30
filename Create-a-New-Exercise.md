@@ -32,9 +32,13 @@ See [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise) for the n
 
 # Creating Exercise Automatically
 
-To create an Exercise automatically, go to Study Tree or a specific Game and find the position you want to create Exercise from. Then using right click menu select Create Exercise from here option.
+To create an Exercise automatically, go to Study Tree or a specific Game and find the position you want to create Exercise from. Then using right click menu select Create Exercise From here option (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215370243-d695ca12-ca16-4c3e-b6bf-1afd0365c3e8.png" Width=1000 />
 
-![image](https://user-images.githubusercontent.com/110824781/215370243-d695ca12-ca16-4c3e-b6bf-1afd0365c3e8.png)
+
+System will create an exercise with the solution (red below) copied from the moves following selected position in the Study or Game. You can edit the solution if needed, for example to add Quiz Point to specific solution moves:
+
+
+![image](https://user-images.githubusercontent.com/110824781/215370741-3c7d583b-48b0-4f24-8396-a415c5ce198e.png)
 
