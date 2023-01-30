@@ -7,6 +7,4 @@ System will open Game Header box. Populate it as required. See [Game Header Edit
 
 <img src="https://user-images.githubusercontent.com/110824781/204091950-bba67de6-6884-48b3-9881-7d5f95d47ec0.png" Width=800 />
 
-The exercise has been created:
-
-<img src="https://user-images.githubusercontent.com/110824781/202833346-6d4f65a0-2c9f-4d6d-af0c-d089c12234e5.png" Width=600 />
+When ready press OK. The Game has been created. Using the main board enter the game moves. If needed you can use Annotation Editor. See [Annotation Editor](Annotation-Editor)
