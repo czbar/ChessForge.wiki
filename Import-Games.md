@@ -2,25 +2,34 @@ You can import Games from external PGN file or from Lichess Top Games list:
 
 # Importing Game from external PGN file
 
-Open a PGN file the same way you would open a Chess Forge workbook i.e. by selecting File -> Open Workbook from the main menu. If the program detects that the file is not a Chess Forge workbook, it will present you with a dialog listing the content of the file.
+You can import Games in pgn format into Chess Forge. To do this, go to Chapters list (green below), bring the right click menu on Games of the relevant Chapter (blue below) and select Import Games (red below):
 
-In Chess Forge terminology, the program recognizes Games and Exercises where the former is a regular PGN entity, namely a game starting from the initial position, while the latter is a commonly used extension of the PGN standard, allowing game fragments starting from any position.
-
-As an example, lichess.org studies often comprise Exercises, sometimes mixed with Games. Such studies can be downloaded from lichess.org and opened in Chess Forge as described here.
+<img src="https://user-images.githubusercontent.com/110824781/204285323-ac182166-aabb-4726-a31f-867f4f6340a5.png" Width=700 />
 
 
+You can also access this menu (red below) by going into Exercises tab (green below) of the relevant chapter:
+
+<img src="https://user-images.githubusercontent.com/110824781/204286217-cee18bbc-119f-4d5a-b0b1-c2c015290612.png" Width=400 />
+
+   
+In the dialog box select the pgn file with your exercises and open it (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/204285848-67e6156b-8e09-45ee-ad00-d7d810f68d04.png" Width=650 />
+
+   
+Select exercises you want to import using tick boxes on the left hand side of the window (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/204286503-86720a5c-9c47-471b-af5f-75fbfa0f2923.png" Width=650 />
+
+
+All selected exercises are imported (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png" Width=500 />
 
 
 
-To create an Exercise automatically, go to the Study Tree or a Game and find the position you want to create an Exercise from. Then using the right click menu select Create Exercise From Here option (red below):
-
-<img src="https://user-images.githubusercontent.com/110824781/215370243-d695ca12-ca16-4c3e-b6bf-1afd0365c3e8.png" Width=1000 />
 
 
-System will create an exercise with the solution (red below) copied from the moves following selected position in the Study or Game. You can edit the solution if needed, for example to add Quiz Points to specific solution moves:
-
-
-![image](https://user-images.githubusercontent.com/110824781/215370741-3c7d583b-48b0-4f24-8396-a415c5ce198e.png)
 
 # Importing Game from Lichess Top Games list:
 
