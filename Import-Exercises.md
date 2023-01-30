@@ -6,10 +6,9 @@ You can also access this menu (red below) by going into Exercises tab (green bel
 
 <img src="https://user-images.githubusercontent.com/110824781/204286217-cee18bbc-119f-4d5a-b0b1-c2c015290612.png" Width=400 />
 
-![image](https://user-images.githubusercontent.com/110824781/204286217-cee18bbc-119f-4d5a-b0b1-c2c015290612.png)
-
-
 In the dialog box select the pgn file with your exercises and open it (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/204285848-67e6156b-8e09-45ee-ad00-d7d810f68d04.png" Width=500 />
 
 ![image](https://user-images.githubusercontent.com/110824781/204285848-67e6156b-8e09-45ee-ad00-d7d810f68d04.png)
 
