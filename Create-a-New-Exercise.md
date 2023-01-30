@@ -14,7 +14,7 @@ In the Position Setup dialog box:
 
 When ready press OK. The program will perform basic checks and may return an error if the position you trying to setup is illegal, e.g. there is no White king or Black has 2 kings.
 
-Chess Forge will now open the Exercise Header editor where you can optionally enter instructions for the Exercise (red below) as well as details of the players, event and date:
+Chess Forge will now open the Exercise Header editor where you can optionally enter instructions for the Exercise (red below) as well as details of the players, event, result and date:
 
 <img src="https://user-images.githubusercontent.com/110824781/202833293-17789d7f-65e5-4310-b101-eeffdc6469c3.png" Width=500 />
 
