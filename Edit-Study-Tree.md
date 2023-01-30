@@ -4,7 +4,7 @@ To add alternative moves to the Study Tree, go to a specific position on a chess
 
 <img src="https://user-images.githubusercontent.com/110824781/215440242-e868237d-8d33-4b25-8288-721081077cba.png" Width=1000 />
 
-**Promoting Line**
+### Promoting Line
 
 If you want to make a specific alternative move a main line, go to the move and using right click menu select Promote Line option (red below):
 
@@ -13,6 +13,8 @@ If you want to make a specific alternative move a main line, go to the move and 
 In the above example, system converted sub-variation 3...g5 to main line (red below) and demoted sub-variation 3...d6 to alternative line (green below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215459828-744b0d25-d88d-4097-805d-0fde11c916f0.png" Width=1000 />
+
+### Annotation Editor 
 
 You can use Annotation Editor to insert text comment (red below) and NAGs (Numeric Annotation Glyphs) to evaluate a move or a position (green below), see [Annotation Editor](Annotation-Editor)
 
