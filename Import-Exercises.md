@@ -15,7 +15,7 @@ In the dialog box select the pgn file with your exercises and open it (red below
    
 Select exercises you want to import using tick boxes on the left hand side of the window (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/204286503-86720a5c-9c47-471b-af5f-75fbfa0f2923.png" Width=400 />
+<img src="https://user-images.githubusercontent.com/110824781/204286503-86720a5c-9c47-471b-af5f-75fbfa0f2923.png" Width=600 />
 
 ![image](https://user-images.githubusercontent.com/110824781/204286503-86720a5c-9c47-471b-af5f-75fbfa0f2923.png)
 
