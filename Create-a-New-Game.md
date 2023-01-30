@@ -5,7 +5,7 @@ Select the `Games` tab (green frame below) and then `Create New Game` from the r
 
 System will open Game Header box. Populate it as required. See [Game Header Editor](Game-Header-Editor)
 
-<img src="https://user-images.githubusercontent.com/110824781/215404243-5def7dd7-d627-4bde-acb5-d79f2cecc3ac.png" Width=800 />
+<img src="https://user-images.githubusercontent.com/110824781/215404243-5def7dd7-d627-4bde-acb5-d79f2cecc3ac.png" Width=1000 />
 
 
-When ready press OK. The Game has been created. Using the main board enter the game moves. If needed you can use Annotation Editor. See [Annotation Editor](Annotation-Editor)
+When ready press OK. The Game has been created. Using the chess board enter the game moves. If needed you can use Annotation Editor (See [Annotation Editor](Annotation-Editor))
