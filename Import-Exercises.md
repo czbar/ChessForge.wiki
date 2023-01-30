@@ -20,7 +20,7 @@ Select exercises you want to import using tick boxes on the left hand side of th
 
 All selected exercises are imported (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png" Width=500 />
+<img src="https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png" Width=550 />
 
 ![image](https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png)
 
