@@ -38,8 +38,22 @@ The generated template comments out the key-value pair from `Master.txt` prefixi
 
 If the Translation file (see below) with some or all translation in it already, the template file will be pre-filled using those translations.
 
-# Translation File
+# Translation Files
 
 The template files are presented to translators. When the file with translations is returned, it is renamed to `Localized.ci.txt` where, again, `ci` is the Language/Culture code.
 
-The process can be repeated any number of times as required (e.g., when there are new strings to be translated). In subsequent iteration, the existing are not lost because the re-generated templates are pre-filled with the translation from the Localized (Translation) files as explained above. 
+The process can be repeated any number of times as required (e.g., when there are new strings to be translated). In subsequent iteration, the existing are not lost because the re-generated templates are pre-filled with the translation from the Localized (Translation) files, as explained above. 
+
+# Resource Files
+
+The Translation/Localized files are converted to `Resources.ci.resx` files using the resgen.exe utility that comes with Visual Studio.
+
+# Automation
+
+To automate the entire process, download files from the [Translation directory](https://github.com/czbar/ChessForge/tree/master/Translation) and ensure that `CultureInfo.txt` file contains the culture codes that we want to generate resources files for.
+
+Open `Developer PowerShell for VS` and navigate to the downloaded directory. 
+
+Run `GenerateResources.ps1`.
+
+The generated `resx` files will have to be added/updated in ChessForge's Properties folder and added to the project if not there yet.
