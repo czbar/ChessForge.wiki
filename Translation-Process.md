@@ -23,7 +23,18 @@ The first 2 lines are comments for the human translator.
 
 The last line contains a key-value pair. The key on the left-hand side of the `=` character must not contain any spaces. Th ekey must be unique across this file. 
 
-Use MasterTranslator tool to generate template files from Master.txt. 
+# Templates
+
+The templates are generated from the `Master.txt` file and are named `Template.ci.txt` where `ci` is the Language/Culture code. The template for the default culture (`en-US`) is called `Template.txt`.
+
+The generated template comments out the key-value pair from `Master.txt` prefixing it with `english: `. This is to show the translator the English term for the given key. A line is added with the key and no value which is where the translator will insert the string in their language.
+
+`#description: Label for automatic (periodic) saving of the Workbook` \
+`#! Keep short` \
+`#english: AutoSave=Auto Save` \
+`AutoSave=`
+
+If the localized file (see below) with some or all translation in it already, the template file will be pre-filled using those translations.
 
 ![image](https://user-images.githubusercontent.com/7270924/215463291-0506bc41-6264-47bc-94d0-3bdd6493703f.png)
 
