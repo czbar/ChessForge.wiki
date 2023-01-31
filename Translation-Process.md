@@ -5,6 +5,8 @@ The translation process involves:
 * Renaming the translations received back from the translators.
 * Generating `Resources` files for the program.
 
+![image](https://user-images.githubusercontent.com/7270924/215463291-0506bc41-6264-47bc-94d0-3bdd6493703f.png)
+
 # Create / Update Master.txt
 
 The `Master.txt` text file contains all strings that must be localized (translated). The file is created and maintained manually. 
@@ -34,12 +36,10 @@ The generated template comments out the key-value pair from `Master.txt` prefixi
 `#english: AutoSave=Auto Save` \
 `AutoSave=`
 
-If the localized file (see below) with some or all translation in it already, the template file will be pre-filled using those translations.
+If the Translation file (see below) with some or all translation in it already, the template file will be pre-filled using those translations.
 
-![image](https://user-images.githubusercontent.com/7270924/215463291-0506bc41-6264-47bc-94d0-3bdd6493703f.png)
+# Translation File
 
-If there is already is a Translation file for a given locale, all translations from the file will be added to the Template.
+The template files are presented to translators. When the file with translations is returned, it is renamed to `Localized.ci.txt` where, again, `ci` is the Language/Culture code.
 
-The Template is presented to the Translator who will fill out the Template and return the translated and renamed file for use in production. 
-
-The process can be iterated any number of times as needed (e.g., when there are new strings to be translated).  
+The process can be repeated any number of times as required (e.g., when there are new strings to be translated). In subsequent iteration, the existing are not lost because the re-generated templates are pre-filled with the translation from the Localized (Translation) files as explained above. 
