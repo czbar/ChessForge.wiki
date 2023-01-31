@@ -13,12 +13,15 @@ The lines in the file must either be empty, should start with a comment characte
 
 The empty lines and the commented lines are ignored by the tools and are there to help the translators by adding notes and explanations.
 
-`#Label for automatic (periodic) saving of the Workbook`
+Example:
 
-`#! Keep short`
+`#Label for automatic (periodic) saving of the Workbook` \
+`#! Keep short` \
+`AutoSave=Auto Save` 
 
-`AutoSave=Auto Save`
+The first 2 lines are comments for the human translator.
 
+The last line contains a key-value pair. The key on the left-hand side of the `=` character must not contain any spaces. Th ekey must be unique across this file. 
 
 Use MasterTranslator tool to generate template files from Master.txt. 
 
