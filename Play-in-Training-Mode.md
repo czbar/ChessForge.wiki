@@ -18,13 +18,17 @@ When the move you make:
 
 &nbsp;
 
-You can hover over the move you missed to play to see the thumbnail board with a position after the missed move (blue below)
+You can hover over the move you missed to play to see the thumbnail board with a position after that move (blue below)
 
 <img src="https://user-images.githubusercontent.com/110824781/216222199-3d9f7d9c-8bb8-4d9a-b551-e2997784a70e.png" Width=1000 />
+
+&nbsp;
 
 You can also click on the missed move and on confirmation, the system will restart the training as you played that move (blue below):
 
 <img src="https://user-images.githubusercontent.com/110824781/216222313-b8d5fe3b-394d-4c55-a8a2-6eb87fcc9ee1.png" Width=500 />
+
+&nbsp;
 
 If there are any alternative moves the system will notify you (green below):
 
