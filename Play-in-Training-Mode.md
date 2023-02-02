@@ -4,7 +4,7 @@ When the system opens Training session (see [Start Training](Start-Training)) yo
 * instruction to make move on the board (red below)
 
 
-<img src="https://user-images.githubusercontent.com/110824781/216233546-531aa868-f332-4511-9653-7236d0059d04.png" Width=400 />
+<img src="https://user-images.githubusercontent.com/110824781/216233546-531aa868-f332-4511-9653-7236d0059d04.png" Width=900 />
 
 When you make your move (red below), system notifies you if it was in the Workbook, Game or Exercise (green below)) and responds (blue below):
 
