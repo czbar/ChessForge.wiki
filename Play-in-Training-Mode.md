@@ -3,7 +3,6 @@ When the system opens Training session (see [Start Training](Start-Training)) yo
 * What side you and computer are playing (blue below)
 * instruction to make move on the board (red below)
 
-
 <img src="https://user-images.githubusercontent.com/110824781/216233546-531aa868-f332-4511-9653-7236d0059d04.png" Width=1000 />
 
 &nbsp;
@@ -14,7 +13,7 @@ When the move you make:
 
 * is not in the Workbook, Game, Exercise - system will notify you (red below) and turn on the Stockfish Engine to play against you (orange below). It will also notify you what move or moves were in the Workbook, Game or Exercise (blue below):
 
-<img src="https://user-images.githubusercontent.com/110824781/216238163-0e7e41bc-00c6-4427-99e7-1c3a7d2aed9a.png" Width=1000 />
+<img src="https://user-images.githubusercontent.com/110824781/216241708-266bcb35-6114-445e-ac60-6b21c439d28d.png" Width=1000 />
 
 &nbsp;
 
