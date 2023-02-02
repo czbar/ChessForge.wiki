@@ -26,5 +26,5 @@
 * [Import Exercises](Import-Exercises)
 ## Training
 * [Start Training](Start-Training)
-* [Train](Train)
+* [Play in Training Mode](Play-in-Training-Mode)
 * [Save Training](Save-Training)
