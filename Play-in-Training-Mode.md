@@ -4,3 +4,27 @@ When the system opens Training session (see [Start Training](Start-Training)) yo
 * instruction to make move on the board (red below)
 
 ![image](https://user-images.githubusercontent.com/110824781/216220026-03543a9e-5287-4f17-820e-5cf2b79b7a17.png)
+
+When you make your move (red below), system notifies you if it was in the Workbook, Game or Exercise (green below)) and responds (blue below):
+
+![image](https://user-images.githubusercontent.com/110824781/216220710-63c6532d-20d2-4667-92b2-193c2bdc385c.png)
+
+If your move was included in the Workbook, Game or Exercise, the system's will only select a response from the variations recorded in the Workbook, Game or Exercise. If your move was not included in the Workbook, Game or Exercise (red below), the system will turn on Stockfish engine to play against you (green below). It will also notify you what was in the Workbook, Game or Exercise (blue below):
+
+![image](https://user-images.githubusercontent.com/110824781/216221904-81e791f5-16c2-440d-b627-0d5a8628809b.png)
+
+You can hover over the move you missed to see the position on a small chessboard (blue below)
+
+![image](https://user-images.githubusercontent.com/110824781/216222199-3d9f7d9c-8bb8-4d9a-b551-e2997784a70e.png)
+
+You can also click on the missed move and on confirmation, the system will restart the training as you played that move:
+
+![image](https://user-images.githubusercontent.com/110824781/216222313-b8d5fe3b-394d-4c55-a8a2-6eb87fcc9ee1.png)
+
+
+![image](https://user-images.githubusercontent.com/110824781/216222495-2eb0413a-d832-4c94-a178-5164455a32f0.png)
+
+
+![image](https://user-images.githubusercontent.com/110824781/216222599-69cf82cc-808b-4179-a6b2-1bce03ad076f.png)
+
+
