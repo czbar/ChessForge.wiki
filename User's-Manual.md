@@ -24,3 +24,4 @@
 * [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise)
 * [Solve an Exercise](Solve-an-Exercise)
 * [Import Exercises](Import-Exercises)
+## Training
