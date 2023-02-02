@@ -1,0 +1,15 @@
+When you ready to finish the Training use Exit Training button (blue below):
+
+![image](https://user-images.githubusercontent.com/110824781/216251286-3ecf9427-723d-4157-8e2c-da0aba180dc1.png)
+
+Confirm if you want to exit the training:
+
+![image](https://user-images.githubusercontent.com/110824781/216251497-23aa5e51-89ea-4823-9971-1765e0503c95.png)
+
+If during the Training you made any moves that were not in the Workbook, Game or Exercise, the system will ask if you want to save them:
+
+![image](https://user-images.githubusercontent.com/110824781/216251862-cfaf0a18-39c7-4b17-b94c-accea0c30d54.png)
+
+On confirmation the new training moves are added. In our example, in the Workbook after 3...d3 4.Bd3 Nc6, we had only one variation5.c4 (green above). In the training session we played however 5.f4 instead. 
+
+![image](https://user-images.githubusercontent.com/110824781/216250889-40ff8d40-b3c4-438e-807a-43e735812dc6.png)
