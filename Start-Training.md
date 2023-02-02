@@ -1,4 +1,4 @@
-You can start training from any position in the Study Tree, Game or Exercise:
+You can start training from any position in the Study Tree, Game or Exercise as explained below. Once the Training is started you can play in training mode (see [Play in Training Mode](Play-in-Training-Mode))
 
 ### Study Tree
 
