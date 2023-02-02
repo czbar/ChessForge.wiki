@@ -16,9 +16,11 @@ When you make your move (red below), system notifies you if it was in the Workbo
 
 If your move was included in the Workbook, Game or Exercise, the system's will only select a response from the variations recorded in the Workbook, Game or Exercise. If your move was not included in the Workbook, Game or Exercise (red below), the system will turn on the Stockfish engine to play against you (green below). It will also notify you what was in the Workbook, Game or Exercise (blue below):
 
-https://user-images.githubusercontent.com/110824781/216220710-63c6532d-20d2-4667-92b2-193c2bdc385c.png
+<img src="https://user-images.githubusercontent.com/110824781/216220710-63c6532d-20d2-4667-92b2-193c2bdc385c.png" Width=1000 />
 
-https://user-images.githubusercontent.com/110824781/216221904-81e791f5-16c2-440d-b627-0d5a8628809b.png)
+<img src="https://user-images.githubusercontent.com/110824781/216221904-81e791f5-16c2-440d-b627-0d5a8628809b.png)" Width=1000 />
+
+
 
 You can hover over the move you missed to see the position on a small chessboard (blue below)
 
