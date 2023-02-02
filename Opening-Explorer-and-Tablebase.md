@@ -10,7 +10,7 @@ If a current position is in the opening stage, the system displays the opening d
 
 ### Tablebase
 
-If a current position is in the ending stage with up to 7 pieces on the board, the system displays wining, drawing and losing moves from Tablebase. For winning moves, the additional information is displayed in 2 columns (blue below):
+If a current position is in the ending stage with up to 7 pieces on the board, the system displays wining, drawing and losing moves from Tablebase (green below) as well as number of moves to specific event (blue below):
 * DTZ - Depth to Zeroing representing the number of moves till a Pawn is pushed or a capture is made
 * DTM - Depth to Mate representing the number of moves to Mate)
 
