@@ -1,9 +1,10 @@
 When the system opens Training session (see [Start Training](Start-Training)) you can see:
 * what moves lead to the current position (green below)
-* What side you will be playing against the system (blue below)
+* What side you and computer are playing (blue below)
 * instruction to make move on the board (red below)
 
-![image](https://user-images.githubusercontent.com/110824781/216220026-03543a9e-5287-4f17-820e-5cf2b79b7a17.png)
+
+<img src="https://user-images.githubusercontent.com/110824781/216233546-531aa868-f332-4511-9653-7236d0059d04.png" Width=400 />
 
 When you make your move (red below), system notifies you if it was in the Workbook, Game or Exercise (green below)) and responds (blue below):
 
