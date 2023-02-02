@@ -8,4 +8,4 @@ You can start training as any side from any position in the Study Tree, Game or 
 
 &nbsp;
 
-Once the Training is started you can play in training mode (see [Play in Training Mode](Play-in-Training-Mode))
+Once the Training is started make your move (see [Play in Training Mode](Play-in-Training-Mode))
