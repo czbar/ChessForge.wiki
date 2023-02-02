@@ -16,6 +16,6 @@ If during the Training you made any moves that were not in the Workbook, Game or
 
 &nbsp;
 
-On confirmation the new training moves are added. In our example, in the Workbook after 3...d3 4.Bd3 Nc6, we had only one variation5.c4 (green above). In the training session we played however 5.f4 instead. 
+On confirmation, the new training moves are added. In our example, variation 5.f4 was added to the Workbook (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/216250889-40ff8d40-b3c4-438e-807a-43e735812dc6.png)
