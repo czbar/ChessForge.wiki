@@ -2,7 +2,7 @@
 * [Download and Installation](Installation)
 ## Workbooks
 * [Open a Workbook](Open-a-Workbook)
-* [Import a Workbook](Import-PGN-as-Workbook)
+* [Import a Workbook](Import-a-Workbook)
 * [Workbook Structure: Chapters, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Study-Tree,-Games,-Exercises)
 * [Workbook Options](Workbook-Options)
 ## Main Views
