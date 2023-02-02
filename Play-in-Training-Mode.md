@@ -24,7 +24,7 @@ You can hover over the move you missed to play to see the thumbnail board with a
 
 &nbsp;
 
-You can also click on the missed move and on confirmation, the system will restart the training as you played that move (blue below):
+You can also click on the move you missed to play and on confirmation, the system will restart the training as you played that move (blue below):
 
 <img src="https://user-images.githubusercontent.com/110824781/216222313-b8d5fe3b-394d-4c55-a8a2-6eb87fcc9ee1.png" Width=500 />
 
