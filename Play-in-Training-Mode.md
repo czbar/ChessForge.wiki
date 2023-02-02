@@ -1,0 +1,1 @@
+System opens Training Mode (see [Start Training](Start-Training))
