@@ -1,4 +1,4 @@
-You can start training from:
+You can start training from any position in the Study Tree, Game or Exercise:
 
 ### Study Tree
 
