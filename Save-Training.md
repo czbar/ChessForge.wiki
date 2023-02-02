@@ -6,7 +6,7 @@ When you ready to finish the Training, use the Exit Training button (blue below)
 
 Confirm if you want to exit the training:
 
-<img src="https://user-images.githubusercontent.com/110824781/216251497-23aa5e51-89ea-4823-9971-1765e0503c95.png" Width=200 />
+<img src="https://user-images.githubusercontent.com/110824781/216251497-23aa5e51-89ea-4823-9971-1765e0503c95.png" Width=300 />
 
 &nbsp;
 
