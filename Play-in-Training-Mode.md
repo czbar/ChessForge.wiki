@@ -25,13 +25,8 @@ You can hover over the move you missed to play to see the thumbnail board with a
 
 You can also click on the move you missed to play and on confirmation, the system will restart the training as you played that move (blue below):
 
-<img src="https://user-images.githubusercontent.com/110824781/216222313-b8d5fe3b-394d-4c55-a8a2-6eb87fcc9ee1.png" Width=500 />
+<img src="https://user-images.githubusercontent.com/110824781/216222313-b8d5fe3b-394d-4c55-a8a2-6eb87fcc9ee1.png" Width=250 />
 
 &nbsp;
 
-If there are any alternative moves the system will notify you (green below):
-
-![image](https://user-images.githubusercontent.com/110824781/216222599-69cf82cc-808b-4179-a6b2-1bce03ad076f.png)
-
-
-To finish the Training session use Exit Training button (red above). If required you can save the training moves (See [Save Training](Save-Training).
+To finish the Training session use Exit Training button (red above). If required you can save the training moves (See [Save Training](Save-Training)).
