@@ -25,6 +25,8 @@ Exercises are also optional. Technically, the difference between Exercises and G
 
 ![image](https://user-images.githubusercontent.com/110824781/202825054-4dfb4861-0d42-42f0-995d-9423e7f56951.png)
 
+&nbsp;
+
 In Chess Forge, Exercises are presented differently to Games. Unlike Games, they are shown with the starting diagram and the text of the game is hidden until the `Show/Edit Solution` link is clicked.
 
 
