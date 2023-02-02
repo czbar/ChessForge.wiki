@@ -41,6 +41,8 @@ To create an Exercise automatically, go to the Study Tree or a Game and find the
 
 <img src="https://user-images.githubusercontent.com/110824781/215370243-d695ca12-ca16-4c3e-b6bf-1afd0365c3e8.png" Width=1000 />
 
+&nbsp;
+
 System will create an exercise with the solution (red below) copied from the moves following selected position in the Study or Game. You can edit the solution if needed, for example to add Quiz Points to specific solution moves:
 
 <img src="https://user-images.githubusercontent.com/110824781/215370741-3c7d583b-48b0-4f24-8396-a415c5ce198e.png" Width=1000 />
