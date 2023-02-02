@@ -1,6 +1,6 @@
 In Study, Games and Exercise windows, you can turn on the Explorers button to connect with Lichess (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/216208080-fec6a516-b783-4d90-b58a-5d922f62fc66.png" Width=800 />
+<img src="https://user-images.githubusercontent.com/110824781/216208080-fec6a516-b783-4d90-b58a-5d922f62fc66.png" Width=500 />
 
 ### Opening Explorer
 
