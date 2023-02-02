@@ -11,16 +11,12 @@ When the system opens Training session (see [Start Training](Start-Training)) yo
 When the move you make:
 * is in the Workbook, Game, Exercise - system will notify you (green below) and select a response only from the variations recorded in the Workbook, Games or Exercise (yellow below):
 
+* is not in the Workbook, Game, Exercise - system will notify you (red below) and turn on the Stockfish Engine to play against you (orange below). It will also display the movenotify you what was in the Workbook, Game or Exercise (blue below):
+
 <img src="https://user-images.githubusercontent.com/110824781/216238163-0e7e41bc-00c6-4427-99e7-1c3a7d2aed9a.png" Width=1000 />
 
 
-&nbsp;
 
-If your move was included in the Workbook, Game or Exercise, the system's will only select a response from the variations recorded in the Workbook, Game or Exercise. If your move was not included in the Workbook, Game or Exercise (red below), the system will turn on the Stockfish engine to play against you (green below). It will also notify you what was in the Workbook, Game or Exercise (blue below):
-
-<img src="https://user-images.githubusercontent.com/110824781/216220710-63c6532d-20d2-4667-92b2-193c2bdc385c.png" Width=1000 />
-
-<img src="https://user-images.githubusercontent.com/110824781/216221904-81e791f5-16c2-440d-b627-0d5a8628809b.png)" Width=1000 />
 
 
 
