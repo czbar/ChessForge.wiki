@@ -25,3 +25,6 @@
 * [Solve an Exercise](Solve-an-Exercise)
 * [Import Exercises](Import-Exercises)
 ## Training
+* [Start Training](Start Training)
+* [Train](Train)
+* [Save Training](Save-Training)
