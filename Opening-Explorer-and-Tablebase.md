@@ -4,7 +4,7 @@ In Study, Games and Exercise windows, you can turn on the Explorers button to co
 
 ### Opening Explorer
 
-If a current position is in the opening stage, the system displays the opening details including result statistics and up to 15 top rated players' Games (red below)
+If a current position is in the opening stage, the system displays the opening details including result statistics and up to 15 top rated players' Games (green below)
 
 <img src="https://user-images.githubusercontent.com/110824781/216208984-aed4e6c1-5e35-4536-b49b-d491d885a44c.png" Width=1000 />
 
