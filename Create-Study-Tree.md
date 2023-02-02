@@ -6,7 +6,4 @@ When you create a new Chapter, the Study Tree is automatically created. Click on
 
 Make moves on the chess board, go back and forth as needed, to create a variation tree:
 
-&nbsp;
-
 <img src="https://user-images.githubusercontent.com/110824781/215423461-6821f704-dd6e-4c39-95a2-6c716b6de4c6.png" Width=600 />
-
