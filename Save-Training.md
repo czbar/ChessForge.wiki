@@ -1,6 +1,6 @@
-When you ready to finish the Training use Exit Training button (blue below):
+When you ready to finish the Training, use the Exit Training button (blue below). Note that in our session, instead of Workbook's 4.c4 (green below) we played 4.f4 followed by the training game till 26th move (red below):
 
-![image](https://user-images.githubusercontent.com/110824781/216251286-3ecf9427-723d-4157-8e2c-da0aba180dc1.png)
+![image](https://user-images.githubusercontent.com/110824781/216252726-28ca95b6-08fe-440e-8386-b517a65d3513.png)
 
 Confirm if you want to exit the training:
 
