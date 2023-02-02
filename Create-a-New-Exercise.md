@@ -6,6 +6,7 @@ Select the `Exercises` tab (green frame below) and then `Create New Exercise` fr
 
 <img src="https://user-images.githubusercontent.com/110824781/202832330-c1abc218-8e62-4502-a40b-5776685b94a3.png" Width=600 />
 
+&nbsp;
 
 In the Position Setup dialog box:
 * select a piece and drag it to the square it is to be placed on (red below)
@@ -15,6 +16,7 @@ In the Position Setup dialog box:
 
 <img src="https://user-images.githubusercontent.com/110824781/202832907-566d3c59-bb87-4fbf-89ac-50f757482c82.png" Width=600 />
 
+&nbsp;
 
 When ready press OK. The program will perform basic checks and may return an error if the position you trying to setup is illegal, e.g. there is no White king or Black has 2 kings.
 
@@ -22,10 +24,13 @@ Chess Forge will now open the Exercise Header editor where you can optionally en
 
 <img src="https://user-images.githubusercontent.com/110824781/202833293-17789d7f-65e5-4310-b101-eeffdc6469c3.png" Width=500 />
 
+&nbsp;
+
 The exercise has been created:
 
 <img src="https://user-images.githubusercontent.com/110824781/202833346-6d4f65a0-2c9f-4d6d-af0c-d089c12234e5.png" Width=600 />
 
+&nbsp;
 
 See [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise) for the next step.
 
@@ -36,9 +41,6 @@ To create an Exercise automatically, go to the Study Tree or a Game and find the
 
 <img src="https://user-images.githubusercontent.com/110824781/215370243-d695ca12-ca16-4c3e-b6bf-1afd0365c3e8.png" Width=1000 />
 
-
 System will create an exercise with the solution (red below) copied from the moves following selected position in the Study or Game. You can edit the solution if needed, for example to add Quiz Points to specific solution moves:
 
-
 ![image](https://user-images.githubusercontent.com/110824781/215370741-3c7d583b-48b0-4f24-8396-a415c5ce198e.png)
-
