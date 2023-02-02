@@ -17,14 +17,13 @@ You can hover over the move you missed to see the position on a small chessboard
 
 ![image](https://user-images.githubusercontent.com/110824781/216222199-3d9f7d9c-8bb8-4d9a-b551-e2997784a70e.png)
 
-You can also click on the missed move and on confirmation, the system will restart the training as you played that move:
+You can also click on the missed move and on confirmation, the system will restart the training as you played that move (blue below):
 
 ![image](https://user-images.githubusercontent.com/110824781/216222313-b8d5fe3b-394d-4c55-a8a2-6eb87fcc9ee1.png)
 
-
-![image](https://user-images.githubusercontent.com/110824781/216222495-2eb0413a-d832-4c94-a178-5164455a32f0.png)
-
+If there are any alternative moves the system will notify you (green below):
 
 ![image](https://user-images.githubusercontent.com/110824781/216222599-69cf82cc-808b-4179-a6b2-1bce03ad076f.png)
 
 
+To finish the Training session use Exit Training button (red above). If required you can save the training moves (See [Save Training](Save-Training).
