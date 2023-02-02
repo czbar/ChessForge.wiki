@@ -9,7 +9,7 @@ When the system opens Training session (see [Start Training](Start-Training)) yo
 &nbsp;
 
 When the move you make:
-* is in the Workbook, Game, Exercise - system will notify you (green below) and select a response only from the variations recorded in the Workbook, Games or Exercise(blue below):
+* is in the Workbook, Game, Exercise - system will notify you (green below) and select a response only from the variations recorded in the Workbook, Games or Exercise (yellow below):
 
 <img src="https://user-images.githubusercontent.com/110824781/216238163-0e7e41bc-00c6-4427-99e7-1c3a7d2aed9a.png" Width=1000 />
 
