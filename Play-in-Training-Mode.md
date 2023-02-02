@@ -9,18 +9,16 @@ When the system opens Training session (see [Start Training](Start-Training)) yo
 &nbsp;
 
 When the move you make:
+
 * is in the Workbook, Game, Exercise - system will notify you (green below) and select a response only from the variations recorded in the Workbook, Games or Exercise (yellow below):
 
-* is not in the Workbook, Game, Exercise - system will notify you (red below) and turn on the Stockfish Engine to play against you (orange below). It will also display the movenotify you what was in the Workbook, Game or Exercise (blue below):
+* is not in the Workbook, Game, Exercise - system will notify you (red below) and turn on the Stockfish Engine to play against you (orange below). It will also notify you what move or moves were in the Workbook, Game or Exercise (blue below):
 
 <img src="https://user-images.githubusercontent.com/110824781/216238163-0e7e41bc-00c6-4427-99e7-1c3a7d2aed9a.png" Width=1000 />
 
+&nbsp;
 
-
-
-
-
-You can hover over the move you missed to see the position on a small chessboard (blue below)
+You can hover over the move you missed to play to see the thumbnail board with a position after the missed move (blue below)
 
 ![image](https://user-images.githubusercontent.com/110824781/216222199-3d9f7d9c-8bb8-4d9a-b551-e2997784a70e.png)
 
