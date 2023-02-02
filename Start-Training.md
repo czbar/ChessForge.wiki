@@ -14,5 +14,6 @@ In the Game (green below) find the move leading to the position you want to trai
 
 ### Exercise
 
-
 In the Exercise (green below) find the move leading to the position you want to train from and use right click menu to select Start Training from Here (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/216214778-b4c1b404-1b69-4e03-8287-385c9b8ae862.png" Width=900 />
