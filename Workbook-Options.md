@@ -1,6 +1,7 @@
 You can edit the Workbook's title and set the initial chess board orientation in the Workbook Options dialog. 
 
-![image](https://user-images.githubusercontent.com/110824781/215365308-5d9b4ac4-b0df-4ada-ab97-191d2e22d330.png)
+
+<img src="https://user-images.githubusercontent.com/110824781/215365308-5d9b4ac4-b0df-4ada-ab97-191d2e22d330.png" Width=1000 />
 
 &nbsp;
 
