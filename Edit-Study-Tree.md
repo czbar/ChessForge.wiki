@@ -69,3 +69,24 @@ You can go to a specific position in your Study Tree (red below) and using right
 This will populate Ev column of the Scoresheet for the current move (green below) or for all moves starting from the current move (purple below):
 
 ![image](https://user-images.githubusercontent.com/110824781/215481437-a5b6d353-6eb4-477a-b604-f34568ca1767.png)
+
+&nbsp;
+
+### Referencing Game or Exercise
+
+In a Study tree find a position and using right click menu select Game/Exercise References (red below):
+
+![image](https://user-images.githubusercontent.com/110824781/216606244-68be6e66-f7fa-43b8-9713-00703521f792.png)
+
+System displays the list of all Games and Exercises from the current Chapter (green below). You can use Show All Chapters (red below) to view Games and Exercises from all chapters
+
+
+![image](https://user-images.githubusercontent.com/110824781/216606846-e487f678-5152-4da8-9d20-66aacf6056a3.png)
+
+![image](https://user-images.githubusercontent.com/110824781/216607331-167ba2c8-7dc8-459f-a704-43cec194153e.png)
+
+
+
+![image](https://user-images.githubusercontent.com/110824781/216606805-2d2e3df1-640a-4009-ac64-68654e248dd3.png)
+
+
