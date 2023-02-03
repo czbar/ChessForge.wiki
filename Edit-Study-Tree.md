@@ -78,12 +78,25 @@ In a Study tree find a position and using right click menu select Game/Exercise 
 
 ![image](https://user-images.githubusercontent.com/110824781/216606244-68be6e66-f7fa-43b8-9713-00703521f792.png)
 
-System displays the list of all Games and Exercises from the current Chapter (green below). You can use Show All Chapters (red below) to view Games and Exercises from all chapters
+System displays the list of all Games and Exercises from the current Chapter (green below). You can use Show All Chapters (red below) to view Games and Exercises from all chapters:
 
-![image](https://user-images.githubusercontent.com/110824781/216606846-e487f678-5152-4da8-9d20-66aacf6056a3.png)
+<img src="https://user-images.githubusercontent.com/110824781/216606846-e487f678-5152-4da8-9d20-66aacf6056a3.png" Width=700 />
 
-![image](https://user-images.githubusercontent.com/110824781/216607331-167ba2c8-7dc8-459f-a704-43cec194153e.png)
+Select Games and Exercises you want to reference in your study and press OK (red below):
 
+<img src="https://user-images.githubusercontent.com/110824781/216607331-167ba2c8-7dc8-459f-a704-43cec194153e.png" Width=700 />
+
+Reference mark is inserted into the study (red below):
+
+![image](https://user-images.githubusercontent.com/110824781/216608840-d0314a13-4ade-4bb0-a9fe-8246fe108b3a.png)
+
+You can click on the reference mark to view the linked Games and Exercises:
+
+![image](https://user-images.githubusercontent.com/110824781/216609305-bf8ec144-80bd-422a-b51d-0af2fabf6a42.png)
+
+In the list, you can click on a specific Game or Exercise (red below) and the system will reply it:
+
+![image](https://user-images.githubusercontent.com/110824781/216609704-2da48ff8-3d57-49ee-ba1f-a32ed44ea678.png)
 
 
 
