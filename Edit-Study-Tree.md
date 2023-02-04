@@ -66,13 +66,11 @@ In a Study tree find a position and using right click menu select Game/Exercise 
 
 ![image](https://user-images.githubusercontent.com/110824781/216606244-68be6e66-f7fa-43b8-9713-00703521f792.png)
 
+&nbsp;
+
 System displays the list of all Games and Exercises from the current Chapter (green below). You can use Show All Chapters (red below) to view Games and Exercises from all chapters:
 
-![image](https://user-images.githubusercontent.com/110824781/216737527-ac5ff8b9-85da-46ff-a68c-14603bb7d118.png)
-![image](https://user-images.githubusercontent.com/110824781/216737532-9db98739-9a78-4069-b2c1-6cb38e3c5304.png)
-
-
-<img src="https://user-images.githubusercontent.com/110824781/216606846-e487f678-5152-4da8-9d20-66aacf6056a3.png" Width=700 />
+<img src="https://user-images.githubusercontent.com/110824781/216737527-ac5ff8b9-85da-46ff-a68c-14603bb7d118.png" Width=700 />
 
 &nbsp;
 
