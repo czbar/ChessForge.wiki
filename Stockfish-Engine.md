@@ -4,12 +4,12 @@ In Study, Games and Exercise windows, you can turn on the Engine button to use S
 
 &nbsp;
 
-From a specific position in the Study Tree, Game or Exercise using right click menu, you can also run Evaluate Position (green below) or Evaluate Line (purple below) functions:
+From a specific position in the Study Tree or Game using right click menu, you can also run Evaluate Position (green below) or Evaluate Line (purple below) functions:
 
 <img src="https://user-images.githubusercontent.com/110824781/215479600-3b1dbd05-33d3-4a60-8543-c36bf1509636.png" Width=1000 />
 
 &nbsp;
 
-This will populate Ev column of the Scoresheet for the current move (green below) or for all moves starting from the current move (purple below):
+This will populate `Ev` column of the Scoresheet for the current move (green below) or for all moves starting from the current move (purple below):
 
 ![image](https://user-images.githubusercontent.com/110824781/215481437-a5b6d353-6eb4-477a-b604-f34568ca1767.png)
