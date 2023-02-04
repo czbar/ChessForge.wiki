@@ -18,13 +18,13 @@ This will populate `Ev` column of the Scoresheet for the current move (green bel
 
 Function Evaluate Position is also available in Exercise window (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/216740295-e842c701-4076-45a1-9806-5e512a99e2d4.png" Width=900 />
+<img src="https://user-images.githubusercontent.com/110824781/216740295-e842c701-4076-45a1-9806-5e512a99e2d4.png" Width=800 />
 
 &nbsp;
 
 It simply turns on the Stockfish Engine (red below)
 
-<img src="https://user-images.githubusercontent.com/110824781/216740332-96487323-b436-4d83-bb7f-95ab241c7613.png" Width=900 />
+<img src="https://user-images.githubusercontent.com/110824781/216740332-96487323-b436-4d83-bb7f-95ab241c7613.png" Width=800 />
 
 
 
