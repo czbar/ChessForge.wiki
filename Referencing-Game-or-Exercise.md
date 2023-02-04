@@ -1,6 +1,4 @@
-### Referencing Game or Exercise
-
-In a Study tree find a position and using right click menu select Game/Exercise References (red below):
+You can insert a reference to a Game or Exercise in the Study Tree. Simply find the relevant position and using right click menu select Game/Exercise References (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/216606244-68be6e66-f7fa-43b8-9713-00703521f792.png)
 
