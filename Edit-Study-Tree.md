@@ -46,14 +46,3 @@ In our example above, system created a new Chapter (red below) and deleted 1.e4 
 
 ![image](https://user-images.githubusercontent.com/110824781/215465798-cfa48d3d-d90c-480a-bfe9-cc84387d503b.png)
 
-### Evaluate Position and Line
-
-You can go to a specific position in your Study Tree (red below) and using right click menu run Evaluate Position (green above) or Evaluate Line (purple below) functions:
-
-<img src="https://user-images.githubusercontent.com/110824781/215479600-3b1dbd05-33d3-4a60-8543-c36bf1509636.png" Width=1000 />
-
-&nbsp;
-
-This will populate Ev column of the Scoresheet for the current move (green below) or for all moves starting from the current move (purple below):
-
-![image](https://user-images.githubusercontent.com/110824781/215481437-a5b6d353-6eb4-477a-b604-f34568ca1767.png)
