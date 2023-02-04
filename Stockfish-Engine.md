@@ -13,3 +13,14 @@ From a specific position in the Study Tree or Game using right click menu, you c
 This will populate `Ev` column of the Scoresheet for the current move (green below) or for all moves starting from the current move (purple below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215481437-a5b6d353-6eb4-477a-b604-f34568ca1767.png" Width=600 />
+
+&nbsp;
+
+Function Evaluate Position is also available in Exercise window and it simply turns on the Stockfish Engine:
+
+<img src="https://user-images.githubusercontent.com/110824781/216740295-e842c701-4076-45a1-9806-5e512a99e2d4.png" Width=1000 />
+
+<img src="https://user-images.githubusercontent.com/110824781/216740332-96487323-b436-4d83-bb7f-95ab241c7613.png" Width=1000 />
+
+
+
