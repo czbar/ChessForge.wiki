@@ -46,12 +46,6 @@ In our example above, system created a new Chapter (red below) and deleted 1.e4 
 
 ![image](https://user-images.githubusercontent.com/110824781/215465798-cfa48d3d-d90c-480a-bfe9-cc84387d503b.png)
 
-### Annotation Editor 
-
-You can use Annotation Editor to insert text comment (red below) and NAGs (Numeric Annotation Glyphs) to evaluate a move or a position (green below), see [Annotation Editor](Annotation-Editor)
-
-<img src="https://user-images.githubusercontent.com/110824781/215462542-a47ac70b-539a-48cb-aa97-d35465c936ee.png" Width=1000 />
-
 ### Evaluate Position and Line
 
 You can go to a specific position in your Study Tree (red below) and using right click menu run Evaluate Position (green above) or Evaluate Line (purple below) functions:
