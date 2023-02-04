@@ -16,6 +16,7 @@
 * [Create Study Tree](Create-Study-Tree)
 * [Import Study Tree](Import-Study-Tree)
 * [Edit Study Tree](Edit-Study-Tree)
+* [Referencing Game or Exercise](Referencing Game-or-Exercise)
 ## Games
 * [Game Header Editor](Game-Header-Editor)
 * [Create a New Game](Create-a-New-Game)
