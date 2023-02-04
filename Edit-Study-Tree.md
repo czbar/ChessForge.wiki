@@ -4,18 +4,6 @@ To add alternative moves to the Study Tree, go to a specific position on a chess
 
 <img src="https://user-images.githubusercontent.com/110824781/215440242-e868237d-8d33-4b25-8288-721081077cba.png" Width=1000 />
 
-### Promoting Line
-
-If you want to make a specific alternative move a main line, go to the move and using right click menu select Promote Line option (red below):
-
-<img src="https://user-images.githubusercontent.com/110824781/215459179-7bb6420b-5d96-4131-9097-fa92606c7505.png" Width=1000 />
-
-&nbsp;
-
-In the above example, system converted sub-variation 3...g5 to main line (red below) and demoted sub-variation 3...d6 to alternative line (green below):
-
-<img src="https://user-images.githubusercontent.com/110824781/215479407-5b5ccd24-0813-4ed2-b55b-a321ca75cf61.png" Width=1000 />
-
 ### Deleting Moves
 
 To delete a move, highlight it and using right click menu select Delete Moves from Here option (red below)
@@ -27,6 +15,18 @@ To delete a move, highlight it and using right click menu select Delete Moves fr
 System will delete the selected move and all moves following it. In our example above, the sub-variation 3...d5 was deleted (red below)
 
 <img src="https://user-images.githubusercontent.com/110824781/215483196-abfd905d-cb30-4fb5-86b1-4f2f5fe18114.png" Width=1000 />
+
+### Promoting Line
+
+If you want to make a specific alternative move a main line, go to the move and using right click menu select Promote Line option (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/215459179-7bb6420b-5d96-4131-9097-fa92606c7505.png" Width=1000 />
+
+&nbsp;
+
+In the above example, system converted sub-variation 3...g5 to main line (red below) and demoted sub-variation 3...d6 to alternative line (green below):
+
+<img src="https://user-images.githubusercontent.com/110824781/215479407-5b5ccd24-0813-4ed2-b55b-a321ca75cf61.png" Width=1000 />
 
 ### Moving Line to another Chapter
 
@@ -45,4 +45,3 @@ In Create New Chapter dialog box fill in Chapter Title (red below) and select re
 In our example above, system created a new Chapter (red below) and deleted 1.e4 line from the original Chapter.
 
 ![image](https://user-images.githubusercontent.com/110824781/215465798-cfa48d3d-d90c-480a-bfe9-cc84387d503b.png)
-
