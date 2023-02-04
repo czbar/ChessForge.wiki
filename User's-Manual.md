@@ -10,7 +10,7 @@
 * [Annotation Editor](Annotation-Editor)
 * [Scoresheet](Scoresheet)
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
-* [Stockfish Engine](Stockfish-Engine)
+* [Stockfish Engine and Evaluation Function](Stockfish-Engine-and-Evaluation-Function)
 
 ## Study Tree
 * [Create Study Tree](Create-Study-Tree)
