@@ -74,6 +74,8 @@ Select Games and Exercises you want to reference in your study and press OK (red
 
 <img src="https://user-images.githubusercontent.com/110824781/216607331-167ba2c8-7dc8-459f-a704-43cec194153e.png" Width=700 />
 
+&nbsp;
+
 Reference mark is inserted into the study (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/216736879-fa8cd1f2-ff06-4e4b-8ae3-80073898b7fa.png" Width=550 />
@@ -88,4 +90,4 @@ You can click on the reference mark to view the linked Games and Exercises:
 
 In the list, you can click on a specific Game or Exercise (red above) and the system will open Preview window and start replying it:
 
-<img src="https://user-images.githubusercontent.com/110824781/216609704-2da48ff8-3d57-49ee-ba1f-a32ed44ea678.png" Width=500 />
+<img src="https://user-images.githubusercontent.com/110824781/216737071-c5347b4c-2a41-4dfc-9663-72c6ad94cf1e.png" Width=500 />
