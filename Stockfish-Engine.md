@@ -12,4 +12,4 @@ From a specific position in the Study Tree or Game using right click menu, you c
 
 This will populate `Ev` column of the Scoresheet for the current move (green below) or for all moves starting from the current move (purple below):
 
-![image](https://user-images.githubusercontent.com/110824781/215481437-a5b6d353-6eb4-477a-b604-f34568ca1767.png)
+<img src="https://user-images.githubusercontent.com/110824781/215481437-a5b6d353-6eb4-477a-b604-f34568ca1767.png" Width=600 />
