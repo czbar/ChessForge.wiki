@@ -80,11 +80,9 @@ Reference mark is inserted into the study (red below):
 
 You can click on the reference mark to view the linked Games and Exercises:
 
-![image](https://user-images.githubusercontent.com/110824781/216609305-bf8ec144-80bd-422a-b51d-0af2fabf6a42.png)
+<img src="https://user-images.githubusercontent.com/110824781/216609305-bf8ec144-80bd-422a-b51d-0af2fabf6a42.png" Width=400 />
 
-In the list, you can click on a specific Game or Exercise (red below) and the system will reply it:
+In the list, you can click on a specific Game or Exercise (red above) and the system will reply it:
 
-![image](https://user-images.githubusercontent.com/110824781/216609704-2da48ff8-3d57-49ee-ba1f-a32ed44ea678.png)
-
-
+<img src="https://user-images.githubusercontent.com/110824781/216609704-2da48ff8-3d57-49ee-ba1f-a32ed44ea678.png" Width=500 />
 
