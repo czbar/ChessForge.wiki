@@ -70,7 +70,11 @@ System displays the list of all Games and Exercises from the current Chapter (gr
 
 <img src="https://user-images.githubusercontent.com/110824781/216606846-e487f678-5152-4da8-9d20-66aacf6056a3.png" Width=700 />
 
+&nbsp;
+
 Select Games and Exercises you want to reference in your study and press OK (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/216737339-877dd2a0-8777-4b9c-bee7-5db78c40d36c.png" Width=600 />
 
 <img src="https://user-images.githubusercontent.com/110824781/216607331-167ba2c8-7dc8-459f-a704-43cec194153e.png" Width=700 />
 
