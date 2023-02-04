@@ -84,6 +84,6 @@ You can click on the reference mark to view the linked Games and Exercises:
 
 &nbsp;
 
-In the list, you can click on a specific Game or Exercise (red above) and the system will reply it:
+In the list, you can click on a specific Game or Exercise (red above) and the system will open Preview window and start replying it:
 
 <img src="https://user-images.githubusercontent.com/110824781/216609704-2da48ff8-3d57-49ee-ba1f-a32ed44ea678.png" Width=500 />
