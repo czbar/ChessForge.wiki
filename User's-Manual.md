@@ -8,9 +8,9 @@
 ## Main Views
 * [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
-* [Stockfish Engine](Stockfish-Engine)
-* [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Scoresheet](Scoresheet)
+* [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
+* [Stockfish Engine](Stockfish-Engine)
 
 ## Study Tree
 * [Create Study Tree](Create-Study-Tree)
