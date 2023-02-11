@@ -37,3 +37,9 @@ When online, the program does connect to lichess.org's database and use the site
 ## Can I play or analyze with a chess engine?
 
 Absolutely, the Stockfish engine is included in the distribution. You can turn it on and off at any point, even during training or when solving exercise. This could be construed as cheating by your coach, though ;)   
+
+## Can I use Chess Forge to view and edit PGN files?
+
+Yes, but be aware that the files will be adapted to Chess Forge's format which is an extension of PGN. If the PGN file you are opening is not already in the Chess Forge format, the program will offer to create a Workbook from the file's content.  Compared with the original file, the Workbook will have some extra entries (e.g., a new "game" that serves to identify the file as Chess Forge's workbook) and some additional headers in individual games (e.g., unique identifiers that support cross-linking of various content) while some header items may be dropped.
+
+Conversely, PGN files (i.e., Workbooks) created by Chess Forge can be viewed in various PGN viewers or uploaded to chess web sites accepting PGN. Some Chess Forge specific content may be dropped, though.                
