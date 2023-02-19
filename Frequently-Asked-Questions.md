@@ -1,9 +1,13 @@
-# Usage
-## Is Chess Forge free to use?
+# Installation and Use
+## Is Chess Forge free?
 Yes, Chess Forge is Free and Open Source Software. It can be freely used and shared. 
 
 ## What platforms does Chess Forge run on?
 Chess Forge is a Microsoft Windows application. The [default distribution](https://sourceforge.net/projects/chessforge/) is built as a 64-bit application. 
+
+## What is the easiest way to install Chess Forge?
+
+Download the `ChessForge.msi` file by clicking the big green button on [this web page](https://sourceforge.net/projects/chessforge/) and double click on the downloaded msi file to run the installation.  
 
 # Functionality
 ## What is the main purpose of Chess Forge?
