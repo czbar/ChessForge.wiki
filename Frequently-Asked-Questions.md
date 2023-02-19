@@ -1,4 +1,4 @@
-# Licensing and Use
+# Usage
 ## Is Chess Forge free to use?
 Yes, Chess Forge is Free and Open Source Software. It can be freely used and shared. 
 
