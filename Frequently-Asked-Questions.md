@@ -1,8 +1,9 @@
 # Licensing and Use
-## What license is Chess Forge distributed under?
-Chess Forge is Free and Open Source Software that can be freely used and shared.
+## Is Chess Forge free to use?
+Yes, Chess Forge is Free and Open Source Software. It can be freely used and shared. 
+
 ## What platforms does Chess Forge run on?
-Chess Forge is a Microsoft Windows application. 
+Chess Forge is a Microsoft Windows application. The [default distribution](https://sourceforge.net/projects/chessforge/) is built as a 64-bit application. 
 
 # Functionality
 ## What is the main purpose of Chess Forge?
