@@ -7,7 +7,7 @@ Chess Forge is a Microsoft Windows application. The [default distribution](https
 
 ## What is the easiest way to install Chess Forge?
 
-The easiest way is to navigate to [this web page](https://sourceforge.net/projects/chessforge/) and click the prominent green button to download `ChessForge.msi`. Double click on the downloaded file to install the program.
+**(NOTE: this paragraph applies to version 0.9.1 and higher, to be published by 25th of February 2023)** The easiest way is to navigate to [this web page](https://sourceforge.net/projects/chessforge/) and click the prominent green button to download `ChessForge.msi`. Double click on the downloaded file to install the program.
 
 Alternatively, you can install Chess Forge as a portable application by downloading one of the distribution archives and unzipping it into a folder of your choice. With this method you can even run Chess Forge from a USB memory stick.
 
