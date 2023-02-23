@@ -12,7 +12,7 @@ Note that your Windows system will likely warn you that you are running an appli
 * Select the subfolder with the latest version number and choose one of the two distributions there: 
 * * The package named `SourceForgeFull.zip` contains all required components including the Stockfish engine.
 * * The package named `SourceForge.zip` has the same content except for the engine so it is many times smaller. 
-* Unzip the package in a folder of your choice and run ChessForge.exe.
+* Unzip the package in a folder of your choice and run `ChessForge.exe`.
 
 With this method you can run **Chess Forge** from anywhere including from a USB drive, where you can keep the program and all its data.
 
