@@ -12,6 +12,7 @@
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Stockfish Engine and Evaluation Function](Stockfish-Engine-and-Evaluation-Function)
 * [Managing Duplicate Positions](Identical-Positions)
+* [Save Downloaded Games Dialog](Save-Downloaded-Games-Dialog)
 
 ## Study Tree
 * [Create Study Tree](Create-Study-Tree)
