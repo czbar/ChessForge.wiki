@@ -5,7 +5,7 @@ Note, however, that at times the release in the Store may be one version older t
 ## Microsoft Store
 * Open Microsoft Store on your desktop and search for "chess forge" 
 
-![image](https://user-images.githubusercontent.com/7270924/234270055-54ad530e-bd60-4894-a8e7-6cd38d45f360.png)
+<img src="https://user-images.githubusercontent.com/7270924/234270055-54ad530e-bd60-4894-a8e7-6cd38d45f360.png" Width=200/>
 
 * Click the app thumbnail to open the detailed view and click the `Install` button.
 
@@ -15,15 +15,25 @@ Note, however, that at times the release in the Store may be one version older t
 * Once the installation has finished, start **Chess Forge** by double clicking its desktop icon or searching for it in your Windows Start menu.
 
 Note that your Windows system and/or browser will likely warn you that you are running an application from an "unknown source".
-For example, it you are using Edge browser you may see this warning first
+
+For example, it you are using the Edge browser you may see this warning first:
  
 ![image](https://user-images.githubusercontent.com/7270924/234272394-796b1abc-3fb8-48df-97e1-eaffe56cfaea.png)
 
 when you need to click on the triple-dot symbol and select `Keep` from the list of options that will pop-up.
 
-![image](https://user-images.githubusercontent.com/7270924/234273032-dbc896ea-b444-4a3d-9105-b728f50a3b0a.png)
 
+Here it may warn you again
 
+<img src="https://user-images.githubusercontent.com/7270924/234274422-11004fec-5c57-4e77-b588-a33a77e4cfa4.png" Width=200 />
+
+where you need to click `Show More` and then choose `Keep Anyway`.
+
+Once you have downloaded the distribution over the browser's objection and start the installation, you may get this message:
+
+![image](https://user-images.githubusercontent.com/7270924/234276449-b28ca428-e06f-4b18-ac7f-e0edf33c9142.png)
+
+Click on `More Info` and then select `Run Anyway`.
 
 ## Source Forge: Portable Installation
 * Navigate to the `Files` folder on [the Source Forge site ](https://sourceforge.net/projects/chessforge/files/).
