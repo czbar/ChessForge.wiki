@@ -1,5 +1,7 @@
 ## Installation
 * [Download and Installation](Installation)
+## Application
+* [Application Options](Application-Options-Dialog)
 ## Workbooks
 * [Open a Workbook](Open-a-Workbook)
 * [Import a Workbook](Import-a-Workbook)
