@@ -35,6 +35,8 @@ Click on the ellipsis button to open a dialog that will allow you to select the 
 # Views
 
 **Show Moves at Fork** - whether to show a helper table with options when there are more 2 branches in the variation tree at the selected move.
+
 ![image](https://user-images.githubusercontent.com/7270924/236580779-35a9d3c5-ad4c-4277-aa85-6a776acf942b.png)
+
 
 **Sound on** - whether to play move sounds. 
