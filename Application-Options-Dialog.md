@@ -12,4 +12,10 @@ Click on the ellipsis button to open a dialog that will allow you to select the 
 
 **Evaluation Time** - time, in seconds, that the engine will use to search for the best move while evaluating a position in analysis mode. 
 
-**Multiple Lines** - the number of the best lines analyzed by the engine in the position. Note that the lower this number (the lowest being 1) the better the engine performs. 
+**Multiple Lines** - the number of best lines analyzed by the engine in the position. Note that the lower this number (the lowest being 1) the better the engine performs. 
+
+**Move Selection** - when the engine selects a move while playing a game, it will randomize the response if there is a move, or moves, within the centipawn value specified here.
+
+**Thread Count** - number of threads used by the engine. Most engines will perform best if this is equals the number of cores on the PC.
+
+**Hash table** - memory size to use by the engine for caching.
