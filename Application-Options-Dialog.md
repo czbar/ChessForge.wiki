@@ -25,3 +25,9 @@ Click on the ellipsis button to open a dialog that will allow you to select the 
 **Auto Speed** - the pace at which the game is auto-replayed (e.g., after the user double clicks a move in the Scoresheet)
 
 **Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
+
+# Language / Notation
+
+**Language list** - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
+
+**Use Figurines** - the program will use Unicode symbols for the pieces rather than letters: ♖♘♗♕♔
