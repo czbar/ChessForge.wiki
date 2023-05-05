@@ -18,4 +18,10 @@ Click on the ellipsis button to open a dialog that will allow you to select the 
 
 **Thread Count** - number of threads used by the engine. Most engines will perform best if this is equals the number of cores on the PC.
 
-**Hash table** - memory size to use by the engine for caching.
+**Hash Table** - memory size to use by the engine for caching.
+
+# Move Replay
+
+**Auto Speed** - the pace at which the game is auto-replayed (e.g., after the user double clicks a move in the Scoresheet)
+
+**Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
