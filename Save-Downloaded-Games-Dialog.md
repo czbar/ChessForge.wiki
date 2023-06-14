@@ -1,7 +1,10 @@
 This dialog lets you choose how you want to save the downloaded games. 
 
-![image](https://user-images.githubusercontent.com/7270924/232277291-f2a12d9a-6687-4bd1-a0e5-82f94970783b.png)
+![image](https://github.com/czbar/ChessForge/assets/7270924/003da1f5-eb4d-4d30-8f1e-24643bb53acc)
 
-You can choose to save them into the currently open chapter, to create a new chapter for the downloaded games, or close the current workbook and create a new one to store the games there.
+First, choose whether you want to create a new workbook and save the games there or add them to the currently open Workbook.
 
-Note that if the download operation was requested while no workbook was open, this dialog will not show. After selecting the games from the downloaded list, the program will prompt you to create a new workbook. 
+Next, select one of the radio buttons:
+- `Create Repertoire Chapters` will divide downloaded games into those played with White and those played with Black by the player specified in the first download dialog. Two new chapters will be created, one for White and one for Black. In addition to saving games, in either chapter, a Study Tree will be populated with the games combined into a single variation tree.  This particularly useful when analyzing the opening repertoire of a player.
+- `Save Games to a new Chapter` will create a new chapter and save the downloaded games there.
+- Append Games to the current Chapter will save the downloaded games into the currently selected chapter. 
