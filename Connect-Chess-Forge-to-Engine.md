@@ -13,3 +13,9 @@ In our example, Leela Engine files are saved in C:\ directory
 <img src="https://github.com/czbar/ChessForge/assets/110824781/b38780e7-9e06-47e8-bfbd-0bdfc2ee04d1)" Width = 400 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width = 500 />
 
+
+In About dialog box you can check what engine Chess Forge is linked to. Below screenshot of About dialog box before we connected Chess Forge to new engine (blue below) and after (red below):
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/801ff827-6670-40a0-abd2-9f2586dbc593)
+
+
