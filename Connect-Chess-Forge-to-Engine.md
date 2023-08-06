@@ -1,4 +1,4 @@
-To connect Chess Forge to another engine follow the steps below:
+To connect Chess Forge to another engine follow 2 simple steps:
 
 ### 1. Save engine files on the computer
 
@@ -11,7 +11,5 @@ In our example, Leela Engine files are saved in C:\ directory
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/eea2a8b9-fcf4-4f0b-9af2-6a0b38a161a6)" Width = 200 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/b38780e7-9e06-47e8-bfbd-0bdfc2ee04d1)" Width = 400 />
-
-&nbsp;
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width = 500 />
 
