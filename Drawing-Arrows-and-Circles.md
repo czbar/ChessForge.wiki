@@ -11,7 +11,7 @@ You can choose one of the 7 available colors by using special keys while moving 
 * RIGHT CTRL for purple
 * RIGHT ALT for brown
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3fc89f37-6c1d-423d-8924-c707ab4ad53c)" Width=200 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3fc89f37-6c1d-423d-8924-c707ab4ad53c)" Width=250 />
 
 &nbsp;
 
