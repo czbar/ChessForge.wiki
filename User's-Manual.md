@@ -13,6 +13,7 @@
 * [Scoresheet](Scoresheet)
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
+* [Connect Chess Forge to another engine](Connect-Chess-Forge-to-Engine)
 * [Managing Duplicate Positions](Identical-Positions)
 * [Save Downloaded Games Dialog](Save-Downloaded-Games-Dialog)
 
