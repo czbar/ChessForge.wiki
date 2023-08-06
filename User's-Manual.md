@@ -12,7 +12,7 @@
 * [Annotation Editor](Annotation-Editor)
 * [Scoresheet](Scoresheet)
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
-* [Stockfish Engine and Evaluation Function](Stockfish-Engine-and-Evaluation-Function)
+* [Engine and Evaluation Function](Stockfish-Engine-and-Evaluation-Function)
 * [Managing Duplicate Positions](Identical-Positions)
 * [Save Downloaded Games Dialog](Save-Downloaded-Games-Dialog)
 
