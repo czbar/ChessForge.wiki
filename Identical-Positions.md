@@ -20,6 +20,6 @@ Clicking this option will open the view from which the displayed line is coming.
 
 When you enter new moves in the Study, Games or Exercises view, the program checks them against all other moves in the Workbook. If it finds at least one identical position, it displays the notification in the Comment Box under the main chessboard.
 
-<img src="(https://user-images.githubusercontent.com/7270924/230866133-f7b2f85f-8a74-4946-ae4f-62a5e3c8ec65.png"" Width=400 />
+<img src="(https://user-images.githubusercontent.com/7270924/230866133-f7b2f85f-8a74-4946-ae4f-62a5e3c8ec65.png" Width=400 />
 
 This serves as a hint for the user to initiate the `User Requested Check` as described above.
