@@ -14,5 +14,5 @@ In our example, Leela Engine files are saved in C:\ directory
 
 &nbsp;
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width = 400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width = 500 />
 
