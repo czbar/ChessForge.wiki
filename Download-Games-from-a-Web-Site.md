@@ -1,11 +1,11 @@
 To download the games of a specific player from chess.com or Lichess follow the simple steps detailed below:
 
-1. From Tools menu run Download Games from Web Site function### 
+### 1. From Tools menu run Download Games from Web Site function
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/024a4d7e-d46c-4355-a5cd-e95c9fac2e59" Width=350 />
 
 
-1. Fill in the required options:###  
+### 2. Fill in the required options:
 
 * Site - from drop down list select chess.com or lichessorg (green below)
 * User - type in the user name (red below)
