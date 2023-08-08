@@ -1,3 +1,13 @@
+You can open it by:
+* running Create New Game function from right click menu on the Games line in Chapters View:
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/f08b34c9-2b75-455c-b68e-267499231e58)
+
+* double clicking in the game header area (red below) in Game window:
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/14bbf2b8-06c7-48f9-9597-e6d9bf6fa61c)
+
+
 The Game Header Editor allows you to edit the Model Game's header.
 
 The `White`, `Black` and `Event` properties take any strings while `Round` must be an integer number.
