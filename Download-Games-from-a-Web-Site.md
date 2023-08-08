@@ -5,7 +5,7 @@ To download the games of a specific player from chess.com or Lichess follow the 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/024a4d7e-d46c-4355-a5cd-e95c9fac2e59" Width=350 />
 
 
-### 2. Fill in the required options:
+### 2. Fill in the required options and click Download button (purple below):
 
 * Site - from drop down list select chess.com or lichessorg (green below)
 * User - type in the user name (red below)
