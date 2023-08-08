@@ -1,7 +1,7 @@
 You can open it by:
 * running Create New Game function from right click menu on the Games line in Chapters View:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/f08b34c9-2b75-455c-b68e-267499231e58" Width=450 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/a3dba375-585c-40ef-90d0-d6390ffa2e90" Width=450 />
 
 &nbsp;
 
