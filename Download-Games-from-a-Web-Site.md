@@ -18,10 +18,8 @@ To download the games of a specific player from chess.com or Lichess follow the 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e69652bb-6383-4e7c-8eb3-d7b589ebccc4" Width=600 />
 
+### 4. Fill in the required options in the Downloaded Games dialog box and press OK:
 
-
-
-This dialog lets you choose how you want to save the downloaded games. 
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/003da1f5-eb4d-4d30-8f1e-24643bb53acc)
 
