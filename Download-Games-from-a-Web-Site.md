@@ -16,7 +16,7 @@ To download the games of a specific player from chess.com or Lichess follow the 
 
 ### 3. In the Downloaded Games window press OK or manually deselect games you do not need (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e69652bb-6383-4e7c-8eb3-d7b589ebccc4" Width=450 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/e69652bb-6383-4e7c-8eb3-d7b589ebccc4" Width=500 />
 
 
 
