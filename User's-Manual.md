@@ -25,7 +25,7 @@
 * [Game Header Editor](Game-Header-Editor)
 * [Create a New Game](Create-a-New-Game)
 * [Import Games](Import-Games)
-* [Download Games from a Web Site](Download-Games-from-a-Web Site)
+* [Download Games from a Web Site](Download-Games-from-a-Web-Site)
 ## Exercises
 * [Exercise Header Editor](Exercise-Header-Editor)
 * [Create a New Exercise](Create-a-New-Exercise)
