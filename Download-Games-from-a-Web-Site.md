@@ -1,3 +1,22 @@
+To download the games of a specific player from chess.com or Lichess follow the simple steps detailed below:
+
+1. From Tools menu run Download Games from Web Site function### 
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/024a4d7e-d46c-4355-a5cd-e95c9fac2e59)
+
+
+1. Fill in the required options:###  
+
+* Site - from drop down list select chess.com or lichessorg (green below)
+* User - type in the user name (red below)
+* Max Games - Chess forge will select the number of games specified here or less if the player did not played that many games (blue below)
+* Date Range - you can download the most recent games (yellow below) or the games from specified date filter (orange below)
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/31847ed0-9777-4ed3-9a31-4f5ba89503e7)
+
+
+
+
 This dialog lets you choose how you want to save the downloaded games. 
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/003da1f5-eb4d-4d30-8f1e-24643bb53acc)
