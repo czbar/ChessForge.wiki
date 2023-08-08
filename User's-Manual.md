@@ -15,7 +15,6 @@
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
 * [Connect Chess Forge to another engine](Connect-Chess-Forge-to-Engine)
 * [Managing Duplicate Positions](Identical-Positions)
-* [Save Downloaded Games Dialog](Save-Downloaded-Games-Dialog)
 
 ## Study Tree
 * [Create Study Tree](Create-Study-Tree)
@@ -26,6 +25,8 @@
 * [Game Header Editor](Game-Header-Editor)
 * [Create a New Game](Create-a-New-Game)
 * [Import Games](Import-Games)
+* [Download-Games-from-a-Website](Download-Games-from-Web-Site)
+* [Save Downloaded Games Dialog](Save-Downloaded-Games-Dialog)
 ## Exercises
 * [Exercise Header Editor](Exercise-Header-Editor)
 * [Create a New Exercise](Create-a-New-Exercise)
