@@ -7,7 +7,7 @@ You can open it by:
 
 * double clicking in the game header area (red below) in Game window:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/14bbf2b8-06c7-48f9-9597-e6d9bf6fa61c" Width=450 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/14bbf2b8-06c7-48f9-9597-e6d9bf6fa61c" Width=500 />
 
 &nbsp;
 
