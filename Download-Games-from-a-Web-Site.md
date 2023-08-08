@@ -12,7 +12,7 @@ To download the games of a specific player from chess.com or Lichess follow the 
 * Max Games - Chess forge will select the number of games specified here or less if the player did not played that many games (blue below)
 * Date Range - you can download the most recent games (yellow below) or the games from specified date filter (orange below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e79ba397-97fd-4035-a855-6eead7e00639" Width=450 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/4b930a29-38ac-4c80-b8af-57d9e5e7a24b" Width=450 />
 
 
 
