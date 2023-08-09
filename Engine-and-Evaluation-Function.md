@@ -1,6 +1,10 @@
 In Study, Games and Exercise windows, you can turn on the Engine button to use the engine to analyse the position on the chess board. Distribution package of Chess Forge by default installs the Stockfish engine. If required the user can [Connect Chess Forge to another engine](Connect-Chess-Forge-to-Engine).
 
-The engine returns 5 best lines for the side that is on the move (red below):
+The engine returns the best number of lines specified in `Application Options` (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3a462c46-d3bb-4e0e-9a92-39383a9af953" Width=600 />
+
+for the side that is on the move specified (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215466878-071234bd-4f15-49f2-a58e-e29d681dac85.png" Width=1000 />
 
