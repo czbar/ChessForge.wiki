@@ -17,7 +17,7 @@ If the selected file:
 
 &nbsp;
 
-* **is not a Chess Forge Workbook** - system opens the list of Items (games and exercises). Select items you want to use when building your study tree using tick boxes on the left hand side of the window (red below). Decide if you want to create Chapter with Study Tree only, Games only or both (green below). When ready, press OK (blue below):
+* **is not a Chess Forge Workbook** - system opens the list of Items (games and exercises). Select items you want to use when building your Chapter using tick boxes on the left hand side of the window (red below). Decide if you want to create Chapter with Study Tree only, Games only or both (green below). When ready, press OK (blue below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215456634-88d4a40c-8060-4557-88b8-a3feff302749.png" Width=750 />
 
