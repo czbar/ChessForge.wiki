@@ -10,6 +10,12 @@ In the dialog box select the PGN file with games from which you want to build yo
 
 &nbsp;
 
+If the selected file:
+* is a Chess Forge Workbook - system opens the list of Chapters to import. Use tick boxes to select the chapters you need to import.
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/63865225-aae2-461b-b281-d222c4985f98" Width=800 />
+
+
 Select games you want to use when building your study tree using tick boxes on the left hand side of the window (red below). Decide if you want to creat Chapter with Study Tree only, Games only or both (green below). When ready, press OK (blue below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215456634-88d4a40c-8060-4557-88b8-a3feff302749.png" Width=750 />
