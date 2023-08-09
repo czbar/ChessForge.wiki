@@ -2,7 +2,7 @@ In Study, Games and Exercise windows, you can turn on the Engine button to use t
 
 The engine returns the best number of lines specified in `Application Options` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3a462c46-d3bb-4e0e-9a92-39383a9af953" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3a462c46-d3bb-4e0e-9a92-39383a9af953" Width=400 />
 
 for the side that is on the move (red below):
 
