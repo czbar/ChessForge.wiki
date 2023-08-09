@@ -35,4 +35,4 @@ Click on Study Tree (green above) to open Study window (green below):
 
 &nbsp;
 
-If needed, you can edit the Study Tree (see [Edit Study Tree](Edit-Study-Tree))
+If needed, you can edit the Study Tree (see [Working with Moves and Lines](Working-with-Moves-and-Lines))
