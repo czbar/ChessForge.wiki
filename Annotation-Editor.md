@@ -22,4 +22,6 @@ On confirmation:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3805c55a-f4e9-43d5-acdb-d675664ad957" Width=600 />
 
-system will delete all comments in the current view
+System will delete all comments in the current view (blue below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/f101fccf-dc5d-471e-91f6-63cf6647b2d9" Width=600 />
