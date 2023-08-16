@@ -5,7 +5,7 @@ In Chapters view select the required chapter (blue below) and under `Tools` menu
 
 Select the games you want to evaluate using tick boxes on the left hand side. In our example we will evaluate Game 1 and 3 out of 5 games (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/37ba875e-cd95-4e7e-a005-d7725a1f0e8c" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/37ba875e-cd95-4e7e-a005-d7725a1f0e8c" Width=500 />
 
 System will display a progress bar:
 
