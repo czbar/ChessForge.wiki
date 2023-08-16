@@ -2,7 +2,7 @@ You can annotate a move in the Study Tree, Game or Exercise by double clicking o
 
 &nbsp;
 
-<img src="https://user-images.githubusercontent.com/7270924/201834132-2895e606-85b7-4071-a1b6-0a482632d56a.png" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1b87ee06-ac6e-42c3-9963-ec8b0b6b5b74" Width=500 />
 
 &nbsp;
 
