@@ -6,7 +6,15 @@ You can annotate a move in the Study Tree, Game or Exercise by double clicking o
 
 &nbsp;
 
+### Quiz Points
+
 If the editor is invoked while editing an exercise, you can enter a numeric value for `Quiz Points` that will be used when assessing solutions to exercises. The value must be an integer between 0 and 100.
 
 If the editor is invoked in another context, the Quiz Points text box is hidden.
+
+### Deleting All Comments
+
+You can delete all comments in the current workbook by going to `Tools` menu (green below) and running `Delete All Comments` (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/d075f769-3e3f-411f-8981-fb273c3e7a38)" Width=600 />
 
