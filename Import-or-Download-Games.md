@@ -42,7 +42,7 @@ Click on any of the listed games (green above) to open the Game Preview box. Sys
 
 ![image](https://user-images.githubusercontent.com/110824781/215374493-ddb55e76-d646-4550-851e-4dc8396a01e9.png)
 
-# Downloading Games of a specific player from Chess.com or Lichess:
+# Downloading Games of a player from Chess.com or Lichess:
 
 ### 1. From Tools menu run Download Games from Web Site function
 
