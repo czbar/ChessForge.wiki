@@ -2,7 +2,7 @@ You can annotate a move in the Study Tree, Game or Exercise by double clicking o
 
 &nbsp;
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1b87ee06-ac6e-42c3-9963-ec8b0b6b5b74" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1b87ee06-ac6e-42c3-9963-ec8b0b6b5b74" Width=550 />
 
 &nbsp;
 
@@ -11,6 +11,7 @@ You can annotate a move in the Study Tree, Game or Exercise by double clicking o
 If the editor is invoked while editing an exercise, you can enter a numeric value for `Quiz Points` that will be used when assessing solutions to exercises. The value must be an integer between 0 and 100.
 
 If the editor is invoked in another context, the Quiz Points text box is hidden.
+&nbsp;
 
 ### Deleting All Comments
 
@@ -18,9 +19,13 @@ You can delete all comments (blue below) in the current view (Study tree, Game o
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/d075f769-3e3f-411f-8981-fb273c3e7a38" Width=800 />
 
+&nbsp;
+
 On confirmation:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3805c55a-f4e9-43d5-acdb-d675664ad957" Width=400 />
+
+&nbsp;
 
 System will delete all comments in the current view (blue below):
 
