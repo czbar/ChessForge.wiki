@@ -11,6 +11,7 @@ You can annotate a move in the Study Tree, Game or Exercise by double clicking o
 If the editor is invoked while editing an exercise, you can enter a numeric value for `Quiz Points` that will be used when assessing solutions to exercises. The value must be an integer between 0 and 100.
 
 If the editor is invoked in another context, the Quiz Points text box is hidden.
+
 &nbsp;
 
 ### Deleting All Comments
