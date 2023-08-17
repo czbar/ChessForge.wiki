@@ -19,6 +19,7 @@ Model Games, referred to simply as Games, are an optional part of a Chapter. The
 <img src="https://github.com/czbar/ChessForge/assets/110824781/bc56f107-f92d-4e63-b2cb-5740b3c08c5a)" Width=800 />
 
 &nbsp;
+
 For more details on working with games see the Game section in [User's Manual](User's-manual).
 
 # Exercises
