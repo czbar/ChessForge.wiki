@@ -6,7 +6,6 @@ Chess Forge operates on one Workbook at a time. Each Workbook contains one or mo
 
 <img src="https://user-images.githubusercontent.com/7270924/198872838-79d69876-4c19-46af-b912-ee62df451803.png" Width=300 />
 
-
 # Study Tree
 
 Study Tree, referred to simply as Study, is a mandatory component of a Chapter. Even if a Chapter makes no use of it (because, say, it only includes Exercises), the Study will exist there, albeit empty. Study Tree is used to record specific variations and sub-variations including notes and evaluation of moves and positions if needed.
@@ -20,6 +19,7 @@ Model Games, referred to simply as Games, are an optional part of a Chapter. The
 <img src="https://github.com/czbar/ChessForge/assets/110824781/bc56f107-f92d-4e63-b2cb-5740b3c08c5a)" Width=800 />
 
 &nbsp;
+For more details on working with games see the Game section in [User's Manual](User's-manual).
 
 # Exercises
 
