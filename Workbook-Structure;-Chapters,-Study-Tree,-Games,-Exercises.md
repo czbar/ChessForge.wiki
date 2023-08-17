@@ -23,12 +23,17 @@ To see multiple games in a specific chapter go to `Chapters` view (green below) 
 
 &nbsp;
 
-The list of all games in the chapter (or all chapters) appears (green below). You can hover a mouse over a specific game to see the final position (red below):
+The list of all games in the chapter (or all chapters) appears (green below). You can hover a mouse over a specific game to see its final position (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/919d6075-70ec-400d-9ec3-f6ae5af0331d" Width=650 />
 
+&nbsp;
 
-<img src="https://user-images.githubusercontent.com/7270924/198873023-078f30fb-7eed-4b8d-9b60-2c40c00804da.png" Width=650 />
+Double click on the game you want to work with to open `Game` view (red below). Use Game navigation arrows to move between games of the current chapter (greenbelow) or Chapter navigation arrows to move to the games in another chapter (blue below):
+
+<img src="![image](https://github.com/czbar/ChessForge/assets/110824781/1e44e78d-45a3-43c8-ac82-0c1baf4632a6)" Width=650 />
+
+&nbsp;
 
 # Exercises
 
