@@ -17,9 +17,9 @@ Study Tree, referred to simply as Study, is a mandatory component of a Chapter. 
 
 Model Games, referred to simply as Games, are an optional part of a Chapter. There could be no Games in a Chapter or there could be many.
 
-To see multiple games in a specific chapter go to `Chapters` view and click on `Chapters` (red below). Alternatively you can bring up the right click menu and select `Expand All` (blue below):
+To see multiple games in a specific chapter go to `Chapters` view (green below) and click on `Games` (red below). Alternatively you can bring up the right click menu and select `Expand All` (blue below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/67f0a1b6-a961-4807-aef0-d13d3d2b023c" Width=650 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/d9c94f83-2d3e-4d70-bf6a-cea7f84b9195" Width=650 />
 
 The list of all games in the chapter or all chapters appears (red below):
 
