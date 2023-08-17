@@ -26,6 +26,7 @@
 * [Create a New Game](Create-a-New-Game)
 * [Import or Download Games](Import-or-Download-Games)
 * [Evaluate Games in Chapter](Evaluate-Games-in-Chapter)
+* [Navigate Games](Navigate-Games)
 
 ## Exercises
 * [Exercise Header Editor](Exercise-Header-Editor)
