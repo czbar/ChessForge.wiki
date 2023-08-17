@@ -4,26 +4,32 @@ Chess Forge operates on one Workbook at a time. Each Workbook contains one or mo
 
 # Chapters
 
-![image](https://user-images.githubusercontent.com/7270924/198872838-79d69876-4c19-46af-b912-ee62df451803.png)
+<img src="https://user-images.githubusercontent.com/7270924/198872838-79d69876-4c19-46af-b912-ee62df451803.png" Width=650 />
 
 
 # Study Tree
 
 Study Tree, referred to simply as Study, is a mandatory component of a Chapter. Even if a Chapter makes no use of it (because, say, it only includes Exercises), the Study will exist there, albeit empty. Study Tree is used to record specific variations and sub-variations including notes and evaluation of moves and positions if needed.
 
-![image](https://user-images.githubusercontent.com/7270924/198872960-a27d251b-c62a-4adf-9915-7f21d046c789.png)
+<img src="https://user-images.githubusercontent.com/7270924/198872960-a27d251b-c62a-4adf-9915-7f21d046c789.png" Width=650 />
 
 # Model Games
 
 Model Games, referred to simply as Games, are an optional part of a Chapter. There could be no Games in a Chapter or there could be many.
 
-![image](https://user-images.githubusercontent.com/7270924/198873023-078f30fb-7eed-4b8d-9b60-2c40c00804da.png)
+To see multiple games in a specific chapter go to `Chapters` view and click on `Chapters` (red below). Alternatively you can bring up the right click menu and select `Expand All` (blue below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/67f0a1b6-a961-4807-aef0-d13d3d2b023c" Width=650 />
+
+The list of all games in the chapter or all chapters appears (red below):
+
+<img src="(https://user-images.githubusercontent.com/7270924/198873023-078f30fb-7eed-4b8d-9b60-2c40c00804da.png" Width=650 />
 
 # Exercises
 
 Exercises are also optional. Technically, the difference between Exercises and Games is that the former can start from any position.
 
-![image](https://user-images.githubusercontent.com/110824781/202825054-4dfb4861-0d42-42f0-995d-9423e7f56951.png)
+<img src="https://user-images.githubusercontent.com/110824781/202825054-4dfb4861-0d42-42f0-995d-9423e7f56951.png" Width=650 />
 
 &nbsp;
 
