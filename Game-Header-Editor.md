@@ -17,6 +17,8 @@ The `White` and `Black` boxes store information on players' names while Elo boxe
 
 `Event` and `Round` store details of the tournament and the round in which the game was played.
 
+`ECO` box can store a classification code of the chess opening played in the game. 
+
 You can enter the `Date` value using the Date Picker control or via the Text Box that handles the date in the PGN style format `yyyy.mm.dd`. The check boxes allow you to clear the month and/or day fields if you only want to specify the year.
 
 Radio buttons allow you to record `Result` of the game or exercise
