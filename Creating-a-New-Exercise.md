@@ -8,13 +8,13 @@ Select the `Exercises` tab (green frame below) and then `Create New Exercise` fr
 
 &nbsp;
 
-In the Position Setup dialog box:
+In the `Position Setup` dialog box:
 * select a piece and drag it to the square it is to be placed on (red below)
 * use the check boxes to specify castling rights (green below)
 * use the drop down list to select the en passant square (blue below). System will list all potentially legal en passant squares.
 * use the toggle button to select which side is to move (purple below)
 
-<img src="https://user-images.githubusercontent.com/110824781/202832907-566d3c59-bb87-4fbf-89ac-50f757482c82.png" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/f61c3cc6-72a5-4aba-a271-126074b1eb37" Width=600 />
 
 &nbsp;
 
