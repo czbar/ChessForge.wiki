@@ -17,13 +17,13 @@ When the move you make:
 
 &nbsp;
 
-You can hover over any move (e.g. the move you missed to play, or the move you played against the engine) (red below) to see the thumbnail board with a position after that move (green below)
+You can hover over any move (e.g. the move you missed to play, an alternative move or the move you played against the engine) (red below) to see the thumbnail board with a position after that move (green below)
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/9b543f4e-5940-4444-8d51-61adbacf9148" Width=1000 />
 
 &nbsp;
 
-You can also click on any move and on confirmation, the system will restart the training as you played that move (blue below):
+You can also click on any move and the system will restart the training as you played that move (blue below):
 
 <img src="https://user-images.githubusercontent.com/110824781/216222313-b8d5fe3b-394d-4c55-a8a2-6eb87fcc9ee1.png" Width=250 />
 
