@@ -9,12 +9,12 @@
 * [Workbook Structure: Chapters, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Study-Tree,-Games,-Exercises)
 * [Workbook Options](Workbook-Options)
 ## Main Views
-* [Draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
+* [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
 * [Scoresheet](Scoresheet)
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
-* [Connect Chess Forge to another engine](Connect-Chess-Forge-to-Engine)
+* [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
 * [Managing Duplicate Positions](Identical-Positions)
 
 ## Study Tree
