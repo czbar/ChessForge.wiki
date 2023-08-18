@@ -3,7 +3,7 @@ When the system opens Training session (see [Start Training](Start-Training)) yo
 * What side you and computer are playing (blue below)
 * instruction to make move on the board (red below)
 
-<img src="https://user-images.githubusercontent.com/110824781/216233546-531aa868-f332-4511-9653-7236d0059d04.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/0e73ae72-80d4-46d2-84c4-97b7435c165a" Width=1000 />
 
 &nbsp;
 
