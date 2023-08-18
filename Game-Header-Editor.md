@@ -25,7 +25,7 @@ Radio buttons allow you to record `Result` of the game or exercise
 
 The `Preamble` text box allows you to enter text that will be shown as the description of the Game.
 
-<img src="https://user-images.githubusercontent.com/110824781/204091950-bba67de6-6884-48b3-9881-7d5f95d47ec0.png" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/c6ed8d98-61de-44e7-85d8-c7770046158a" Width=800 />
 
 
 
