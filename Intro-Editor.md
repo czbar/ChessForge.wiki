@@ -4,6 +4,8 @@
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/146df476-7cdd-4506-969e-5cf52630b321" Width=800 />
 
+* **inserting a thumbnail** - place a cursor where you want the thumbnail to be inserted and using right click menu run `Insert Diagram` (red below):
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/c4277192-7ead-4016-85c0-f0d8d6bd4294)
 
 
-where you can input main ideas, incorporate move sequences, and add relevant chess position thumbnails to present the essential concepts specific to the relevant chapter.
