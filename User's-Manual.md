@@ -33,8 +33,8 @@
 ## Exercises
 * [Navigating Exercises](Navigating-Exercises)
 * [Exercises View](Exercises-View)
-* [Exercise Header Editor](Exercise-Header-Editor)
 * [Creating a New Exercise](Creating-a-New-Exercise)
+* [Exercise Header Editor](Exercise-Header-Editor)
 * [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)
 * [Solving an Exercise](Solving-an-Exercise)
 * [Importing Exercises](Importing-Exercises)
