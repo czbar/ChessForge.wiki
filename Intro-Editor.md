@@ -16,8 +16,14 @@ In the `Position Setup` dialog box:
 * select a piece and drag it to the square it is to be placed on (red below)
 * use the toggle button to select which side is to move (green below)
 * if the required position is in the opening stage, it maybe faster to use the Starting Position button (blue below) and play the few moves to get the desired position
+* press OK
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4dcd0608-6393-4177-a906-4db641be0f69" Width=600 />
 
+&nbsp;
 
+System inserted the diagram and displays the position on the main board (red below):
 
+<img src="https://github.com/czbar/ChessForge/assets/110824781/656484fa-62ae-4718-999c-f58e423f27d9" Width=600 />
+
+&nbsp;
