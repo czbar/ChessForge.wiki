@@ -18,6 +18,7 @@
 * [Managing Duplicate Positions](Identical-Positions)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
+* [Intro Editor](Intro-Editor)
 ## Study Tree
 * [Creating Study Tree](Creating-Study-Tree)
 * [Importing Study Tree](Importing-Study-Tree)
