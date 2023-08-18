@@ -16,7 +16,7 @@ In the `Position Setup` dialog box:
 * use the toggle button to select which side is to move (green below)
 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/4dcd0608-6393-4177-a906-4db641be0f69" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/4dcd0608-6393-4177-a906-4db641be0f69" Width=600 />
 
 
 
