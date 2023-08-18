@@ -24,12 +24,12 @@
 * [Creating Chapter Thumbnail](Creating-Chapter-Thumbnail)
 * [Referencing Game or Exercise](Referencing-Game-or-Exercise)
 ## Games
-* [Navigate Games](Navigate-Games)
+* [Navigating Games](Navigating-Games)
 * [Games View](Games-View)
-* [Create a New Game](Create-a-New-Game)
+* [Creating a New Game](Creating-a-New-Game)
 * [Game Header Editor](Game-Header-Editor)
-* [Import or Download Games](Import-or-Download-Games)
-* [Evaluate Games in Chapter](Evaluate-Games-in-Chapter)
+* [Importing or Downloading Games](Importing-or-Downloading-Games)
+* [Evaluating Games in a Chapter](Evaluating-Games-in-Chapter)
 
 ## Exercises
 * [Navigate Exercises](Navigate-Exercises)
