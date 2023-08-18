@@ -1,6 +1,12 @@
-`Intro Editor` enables you to create introductions to the specific chapter. Note that this tool is very flexible by design, consequently no check on teh legality of the position or moves is done. This is because you can only write a Chapter Intro detailing ideas and moves for one side.
+`Intro Editor` enables you to create introductions to the specific chapter. Note that this tool is very flexible by design, consequently no check on the legality of the position or moves is done. This allows you for example to create a Chapter Intro detailing ideas and moves for one side only. An example of sophisticated Chapter Intro below:
 
-### Writing simple text
+<img src="https://github.com/czbar/ChessForge/assets/110824781/c1d75edf-d3dc-445d-abc3-43a7305f40a4" Width=900 />
+
+&nbsp;
+
+In the Chapter Intro you can:
+
+### Write simple text
 
 Start typing on your keyboard and the text will appear in the chapter `Intro` (red below):
 
@@ -8,7 +14,7 @@ Start typing on your keyboard and the text will appear in the chapter `Intro` (r
 
 &nbsp;
 
-### Inserting a thumbnail
+### Insert a thumbnail
 
 Place a cursor where you want the thumbnail to be inserted and using right click menu run `Insert Diagram` (red below):
 
@@ -31,7 +37,7 @@ System inserts the diagram and displays the position on the main board (red belo
 
 &nbsp;
 
-### Inserting sequence of moves
+### Insert sequence of moves
 
 Place a cursor where you want the move to be inserted (green below) and then make the move on the main board (red below). You must ensure that the correct main board is displayed. Typically, system displays the chess starting position or the last position set in the Chapter Intro. If this is not what you need, you can manipulate the main board by making required moves. This will insert those moves into the Chapter Intro which you then can delete while having the desired main board position.
 
