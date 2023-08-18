@@ -23,6 +23,7 @@
 * [Referencing Game or Exercise](Referencing-Game-or-Exercise)
 ## Games
 * [Navigate Games](Navigate-Games)
+* [Edit Games](Edit-Games)
 * [Create a New Game](Create-a-New-Game)
 * [Game Header Editor](Game-Header-Editor)
 * [Import or Download Games](Import-or-Download-Games)
