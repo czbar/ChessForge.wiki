@@ -1,14 +1,16 @@
 `Intro editor` enables you to create introductions to the specific chapter. Note that this tool is very flexible by design where you can only detail ideas for one side and consequently there is no check for the legality of the provided moves
 
-# Writing simple text
+### Writing simple text
 
-imply start typing on your keyboard and the text will appear in the Chapter Intro (red below):
+Start typing on your keyboard and the text will appear in the Chapter Intro (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/146df476-7cdd-4506-969e-5cf52630b321" Width=900 />
 
 &nbsp;
 
-* **Inserting a thumbnail** - place a cursor where you want the thumbnail to be inserted and using right click menu run `Insert Diagram` (red below):
+### Inserting a thumbnail
+
+Place a cursor where you want the thumbnail to be inserted and using right click menu run `Insert Diagram` (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/c4277192-7ead-4016-85c0-f0d8d6bd4294" Width=900 />
 
@@ -29,11 +31,16 @@ System inserts the diagram and displays the position on the main board (red belo
 
 &nbsp;
 
-* **Inserting sequence of moves** - place a cursor where you want the move to be inserted (green below) and then make the move on the main board (red below):
+### Inserting sequence of moves
+
+Place a cursor where you want the move to be inserted (green below) and then make the move on the main board (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/bac9ebb5-bc6d-4bec-813a-eea1d09d6bed" Width=900 />
 
-System inserts the move (red below). By default system also adds the move number but this can be changed by double clicking on the move (red below) and deleting the relevant part in the `Edit Move `dialog box (green below):
+System inserts the move (red below). By default system also adds the move number but this can be changed by double clicking on the move (red below) and overwriting or deleting the relevant part in the `Edit Move `dialog box (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3cfb085a-6a39-4908-97b7-a6bde6ab9cbb" Width=900 />
 
+System deletes the move number (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/fc8f5bc1-7e72-4b5e-8568-95859969a253" Width=900 />
