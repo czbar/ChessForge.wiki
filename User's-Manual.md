@@ -18,10 +18,10 @@
 * [Managing Duplicate Positions](Identical-Positions)
 
 ## Study Tree
-* [Create Study Tree](Create-Study-Tree)
-* [Import Study Tree](Import-Study-Tree)
+* [Creating Study Tree](Creating-Study-Tree)
+* [Importing Study Tree](Importing-Study-Tree)
 * [Working with Moves and Lines](Working-with-Moves-and-Lines)
-* [Create Chapter Thumbnail](Create-Chapter-Thumbnail)
+* [Creating Chapter Thumbnail](Creating-Chapter-Thumbnail)
 * [Referencing Game or Exercise](Referencing-Game-or-Exercise)
 ## Games
 * [Navigate Games](Navigate-Games)
