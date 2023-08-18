@@ -30,6 +30,8 @@
 * [Evaluate Games in Chapter](Evaluate-Games-in-Chapter)
 
 ## Exercises
+* [Navigate Exercises](Navigate-Exercises)
+* [Exercises View](Exercises-View)
 * [Exercise Header Editor](Exercise-Header-Editor)
 * [Create a New Exercise](Create-a-New-Exercise)
 * [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise)
