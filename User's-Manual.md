@@ -16,7 +16,6 @@
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
 * [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
 * [Managing Duplicate Positions](Identical-Positions)
-
 ## Study Tree
 * [Creating Study Tree](Creating-Study-Tree)
 * [Importing Study Tree](Importing-Study-Tree)
@@ -31,7 +30,6 @@
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Evaluating Games in a Chapter](Evaluating-Games-in-a-Chapter)
 * [Game Thumbnail](Game-Thumbnail)
-
 ## Exercises
 * [Navigating Exercises](Navigating-Exercises)
 * [Exercises View](Exercises-View)
