@@ -32,7 +32,7 @@ The exercise has been created:
 
 &nbsp;
 
-See [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise) for the next step.
+See [Entering Solution for the Exercise](Enter-Solution-for-the-Exercise) for the next step.
 
 
 # Creating Exercise Automatically
