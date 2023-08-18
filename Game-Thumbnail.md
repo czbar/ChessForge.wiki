@@ -10,6 +10,6 @@ If required, you can create a customised game thumbnail by going to the specific
 
 &nbsp;
 
-Now, in `Chapters` view you can hover over the game and the customised thumbnail will pop up:
+Now, in `Chapters` view you can hover over the exercise (red below) and the customised thumbnail will pop up (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/85543e0c-51bd-468f-ae37-0a5583dcd8b9" Width=900 />
