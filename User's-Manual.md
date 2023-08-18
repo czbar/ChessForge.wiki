@@ -21,7 +21,7 @@
 * [Creating Study Tree](Creating-Study-Tree)
 * [Importing Study Tree](Importing-Study-Tree)
 * [Working with Moves and Lines](Working-with-Moves-and-Lines)
-* [Creating Chapter Thumbnail](Creating-Chapter-Thumbnail)
+* [Chapter Thumbnail](Chapter-Thumbnail)
 * [Referencing Game or Exercise](Referencing-Game-or-Exercise)
 ## Games
 * [Navigating Games](Navigating-Games)
