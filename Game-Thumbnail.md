@@ -2,10 +2,10 @@ In Chapters view you can hover over a specific game to view its thumbnail. The d
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/bd28fbb3-6b4c-4ab4-9130-610ead48d678" Width=800 />
 
-If required, you can create a customised game thumbnail by going to the specific position and using `Ctrl` + `T` shortcut (red below):
+If required, you can create a customised game thumbnail by going to the specific position in the game (red below) and using `Ctrl` + `T` shortcut. This will create a game thumbnail and flag the move with  small icon `⧈` (green below):
 
+<img src="https://github.com/czbar/ChessForge/assets/110824781/d3a12e54-f250-489d-a57e-6d586af71595" Width=800 />
 
+Now, in `Chapters` view you can hover over the game and the customised thumbnail will pop up:
 
-To create a visual representation showcasing the key position of that particular chapter's content go to the required position and use `Ctrl` + `T` keys. This will create a chapter thumbnail and flag the move with  small icon `⧈` (red below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/0064395e-5f97-4130-ac3f-e447e1153390" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/85543e0c-51bd-468f-ae37-0a5583dcd8b9" Width=900 />
