@@ -2,6 +2,7 @@
 * [Download and Installation](Installation)
 ## Application
 * [Application Options](Application-Options-Dialog)
+* [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
 ## Workbooks
 * [Open a Workbook](Open-a-Workbook)
 * [Import a Workbook](Import-a-Workbook)
