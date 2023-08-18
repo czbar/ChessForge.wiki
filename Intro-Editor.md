@@ -27,4 +27,8 @@ System inserts the diagram and displays the position on the main board (red belo
 
 &nbsp;
 
-* **Inserting sequence of moves** - place a cursor where you want the move to be inserted 
+* **Inserting sequence of moves** - place a cursor where you want the move to be inserted (green below) and then make the move on the main board (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/bac9ebb5-bc6d-4bec-813a-eea1d09d6bed" Width=900 />
+
+
