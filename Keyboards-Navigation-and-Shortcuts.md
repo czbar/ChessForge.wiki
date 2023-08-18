@@ -11,8 +11,8 @@
 
 `Shift` + `↑` - in Games, Study and Exercise activates the first move of the current line
                
-`Shift` + `` - in Games, Study and Exercise activates the last move of the current line
+`Shift` + `↓` - in Games, Study and Exercise activates the last move of the current line
 
-`Shift` + `↑` - in Games, Study and Exercise activates the first move of the current line
+`Home` - in Games, Study and Exercise activates the first move of the current line
                
-`Shift` + `` - in Games, Study and Exercise activates the last move of the current line
+`End` - in Games, Study and Exercise activates the last move of the current line
