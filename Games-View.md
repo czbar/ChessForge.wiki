@@ -1,5 +1,5 @@
 
-Games View allows you to record and analyze chess games in a user-friendly and intuitive way. Most functionalities available in the Study View are also available here:
+`Games` View allows you to record and analyze chess games in a user-friendly and intuitive way. Most functionalities available in the Study View are also available here:
 * Adding moves, deleting moves, promoting lines - see [Working with Moves and Lines](https://github.com/czbar/ChessForge/wiki/Working-with-Moves-and-Lines)
 * Drawing arrows and circles on the board - see [How to draw arrows and circles on the chessboard](https://github.com/czbar/ChessForge/wiki/Drawing-Arrows-and-Circles)
 * Annotating moves - see [Annotation Editor](https://github.com/czbar/ChessForge/wiki/Annotation-Editor)
