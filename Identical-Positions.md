@@ -3,28 +3,28 @@ It is often useful to determine if a given position occurred elsewhere in the Wo
 
 <img src="https://user-images.githubusercontent.com/7270924/231177057-43409275-4637-4c64-8aae-71659387c3b3.png" Width=800 />
 
-&nbsp
+&nbsp;
 
 If any positions identical to the current position are found, Chess Forge will open a Window with the list of those duplicates. There are 3 actions that you can take on each of the duplicates.
 
-&nbsp
+&nbsp;
 
 **1. Copy and Paste Main Line:**
 The moves shown in italics will be copied and pasted at the node from which the dialog was invoked. 
 
-&nbsp
+&nbsp;
 
 **2. Copy and Paste Variation Tree:**
 This will copy and paste not just the moves shown in italics but also all sub-variations that may be there. 
 
 Once copied, the moves can be pasted in any other view. For example, you may wish to streamline your Workbook by identifying related lines and placing them together in one place.
 
-&nbsp
+&nbsp;
 
 **3. Open View:**
 Clicking this option will open the view from which the displayed line is coming.      
 
-&nbsp
+&nbsp;
 
 ## Automatic Check
 
@@ -32,6 +32,6 @@ When you enter new moves in the Study, Games or Exercises view, the program chec
 
 <img src="https://user-images.githubusercontent.com/7270924/230866133-f7b2f85f-8a74-4946-ae4f-62a5e3c8ec65.png" Width=600 />
 
-&nbsp
+&nbsp;
 
 This serves as a hint for the user to initiate the `User Requested Check` as described above.
