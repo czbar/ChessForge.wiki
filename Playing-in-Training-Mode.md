@@ -1,4 +1,4 @@
-When the system opens Training session (see [Start Training](Start-Training)) you can see:
+When the system opens Training session (see [Starting Training](Starting-Training)) you can see:
 * what moves lead to the current position (green below)
 * What side you and computer are playing (blue below)
 * instruction to make move on the board (red below)
