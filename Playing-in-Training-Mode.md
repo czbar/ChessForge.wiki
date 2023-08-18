@@ -9,11 +9,11 @@ When the system opens Training session (see [Start Training](Start-Training)) yo
 
 When the move you make:
 
-* is in the Workbook, Game, Exercise - system will notify you (dark green below) and select a response only from the variations recorded in the Workbook, Games or Exercise (light green below). It will also list all alternative moves if multiple variations exists
+* is in the Workbook, Game, Exercise - system will notify you including the move comments (dark green below) and mention any existing alternatives (light green below). It will select a response only from the variations recorded in the Workbook, Games or Exercise (dark blue below) and list all alternative moves if multiple variations exists (light blue below)
 
 * is not in the Workbook, Game, Exercise - system will notify you (red below) and turn on the Stockfish Engine to play against you (orange below). It will also notify you what move or moves were in the Workbook, Game or Exercise (brown below):
 
-<img src="https://user-images.githubusercontent.com/110824781/216241708-266bcb35-6114-445e-ac60-6b21c439d28d.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ff38526e-c052-4e57-8405-90d06ec56440" Width=1000 />
 
 &nbsp;
 
