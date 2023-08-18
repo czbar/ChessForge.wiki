@@ -29,6 +29,6 @@
 
 `Ctrl` + `F` - flips the board
 
-`Ctrl` + `T` - creates a thumbnail for the current chapter
+`Ctrl` + `T` - creates a thumbnail for the current chapter. For more details see [Creating Chapter Thumbnail](Creating-Chapter-Thumbnail)
 
 
