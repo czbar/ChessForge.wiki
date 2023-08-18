@@ -37,7 +37,7 @@ Select this mode (red below) if you want to enter full solution with moves for b
 
 &nbsp;
 
-Follow the system instructions (red below) and guess moves by making them on the main board. If Quiz Points were setup (see [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise)) for the Exercise, the system will notify you how many points are available (blue below). At any point of time you can use Submit or Exit buttons to finish the Exercise (green below):
+Follow the system instructions (red below) and guess moves by making them on the main board. If Quiz Points were setup (see [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)) for the Exercise, the system will notify you how many points are available (blue below). At any point of time you can use Submit or Exit buttons to finish the Exercise (green below):
 
 <img src="https://user-images.githubusercontent.com/110824781/202835219-cc00d842-aec0-4a76-8ba5-8866e63a5657.png" Width=775 />
 
