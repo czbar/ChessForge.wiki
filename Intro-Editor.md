@@ -1,4 +1,4 @@
-`Intro editor` enables you to create introductions to the specific chapter. Note that this tool is very flexible by design, consequently no check on teh legality of the position or moves is done. This is because you can only write a Chapter Intro detailing ideas and moves for one side.
+`Intro Editor` enables you to create introductions to the specific chapter. Note that this tool is very flexible by design, consequently no check on teh legality of the position or moves is done. This is because you can only write a Chapter Intro detailing ideas and moves for one side.
 
 ### Writing simple text
 
