@@ -31,4 +31,7 @@ System inserts the diagram and displays the position on the main board (red belo
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/bac9ebb5-bc6d-4bec-813a-eea1d09d6bed" Width=900 />
 
+System inserts the move (red below). By default system also adds the move number but this can be changed by double clicking on the move (red below) and deleting the relevant part in the `Edit Move `dialog box (green below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3cfb085a-6a39-4908-97b7-a6bde6ab9cbb" Width=900 />
 
