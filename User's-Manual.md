@@ -40,6 +40,6 @@
 * [Importing Exercises](Importing-Exercises)
 * [Exercise Thumbnail](Exercise-Thumbnail)
 ## Training
-* [Start Training](Start-Training)
-* [Play in Training Mode](Play-in-Training-Mode)
-* [Save Training](Save-Training)
+* [Starting Training](Starting-Training)
+* [Playing in Training Mode](Playing-in-Training-Mode)
+* [Saving Training](Saving-Training)
