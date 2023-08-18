@@ -23,7 +23,7 @@ Place a cursor where you want the thumbnail to be inserted and using right click
 &nbsp;
 
 In the `Position Setup` dialog box:
-* select a piece and drag it to the square it is to be placed on (red below). If the required position is in the opening stage, it maybe faster to use the `Starting Position `button (blue below) and play the few moves to get the desired position. Note that the dialog box is similar to the one used in exercise creation, however there is no option to specify possible castling or en passant. This would be redundant here as we have mentioned before that no check on the legality of the move is being done.
+* select a piece and drag it to the square it is to be placed on (red below). If the required position is in the opening stage, it maybe faster to use the `Starting Position `button (blue below) and play the few moves to get the desired position. Note that the dialog box is similar to the one used in exercise creation, however there is no option to specify possible castling or en passant. This would be redundant here as no check on the legality of the move is being done.
 * use the toggle button to select which side is to move (green below)
 * press OK
 
