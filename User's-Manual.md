@@ -4,8 +4,8 @@
 * [Application Options](Application-Options-Dialog)
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
 ## Workbooks
-* [Opening a Workbook](Open-a-Workbook)
-* [Importing a Workbook](Import-a-Workbook)
+* [Opening a Workbook](Opening-a-Workbook)
+* [Importing a Workbook](Importing-a-Workbook)
 * [Workbook Structure: Chapters, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Study-Tree,-Games,-Exercises)
 * [Workbook Options](Workbook-Options)
 ## Main Views
