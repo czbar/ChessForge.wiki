@@ -1,26 +1,26 @@
-You can import Games from external PGN file or from Lichess Top Games list:
+You can import Games from an external PGN file or from the online Lichess Top Master Games list:
 
-# Importing Games from external PGN file
+# Importing Games from an external PGN file
 
-You can import Games in PGN format into Chess Forge. To do this, go to Chapters list (green below), bring the right click menu on Games of the relevant Chapter (blue below) and select Import Games (red below):
+Go to Chapters list (green below), bring up the right click menu on Games of the relevant Chapter (blue below) and select Import Games (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215410567-38712e23-4b19-4321-9a38-a7ac883e3033.png" Width=900 />
 
 &nbsp;
 
-You can also access this menu (red below) by going into Games tab (green below) of the relevant chapter:
+You can also access this menu (red below) by going into the Games tab (green below) of the relevant chapter:
 
 <img src="https://user-images.githubusercontent.com/110824781/215411008-ef4417d2-5f1c-4dfb-9ae2-7717207f31de.png" Width=550 />
 
 &nbsp;
    
-In the dialog box select the PGN file with your games and open it (red below):
+In the dialog, select the PGN file with your games and open it (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215411711-7b42947d-d159-4095-801a-7271d51b4f2e.png" Width=650 />
 
 &nbsp;
    
-Select games you want to import using tick boxes on the left hand side of the window and press OK (red below):
+Select games you want to import using the check boxes on the left-hand side of the window and press OK (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215412637-56a44c0f-c898-4ede-affd-930aa86a668b.png" Width=750 />
 
@@ -32,42 +32,43 @@ All selected games are imported (red below):
 
 # Importing Games from Lichess Top Games list:
 
-To use this option, make sure that Explorers mode is turned on (red below) as only then Chess Forge will connect with Lichess and display Top Games box (red below):
+To use this option, make sure that the Explorers are on (red below) so that the Top Games box is visible (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/215373773-c53c6579-8ae8-42a3-bf8e-b6aaba8b36d5.png)
 
 &nbsp;
 
-Click on any of the listed games (green above) to open the Game Preview box. System will start to replay the game you selected on the board (yellow below). By default, the Replay Speed is Fast however you can change this if required (green below). You can also stop a replay and go through the game at your own pace using arrows below the chess board (blue below). You can use the Top Games list (purple below) to select any of the 15 games provided by Lichess: 
+Click on any of the listed games (green above) to open the Game Preview dialog. The program will start the replay of the selected (yellow below). By default, the Replay Speed is Medium, however you can change this if desired (green below). You can also stop a replay and go through the game at your own pace using the arrows below the chessboard (blue below). You can use the Top Games list (purple below) to select any of the 15 games provided by Lichess: 
 
 ![image](https://user-images.githubusercontent.com/110824781/215374493-ddb55e76-d646-4550-851e-4dc8396a01e9.png)
 
 # Downloading Games of a player from Chess.com or Lichess:
 
-### 1. From Tools menu run Download Games from Web Site function
+### 1. From the Tools menu, select `Download Games from Web Site`
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/024a4d7e-d46c-4355-a5cd-e95c9fac2e59" Width=350 />
 
 
-### 2. Fill in the required options and click Download button (purple below):
+### 2. Specify the filter options and click the `Download` button (purple below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4b930a29-38ac-4c80-b8af-57d9e5e7a24b" Width=450 />
 
-* Site - from drop down list select chess.com or lichessorg (green above)
+The filter options are as follows:
+* Site - from the drop down list select chess.com or lichess.org (green above)
 * User - type in the user name (red below)
-* Max Games - Chess forge will select the number of games specified here or less if the player did not played that many games (blue above)
-* Date Range - you can download the most recent games (yellow below) or the games from specified date filter (orange above)
+* Max Games - Chess Forge will return the number of games specified here or fewer depends how many meet the criteria (blue above)
+* Date Range / Most Recent Games - you can download the most recent games (yellow below) or the within the specified date range (orange above)
 
 ### 3. In the Downloaded Games window press OK or manually deselect games you do not need (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e69652bb-6383-4e7c-8eb3-d7b589ebccc4" Width=600 />
 
-### 4. Fill in the required options in the Downloaded Games dialog box and press OK:
+### 4. Select options in the `Save Downloaded Games` dialog and press OK:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/10dbf5af-2717-40a7-a133-910b32fc90e0" Width=400 />
 
-* Save to a New Workbook - choose whether you want to create a new workbook and save the games there or add them to the currently open Workbook (green above)
+* Save to a New Workbook - check this if you want to create a new workbook and save the games there. Otherwise the games will be added in the currently open Workbook (green above)
 * Select one of the radio buttons:
-     * `Create Repertoire Chapters` will divide downloaded games into those played with White and those played with Black by the player specified in the first download dialog. Two new chapters will be created, one for White and one for Black. In addition to saving games, in either chapter, a Study Tree will be populated with the games combined into a single variation tree up to the move specified in Trim Study Tree after Move box (red above).  This particularly useful when analyzing the opening repertoire of a player.
+     * `Create Repertoire Chapters` will divide downloaded games into those played with White and those played with Black by the player named in the first download dialog. Two new chapters will be created, one for the White games and one for the Black games. In addition to saving games, in either chapter, a Study Tree will be populated with the games combined into a single variation tree up to the move specified in the `Trim Study Tree after Move` box (red above).  This is particularly useful when analyzing the opening repertoire of a player.
      * `Save Games to a new Chapter` will create a new chapter and save the downloaded games there.
      * `Append Games to the current Chapter` will save the downloaded games into the currently selected chapter.
