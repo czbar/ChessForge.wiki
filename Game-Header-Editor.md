@@ -13,13 +13,13 @@ You can open it by:
 
 The Game Header Editor allows you to edit the Model Game's header.
 
-The `White`, `Black` and `Event` properties take any strings while `Round` must be an integer number.
+The `White` and `Black` boxes store information on players' names while Elo boxes hold their ratings. 
 
-You can enter the `Date` value using the Date Picker control or via the Text Box that handles the date in the PGN style format `yyyy.mm.dd`.  
+`Event` and `Round` store details of the tournament and the round in which the game was played.
 
-The check boxes allow you to clear the month and/or day fields if you only want to specify the year.
+You can enter the `Date` value using the Date Picker control or via the Text Box that handles the date in the PGN style format `yyyy.mm.dd`. The check boxes allow you to clear the month and/or day fields if you only want to specify the year.
 
-Radio buttons allow you to record result of the game or exercise
+Radio buttons allow you to record `Result` of the game or exercise
 
 The `Preamble` text box allows you to enter text that will be shown as the description of the Game.
 
