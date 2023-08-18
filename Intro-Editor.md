@@ -23,6 +23,8 @@ In the `Position Setup` dialog box:
 
 System inserts the diagram and displays the position on the main board (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/656484fa-62ae-4718-999c-f58e423f27d9" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/d3c5f18f-7a4a-40a3-990f-1ddd9c53924e" Width=900 />
 
 &nbsp;
+
+* **Inserting sequence of moves** - place a cursor where you want the move to be inserted 
