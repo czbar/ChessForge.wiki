@@ -9,7 +9,7 @@
 * [Workbook Structure: Chapters, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Study-Tree,-Games,-Exercises)
 * [Workbook Options](Workbook-Options)
 ## Main Views
-* [How to draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
+* [Draw arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
 * [Scoresheet](Scoresheet)
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
