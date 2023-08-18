@@ -30,6 +30,7 @@
 * [Game Header Editor](Game-Header-Editor)
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Evaluating Games in a Chapter](Evaluating-Games-in-a-Chapter)
+* [Game Thumbnail](Game-Thumbnail)
 
 ## Exercises
 * [Navigating Exercises](Navigating-Exercises)
@@ -39,6 +40,7 @@
 * [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)
 * [Solving an Exercise](Solving-an-Exercise)
 * [Importing Exercises](Importing-Exercises)
+* [Exercise Thumbnail](Exercise-Thumbnail)
 ## Training
 * [Start Training](Start-Training)
 * [Play in Training Mode](Play-in-Training-Mode)
