@@ -23,10 +23,10 @@ You can hover over any move (e.g. the move you missed to play, an alternative mo
 
 &nbsp;
 
-You can also click on any move and the system will restart the training as you played that move (blue below):
+You can also click on any move and the system will restart the training as you played that move. In our example clicking on the alternative 5.f4 (red above) moves the training to the position as you have played that move (red below).
 
-<img src="https://user-images.githubusercontent.com/110824781/216222313-b8d5fe3b-394d-4c55-a8a2-6eb87fcc9ee1.png" Width=250 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/a3e217ce-653e-42ee-a43d-7742beca228e" Width=1000 />
 
 &nbsp;
 
-To finish the Training session use Exit Training button (red above). If required you can save the training moves (See [Save Training](Save-Training)).
+To finish the Training session use Exit Training button (purple above). If required you can save the training moves (See [Saving Training](Saving-Training)).
