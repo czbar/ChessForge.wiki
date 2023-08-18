@@ -22,4 +22,4 @@ When system is in Show/Edit Solution mode (blue below), you can see all Quiz Poi
 
 &nbsp;
 
-See [Solve an Exercise](Solve-an-Exercise) for the next step.
+See [Solving an Exercise](Solving-an-Exercise) for the next step.
