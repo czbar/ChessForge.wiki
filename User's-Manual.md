@@ -16,6 +16,8 @@
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
 * [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
 * [Managing Duplicate Positions](Identical-Positions)
+## Intro
+* [Creating Chapter Intro](Creating-Chapter-Intro)
 ## Study Tree
 * [Creating Study Tree](Creating-Study-Tree)
 * [Importing Study Tree](Importing-Study-Tree)
