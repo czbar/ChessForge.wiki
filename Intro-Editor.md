@@ -10,11 +10,12 @@
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/c4277192-7ead-4016-85c0-f0d8d6bd4294" Width=800 />
 
+&nbsp;
 
 In the `Position Setup` dialog box:
 * select a piece and drag it to the square it is to be placed on (red below)
 * use the toggle button to select which side is to move (green below)
-
+* if the required position is in the opening stage, it maybe faster to use the Starting Position button (blue below) and play the few moves to get teh desired position
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4dcd0608-6393-4177-a906-4db641be0f69" Width=600 />
 
