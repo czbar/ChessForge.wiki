@@ -1,6 +1,8 @@
 `Intro editor` enables you to create introductions to the specific chapter. Note that this tool is very flexible by design where you can only detail ideas for one side and consequently there is no check for the legality of the provided moves
 
-* **Writing simple text** - simply start typing on your keyboard and the text will appear in the Chapter Intro (red below):
+# Writing simple text
+
+imply start typing on your keyboard and the text will appear in the Chapter Intro (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/146df476-7cdd-4506-969e-5cf52630b321" Width=900 />
 
