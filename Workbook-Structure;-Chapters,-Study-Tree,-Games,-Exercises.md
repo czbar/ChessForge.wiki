@@ -6,6 +6,8 @@ Chess Forge operates on one Workbook at a time. Each Workbook contains one or mo
 
 <img src="https://user-images.githubusercontent.com/7270924/198872838-79d69876-4c19-46af-b912-ee62df451803.png" Width=300 />
 
+# Intro
+
 # Study Tree
 
 Study Tree, referred to simply as Study, is a mandatory component of a Chapter. Even if a Chapter makes no use of it (because, say, it only includes Exercises), the Study will exist there, albeit empty. Study Tree is used to record specific variations and sub-variations including notes and evaluation of moves and positions if needed.
