@@ -29,16 +29,16 @@
 * [Creating a New Game](Creating-a-New-Game)
 * [Game Header Editor](Game-Header-Editor)
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
-* [Evaluating Games in a Chapter](Evaluating-Games-in-Chapter)
+* [Evaluating Games in a Chapter](Evaluating-Games-in-a-Chapter)
 
 ## Exercises
-* [Navigate Exercises](Navigate-Exercises)
+* [Navigating Exercises](Navigating-Exercises)
 * [Exercises View](Exercises-View)
 * [Exercise Header Editor](Exercise-Header-Editor)
-* [Create a New Exercise](Create-a-New-Exercise)
-* [Enter Solution for the Exercise](Enter-Solution-for-the-Exercise)
-* [Solve an Exercise](Solve-an-Exercise)
-* [Import Exercises](Import-Exercises)
+* [Creating a New Exercise](Creating-a-New-Exercise)
+* [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)
+* [Solving an Exercise](Solving-an-Exercise)
+* [Importing Exercises](Importing-Exercises)
 ## Training
 * [Start Training](Start-Training)
 * [Play in Training Mode](Play-in-Training-Mode)
