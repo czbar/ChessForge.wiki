@@ -1,6 +1,7 @@
 ## Installation
 * [Download and Installation](Installation)
 ## Application
+* [User Interface](Graphical-User-Interface)
 * [Application Options](Application-Options-Dialog)
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
 ## Workbooks
