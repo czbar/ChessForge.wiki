@@ -4,7 +4,7 @@ Choose the mode by clicking on one of the `Select Solving Mode` buttons (in the 
 
 <img src="https://user-images.githubusercontent.com/110824781/202834256-2445c6a9-327b-48a2-8cb8-092200b039e5.png" Width=775 />
 
-## 1. Guess the Next Move mode
+## Guess the Next Move mode
 
 Select this mode if you want to play for the side that is on the move (blue above). Follow the system instructions (red below) and guess moves by making them on the main board. At any point you can use `Exit` button to finish the Exercise (blue below)
 
@@ -29,7 +29,7 @@ Once you have guessed all the moves in the main line of the solution, the progra
 <img src="https://user-images.githubusercontent.com/110824781/202834740-b58ba8d1-827a-4471-bac8-5f07816bf8f5.png" Width=775 />
 
 
-## 2. Enter your analysis and submit mode
+## Enter your analysis and submit mode
 
 Select this mode (red below) if you want to enter full solution with moves for both sides:
 
