@@ -1,6 +1,12 @@
-The main components of the Chess Forge's application windows are shown in the picture below:
+The main elements of the Chess Forge's application windows are shown in the picture below:
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/17c74843-c670-4508-9128-997e64c937ae)
+
+## Screen Components
+
+### Main Menu
+
+The main menu of the application.
 
 ### Main Chessboard
 
@@ -29,4 +35,22 @@ When the engine is running, depending on the current application mode, this box 
 
 ### Explorer
 
-If the Explorers are turned on, depending on the currently selected position, this window will show either the Opening Stats or the Endgame Tablebase.
+If the Explorers are turned on, depending on the currently selected position, this window will show either the Opening Stats or the Endgames Tablebase.
+
+### Top Games
+
+Shows the list of the top master games from the lichess.org database for the selected position. 
+
+## Switches
+
+### Auto Save
+
+When turned on, Chess Forge will keep automatically saving the currently open Workbook at regular intervals and will also save the Workbook on closing, without prompting the user.
+
+### Font Size
+
+The 3 icons here allow the user to increase or decrease the font size and also switch between the fixed and variable size. If the latter is selected, then the font of the text in variation trees will decrease for sidelines.  
+
+### Engine On/Off
+
+### Explorers On/Off
