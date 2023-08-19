@@ -6,13 +6,13 @@ When you ready to finish the Training, use the Exit Training button (blue below)
 
 Confirm if you want to exit the training:
 
-<img src="https://user-images.githubusercontent.com/110824781/216251497-23aa5e51-89ea-4823-9971-1765e0503c95.png" Width=250 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/66198509-3405-4554-9cf2-cc1b31292e7a" Width=250 />
 
 &nbsp;
 
 If during the Training you made any moves that were not in the Workbook, Game or Exercise, the system will ask if you want to save them:
 
-<img src="https://user-images.githubusercontent.com/110824781/216251862-cfaf0a18-39c7-4b17-b94c-accea0c30d54.png" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/18e8cf13-418d-4b00-b584-5d7f23849023" Width=400 />
 
 &nbsp;
 
