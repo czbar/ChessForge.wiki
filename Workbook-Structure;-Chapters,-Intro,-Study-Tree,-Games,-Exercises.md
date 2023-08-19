@@ -34,7 +34,7 @@ Model Games, referred to simply as Games, are an optional part of a Chapter. The
 
 &nbsp;
 
-For more details on working with games see the Game section in [User's Manual](User's-manual).
+For more details on working with games see the Games section in [User's Manual](User's-manual).
 
 # Exercises
 
