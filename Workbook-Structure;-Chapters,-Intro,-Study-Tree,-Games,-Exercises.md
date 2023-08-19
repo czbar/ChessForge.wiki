@@ -10,7 +10,7 @@ Chess Forge operates on one Workbook at a time. Each Workbook contains one or mo
 
 Chapter Intro enables you to create descriptive introduction into the chapter.
 
-<img src="https://user-images.githubusercontent.com/7270924/198872838-79d69876-4c19-46af-b912-ee62df451803.png" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3f5c30d4-a285-4f9e-964a-315eb2232a63" Width=300 />
 
 # Study Tree
 
