@@ -2,7 +2,7 @@ You can import Games from an external PGN file or from the online Lichess Top Ma
 
 # Importing Games from an external PGN file
 
-Go to Chapters list (green below), bring up the right click menu on Games of the relevant Chapter (blue below) and select Import Games (red below):
+Go to `Chapters` list (green below), bring up the right click menu on Games of the relevant Chapter (blue below) and select `Import Games` (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215410567-38712e23-4b19-4321-9a38-a7ac883e3033.png" Width=900 />
 
@@ -20,7 +20,7 @@ In the dialog, select the PGN file with your games and open it (red below):
 
 &nbsp;
    
-Select games you want to import using the check boxes on the left-hand side of the window and press OK (red below):
+Select games you want to import using the check boxes on the left-hand side of the window and press `OK` (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215412637-56a44c0f-c898-4ede-affd-930aa86a668b.png" Width=750 />
 
@@ -32,24 +32,24 @@ All selected games are imported (red below):
 
 # Importing Games from Lichess Top Games list:
 
-To use this option, make sure that the Explorers are on (red below) so that the Top Games box is visible (red below):
+To use this option, make sure that the `Explorers` are on (red below) so that the `Top Games` box is visible (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/215373773-c53c6579-8ae8-42a3-bf8e-b6aaba8b36d5.png)
 
 &nbsp;
 
-Click on any of the listed games (green above) to open the Game Preview dialog. The program will start the replay of the selected (yellow below). By default, the Replay Speed is Medium, however you can change this if desired (green below). You can also stop a replay and go through the game at your own pace using the arrows below the chessboard (blue below). You can use the Top Games list (purple below) to select any of the 15 games provided by Lichess: 
+Click on any of the listed games (green above) to open the `Game Preview` dialog. The program will start the replay of the selected (yellow below). By default, the Replay Speed is Medium, however you can change this if desired (green below). You can also stop a replay and go through the game at your own pace using the arrows below the chessboard (blue below). You can use the Top Games list (purple below) to select any of the 15 games provided by Lichess: 
 
 ![image](https://user-images.githubusercontent.com/110824781/215374493-ddb55e76-d646-4550-851e-4dc8396a01e9.png)
 
 # Downloading Games of a player from Chess.com or Lichess:
 
-### 1. From the Tools menu, select `Download Games from Web Site`
+From the Tools menu, select `Download Games from Web Site`
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/024a4d7e-d46c-4355-a5cd-e95c9fac2e59" Width=350 />
 
 
-### 2. Specify the filter options and click the `Download` button (purple below):
+Specify the filter options and click the `Download` button (purple below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4b930a29-38ac-4c80-b8af-57d9e5e7a24b" Width=450 />
 
@@ -59,11 +59,11 @@ The filter options are as follows:
 * Max Games - Chess Forge will return the number of games specified here or fewer depends how many meet the criteria (blue above)
 * Date Range / Most Recent Games - you can download the most recent games (yellow below) or the within the specified date range (orange above)
 
-### 3. In the Downloaded Games window press OK or manually deselect games you do not need (green below):
+In the `Downloaded Games` window press OK or manually deselect games you do not need (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e69652bb-6383-4e7c-8eb3-d7b589ebccc4" Width=600 />
 
-### 4. Select options in the `Save Downloaded Games` dialog and press OK:
+Select options in the `Save Downloaded Games` dialog and press OK:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/10dbf5af-2717-40a7-a133-910b32fc90e0" Width=400 />
 
