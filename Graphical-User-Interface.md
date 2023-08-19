@@ -21,7 +21,7 @@ Most of the user interactions will occur in this tabbed view. There 5 types of v
 * Exercises
 * Bookmarks
 
-When the application switches to the Training mode, all these views will be hidden and the Training view will be shown instead.
+When the application switches to the [Training mode](Playing-in-Training-Mode), all these views will be hidden and the Training view will be shown instead.
 
 ### Scoresheet
 
