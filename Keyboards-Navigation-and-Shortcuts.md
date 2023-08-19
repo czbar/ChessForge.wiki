@@ -32,3 +32,10 @@
 `Ctrl` + `T` - creates a thumbnail for the current chapter, game or exercise. For more details see [Chapter Thumbnail](Chapter-Thumbnail), [Game Thumbnail](Game-Thumbnail), [Exercise Thumbnail](Exercise-Thumbnail)
 
 
+There are also 6 keyboard shortcuts that can be used with a mouse drag to draw circles and arrows on the board to nominate the specific colour:
+* `LEFT SHIFT` for yellow
+* `LEFT CTRL` for red
+* `LEFT ALT` for blue
+* `RIGHT SHIFT` for orange
+* `RIGHT CTRL` for purple
+* `RIGHT ALT` for brown
