@@ -16,6 +16,6 @@ If during the Training you made any moves that were not in the Workbook, Game or
 
 &nbsp;
 
-On confirmation, the new training moves are added. In our example, variation 5.f4 was added to the Workbook (red below):
+On confirmation, the new training moves are added. In our example, variation 5.f4 was added to the Workbook (red below) below the previously existing variation 5.c4 (green below):
 
-![image](https://user-images.githubusercontent.com/110824781/216250889-40ff8d40-b3c4-438e-807a-43e735812dc6.png)
+![image](https://github.com/czbar/ChessForge/assets/110824781/1f33d333-bbdb-4ef2-8b04-783d347d7844)
