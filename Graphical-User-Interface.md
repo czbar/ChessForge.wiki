@@ -25,17 +25,17 @@ When the application switches to the [Training mode](Playing-in-Training-Mode), 
 
 ### Scoresheet
 
-Keeps track of the line currently selected in the Main View. It is only visible when the Study or Games view is open.
+Keeps track of the line currently selected in the `Main View`. It is only visible when the Study or Games view is open.
 
 ### Hints Box
 
 Displays contextual hints and information for the user.
 
-When the engine is running, depending on the current application mode, this box may show engine lines instead. For example, the lines will be shown when the user is browsing the Study Tree or Games but will be hidden when the user is solving an Exercise.
+When the engine is running, depending on the current application mode, this box may show engine lines instead. For example, the lines will be shown when the user is browsing the `Study Tree` or `Games` but will be hidden when the user is solving an Exercise.
 
 ### Explorer
 
-If the Explorers are turned on, depending on the currently selected position, this window will show either the Opening Stats or the Endgames Tablebase.
+If the `Explorers` are turned on, depending on the currently selected position, this window will show either the `Opening Stats` or the `Endgames Tablebase`.
 
 ### Top Games
 
@@ -45,7 +45,7 @@ Shows the list of the top master games from the lichess.org database for the sel
 
 ### Auto Save
 
-When turned on, Chess Forge will keep automatically saving the currently open Workbook at regular intervals and will also save the Workbook on closing, without prompting the user.
+When turned on, the program will keep automatically saving the currently open Workbook at regular intervals and will also save the Workbook on closing, without prompting the user.
 
 ### Font Size
 
@@ -57,4 +57,4 @@ The user can use this switch to turn the engine on or off when permitted (e.g., 
 
 ### Explorers On/Off
 
-Shows or hides the Explorer window along with the Top Games one.
+Shows or hides the `Explorers` window along with the `Top Games` one.
