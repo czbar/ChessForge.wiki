@@ -1,6 +1,6 @@
-When you ready to finish the Training, use the Exit Training button (blue below). Note that in our session, instead of Workbook's 4.c4 (green below) we played 5.f4 followed by the training game till 26th move (red below):
+When you ready to finish the Training, use the Exit Training button (blue below). Note that in our session, instead of Workbook's 4.c4 (green below) we played 5.f4 followed by the training game till 20th move (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/216252726-28ca95b6-08fe-440e-8386-b517a65d3513.png" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/a54057cf-037b-4f03-891a-cbb5d1916e35" Width=900 />
 
 &nbsp;
 
