@@ -6,17 +6,19 @@ Chess Forge operates on one Workbook at a time. Each Workbook contains one or mo
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/289da4c2-08f1-48c2-8329-62444f7ab86c" Width=400 />
 
+<img src="https://github.com/czbar/ChessForge/assets/110824781/88376659-5e69-4646-80d9-03f821a0008b" Width=400 />
+
 # Intro
 
 Chapter Intro enables you to create descriptive introduction into the chapter.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3f5c30d4-a285-4f9e-964a-315eb2232a63" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/373a23c0-97d9-4d4a-ae3d-ab23b3ff6b99" Width=500 />
 
 # Study Tree
 
 Study Tree, referred to simply as Study, is a mandatory component of a Chapter. Even if a Chapter makes no use of it (because, say, it only includes Exercises), the Study will exist there, albeit empty. Study Tree is used to record specific variations and sub-variations including notes and evaluation of moves and positions if needed.
 
-<img src="https://user-images.githubusercontent.com/7270924/198872960-a27d251b-c62a-4adf-9915-7f21d046c789.png" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/64954863-2b60-4fb2-b69e-a23ee05f6f8c" Width=600 />
 
 # Model Games
 
