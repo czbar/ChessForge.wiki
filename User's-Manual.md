@@ -6,7 +6,7 @@
 ## Workbooks
 * [Opening a Workbook](Opening-a-Workbook)
 * [Importing a Workbook](Importing-a-Workbook)
-* [Workbook Structure: Chapters, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Study-Tree,-Games,-Exercises)
+* [Workbook Structure: Chapters, Intro, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Intro,-Study-Tree,-Games,-Exercises)
 * [Workbook Options](Workbook-Options)
 ## Main Views
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
