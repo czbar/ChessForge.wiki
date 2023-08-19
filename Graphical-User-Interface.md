@@ -25,4 +25,8 @@ Keeps track of the line currently selected in the Main View. It is only visible 
 
 Displays contextual hints and information for the user.
 
-When the engine is running, depending on the current application mode, this box may show engine lines instead. For example, the lines will be shown when the user is browsing the Study Tree or Games, but will be hidden when the user is solving an Exercise.
+When the engine is running, depending on the current application mode, this box may show engine lines instead. For example, the lines will be shown when the user is browsing the Study Tree or Games but will be hidden when the user is solving an Exercise.
+
+### Explorer
+
+If the Explorers are turned on, depending on the currently selected position, this window will show either the Opening Stats or the Endgame Tablebase.
