@@ -22,7 +22,7 @@ Study Tree, referred to simply as Study, is a mandatory component of a Chapter. 
 
 Model Games, referred to simply as Games, are an optional part of a Chapter. There could be no Games in a Chapter or there could be many.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/bc56f107-f92d-4e63-b2cb-5740b3c08c5a)" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/5380cb31-f947-4a66-ae84-e68547164772" Width=800 />
 
 &nbsp;
 
