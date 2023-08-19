@@ -4,7 +4,7 @@ Chess Forge operates on one Workbook at a time. Each Workbook contains one or mo
 
 # Chapters
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/289da4c2-08f1-48c2-8329-62444f7ab86c" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/289da4c2-08f1-48c2-8329-62444f7ab86c" Width=400 />
 
 # Intro
 
