@@ -48,10 +48,13 @@ From the Tools menu, select `Download Games from Web Site`
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/024a4d7e-d46c-4355-a5cd-e95c9fac2e59" Width=350 />
 
+&nbsp;
 
 Specify the filter options and click the `Download` button (purple below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4b930a29-38ac-4c80-b8af-57d9e5e7a24b" Width=450 />
+
+&nbsp;
 
 The filter options are as follows:
 * Site - from the drop down list select chess.com or lichess.org (green above)
@@ -63,9 +66,13 @@ In the `Downloaded Games` window press OK or manually deselect games you do not 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e69652bb-6383-4e7c-8eb3-d7b589ebccc4" Width=600 />
 
+&nbsp;
+
 Select options in the `Save Downloaded Games` dialog and press OK:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/10dbf5af-2717-40a7-a133-910b32fc90e0" Width=400 />
+
+&nbsp;
 
 * Save to a New Workbook - check this if you want to create a new workbook and save the games there. Otherwise the games will be added in the currently open Workbook (green above)
 * Select one of the radio buttons:
