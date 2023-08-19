@@ -8,7 +8,7 @@ This is always visible, showing the position selected in the `Main View`, or the
 
 ### Main View
 
-Most of the user interaction will occur in this tabbed view. There 5 types of views that can be opened here:
+Most of the user interactions will occur in this tabbed view. There 5 types of views that can be opened here:
 * Chapters
 * Study
 * Games
@@ -16,3 +16,13 @@ Most of the user interaction will occur in this tabbed view. There 5 types of vi
 * Bookmarks
 
 When the application switches to the Training mode, all these views will be hidden and the Training view will be shown instead.
+
+### Scoresheet
+
+Keeps track of the line currently selected in the Main View. It is only visible when the Study or Games view is open.
+
+### Hints Box
+
+Displays contextual hints and information for the user.
+
+When the engine is running, depending on the current application mode, this box may show engine lines instead. For example, the lines will be shown when the user is browsing the Study Tree or Games, but will be hidden when the user is solving an Exercise.
