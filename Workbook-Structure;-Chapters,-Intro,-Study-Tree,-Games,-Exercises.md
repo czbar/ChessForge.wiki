@@ -1,12 +1,16 @@
 Workbook is the topmost entity in the Chess Forge's data hierarchy. It is stored as a single file (see [Chess Forge File Format](Chess-Forge-File-Format)).
 
-Chess Forge operates on one Workbook at a time. Each Workbook contains one or more Chapters. A Chapter will have one Study Tree and any number of Model Games and Exercises.
+Chess Forge operates on one Workbook at a time. Each Workbook contains one or more Chapters. A Chapter will have one Study Tree and any number of Model Games and Exercises and optionally Intro
 
 # Chapters
 
 <img src="https://user-images.githubusercontent.com/7270924/198872838-79d69876-4c19-46af-b912-ee62df451803.png" Width=300 />
 
 # Intro
+
+Chapter Intro enables you to create descriptive introduction into the chapter.
+
+<img src="https://user-images.githubusercontent.com/7270924/198872838-79d69876-4c19-46af-b912-ee62df451803.png" Width=300 />
 
 # Study Tree
 
