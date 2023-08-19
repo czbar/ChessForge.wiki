@@ -20,7 +20,7 @@ You can delete all comments (blue below) in the current view (Study tree, Game o
 
 On confirmation:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3805c55a-f4e9-43d5-acdb-d675664ad957" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3805c55a-f4e9-43d5-acdb-d675664ad957" Width=250 />
 
 &nbsp;
 
