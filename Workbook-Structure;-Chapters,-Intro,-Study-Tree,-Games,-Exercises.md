@@ -40,7 +40,7 @@ For more details on working with games see the `Games` section in [User's Manual
 
 Exercises are also optional. Technically, the difference between Exercises and Games is that the former can start from any position.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/b4d9c422-7bcc-42a1-941d-1985e0f38898" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/6915e004-de13-4b7a-ad1c-6695a683d0b7" Width=800 />
 
 &nbsp;
 
