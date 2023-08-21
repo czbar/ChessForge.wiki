@@ -2,9 +2,13 @@ Run View on the Main Menu (green below) and then select Application Options (red
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/31e48368-4ca6-4507-8395-bd60dce978f8" Width=250 />
 
+&nbsp;
+
 This dialog allows you to set application-wide configuration parameters.
 
 ![image](https://user-images.githubusercontent.com/7270924/236558274-7875cc76-aa94-41e1-a1be-c147e7db8615.png)
+
+&nbsp;
 
 # Engine Executable
 
