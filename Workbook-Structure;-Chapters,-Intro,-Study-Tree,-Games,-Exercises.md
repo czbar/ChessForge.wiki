@@ -46,8 +46,12 @@ Exercises are also optional. Technically, the difference between Exercises and G
 
 For more details on working with exercises see the `Exercises` section in [User's Manual](User's-manual).
 
-
 In Chess Forge, Exercises are presented differently to Games. Unlike Games, they are shown with the starting diagram and the text of the game is hidden until the `Show/Edit Solution` link is clicked.
 
+# Bookmarks
+
+A bookmark is a shortcut for quick access to a specific position in the Study, Game or Exercise. You can access that bookmark at any time to view that position again without having to search for it:
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/75be06ff-202d-45ff-abdb-a3c0b1edce96" Width=800 />
 
      
