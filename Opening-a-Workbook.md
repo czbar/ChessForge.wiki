@@ -1,4 +1,4 @@
-To open a Workbook, select `File -> Open Workbook` from the main menu. The standard Open File dialog will be invoked. You can open 3 types of files.
+To open a Workbook, select `File -> Open Workbook` from the Main Menu. The standard `Open File` dialog will be invoked. You can open 3 types of files.
 
 # Chess Forge Workbook
 
