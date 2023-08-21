@@ -43,6 +43,9 @@
 * [Solving an Exercise](Solving-an-Exercise)
 * [Importing Exercises](Importing-Exercises)
 * [Exercise Thumbnail](Exercise-Thumbnail)
+## Bookmarks
+* [Creating Bookmarks](Crating-Bookmarks)
+* [Filtering Bookmarks](Filtering-Bookmarks)
 ## Training
 * [Starting Training](Starting-Training)
 * [Playing in Training Mode](Playing-in-Training-Mode)
