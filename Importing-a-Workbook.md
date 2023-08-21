@@ -1,7 +1,7 @@
 A Chess Forge workbook can be easily created from a PGN file. Chess Forge will handle any standard PGN files like those downloaded from lichess.org / chess.com or exported from programs like ChessBase.
 
 ## Open PGN File
-Open a PGN file the same way you would open a Chess Forge workbook i.e. by selecting `File -> Open Workbook` from the main menu. If the program detects that the file is not a Chess Forge workbook, it will present you with a dialog listing the content of the file.
+Open a PGN file the same way you would open a Chess Forge workbook i.e. by selecting `File -> Open Workbook` from the Main Menu. If the program detects that the file is not a Chess Forge workbook, it will present you with a dialog listing the content of the file.
 
 In Chess Forge terminology, the program recognizes `Games` and `Exercises` where the former is a regular PGN entity, namely a game starting from the initial position, while the latter is a commonly used extension of the PGN standard, allowing game fragments starting from any position.
 
