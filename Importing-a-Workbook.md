@@ -11,10 +11,7 @@ As an example, lichess.org studies often comprise `Exercises`, sometimes mixed w
 
 Chess Forge opens a dialog listing all `Games` and `Exercises` found in the file. Select the items that you would like to import into the new workbook.
 
-![image](https://user-images.githubusercontent.com/7270924/212293524-f018d41c-f83b-4c22-a9f5-7ebf8e241a3e.png)
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1920faca-7597-4fc0-9bae-992176c26c6c" Width=300 />
-
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1920faca-7597-4fc0-9bae-992176c26c6c" Width=700 />
 
 ## Options for Creating the Workbook
 
