@@ -30,7 +30,7 @@ For more details on working with study tree see the `Study Tree` section in [Use
 
 Model Games, referred to simply as Games, are an optional part of a Chapter. There could be no Games in a Chapter or there could be many.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/5380cb31-f947-4a66-ae84-e68547164772" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/f64d8cc5-9b88-49dc-bb97-b9fbdc51521f" Width=800 />
 
 &nbsp;
 
