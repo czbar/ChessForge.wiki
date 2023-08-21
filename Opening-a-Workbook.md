@@ -8,7 +8,7 @@ Most of the time, you will want to open a regular Chess Forge Workbook.  A Chess
 
 If you selected a non-ChessForge, "generic" PGN file, the program would identify all games in the file and display them in a selectable list. 
 
-<img src="https://user-images.githubusercontent.com/110824781/204092531-5e6c269a-7520-4a56-8c9f-222a18446601.png" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8f472da9-9f85-478c-a7e3-3db461845b86" Width=600 />
 
 &nbsp;
 
