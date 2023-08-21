@@ -8,8 +8,6 @@ This dialog allows you to set application-wide configuration parameters.
 
 ![image](https://user-images.githubusercontent.com/7270924/236558274-7875cc76-aa94-41e1-a1be-c147e7db8615.png)
 
-&nbsp;
-
 # Engine Executable
 
 Click on the ellipsis button to open a dialog that will allow you to select the engine executable.
