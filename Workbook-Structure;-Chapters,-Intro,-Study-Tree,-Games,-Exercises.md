@@ -54,4 +54,7 @@ A bookmark is a shortcut for quick access to a specific position in the Study, G
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/75be06ff-202d-45ff-abdb-a3c0b1edce96" Width=800 />
 
+&nbsp;
+
+For more details on working with bookmarks see the `Bookmarks` section in [User's Manual](User's-manual).
      
