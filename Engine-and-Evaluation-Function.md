@@ -22,9 +22,9 @@ This will populate the `Ev` column of the Scoresheet for the current move (green
 
 &nbsp;
 
-In the Exercises view (red below) position evaluation is also available but only in the Engine Lines box (after turning the engine on)
+In the Exercises view (green below) position evaluation is also available but only in the `Engine Lines` box (orange below) after turning the `Engine` on (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/216740332-96487323-b436-4d83-bb7f-95ab241c7613.png" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/08ee9aee-09b8-4af9-a809-27928285e843" Width=800 />
 
 
 
