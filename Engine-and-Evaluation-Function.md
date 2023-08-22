@@ -1,14 +1,17 @@
-In the Study, Games and Exercises views, you can turn on the engine analysis by clicking the `Engine` On/Off button (red below). The distribution package of Chess Forge by default installs the Stockfish engine. If desired, the user can [connect Chess Forge to another engine](Connecting-Chess-Forge-to-Engine).
+The distribution package of Chess Forge by default installs the Stockfish engine. If desired, the user can [connect Chess Forge to another engine](Connecting-Chess-Forge-to-Engine).
 
-<img src="https://user-images.githubusercontent.com/110824781/215466878-071234bd-4f15-49f2-a58e-e29d681dac85.png" Width=1000 />
+In the Study, Games and Exercises views, you can turn on the engine analysis by clicking the `Engine` On/Off button (green below). 
+<img src="https://github.com/czbar/ChessForge/assets/110824781/4a6f45d7-4c9f-4431-b2bb-4123e40fae14" Width=1000 />
 
 &nbsp;
 
-The engine returns a number of top lines for the side on move as specified in `Application Options` (red below):
+The engine returns a number of top lines for the side on the move as specified in `Application Options` (red above and below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3a462c46-d3bb-4e0e-9a92-39383a9af953" Width=400 />
 
 &nbsp;
+
+It also displays the `Evaluation Bar` (dark blue above) a visual representation of the position evaluation. In the corner of the side with an advantage the numeric representation of the evaluation rounded to one decimal place is also shown (light blue below). In our example, Black is on the move and the best continuation results in -0.68 (slight advantage for Black) so the system displays 0.7 on the top of the evaluation bar (representing Black's side).
 
 In any position selected in the Study or Games view, you can choose from the context menu (right click) functions to Evaluate Position (green below) or Evaluate Line (purple below).
 
