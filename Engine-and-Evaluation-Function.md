@@ -18,7 +18,7 @@ In any position selected in the Study or Games view (red below), you can choose 
 
 This will populate the `Ev` column of the Scoresheet for the current move (green below) or, in the case of the line evaluation, for all moves starting from the current one (blue below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215481437-a5b6d353-6eb4-477a-b604-f34568ca1767.png" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1ae055fa-4911-422d-8dba-958a61c56426" Width=600 />
 
 &nbsp;
 
