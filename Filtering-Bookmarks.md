@@ -24,5 +24,5 @@ When Chess Forge is open Bookmarks for all Studies, Games and Exercises are show
 
 Chess Forge will display Bookmarks from the games only (red below). The filter is valid for the whole session or till the user changes it. Once the program is closed the filter is reset.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/da99fe27-0a00-4838-9873-2a5a0e8d3151" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b8d8609d-763f-4d5a-abe5-31ac630d2d41" Width=900 />
 
