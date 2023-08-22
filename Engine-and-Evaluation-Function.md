@@ -5,13 +5,11 @@ In the Study, Games and Exercises views, you can turn on the engine analysis by 
 
 &nbsp;
 
-The engine returns a number of top lines for the side on the move as specified in `Application Options` (red above and below):
+The engine returns a number of top lines for the side on the move as specified in `Application Options` (red above and below). It also displays the `Evaluation Bar` (dark blue above), a visual representation of the position's evaluation. In the corner of the side with an advantage the numeric representation of the evaluation rounded to one decimal place is also shown (light blue below). In our example, Black is on the move and the best continuation results in -0.68 (slight advantage for Black) so the system displays 0.7 on the top of the evaluation bar (representing Black's side).
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3a462c46-d3bb-4e0e-9a92-39383a9af953" Width=400 />
 
 &nbsp;
-
-It also displays the `Evaluation Bar` (dark blue above) a visual representation of the position evaluation. In the corner of the side with an advantage the numeric representation of the evaluation rounded to one decimal place is also shown (light blue below). In our example, Black is on the move and the best continuation results in -0.68 (slight advantage for Black) so the system displays 0.7 on the top of the evaluation bar (representing Black's side).
 
 In any position selected in the Study or Games view, you can choose from the context menu (right click) functions to Evaluate Position (green below) or Evaluate Line (purple below).
 
