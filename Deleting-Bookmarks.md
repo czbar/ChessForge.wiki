@@ -10,4 +10,4 @@ Select the required bookmark (green below) and in the Right Click Menu use `Dele
 
 Using the Right Click Menu select `Delete All Bookmarks` option (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/44bddac1-d5b2-4fa3-8ff4-d5e333c434c5" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/c97c23a8-8e83-4c9c-be1e-bf1f257c5e3f" Width=900 />
