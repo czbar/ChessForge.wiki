@@ -45,6 +45,7 @@
 * [Exercise Thumbnail](Exercise-Thumbnail)
 ## Bookmarks
 * [Creating Bookmarks](Creating-Bookmarks)
+* [Deleting Bookmarks](Deleting-Bookmarks)
 * [Filtering Bookmarks](Filtering-Bookmarks)
 ## Training
 * [Starting Training](Starting-Training)
