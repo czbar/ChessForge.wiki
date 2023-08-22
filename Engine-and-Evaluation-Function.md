@@ -10,13 +10,13 @@ The engine returns a number of top lines for the side on the move as specified i
 
 &nbsp;
 
-In any position selected in the Study or Games view, you can choose from the context menu (right click) functions to Evaluate Position (green below) or Evaluate Line (purple below).
+In any position selected in the Study or Games view (red below), you can choose from the Right Click Menu functions to `Evaluate Position` (green below) or `Evaluate Line` (blue below).
 
-<img src="https://user-images.githubusercontent.com/110824781/215479600-3b1dbd05-33d3-4a60-8543-c36bf1509636.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/4b73c9ee-352b-4d15-af54-601d305b5d12" Width=1000 />
 
 &nbsp;
 
-This will populate the `Ev` column of the Scoresheet for the current move (green below) or, in the case of the line evaluation, for all moves starting from the current one (purple below):
+This will populate the `Ev` column of the Scoresheet for the current move (green below) or, in the case of the line evaluation, for all moves starting from the current one (blue below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215481437-a5b6d353-6eb4-477a-b604-f34568ca1767.png" Width=600 />
 
