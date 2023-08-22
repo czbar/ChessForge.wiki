@@ -8,7 +8,9 @@ When Chess Forge is open Bookmarks for all chapters are shown. To filter for a s
 
 &nbsp;
 
-Chess Forge will display Bookmarks from the selected chapter. The filter is valid for the whole session or till the user changes it. Once the program is closed the filter is reset.
+Chess Forge will display Bookmarks from the selected chapter only (red below). The filter is valid for the whole session or till the user changes it. Once the program is closed the filter is reset.
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/da99fe27-0a00-4838-9873-2a5a0e8d3151" Width=800 />
 
 &nbsp;
 
