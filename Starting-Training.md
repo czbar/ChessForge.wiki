@@ -1,14 +1,19 @@
-You can start training as any side from any position in the Study Tree, Game, Exercise or Bookmark. Simply, find the move leading to the position you want to train from and use right click menu to select Start Training from Here (red below):
+### Starting training in Study, Game or Exercise:
 
-<img src="https://user-images.githubusercontent.com/110824781/216203078-bf332f76-4607-4471-8c48-ad44e9d48de7.png" Width=800 />
+You can start training as any side from any position in the Study Tree, Game or Exercise. Simply, find the move leading to the position you want to train from and use Right Click Menu to select `Start Training from Here` (red below):
+
+<img src="https://user-images.githubusercontent.com/110824781/216203078-bf332f76-4607-4471-8c48-ad44e9d48de7.png" Width=700 />
 &nbsp;
 
-<img src="https://user-images.githubusercontent.com/110824781/216214476-2a2603dc-e359-484b-9f8c-2a51d8a45e14.png" Width=800 />
+<img src="https://user-images.githubusercontent.com/110824781/216214476-2a2603dc-e359-484b-9f8c-2a51d8a45e14.png" Width=700 />
 &nbsp;
 
-<img src="https://user-images.githubusercontent.com/110824781/216214778-b4c1b404-1b69-4e03-8287-385c9b8ae862.png" Width=800 />
+<img src="https://user-images.githubusercontent.com/110824781/216214778-b4c1b404-1b69-4e03-8287-385c9b8ae862.png" Width=00 />
 &nbsp;
 
+### Starting training in Bookmarks:
+
+You can start training from the startign position of a specific bookmark. Simply, find the bookmark and use Right Click Menu to select `Start Training from This Bookmark` (red below):
 <img src="https://github.com/czbar/ChessForge/assets/110824781/371bdca6-5ab8-49cb-b671-7db665230aae" Width=900 />
 
 &nbsp;
