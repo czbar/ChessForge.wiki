@@ -44,7 +44,7 @@
 * [Importing Exercises](Importing-Exercises)
 * [Exercise Thumbnail](Exercise-Thumbnail)
 ## Bookmarks
-* [Creating Bookmarks](Crating-Bookmarks)
+* [Creating Bookmarks](Creating-Bookmarks)
 * [Filtering Bookmarks](Filtering-Bookmarks)
 ## Training
 * [Starting Training](Starting-Training)
