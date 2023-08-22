@@ -6,6 +6,8 @@ You can start training as any side from any position in the Study Tree, Game, Ex
 
 <img src="https://user-images.githubusercontent.com/110824781/216214778-b4c1b404-1b69-4e03-8287-385c9b8ae862.png" Width=700 />
 
+<img src="https://github.com/czbar/ChessForge/assets/110824781/371bdca6-5ab8-49cb-b671-7db665230aae" Width=700 />
+
 &nbsp;
 
 Once the Training session starts you can make your move (see [Playing in Training Mode](Playing-in-Training-Mode))
