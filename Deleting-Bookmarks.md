@@ -2,7 +2,7 @@
 
 Select the required bookmark (green below) and in the Right Click Menu use `Delete This Bookmark` option (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/5364d975-4f1d-42f6-a0f5-a32db4fa2d68" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3f49d3e4-cd77-4d22-890a-0e9ae5b42a93" Width=900 />
 
 &nbsp;
 
