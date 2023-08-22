@@ -1,4 +1,4 @@
-In the Study, Games and Exercises views, you can turn on the engine analysis by clicking the Engine On/Off button. The distribution package of Chess Forge by default installs the Stockfish engine. If desired, the user can [connect Chess Forge to another engine](Connecting-Chess-Forge-to-Engine).
+In the Study, Games and Exercises views, you can turn on the engine analysis by clicking the `Engine` On/Off button (red below). The distribution package of Chess Forge by default installs the Stockfish engine. If desired, the user can [connect Chess Forge to another engine](Connecting-Chess-Forge-to-Engine).
 
 <img src="https://user-images.githubusercontent.com/110824781/215466878-071234bd-4f15-49f2-a58e-e29d681dac85.png" Width=1000 />
 
