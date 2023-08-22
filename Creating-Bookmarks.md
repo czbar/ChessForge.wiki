@@ -4,7 +4,7 @@ To create a bookmark go the required position in a Study, Game or Exercise (gree
 
 &nbsp;
 
-The bookmark is created and can be viewed in the Bookmark section (red below):
+The bookmark is created and can be viewed in the Bookmarks section (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/023a40af-9bf8-41c6-bfb2-bace7ea466b4" Width=800 />
 
