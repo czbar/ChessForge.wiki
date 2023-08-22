@@ -1,4 +1,4 @@
-# Deleting a specific bookmark
+### Deleting a specific bookmark
 
 Select the required bookmark (green below) and in the Right Click Menu use `Delete This Bookmark` option (red below):
 
@@ -6,8 +6,7 @@ Select the required bookmark (green below) and in the Right Click Menu use `Dele
 
 &nbsp;
 
-# Deleting all bookmarks
-
+### Deleting all bookmarks
 
 Using the Right Click Menu select `Delete All Bookmarks` option (red below):
 
