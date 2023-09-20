@@ -2,6 +2,8 @@
 
 This is an example of how to implement Undo for a Workbook operation. We will implement Undo for `Copy and Move Articles between Chapters`.
 
+Note that implementing Undo for Edit operations is analogous but using `EditOperations`, `EditOperationsManager` etc.  
+
 ## Step 1: Add New Operation Type 
 
 Insert a new operation type enums in `WorkbookOperations.cs`:
@@ -20,3 +22,7 @@ At the point where the Copy/Move operation takes place:
 ## Step 3: Implement the Undo method
 
 In the `Undo()` method of `WorkbookOperationsManager.cs` implement the logic for undoing the operation. Typically, it will be a call to another method taking the stored operation's data as parameters.
+
+![image](https://github.com/czbar/ChessForge/assets/7270924/57af1917-3f8b-44b5-8409-08ef92fba137)
+
+Implementation of the `UndoMoveArticles()` and `UndoCopyArticles()` will cast the second parameter to `List<ArticleListItem>` which is the type of object that was stored with the oparation when Undo data was collected in step 1.
