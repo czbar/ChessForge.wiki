@@ -16,3 +16,7 @@ At the point where the Copy/Move operation takes place:
 3. Push the created instance on the `OpsManager's` stack.
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/a094936b-0d09-46fd-8361-f4a24743fa1f)
+
+## Step 3: Implement the Undo method
+
+In the `Undo()` method of `WorkbookOperationsManager.cs` implement the logic for undoing the operation. Typically, it will be a call to another method taking the stored operation's data as parameters.
