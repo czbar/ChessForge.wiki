@@ -1,12 +1,12 @@
 # Workbook Operations
 
-This is an example of how to implement Undo for a Workbook operation. We will implement Undo for `Copy and Move Articles between Chapters`.
+This is an example of how to implement `Undo` for a new Workbook operation. We will implement Undo for `Copy and Move Articles between Chapters`.
 
 Note that implementing Undo for Edit operations is analogous but using `EditOperations`, `EditOperationsManager` etc.  
 
 ## Step 1: Add New Operation Type 
 
-Insert a new operation type enums in `WorkbookOperations.cs`:
+Insert a new operation type enum in `WorkbookOperations.cs`:
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/7949c641-d38d-4916-b29c-f58c5478cce7)
 
@@ -25,4 +25,10 @@ In the `Undo()` method of `WorkbookOperationsManager.cs` implement the logic for
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/57af1917-3f8b-44b5-8409-08ef92fba137)
 
-Implementation of the `UndoMoveArticles()` and `UndoCopyArticles()` will cast the second parameter to `List<ArticleListItem>` which is the type of object that was stored with the oparation when Undo data was collected in step 1.
+Implementation of the `UndoMoveArticles()` and `UndoCopyArticles()` methods will cast the second parameter to `List<ArticleListItem>` which is the type of object that was stored with the oparation when Undo data was collected in step 1.
+
+## Step 4: Add postprocessing
+
+If required, postprocessing logic can be added to the `UndoWorkbookOperation()` method in `MainWindowMenuEvents.cs`
+
+![image](https://github.com/czbar/ChessForge/assets/7270924/9d29f227-b294-4108-b40f-adfc4de88aba)
