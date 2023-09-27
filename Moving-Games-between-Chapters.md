@@ -13,4 +13,7 @@ In the Game view open the specific game and select `Move Game to Chapter` from t
 
 ## Moving multiple games to another chapter
 
+In Study, Game or Exercise view identify a position present in all the games you want to move to another chapter. In our example, we have a workbook with just one chapter with 827 games of Fisher. We want to create a new chapter and move all the games where the Sicilian Defence was played. We found one game in this opening and highlight the move 1... c5 which determines our opening (green below). Using the right click menu we select Find Identical Position option (alternatively the shortcut F3 can be used):
+
 ![image](https://github.com/czbar/ChessForge/assets/110824781/9d164486-5143-469d-9bed-088f17a5c080)
+
