@@ -43,5 +43,5 @@ Once all the required games are selected press OK (yellow above). System will op
 
 System created a new chapter (red below) and moved 258 games there (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/fa0318e6-5962-4fbf-b331-0176f6825281" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/fa0318e6-5962-4fbf-b331-0176f6825281" Width=600 />
 
