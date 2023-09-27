@@ -34,7 +34,7 @@
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Evaluating Games in a Chapter](Evaluating-Games-in-a-Chapter)
 * [Game Thumbnail](Game-Thumbnail)
-* [Moving Games between Chapters}(Moving-Games-between-Chapters)
+* [Moving Games between Chapters](Moving-Games-between-Chapters)
 ## Exercises
 * [Navigating Exercises](Navigating-Exercises)
 * [Exercises View](Exercises-View)
