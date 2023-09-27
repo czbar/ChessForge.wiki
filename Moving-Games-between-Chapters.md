@@ -29,9 +29,18 @@ Use tick boxes to select all the games you need:
 * global check box (red below) will select/deselect all found games
 * chapter check box (blue below) will select/deselect all games found in specific chapter
 * game check box (green below) will select/deselect a specific game
-If you have many chapters with many games you can double click on the Chapter name (purple below) to collapse/expand the games in that chapter:
+If you have many chapters with many games you can double click on the Chapter name (purple below) to collapse/expand the games in that chapter:  
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/f99f10f9-a763-4572-868a-0d8eba81f6c5" Width=700 />
+
+&nbsp;
+
+If the chapter is collapsed the chapter tick box indicates how the games in this chapter are selected:
+* tick in a grey square indicates that some games in the chapter are selected (red below)
+* tick in a white square indicates that all games in the chapter are selected (blue below)
+* empty white square indicates that no games in the chapter are selected
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/4238227c-91b9-4ebd-8561-08785e4a7b3b)
 
 &nbsp;
 
