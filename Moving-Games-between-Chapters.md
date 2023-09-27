@@ -25,6 +25,15 @@ Use tick boxes to select all the games you need:
 * game check box (green below) will select/deselect a specific game
 If you have many chapters with many games you can double click on the Chapter name (purple below) to collapse/expand the games in that chapter:
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/a22b1600-0b07-4d56-a2ca-8ebf1fafb511)
+![image](https://github.com/czbar/ChessForge/assets/110824781/f99f10f9-a763-4572-868a-0d8eba81f6c5)
+
+Once all the required games are selected press OK (yellow above). System will open the `Select Chapters` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (red below):
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/6a342159-1d6a-4179-8a37-03f270c999f5)
+
+System created a new chapter (red below) and moved 258 games there (green below):
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/fa0318e6-5962-4fbf-b331-0176f6825281)
+
 
 
