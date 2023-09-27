@@ -2,7 +2,7 @@
 
 In the Game view open the specific game and select `Move Game to Chapter` from the right click menu
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/8cd3e69f-98ce-4474-9f53-ba4054c141de)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8cd3e69f-98ce-4474-9f53-ba4054c141de" Width=800 />
 
 `Select Chapter` dialog box will open. Choose the required chapter (blue below) or use `Create New Chapter` option (red below):
 
@@ -13,11 +13,11 @@ In the Game view open the specific game and select `Move Game to Chapter` from t
 
 In Study, Game or Exercise view identify a position present in all the games you want to move to another chapter. In our example, we have a workbook with just one chapter with 827 games of Fisher. We want to create a new chapter and move all the games where the Sicilian Defence was played. We found one game in this opening and highlight the move 1... c5 which determines our opening (green below). Using the right click menu we select Find Identical Position option (alternatively the shortcut F3 can be used):
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/9d164486-5143-469d-9bed-088f17a5c080)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/9d164486-5143-469d-9bed-088f17a5c080" Width=800 />
 
 Chess Forge found 258 games (green below). Use Move or Copy option (red below) to move or copy the games to another chapter:
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/f24fb119-5591-40e1-aca0-86d608815b23)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/f24fb119-5591-40e1-aca0-86d608815b23" Width=800 />
 
 Use tick boxes to select all the games you need:
 * global check box (red below) will select/deselect all found games
@@ -25,15 +25,13 @@ Use tick boxes to select all the games you need:
 * game check box (green below) will select/deselect a specific game
 If you have many chapters with many games you can double click on the Chapter name (purple below) to collapse/expand the games in that chapter:
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/f99f10f9-a763-4572-868a-0d8eba81f6c5)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/f99f10f9-a763-4572-868a-0d8eba81f6c5" Width=800 />
 
 Once all the required games are selected press OK (yellow above). System will open the `Select Chapters` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (red below):
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/6a342159-1d6a-4179-8a37-03f270c999f5)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/6a342159-1d6a-4179-8a37-03f270c999f5" Width=800 />
 
 System created a new chapter (red below) and moved 258 games there (green below):
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/fa0318e6-5962-4fbf-b331-0176f6825281)
-
-
+<img src="https://github.com/czbar/ChessForge/assets/110824781/fa0318e6-5962-4fbf-b331-0176f6825281" Width=800 />
 
