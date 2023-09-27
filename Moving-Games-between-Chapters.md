@@ -1,4 +1,4 @@
-# Moving a single game to another chapter
+### Moving a single game to another chapter
 
 In the Game view open the specific game and select `Move Game to Chapter` from the right click menu
 
