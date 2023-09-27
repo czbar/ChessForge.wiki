@@ -6,7 +6,7 @@ In the Game view open the specific game and select `Move Game to Chapter` from t
 
 `Select Chapter` dialog box will open. Choose the required chapter (blue below) or use `Create New Chapter` option (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/680350c7-604c-47a3-9f38-73a346ac23bf" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/680350c7-604c-47a3-9f38-73a346ac23bf" Width=300 />
 
 
 
