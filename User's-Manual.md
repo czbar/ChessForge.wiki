@@ -3,6 +3,7 @@
 ## Application
 * [User Interface](Graphical-User-Interface)
 * [Application Options](Application-Options-Dialog)
+* [Engine Options](Engine-Options-Dialog)
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
 ## Workbooks
 * [Opening a Workbook](Opening-a-Workbook)
