@@ -9,4 +9,5 @@ The parameters of the detection can be edited in the `Blunder Detection` dialog.
 
 When the program detects a blunder, it will indicate it with a red double question mark.
 
+![image](https://github.com/czbar/ChessForge/assets/7270924/77670402-1746-48cc-90fb-37e4202d17c8)
 
