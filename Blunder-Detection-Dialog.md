@@ -1,6 +1,6 @@
 During game or line evaluation, Chess Forge can perform blunder detection. The program looks for moves after which evaluation of the position of the player making the move substantially deteriorates.
 
-The parameters of the detection can be edited in the `Blunder Detection` dialog.
+The parameters of the detection can be edited in the Blunder Detection dialog (`View->Blunder Detection...` from the main menu).
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/1ba48ba8-6b7c-4ea3-80eb-2c984c7a2d50)
 
