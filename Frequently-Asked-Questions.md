@@ -51,4 +51,4 @@ Absolutely, the Stockfish engine is included in the distribution. You can turn i
 
 Yes, but be aware that the files will be adapted to Chess Forge's format which is an extension of PGN. If the PGN file you are opening is not already in the Chess Forge format, the program will offer to create a Workbook from the file's content.  Compared with the original file, the Workbook will have some extra entries (e.g., a new "game" that serves to identify the file as Chess Forge's workbook) and some additional headers in individual games (e.g., unique identifiers that support cross-linking of various content) while some header items may be dropped.
 
-Conversely, PGN files (i.e., Workbooks) created by Chess Forge can be viewed in various PGN viewers or uploaded to chess web sites accepting PGN. Some Chess Forge specific content may be dropped, though.                
+Conversely, PGN files (i.e., Workbooks) created by Chess Forge can be viewed in various PGN viewers or uploaded to chess web sites accepting PGN. Naturally, some Chess Forge specific content will be ignored by those tools.                
