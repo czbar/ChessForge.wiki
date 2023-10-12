@@ -25,7 +25,7 @@ Chess Forge found 258 games (green below). Use Move or Copy option (red below) t
 
 &nbsp;
 
-Use tick boxes to select all the games you need:
+Use check boxes to select all the games you need:
 * global check box (red below) will select/deselect all found games
 * chapter check box (blue below) will select/deselect all games found in specific chapter
 * game check box (green below) will select/deselect a specific game
