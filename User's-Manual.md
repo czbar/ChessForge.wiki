@@ -9,6 +9,7 @@
 ## Workbooks
 * [Opening a Workbook](Opening-a-Workbook)
 * [Importing a Workbook](Importing-a-Workbook)
+* [Online Library](Online-Library)
 * [Workbook Structure: Chapters, Intro, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Intro,-Study-Tree,-Games,-Exercises)
 * [Workbook Options](Workbook-Options)
 ## Main Views
