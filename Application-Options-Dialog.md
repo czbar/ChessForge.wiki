@@ -30,7 +30,7 @@ This dialog allows you to set application-wide configuration parameters.
 
 # Engine Options Button
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/473b4f0d-4e73-4d7f-89c6-4ac67ebab491" Width=700 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/473b4f0d-4e73-4d7f-89c6-4ac67ebab491" Width=600 />
 
 ### Engine Executable
 
