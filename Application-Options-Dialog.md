@@ -6,7 +6,7 @@ To open Application Option select `View > Application Options` (red below):
 
 This dialog allows you to set application-wide configuration parameters.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/d0afef89-c23d-4497-a981-81cced8b7380)" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/d0afef89-c23d-4497-a981-81cced8b7380)" Width=400 />
 
 # Language / Notation
 
