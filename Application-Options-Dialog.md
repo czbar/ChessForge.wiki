@@ -8,6 +8,22 @@ This dialog allows you to set application-wide configuration parameters.
 
 ![image](https://user-images.githubusercontent.com/7270924/236558274-7875cc76-aa94-41e1-a1be-c147e7db8615.png)
 
+# Language / Notation
+
+**Language list** - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
+
+**Use Figurines** - the program will use Unicode symbols for the pieces rather than letters: ♖♘♗♕♔
+
+# Views
+
+**Show Moves at Fork** - whether to show a helper table (a.k.a. `EdytaMatrix`) with options when there are more 2 branches in the variation tree at the selected move.
+
+# Move Replay
+
+**Auto Speed** - the pace at which the game is auto-replayed (e.g., after the user double clicks a move in the Scoresheet)
+
+**Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
+
 # Engine Executable
 
 Click on the ellipsis button to open a dialog that will allow you to select the engine executable.
@@ -25,22 +41,6 @@ Click on the ellipsis button to open a dialog that will allow you to select the 
 **Thread Count** - number of threads used by the engine. Most engines will perform best if this is equals the number of cores on the PC.
 
 **Hash Table** - memory size to use by the engine for caching.
-
-# Move Replay
-
-**Auto Speed** - the pace at which the game is auto-replayed (e.g., after the user double clicks a move in the Scoresheet)
-
-**Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
-
-# Language / Notation
-
-**Language list** - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
-
-**Use Figurines** - the program will use Unicode symbols for the pieces rather than letters: ♖♘♗♕♔
-
-# Views
-
-**Show Moves at Fork** - whether to show a helper table (a.k.a. `EdytaMatrix`) with options when there are more 2 branches in the variation tree at the selected move.
 
 ![image](https://user-images.githubusercontent.com/7270924/236580779-35a9d3c5-ad4c-4277-aa85-6a776acf942b.png)
 
