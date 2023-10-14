@@ -44,7 +44,7 @@ Click on the ellipsis button to open a dialog that will allow you to select the 
 
 ### During a Game
 
-**Time per Move ** - time, in seconds, that the engine will use to search for the best move while playing a game against the user. 
+**Time per Move** - time, in seconds, that the engine will use to search for the best move while playing a game against the user. 
 
 **Selection Accuracy and Centipawn Range** - this parameter can be set up using Selection Accuracy slider or Centipawn Range box (change in one adjusts the other). It represents the range of best moves the engine randomly selects while playing. For example, selection Accuracy 100% (Centipawn Range 0) forces the engine to always play the best move. Default setup Centipawn Range 32 will force the computer to select randomly any move within 0.32 from the best evaluation move (e.g. if the best move has evaluation +2.00 the computer can play any move evaluated from the range 1.68 to 2.00)
 
