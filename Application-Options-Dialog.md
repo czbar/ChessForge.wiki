@@ -6,7 +6,7 @@ To open Application Option select `View > Application Options` (red below):
 
 This dialog allows you to set application-wide configuration parameters.
 
-![image](https://user-images.githubusercontent.com/7270924/236558274-7875cc76-aa94-41e1-a1be-c147e7db8615.png)
+![image](https://github.com/czbar/ChessForge/assets/110824781/d0afef89-c23d-4497-a981-81cced8b7380)
 
 # Language / Notation
 
@@ -18,12 +18,15 @@ This dialog allows you to set application-wide configuration parameters.
 
 **Show Moves at Fork** - whether to show a helper table (a.k.a. `EdytaMatrix`) with options when there are more 2 branches in the variation tree at the selected move.
 
+**Sound On** - to turn the sound on/off when making moves
+
 # Move Replay
 
 **Auto Speed** - the pace at which the game is auto-replayed (e.g., after the user double clicks a move in the Scoresheet)
 
 **Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
 
+# Engine Options 
 # Engine Executable
 
 Click on the ellipsis button to open a dialog that will allow you to select the engine executable.
