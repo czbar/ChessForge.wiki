@@ -5,6 +5,7 @@
 * [Application Options](Application-Options-Dialog)
 * [Engine Options](Engine-Options-Dialog)
 * [Blunder Detection](Blunder-Detection-Dialog)
+* [Manage Chapter](Manage-Chapter-Dialog)
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
 ## Workbooks
 * [Opening a Workbook](Opening-a-Workbook)
