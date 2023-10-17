@@ -19,6 +19,7 @@ This dialog allows you to set application-wide configuration parameters.
 **Show Moves at Fork** - whether to show a helper table (a.k.a. `EdytaMatrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
 <img src="https://user-images.githubusercontent.com/7270924/236580779-35a9d3c5-ad4c-4277-aa85-6a776acf942b.png" Width=600 />
+
 &nbsp;
 
 **Sound on** - whether to play move sounds. 
