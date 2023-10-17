@@ -6,7 +6,7 @@ It can be opened from `Main Menu` or from Application Options dialog using `Engi
 
 &nbsp;
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/473b4f0d-4e73-4d7f-89c6-4ac67ebab491" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/c7a365cf-406c-4eaf-b1a4-bb262bdd6b46" Width=600 />
 
 ### Engine Executable
 
