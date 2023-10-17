@@ -10,7 +10,7 @@ This dialog allows you to set application-wide configuration parameters.
 
 ## Language / Notation
 
-### Language list - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
+**Language list** - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
 
 **Use Figurines** - the program will use Unicode symbols for the pieces rather than letters: ♖♘♗♕♔
 
@@ -22,13 +22,13 @@ This dialog allows you to set application-wide configuration parameters.
 
 **Sound on** - whether to play move sounds. 
 
-# Move Replay
+## Move Replay
 
 **Auto Speed** - the pace at which the game is auto-replayed (e.g., after the user double clicks a move in the Scoresheet)
 
 **Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
 
-# Engine Options Button
+## Engine Options Button
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/473b4f0d-4e73-4d7f-89c6-4ac67ebab491" Width=600 />
 
