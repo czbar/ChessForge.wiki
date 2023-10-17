@@ -4,13 +4,13 @@ To open a Workbook, select `File -> Open Workbook` from the Main Menu:
 
 &nbsp;
 
-The standard `Open File` dialog will be invoked. You can open 3 types of files.
+The standard `Open File` dialog will be invoked. You can open 2 types of files.
 
-# Chess Forge Workbook
+## Chess Forge Workbook
 
 Most of the time, you will want to open a regular Chess Forge Workbook.  A Chess Forge Workbook has extension `.pgn` and contains special headers that identify the file as a Workbook. See [Chess Forge File Format](Chess-Forge-File-Format) for technical details.
 
-# Generic PGN File
+## Generic PGN File
 
 If you selected a non-ChessForge, "generic" PGN file, the program would identify all games in the file and display them in a selectable list. 
 
