@@ -1,10 +1,6 @@
-You can automatically generate Study Tree for a specific chapter from the chapter games as well as sort the games. To do this, run `Manage Chapter` (red below) in the Main Menu:
+The `Manage Chapter` function (red below) enables you sort the chapter games and create chapter specific Study Tree from those games:
 
 ![image](https://github.com/czbar/ChessForge/assets/110824781/89a2807a-718e-4566-87a1-3de99a030c6e)
-
-
-
-The `File -> Manage Chapter` menu option invokes the dialog allowing the user to manage some aspects of the current chapter.
 
 
 
