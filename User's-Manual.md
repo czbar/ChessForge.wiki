@@ -7,7 +7,6 @@
 * [Engine Options](Engine-Options)
 * [Blunder Detection](Blunder-Detection)
 * [Analysis Engine](Analysis-Engine)
-* [Manage Chapter](Manage-Chapter-Dialog)
 ## Workbooks
 * [Opening a Workbook](Opening-a-Workbook)
 * [Importing a Workbook](Importing-a-Workbook)
@@ -22,6 +21,9 @@
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
 * [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
 * [Managing Duplicate Positions](Identical-Positions)
+## Chapter
+* [Manage Chapter](Manage-Chapter-Dialog)
+
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
