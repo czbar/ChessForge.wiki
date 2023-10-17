@@ -16,7 +16,7 @@ This dialog allows you to set application-wide configuration parameters.
 
 ## Engine Options Button
 
-See [Engine Options](Engine-Options-Dialog)
+See [Engine Options](Engine-Options)
 
 ## Views
 
