@@ -12,13 +12,17 @@ Most of the time, you will want to open a regular Chess Forge Workbook.  A Chess
 
 ## Generic PGN File
 
-If you selected a non-ChessForge, "generic" PGN file, the program would identify all games in the file and display them in a selectable list. 
+If you selected a non-ChessForge, "generic" PGN file, the program would identify all games and exercises in the file and display them in a selectable list. 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8f472da9-9f85-478c-a7e3-3db461845b86" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b2bf3ad6-f732-4408-aa84-5a329cfdf974" Width=600 />
 
 &nbsp;
 
-The games that you select will be merged into a single Study variation tree. A Workbook will be created with one chapter containing the just created Study tree.
+The games and exercises you select will be added to the Games and Exercises in a new Workbook (green below). You can use `Manage Chapter` (red below) to create Study Tree from the games, see [Manage Chapter](Manage-Chapter) for more details:
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/9ef5b658-8074-4a02-b77c-5a82ab7c604d" Width=600 />
+
+
 
 Note that you will be able to access the original file again (through other menus from the Chapters View) and import other games from it into your Workbook as Model Games or Exercises.
  
