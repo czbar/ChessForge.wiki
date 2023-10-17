@@ -1,4 +1,4 @@
-It can be opened from `Main Menu` or from Application Options dialog using `Engine Options` button:
+This dialog can be opened from `Main Menu` or from Application Options dialog using `Engine Options` button:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/9f67a250-cb4b-4efc-87b3-f97e77db6b4d" Width=200 />
 
