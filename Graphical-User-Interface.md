@@ -14,12 +14,13 @@ This is always visible, showing the position selected in the `Main View`, or the
 
 ### Main View
 
-Most of the user interactions will occur in this tabbed view. There 5 types of views that can be opened here:
+Most of the user interactions will occur in this tabbed view. There 6 types of views that can be opened here:
 * Chapters
 * Study
 * Games
 * Exercises
 * Bookmarks
+* Intro - this view is optional and will only exist when
 
 When the application switches to the [Training mode](Playing-in-Training-Mode), all these views will be hidden and the Training view will be shown instead.
 
