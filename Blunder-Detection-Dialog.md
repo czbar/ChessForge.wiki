@@ -11,6 +11,7 @@ The parameters of the detection can be edited in the `Blunder Detection` dialog:
 * `Evaluation Drop` is the deterioration of the evaluation, in centipawns, that will trigger the detection. For example, if this value is 200 centipawns (i.e., 2 pawns) and after the move the player's position evaluation drops by 2 or more (e.g. from 2.5 to 0.4 for White or from -2.5 to -0.4 for Black),
 the move will be considered a blunder.
 &nbsp;
+
 * `No Detection Beyond` is the threshold, in centipawns, beyond which the above logic will be ignored. For example, if this value is 500 centipawns (i.e., 5 pawns) and after the move the player's position evaluation drops by 2 or more (e.g. from 10 to 6 for White or from -10 to -6 for Black), the detection will not be triggered. This is to prevent unnecessary detections where despite the drop in evaluation, the position remains clearly winning (or losing).
 
 When the program detects a blunder, it will indicate it with a red double question mark.
