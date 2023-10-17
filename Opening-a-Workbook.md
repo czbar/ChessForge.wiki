@@ -2,6 +2,8 @@ To open a Workbook, select `File -> Open Workbook` from the Main Menu:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/a0e9d1ad-e980-4aa2-9545-2d83889bb7d4" Width=250 />
 
+&nbsp;
+
 The standard `Open File` dialog will be invoked. You can open 3 types of files.
 
 # Chess Forge Workbook
