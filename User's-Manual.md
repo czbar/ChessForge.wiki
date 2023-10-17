@@ -4,8 +4,8 @@
 * [User Interface](Graphical-User-Interface)
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
 * [Application Options](Application-Options-Dialog)
-* [Engine Options](Engine-Options-Dialog)
-* [Blunder Detection](Blunder-Detection-Dialog)
+* [Engine Options](Engine-Options)
+* [Blunder Detection](Blunder-Detection)
 * [Analysis Engine](Analysis-Engine-Dialog)
 * [Manage Chapter](Manage-Chapter-Dialog)
 ## Workbooks
