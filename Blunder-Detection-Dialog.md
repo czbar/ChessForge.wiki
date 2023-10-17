@@ -2,9 +2,11 @@ During game or line evaluation, Chess Forge can perform blunder detection. The p
 
 The parameters of the detection can be edited in the `Blunder Detection` dialog:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/66b8a1ee-c170-4c1f-a57a-83dac70666cc" Width=350 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/66b8a1ee-c170-4c1f-a57a-83dac70666cc" Width=250 />
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/c762471c-7890-47bc-becd-0a39c21313aa" Width=350 />
+
+&nbsp;
 
 * `Evaluation Drop` is the deterioration of the evaluation, in centipawns, that will trigger the detection. For example, if this value is 200 centipawns (i.e., 2 pawns) and after the move the White player's position evaluation drops from 2.5 to 0.4 (or from -2.5 to -0.4 for Black), the move will be considered a blunder. 
 * `No Detection Beyond` is the threshold, in centipawns, beyond which the above logic will be ignored. For example, if this value is 500 centipawns (i.e., 5 pawns) and after the move the White player's position evaluation drops from 10 to 6 (or from -10 to -6 for Black), the detection will not be triggered. This is to prevent unnecessary detections where despite the drop in evaluation, the position remains clearly winning (or losing).
