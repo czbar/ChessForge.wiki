@@ -12,4 +12,4 @@ In the `Open` dialog point to the engine executable and click `Open` (red below)
 
 &nbsp;
 
-For more details with a specific example check [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
+For more details with a specific example check [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine).
