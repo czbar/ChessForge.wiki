@@ -6,6 +6,7 @@ In our example, Leela Engine files are saved in `C:\Leela`
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6fbe3a12-f472-4d76-8a6f-d29ddfd273bb)" Width = 500 />
 
+&nbsp;
 
 **2. In the `Application Options` dialog, click the three dots button in the `Engine Executable` box, point to the engine executable and click `Open` (red below)**:
 
