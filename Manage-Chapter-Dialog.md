@@ -10,4 +10,6 @@ Note that choosing this option will overwrite the existing Study.
 
 ## Sort Games
 
-The user may want to sort games in the current chapter for easier browsing.  One can select a field to sort by as well as the sorting direction.     
+The user may want to sort games in the current chapter for easier browsing:
+* `Sort By` - select Date, ECO, White Name or Black Name option
+* `Direction` - select Ascending or Descending order
