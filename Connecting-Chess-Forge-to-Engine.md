@@ -8,7 +8,9 @@ In our example, Leela Engine files are saved in `C:\Leela`
 
 &nbsp;
 
-** Use `Engine Executable` in the `Application Options` dialog:
+**2. Evoke `Open` dialog**
+
+This can be done using `Engine Executable` in the `Application Options` dialog:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/eea2a8b9-fcf4-4f0b-9af2-6a0b38a161a6)" Width = 200 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/b38780e7-9e06-47e8-bfbd-0bdfc2ee04d1)" Width = 400 />
