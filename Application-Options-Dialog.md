@@ -8,13 +8,13 @@ This dialog allows you to set application-wide configuration parameters.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/d0afef89-c23d-4497-a981-81cced8b7380)" Width=400 />
 
-# Language / Notation
+## Language / Notation
 
-**Language list** - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
+### Language list - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
 
 **Use Figurines** - the program will use Unicode symbols for the pieces rather than letters: ♖♘♗♕♔
 
-# Views
+## Views
 
 **Show Moves at Fork** - whether to show a helper table (a.k.a. `EdytaMatrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
