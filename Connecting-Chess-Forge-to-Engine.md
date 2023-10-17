@@ -8,7 +8,7 @@ In our example, Leela Engine files are saved in `C:\Leela`
 
 &nbsp;
 
-**2. In the `Application Options` dialog, click the three dots button in the `Engine Executable` box, point to the engine executable and click `Open` (red below)**:
+**2. In the `Application Options` dialog, click the three dots button in the `Engine Executable` box (alternatively you can run Analysis Engine from Main Menu), point to the engine executable and click `Open` (red below)**:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/eea2a8b9-fcf4-4f0b-9af2-6a0b38a161a6)" Width = 200 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/b38780e7-9e06-47e8-bfbd-0bdfc2ee04d1)" Width = 400 />
