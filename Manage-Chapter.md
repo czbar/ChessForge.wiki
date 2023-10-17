@@ -2,9 +2,11 @@ The `Manage Chapter` function (red below) enables you sort the chapter games and
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/89a2807a-718e-4566-87a1-3de99a030c6e" Width=300 />
 
+&nbsp;
+
 Populate the options as required:
 
-<img src="https://github.com/czbar/ChessForge/assets/7270924/5109c10a-0a80-48ba-b196-0882a0fc40ed" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/7270924/5109c10a-0a80-48ba-b196-0882a0fc40ed" Width=500 />
 
 &nbsp;
 
