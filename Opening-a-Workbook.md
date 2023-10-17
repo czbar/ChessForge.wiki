@@ -14,7 +14,7 @@ Most of the time, you will want to open a regular Chess Forge Workbook.  A Chess
 
 If you selected a non-ChessForge, "generic" PGN file, the program would identify all games and exercises in the file and display them in a selectable list. 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/b2bf3ad6-f732-4408-aa84-5a329cfdf974" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b2bf3ad6-f732-4408-aa84-5a329cfdf974" Width=800 />
 
 &nbsp;
 
