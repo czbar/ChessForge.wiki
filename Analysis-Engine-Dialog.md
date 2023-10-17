@@ -9,3 +9,7 @@ It can be accessed from `Main Menu` or from `Engine Executable` field in `Engine
 In the `Open` dialog point to the engine executable and click `Open` (red below)**:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width = 500 />
+
+&nbsp;
+
+For more details with a specific example check [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
