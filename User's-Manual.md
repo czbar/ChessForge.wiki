@@ -23,7 +23,6 @@
 * [Managing Duplicate Positions](Identical-Positions)
 ## Chapter
 * [Manage Chapter](Manage-Chapter)
-
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
