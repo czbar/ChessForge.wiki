@@ -6,7 +6,7 @@
 * [Application Options](Application-Options)
 * [Engine Options](Engine-Options)
 * [Blunder Detection](Blunder-Detection)
-* [Analysis Engine](Analysis-Engine-Dialog)
+* [Analysis Engine](Analysis-Engine)
 * [Manage Chapter](Manage-Chapter-Dialog)
 ## Workbooks
 * [Opening a Workbook](Opening-a-Workbook)
