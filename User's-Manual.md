@@ -3,7 +3,7 @@
 ## Application
 * [User Interface](Graphical-User-Interface)
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
-* [Application Options](Application-Options-Dialog)
+* [Application Options](Application-Options)
 * [Engine Options](Engine-Options)
 * [Blunder Detection](Blunder-Detection)
 * [Analysis Engine](Analysis-Engine-Dialog)
