@@ -1,11 +1,8 @@
-It can be opened from `Main Menu`:
+It can be opened from `Main Menu` or from Application Options dialog using `Engine Options` button:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/9f67a250-cb4b-4efc-87b3-f97e77db6b4d" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/9f67a250-cb4b-4efc-87b3-f97e77db6b4d" Width=250 />
 
-or from Application Options dialog using `Engine Options` button:
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/508d6cbb-6c2a-4c22-984e-9325dd951a64" Width=600 />
-
+<img src="https://github.com/czbar/ChessForge/assets/110824781/508d6cbb-6c2a-4c22-984e-9325dd951a64" Width=300 />
 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/473b4f0d-4e73-4d7f-89c6-4ac67ebab491" Width=600 />
