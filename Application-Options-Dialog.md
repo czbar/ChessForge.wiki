@@ -1,6 +1,6 @@
 To open Application Option select `View > Application Options` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/ef3a8341-85c3-4704-a99a-95cb1ed884aa" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/f4e86613-54b8-4201-ba24-5de98200ca56" Width=300 />
 
 &nbsp;
 
