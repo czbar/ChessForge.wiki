@@ -14,6 +14,10 @@ This dialog allows you to set application-wide configuration parameters.
 
 **Use Figurines** - the program will use Unicode symbols for the pieces rather than letters: ♖♘♗♕♔
 
+## Engine Options Button
+
+See [Engine Options](Engine-Options-Dialog)
+
 ## Views
 
 **Show Moves at Fork** - whether to show a helper table (a.k.a. `EdytaMatrix`) with options when there are more than 2 branches in the variation tree at the selected move.
@@ -29,7 +33,3 @@ This dialog allows you to set application-wide configuration parameters.
 **Auto Speed** - the pace at which the game is auto-replayed (e.g., after the user double clicks a move in the Scoresheet)
 
 **Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
-
-## Engine Options Button
-
-See [Engine Options](Engine-Options-Dialog)
