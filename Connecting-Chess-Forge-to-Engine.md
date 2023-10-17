@@ -8,13 +8,16 @@ In our example, Leela Engine files are saved in `C:\Leela`
 
 &nbsp;
 
-**2. In the `Application Options` dialog, click the three dots button in the `Engine Executable` box (alternatively you can run Analysis Engine from Main Menu), point to the engine executable and click `Open` (red below)**:
+**2. Evoke `Open` dialog using `Engine Executable` in the `Application Options` dialog or runing `Analysis Engine `from the Main Menu:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/eea2a8b9-fcf4-4f0b-9af2-6a0b38a161a6)" Width = 200 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/b38780e7-9e06-47e8-bfbd-0bdfc2ee04d1)" Width = 400 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width = 500 />
 
 &nbsp;
+
+), point to the engine executable and click `Open` (red below)**:
+
 
 In the `Help->About` dialog, you can check what engine Chess Forge is running. See the screenshots below for before (blue) and after (red) `About` dialog.
 
