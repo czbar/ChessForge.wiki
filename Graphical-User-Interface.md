@@ -1,6 +1,6 @@
 The main elements of the Chess Forge's application window are shown in the picture below:
 
-![image](https://github.com/czbar/ChessForge/assets/7270924/17c74843-c670-4508-9128-997e64c937ae)
+<img src="https://github.com/czbar/ChessForge/assets/7270924/17c74843-c670-4508-9128-997e64c937ae" Width=250 />
 
 ## Screen Components
 
@@ -20,7 +20,10 @@ Most of the user interactions will occur in this tabbed view. There 6 types of v
 * Games
 * Exercises
 * Bookmarks
-* Intro - this view is optional and will only exist when
+* Intro - this view is optional and will only exist when `Create Intro for This Chapter` is run in Chapter view (for more details see[Creating Chapter Intro](Creating-Chapter-Intro)):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ea5bbeb0-7544-4b0b-8c37-559c16474127" Width=250 />
+
 
 When the application switches to the [Training mode](Playing-in-Training-Mode), all these views will be hidden and the Training view will be shown instead.
 
