@@ -3,6 +3,7 @@
 ## Application
 * [User Interface](Graphical-User-Interface)
 * [Application Options](Application-Options-Dialog)
+* [Engine Options](Engine-Options-Dialog)
 * [Blunder Detection](Blunder-Detection-Dialog)
 * [Manage Chapter](Manage-Chapter-Dialog)
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
