@@ -56,10 +56,10 @@ When turned on, the program will keep automatically saving the currently open Wo
 
 The 3 icons here allow the user to increase or decrease the font size and also switch between the fixed and variable size. If the latter is selected, then the font of the text in variation trees will decrease for sidelines.  
 
+### Explorer On/Off
+
+Shows or hides the `Explorers` window along with the `Top Games` one.
+
 ### Engine On/Off
 
 The user can use this switch to turn the engine on or off when permitted (e.g., the program will not allow the user to turn the engine off during a game against it).
-
-### Explorers On/Off
-
-Shows or hides the `Explorers` window along with the `Top Games` one.
