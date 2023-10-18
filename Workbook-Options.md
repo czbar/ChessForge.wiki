@@ -4,7 +4,7 @@ To tailor the workbook to your preferences, you can utilize the `Workbook Option
 
 Adjust various settings to optimize your learning experience:
 
-<img src="https://user-images.githubusercontent.com/110824781/215365308-5d9b4ac4-b0df-4ada-ab97-191d2e22d330.png" Width=400 />
+<img src="https://user-images.githubusercontent.com/110824781/215365308-5d9b4ac4-b0df-4ada-ab97-191d2e22d330.png" Width=300 />
 
 &nbsp;
 
