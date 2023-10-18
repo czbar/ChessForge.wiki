@@ -1,11 +1,9 @@
 ## Finding Identical Positions  
-It is often useful to determine if a given position occurred elsewhere in the Workbook. Press `F3` or right click on a move and select `Find Identical Positions` from the menu.
+It is often useful to determine if a given position occurred elsewhere in the Workbook. Press `F3` or right click on a move and select `Find Identical Positions` from the menu. If any positions identical to the current position are found, Chess Forge will open a Window with the list of those duplicates.:
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/771d0ab2-addc-4da0-ace1-f46fa0dd1ed0)
 
 &nbsp;
-
-If any positions identical to the current position are found, Chess Forge will open a Window with the list of those duplicates. 
 
 ## Option to Move or Copy Items to a Selected Chapter
 
