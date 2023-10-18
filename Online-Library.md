@@ -16,4 +16,6 @@ Click the blue link corresponding to the Workbook of interest to download it. On
 
 &nbsp;
 
-Select `Yes` if you want to make a local copy, edit the Workbook and preserve your changes. Select `No` if you just want to view it. And don't worry, if you select `No`, but then edit the Workbook and don't want to lose your changes, the program will ask you again when you close the Workbook or exit.
+Select `Yes` if you want to make a local copy, edit the Workbook and preserve your changes.
+
+Select `No` if you just want to view it. If you select `No`, but then edit the Workbook, the program will ask you on closing the Workbook if you want to save it.
