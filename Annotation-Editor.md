@@ -16,7 +16,7 @@ If the editor is invoked in another context, the Quiz Points text box is hidden.
 
 To delete comments entered via Annotation Editor run `Delete Comments` function (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/39566890-f96b-48d3-8c7d-a2cc11553248" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/39566890-f96b-48d3-8c7d-a2cc11553248" Width=900 />
 
 &nbsp;
 
@@ -40,4 +40,4 @@ Populate the required options:
 
 System will delete all comments in the selected scope and Item Type. In our example we had 2 comments in Game 9 (orange above) and now we do not have any 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7fd41d64-e89f-42d6-a2c9-9f832cf8f704" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7fd41d64-e89f-42d6-a2c9-9f832cf8f704" Width=900 />
