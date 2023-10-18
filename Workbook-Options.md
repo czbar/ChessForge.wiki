@@ -1,6 +1,6 @@
 To tailor the workbook to your preferences, you can utilize the `Workbook Options` feature:
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/ee718229-692f-4274-8356-833f0c4382fd)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ee718229-692f-4274-8356-833f0c4382fd" Width=400 />
 
 Adjust various settings to optimize your learning experience:
 
@@ -24,6 +24,7 @@ Default orientation of the chessboard. The color declared as the Training Side, 
 
 **Exercise** - default orientation of the chessboard for exercises
 
+&nbsp;
 
 The board setting is just a convenience and has no other significance. In any Workbook you can train from any position as White or Black, create exercises for White and Black etc. When you start training the initial position of the chessboard will be set according to which side you are training as rather then the setting selected in this dialog.
 
