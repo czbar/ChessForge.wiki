@@ -16,19 +16,21 @@ If the editor is invoked in another context, the Quiz Points text box is hidden.
 
 To delete comments entered via Annotation Editor run `Delete Comments` function (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/b5ec8082-91cf-4eb8-bae1-d4ee04912c4e" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b8043018-a8ec-4bae-92f1-3dfe7a2cf840" Width=800 />
 
 &nbsp;
 
 Populate the required options:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/31dfb320-f1df-43a2-a4e6-ad15f5103417" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/91b83656-d448-41ab-89c9-cc9da7215f31" Width=400 />
 
 &nbsp;
 
-**Current View** - if selected system will be deleting all comments in the current view. In our case we run Delete Comments while viewing Game 1 (green above) so system will delete all comments in that game
+**Current View** - if selected system will be deleting all comments in the current view. For example, if we run Delete Comments while viewing Game 1 the system will delete all comments in that game
 
-**Current Chapter**
+**Current Chapter** - if selected system will be deleting all comments in the current chapter. User can 
+
+view. For example, if we run Delete Comments while viewing Game 1 the system will delete all comments in that game
 
 **Entire Workbook**
 
