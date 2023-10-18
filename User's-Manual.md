@@ -8,10 +8,10 @@
 * [Blunder Detection](Blunder-Detection)
 * [Analysis Engine](Analysis-Engine)
 ## Workbooks
+* [Workbook Options](Workbook-Options)
 * [Opening a Workbook](Opening-a-Workbook)
 * [Online Library](Online-Library)
 * [Workbook Structure: Chapters, Intro, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Intro,-Study-Tree,-Games,-Exercises)
-* [Workbook Options](Workbook-Options)
 ## Main Views
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
