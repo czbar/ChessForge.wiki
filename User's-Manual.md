@@ -5,7 +5,6 @@
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
 * [Application Options](Application-Options)
 * [Engine Options](Engine-Options)
-* [Blunder Detection](Blunder-Detection)
 * [Analysis Engine](Analysis-Engine)
 ## Workbooks
 * [Workbook Options](Workbook-Options)
@@ -38,6 +37,7 @@
 * [Game Header Editor](Game-Header-Editor)
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Evaluating Games in a Chapter](Evaluating-Games-in-a-Chapter)
+* [Blunder Detection](Blunder-Detection)
 * [Game Thumbnail](Game-Thumbnail)
 * [Moving Games between Chapters](Moving-Games-between-Chapters)
 ## Exercises
