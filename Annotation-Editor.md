@@ -28,7 +28,10 @@ Populate the required options:
 
 **Current View** - if selected system will be deleting all comments in the current view. For example, if we run Delete Comments while viewing Game 1 the system will delete all comments in that game
 
-**Current Chapter** - if selected system will be deleting all comments in the current chapter. User can 
+**Current Chapter** - if selected system will be deleting all comments in the current chapter. User can decide if comments are to be deleted only in study, all chapter games or all chapter exercises:
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/34363804-002a-431b-927f-6086366a4b3c" Width=400 />
+
 
 view. For example, if we run Delete Comments while viewing Game 1 the system will delete all comments in that game
 
