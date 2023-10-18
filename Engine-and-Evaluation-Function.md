@@ -28,6 +28,8 @@ If any of the evaluated moves in the game significantly worsened the position fo
 
 In the Exercises view (green below) position evaluation is also available but only in the `Engine Lines` box (orange below) after turning the `Engine` on (red below):
 
+&nbsp;
+
 <img src="https://github.com/czbar/ChessForge/assets/110824781/08ee9aee-09b8-4af9-a809-27928285e843" Width=800 />
 
 
