@@ -10,8 +10,8 @@
 ## Workbooks
 * [Workbook Options](Workbook-Options)
 * [Opening a Workbook](Opening-a-Workbook)
-* [Online Library](Online-Library)
 * [Workbook Structure: Chapters, Intro, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Intro,-Study-Tree,-Games,-Exercises)
+* [Online Library](Online-Library)
 ## Main Views
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
