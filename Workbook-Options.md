@@ -8,13 +8,23 @@ Adjust various settings to optimize your learning experience:
 
 &nbsp;
 
-**Workbook's Title** - specify a title for your workbook. It will help you easily identify and categorize your workbooks, making it simpler to manage multiple studies.
+### Workbook's Title
 
-**Training Side** - default orientation of the chessboard. The color declared as the Training Side, White or Black, will be shown at the bottom of the chessboard in all views unless different orientation is selected below
+Specify a title for your workbook. It will help you easily identify and categorize your workbooks, making it simpler to manage multiple studies.
+
+### Training Side
+
+Default orientation of the chessboard. The color declared as the Training Side, White or Black, will be shown at the bottom of the chessboard in all views unless different orientation is selected below
+
+### Initial Board Orientation
+
+**Study** - default orientation of the chessboard for studies
+
+**Games** - default orientation of the chessboard for games
+
+**Exercise** - default orientation of the chessboard for exercises
 
 
-. Otherwise you can change the default and set the color as specifically White or Black and in case of Exercise, you have an additional option for Side to Move.
-
-This setting is just a convenience and has no other significance. In any Workbook you can train from any position as White or Black, create exercises for White and Black etc. When you start training the initial position of the chessboard will be set according to which side you are training as rather then the setting selected in this dialog.
+The board setting is just a convenience and has no other significance. In any Workbook you can train from any position as White or Black, create exercises for White and Black etc. When you start training the initial position of the chessboard will be set according to which side you are training as rather then the setting selected in this dialog.
 
 And of course, you can always flip the board by pressing `CTRL-F` or using the `View -> Flip Board` menu.  
