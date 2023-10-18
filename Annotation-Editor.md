@@ -26,10 +26,11 @@ Populate the required options:
 
 &nbsp;
 
+**Current View** - if selected system will be deleting all comments in the current view. In our case we run Delete Comments while viewing Game 1 (green above) so system will delete all comments in that game
 
-Current View
-Current Chapter
-Entire Workbook
+**Current Chapter**
+
+**Entire Workbook**
 
 On confirmation:
 
