@@ -14,7 +14,7 @@ Chapter Intro enables you to create descriptive introduction into the chapter.
 
 &nbsp;
 
-For more details on working with Intro see the `Intro` section in [User's Manual](User's-manual).
+For more details on working with Intro see [Creating Chapter Intro](Creating-Chapter-Intro).
 
 # Study Tree
 
