@@ -14,7 +14,15 @@ If the editor is invoked in another context, the Quiz Points text box is hidden.
 
 ### Deleting Comments
 
-You can delete all comments (blue below) in the current view (Study tree, Game or Exercise) by going to `Tools` menu (green below) and running `Delete All Comments` (red below):
+To delete comments run Delete Comments function (red below):
+
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/61345703-25ef-445b-9c9e-bfad39162579" Width=800 />
+
+
+
+
+You can delete comments (blue below) in the current view (Study tree, Game or Exercise) by going to `Tools` menu (green below) and running `Delete All Comments` (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/d075f769-3e3f-411f-8981-fb273c3e7a38" Width=800 />
 
