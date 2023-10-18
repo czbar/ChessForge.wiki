@@ -14,17 +14,14 @@ If the editor is invoked in another context, the Quiz Points text box is hidden.
 
 ### Deleting Comments
 
-To delete comments entered via Annotation Editor run Delete Comments function (red below):
+To delete comments entered via Annotation Editor run `Delete Comments` function (red below):
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/5ee1af07-29d8-4c7d-824b-999b7f9645e1)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/5ee1af07-29d8-4c7d-824b-999b7f9645e1" Width=800 />
 
+Populate the required options:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/61345703-25ef-445b-9c9e-bfad39162579" Width=800 />
 
-
-
-
-You can delete comments (blue below) in the current view (Study tree, Game or Exercise) by going to `Tools` menu (green below) and running `Delete All Comments` (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/d075f769-3e3f-411f-8981-fb273c3e7a38" Width=800 />
 
