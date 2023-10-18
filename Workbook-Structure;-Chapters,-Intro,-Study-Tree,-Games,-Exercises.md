@@ -24,7 +24,7 @@ Study Tree, referred to simply as Study, is a mandatory component of a Chapter. 
 
 &nbsp;
 
-For more details on working with study tree see the `Study Tree` section in [User's Manual](User's-manual).
+For more details on working with study tree see [Creating Study Tree](Creating-Study-Tree).
 
 # Model Games
 
