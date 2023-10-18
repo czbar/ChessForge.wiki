@@ -12,7 +12,7 @@ The Library is divided into `Bookcases` (for example, Bookcase B includes workbo
 
 Click the blue link corresponding to the Workbook of interest to download it. Once downloaded, the program will offer to save the Workbook on your local drive.
 
-<img src="https://github.com/czbar/ChessForge/assets/7270924/2399de5e-ac4d-4802-be7d-ddb4d319b8cb" Width=700 />
+<img src="https://github.com/czbar/ChessForge/assets/7270924/2399de5e-ac4d-4802-be7d-ddb4d319b8cb" Width=400 />
 
 &nbsp;
 
