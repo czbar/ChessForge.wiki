@@ -8,7 +8,7 @@ Each Workbook contains one or more Chapters. A `Chapter` will have one `Study` T
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/88376659-5e69-4646-80d9-03f821a0008b" Width=350 />
 
-For more details on working with Chapters see [Chapter section in User Manual](User's-Manual#chapter)
+For more details on working with Chapters see [Chapter section in User's Manual](User's-Manual#chapter)
 
 # Intro
 
@@ -18,7 +18,7 @@ Chapter Intro enables you to create descriptive introduction into the chapter.
 
 &nbsp;
 
-For more details on working with Intro see [Intro section in User Manual](User's-Manual#intro)
+For more details on working with Intro see [Intro section in User's Manual](User's-Manual#intro)
 
 # Study Tree
 
@@ -28,7 +28,7 @@ Study Tree, referred to simply as Study, is a mandatory component of a Chapter. 
 
 &nbsp;
 
-For more details on working with study tree see [Study Tree section in User Manual](User's-Manual#study-tree).
+For more details on working with study tree see [Study Tree section in User's Manual](User's-Manual#study-tree).
 
 # Model Games
 
@@ -38,7 +38,7 @@ Model Games, referred to simply as Games, are an optional part of a Chapter. The
 
 &nbsp;
 
-For more details on working with games see [Games section in User Manual](User's-Manual#games).
+For more details on working with games see [Games section in User's Manual](User's-Manual#games).
 
 # Exercises
 
@@ -48,7 +48,7 @@ Exercises are also optional. Technically, the difference between Exercises and G
 
 &nbsp;
 
-For more details on working with exercises see [Exercises section in User Manual](User's-manual#exercises).
+For more details on working with exercises see [Exercises section in User's Manual](User's-manual#exercises).
 
 In Chess Forge, Exercises are presented differently to Games. Unlike Games, they are shown with the starting diagram and the text of the game is hidden until the `Show/Edit Solution` link is clicked.
 
@@ -60,4 +60,4 @@ A bookmark is a shortcut for quick access to a specific position in the Study, G
 
 &nbsp;
 
-For more details on working with bookmarks see [Bookmarks section in User Manual](User's-manual#bookmarks).
+For more details on working with bookmarks see [Bookmarks section in User's Manual](User's-manual#bookmarks).
