@@ -24,9 +24,7 @@ This will populate the `Ev` column of the Scoresheet for the current move (green
 
 If any of the evaluated moves in the game significantly worsened the position for the side on the move, the system will flag that move as a blunder with 2 red question marks (red below). For the details on how to set up the thresholds for blunders see [Blunder Detection](Blunder-Detection):
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/b88a02fd-728c-45d6-b9d8-2faf92e29b07)
-
-![image](https://github.com/czbar/ChessForge/assets/110824781/b3e09ca8-d7ee-4ddd-8914-4d24d5632c11)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b3e09ca8-d7ee-4ddd-8914-4d24d5632c11" Width=800 />
 
 In the Exercises view (green below) position evaluation is also available but only in the `Engine Lines` box (orange below) after turning the `Engine` on (red below):
 
