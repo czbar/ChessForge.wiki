@@ -30,19 +30,12 @@ Populate the required options:
 
 **Current Chapter** - if selected system will be deleting all comments in the current chapter. User can decide if comments are to be deleted only in chapter study, all chapter games or all chapter exercises (blue below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/5646528f-ef62-48b4-9c49-325e27d3b073" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/dae3141e-87fb-4c2b-96ff-b6127e90f0cc" Width=400 />
 
+**Entire Workbook** - if selected system will be deleting all comments in the workbook. User can decide if comments are to be deleted only in all studies, all games or all exercises (purple below):
 
-view. For example, if we run Delete Comments while viewing Game 1 the system will delete all comments in that game
-
-**Entire Workbook**
-
-On confirmation:
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3805c55a-f4e9-43d5-acdb-d675664ad957" Width=250 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/6f3ac88d-8773-4e13-9148-af8eca9b7ba0" Width=400 />
 
 &nbsp;
 
-System will delete all comments in the current view (blue below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/f101fccf-dc5d-471e-91f6-63cf6647b2d9" Width=800 />
+System will delete all comments in the selected scope and Item Type.
