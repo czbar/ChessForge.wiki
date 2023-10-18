@@ -2,6 +2,8 @@ If your PC is connected to the Internet, you can access Chess Forge's online lib
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/0dd2b7f3-3237-4ce9-aeab-e7e6f29143bf" Width=250 />
 
+&nbsp;
+
 The Library is divided into `Bookcases` (for example, Bookcase B includes workbooks on openings while Bookcase C includes workbooks on end games and exercises), `Shelfs` (for example, Shelf B2 includes workbooks on openings for White while Shelf B3 includes workbooks on openings for Black) and `Books` (each book corresponds to specific Chess Forge Workbook).
 
 ![image](https://github.com/czbar/ChessForge/assets/110824781/55f0d847-7509-4f8a-83a2-b978a4910b88)
