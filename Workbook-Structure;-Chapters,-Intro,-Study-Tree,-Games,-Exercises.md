@@ -24,7 +24,7 @@ Study Tree, referred to simply as Study, is a mandatory component of a Chapter. 
 
 &nbsp;
 
-For more details on working with study tree see [Creating Study Tree](Creating-Study-Tree).
+For more details on working with study tree see [Study Tree section](https://github.com/czbar/ChessForge/wiki/User's-Manual#study-tree).
 
 # Model Games
 
