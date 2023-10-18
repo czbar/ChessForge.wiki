@@ -20,15 +20,15 @@ Now the user can select any items they want, upon which the `Select Chapter` dia
 
 ## Actions Applicable to Individual Items
 
-There are 3 actions that the user can take on any item in the list.
+There are 3 actions that the user can take on any item in the list (purple above):
 
-**1. Copy and Paste Main Line:**
+**Copy and Paste Main Line:**
 The moves shown in italics will be copied and pasted at the node from which the dialog was invoked. 
 
-**2. Copy and Paste Variation Tree:**
+**Copy and Paste Variation Tree:**
 This will copy and paste not just the moves shown in italics but also all sub-variations that may be there. 
 Once copied, the moves can be pasted in any other view. For example, you may wish to streamline your Workbook by identifying related lines and placing them together in one place.
 
-**3. Open View:**
+**Open View:**
 Clicking this option will open the view from which the displayed line is coming.      
 
