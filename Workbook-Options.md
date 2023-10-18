@@ -2,6 +2,8 @@ To tailor the workbook to your preferences, you can utilize the `Workbook Option
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/ee718229-692f-4274-8356-833f0c4382fd" Width=200 />
 
+&nbsp;
+
 Adjust various settings to optimize your learning experience:
 
 <img src="https://user-images.githubusercontent.com/110824781/215365308-5d9b4ac4-b0df-4ada-ab97-191d2e22d330.png" Width=350 />
