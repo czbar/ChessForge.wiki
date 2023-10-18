@@ -12,7 +12,7 @@ When authoring a Workbook, the user may look for identical positions e.g., in or
 
 &nbsp;
 
-Now the user can select any items they want, upon which the Select Chapter dialog will be shown, allowing the user to select the chapter into which the items should be moved or copied. The user can double click on a chapter or select it and click `OK` to initiate the `Copy/Move` action. Clicking `Create New Chapter` will add a new chapter to the Workbook and place (copy or move) the selected items there.
+Now the user can select any items they want, upon which the `Select Chapter` dialog will be shown, allowing the user to select the chapter into which the items should be moved or copied. The user can double click on a chapter or select it and click `OK` to initiate the `Copy/Move` action. Clicking `Create New Chapter` will add a new chapter to the Workbook and place (copy or move) the selected items there.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/86d28403-634f-4c2c-99c0-252794c24b8e" Width=400 />
 
