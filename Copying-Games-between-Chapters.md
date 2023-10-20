@@ -2,7 +2,7 @@ There are 2 ways to copy games between the chapters. First will be used when you
 
 ## Copying Games between Chapters
 
-From the `Main Menu` run `Copy Games and Exercises between Chapters` (red below):
+From the `Main Menu` run `Copy Games and Exercises Between Chapters` (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/7c9b9e2e-2a6e-4faa-8963-6d511f691b9a" Width=900 />
 
