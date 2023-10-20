@@ -28,7 +28,7 @@ System copied the selected exercises (red below) to the new Chapter 2 (green bel
 
 ### Identical Positions
 
-In Study, Game or Exercise view identify a position present in all the exercises you want to copy to another chapter. In our example, we have a workbook with just one chapter with 13 exercises. We look at the position from Exercise 11 where the Black King is trapped within its own camp. We want to copy this exercise and any other that has identical position to a new chapter. We go to Exercise 11 (blue below) and using the right click menu select `Find Identical Position` option (alternatively the shortcut F3 can be used):
+In Study, Game or Exercise view identify a position present in all the exercises you want to copy to another chapter. In our example, we have a workbook with just one chapter with 13 exercises. We look at the position from Exercise 11 where the Black King is trapped within its own camp. We want to copy this exercise and any other that has identical position to a new chapter. We go to Exercise 11 (blue below) and using the right click menu select `Find Identical Position` option (red below) (alternatively the shortcut F3 can be used):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/7a3630b9-5e6f-476a-ab72-94f6ecac4e3b" Width=900 />
 
@@ -68,4 +68,4 @@ Once all the required exercises are selected press OK (yellow above). System wil
 
 System created a new chapter (red below) and moved 3 exercises there (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/48916fdd-21fb-4357-9aa9-1f858974a0c0" Width=350 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8caced74-140d-4b48-a486-c913d15ea1af" Width=350 />
