@@ -42,9 +42,9 @@ To delete evaluations run `Delete Engine Evaluations` function (red below):
 
 Populate the required options:
 
-**Current View** - if selected, the system will be deleting all evaluations in the current view. For example, if we run Delete Engine Evaluations while viewing Game 1 the system will delete all evaluations in that game (green below)
+**Current View** - if selected, the system will be deleting all evaluations in the current view. For example, if we run Delete Engine Evaluations while viewing Study Tree, the system will delete all evaluations in that study (green below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/4059d02f-7763-41b7-88d2-a5e8f62170dd" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/6c2e27f2-aee5-45a0-b99d-f465f37ef629" Width=400 />
 
 &nbsp;
 
