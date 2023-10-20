@@ -28,13 +28,13 @@ System copied the selected games (red below) to the new Chapter 2 (green below).
 
 ### Identical Positions
 
-In Study, Game or Exercise view identify a position present in all the games you want to move to another chapter. In our example, we have a workbook with just one chapter with 827 games of Fisher. We want to create a new chapter and move all the games where the Sicilian Defence was played. We found one game in this opening and highlight the move 1... c5 which determines our opening (green below). Using the right click menu we select `Find Identical Position` option (alternatively the shortcut F3 can be used):
+In Study, Game or Exercise view identify a position present in all the games you want to copy to another chapter. In our example, we have a workbook with just one chapter with 827 games of Fisher. We want to create a new chapter and copy all the games where the Sicilian Defence was played. We found one game in this opening and highlight the move 1... c5 which determines our opening (green below). Using the right click menu we select `Find Identical Position` option (alternatively the shortcut F3 can be used):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/9d164486-5143-469d-9bed-088f17a5c080" Width=900 />
 
 &nbsp;
 
-Chess Forge found 258 games (green below). Use Move option (red below) to move the games to another chapter:
+Chess Forge found 258 games (green below). Use Copy option (red below) to copy the games to another chapter:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/14d2fbef-2822-4ac1-bafe-e216f3d6b9cb" Width=750 />
 
