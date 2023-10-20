@@ -50,11 +50,11 @@ Populate the required options:
 
 **Current Chapter** - if selected, the system will be deleting all evaluations in the current chapter. User can decide if evaluations are to be deleted only in chapter study, all chapter games or all chapter exercises (blue below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/dae3141e-87fb-4c2b-96ff-b6127e90f0cc" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/77c82eff-3641-46ed-a451-dffe2b3daf72" Width=400 />
 
 **Entire Workbook** - if selected system will be deleting all evaluations in the workbook. User can decide if evaluations are to be deleted only in all studies, all games or all exercises (purple below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6f3ac88d-8773-4e13-9148-af8eca9b7ba0" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/eac37f8e-0949-4f4f-8cc6-39750b1bc63b" Width=400 />
 
 &nbsp;
 
