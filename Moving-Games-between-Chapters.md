@@ -49,7 +49,7 @@ In Study, Game or Exercise view identify a position present in all the games you
 
 &nbsp;
 
-Chess Forge found 258 games (green below). Use Move or Copy option (red below) to move or copy the games to another chapter:
+Chess Forge found 258 games (green below). Use Move option (red below) to move the games to another chapter:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/14d2fbef-2822-4ac1-bafe-e216f3d6b9cb" Width=700 />
 
