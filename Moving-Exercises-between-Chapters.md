@@ -29,25 +29,28 @@ System moved the selected exercises (red below) to the new Chapter 2 (green belo
 
 ### Identical Positions
 
-In Study, Game or Exercise view identify a position present in all the games you want to move to another chapter. In our example, we have a workbook with just one chapter with 827 games of Fisher. We want to create a new chapter and move all the games where the Sicilian Defence was played. We found one game in this opening and highlight the move 1... c5 which determines our opening (green below). Using the right click menu we select `Find Identical Position` option (alternatively the shortcut F3 can be used):
+In Study, Game or Exercise view identify a position present in all the exercises you want to move to another chapter. In our example, we have a workbook with just one chapter with 13 exercises. We look at the position from Exercise 11 where the Black King is trapped within its own camp. We want to move this exercise and any other that have identical position to a new chapter. We go to Exercise 11 (blue below) and using the right click menu select `Find Identical Position` option (alternatively the shortcut F3 can be used):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/9d164486-5143-469d-9bed-088f17a5c080" Width=900 />
-
-&nbsp;
-
-Chess Forge found 258 games (green below). Use Move or Copy option (red below) to move or copy the games to another chapter:
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/f24fb119-5591-40e1-aca0-86d608815b23" Width=700 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7a3630b9-5e6f-476a-ab72-94f6ecac4e3b" Width=900 />
 
 &nbsp;
 
-Use check boxes to select all the games you need:
-* global check box (red below) will select/deselect all found games
-* chapter check box (blue below) will select/deselect all games found in specific chapter
-* game check box (green below) will select/deselect a specific game
-If you have many chapters with many games you can double click on the Chapter name (purple below) to collapse/expand the games in that chapter:  
+Chess Forge found 3 games (green below). Use Move option (red below) to move the exercises to another chapter:
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/84909feb-d385-410c-b15c-8e74942c569d" Width=700 />
+
+&nbsp;
+
+`Select Items to Move` dialog will open. Use check boxes to select all the exercises you need:
+* global check box (red below) will select/deselect all found games/exercises
+* chapter check box (blue below) will select/deselect all games/exercises found in specific chapter
+* item check box (green below) will select/deselect a specific game/exercise
+If you have many chapters with many items you can double click on the Chapter name (purple below) to collapse/expand the items in that chapter:  
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/f99f10f9-a763-4572-868a-0d8eba81f6c5" Width=700 />
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/8a9f3f10-95b4-4ab0-ba1b-526243b568ad)
+
 
 &nbsp;
 
