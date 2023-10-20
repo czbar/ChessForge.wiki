@@ -2,9 +2,9 @@ There are 2 ways to copy exercises between the chapters. First will be used when
 
 ### Copying Exercises between Chapters
 
-From the `Main Menu` run `Move Games and Exercises between Chapters` (red below):
+From the `Main Menu` run `Copy Games and Exercises between Chapters` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/ef021c9a-41d0-4c1a-8821-06e9c2538332" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/46baa8f9-3957-4fde-a82b-05125b9ebc62" Width=900 />
 
 &nbsp;
 
