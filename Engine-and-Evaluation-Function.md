@@ -36,7 +36,7 @@ In the Exercises view (green below) position evaluation is also available but on
 
 To delete evaluations run `Delete Engine Evaluations` function (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7d0a115a-cd9e-471e-8a53-f3b54ea887db" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7d0a115a-cd9e-471e-8a53-f3b54ea887db" Width=950 />
 
 &nbsp;
 
@@ -60,4 +60,4 @@ Populate the required options:
 
 System will delete all evaluations in the selected `Scope` and `Item Type`. In our example we had the main variation evaluated in the Study (orange above) and now evaluations are gone (orange below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/a3910d5e-178d-484f-9639-95280f4ba463" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/a3910d5e-178d-484f-9639-95280f4ba463" Width=800 />
