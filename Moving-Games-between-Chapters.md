@@ -25,19 +25,19 @@ From the `Main Menu` run `Move Games and Exercises between Chapters` (red below)
 
 System will display a list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the game or exercise you want to move (green below) and press OK (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/85d09ae5-598b-4a83-8043-cc3f6aa5d701" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/85d09ae5-598b-4a83-8043-cc3f6aa5d701" Width=600 />
 
 &nbsp;
 
 In Select Chapter dialog choose the chapter to move the games to (blue below) or use Create New Chapter (green below) to move the games or exercises to a brand new chapter:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3ce1703b-3dd6-4ada-8bb2-509b388d0a75" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3ce1703b-3dd6-4ada-8bb2-509b388d0a75" Width=400 />
 
 &nbsp;
 
 System moved the selected games (red below) to the new Chapter 2 (green below). 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6499c540-8b7f-4304-8aa4-a2288ac97888" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/6499c540-8b7f-4304-8aa4-a2288ac97888" Width=400 />
 
 &nbsp;
 
