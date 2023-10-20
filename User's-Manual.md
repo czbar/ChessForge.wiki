@@ -41,6 +41,7 @@
 * [Blunder Detection](Blunder-Detection)
 * [Game Thumbnail](Game-Thumbnail)
 * [Moving Games between Chapters](Moving-Games-between-Chapters)
+* [Copying Games between Chapters](Copying-Games-between-Chapters)
 ## Exercises
 * [Navigating Exercises](Navigating-Exercises)
 * [Exercises View](Exercises-View)
