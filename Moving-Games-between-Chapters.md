@@ -13,7 +13,37 @@ In the Game view open the specific game and select `Move Game to Chapter` from t
 
 ## Moving multiple games to another chapter
 
-In Study, Game or Exercise view identify a position present in all the games you want to move to another chapter. In our example, we have a workbook with just one chapter with 827 games of Fisher. We want to create a new chapter and move all the games where the Sicilian Defence was played. We found one game in this opening and highlight the move 1... c5 which determines our opening (green below). Using the right click menu we select Find Identical Position option (alternatively the shortcut F3 can be used):
+This can be achieved using 2 ways:
+
+### Move Games and Exercises between Chapters
+
+From the `Main Menu` run `Move Games and Exercises between Chapters` (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/e86f4024-9dfb-4092-a6bc-677e26563846" Width=900 />
+
+&nbsp;
+
+System will display a list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the game or exercise you want to move (green below) and press OK (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/85d09ae5-598b-4a83-8043-cc3f6aa5d701" Width=900 />
+
+&nbsp;
+
+In Select Chapter dialog choose the chapter to move the games to (blue below) or use Create New Chapter (green below) to move the games or exercises to a brand new chapter:
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3ce1703b-3dd6-4ada-8bb2-509b388d0a75" Width=900 />
+
+&nbsp;
+
+System moved the selected games (red below) to the new Chapter 2 (green below). 
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/6499c540-8b7f-4304-8aa4-a2288ac97888" Width=900 />
+
+&nbsp;
+
+### Identical Positions
+
+In Study, Game or Exercise view identify a position present in all the games you want to move to another chapter. In our example, we have a workbook with just one chapter with 827 games of Fisher. We want to create a new chapter and move all the games where the Sicilian Defence was played. We found one game in this opening and highlight the move 1... c5 which determines our opening (green below). Using the right click menu we select `Find Identical Position` option (alternatively the shortcut F3 can be used):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/9d164486-5143-469d-9bed-088f17a5c080" Width=900 />
 
