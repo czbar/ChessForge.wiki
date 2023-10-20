@@ -17,7 +17,7 @@ There are 2 ways to move games between the chapters. First will be used when you
 
 ### Moving Games between Chapters
 
-From the `Main Menu` run `Move Games and Exercises between Chapters` (red below):
+From the `Main Menu` run `Move Games and Exercises Between Chapters` (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e86f4024-9dfb-4092-a6bc-677e26563846" Width=900 />
 
