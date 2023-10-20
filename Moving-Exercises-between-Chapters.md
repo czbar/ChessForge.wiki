@@ -43,7 +43,7 @@ Chess Forge found 3 games (green below). Use Move option (red below) to move the
 
 `Select Items to Move` dialog will open. Use check boxes to select all the exercises you need:
 * global check box (red below) will select/deselect all found games/exercises
-* chapter check box (blue below) will select/deselect all games/exercises found in specific chapter
+* chapter check box (blue below) will select/deselect all games/exercises found in a specific chapter
 * item check box (green below) will select/deselect a specific game/exercise
 If you have many chapters with many items you can double click on the Chapter name (purple below) to collapse/expand the items in that chapter:  
 
@@ -53,10 +53,10 @@ If you have many chapters with many items you can double click on the Chapter na
 
 If the chapter is collapsed the chapter tick box indicates how the games in this chapter are selected:
 * tick in a grey square indicates that some games in the chapter are selected (red below)
-* tick in a white square indicates that all games in the chapter are selected (blue below)
-* empty white square indicates that no games in the chapter are selected
+* tick in a white square indicates that all games in the chapter are selected (green below)
+* empty white square indicates that no games in the chapter are selected (blue below)
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/4238227c-91b9-4ebd-8561-08785e4a7b3b)
+![image](https://github.com/czbar/ChessForge/assets/110824781/7ec1b09d-e06b-41ee-9518-c7dce26b53c3)
 
 &nbsp;
 
