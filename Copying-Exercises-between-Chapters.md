@@ -34,9 +34,9 @@ In Study, Game or Exercise view identify a position present in all the exercises
 
 &nbsp;
 
-Chess Forge found 3 exercises (green below). Use Move option (red below) to move the exercises to another chapter:
+Chess Forge found 3 exercises (green below). Use Copy option (red below) to copy the exercises to another chapter:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/84909feb-d385-410c-b15c-8e74942c569d" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/29bc6b22-7838-4300-aa6e-ec5be7aca5d3" Width=600 />
 
 &nbsp;
 
