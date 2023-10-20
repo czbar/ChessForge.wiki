@@ -38,7 +38,7 @@ Allows user to move all games or exercises in a chapter (red below), specific ga
 
 Allows user to delete comments from a specific chapter (red below) or from all chapters (green below).
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/bbca4d96-0e15-48a4-bfa1-82d0e1296930" Width=650 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/bbca4d96-0e15-48a4-bfa1-82d0e1296930" Width=350 />
 
 &nbsp;
 
