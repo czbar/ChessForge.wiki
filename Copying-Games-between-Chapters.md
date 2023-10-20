@@ -40,13 +40,13 @@ Chess Forge found 258 games (green below). Use Copy option (red below) to copy t
 
 &nbsp;
 
-`Select Items to Move` dialog will open. Use check boxes to select all the games you need:
+`Select Items to Copy` dialog will open. Use check boxes to select all the games you need:
 * global check box (red below) will select/deselect all found games/exercises
 * chapter check box (blue below) will select/deselect all games/exercises found in a specific chapter
 * item check box (green below) will select/deselect a specific game/exercise
 If you have many chapters with many items you can double click on the Chapter name (purple below) to collapse/expand the items in that chapter:  
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/f99f10f9-a763-4572-868a-0d8eba81f6c5" Width=700 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/c7b80fc3-9761-43c9-af9b-882831f84be1" Width=700 />
 
 &nbsp;
 
