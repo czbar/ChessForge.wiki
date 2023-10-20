@@ -30,8 +30,22 @@ Allows user to copy all games or exercises in a chapter (red below), specific ga
 
 Allows user to move all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Moving Games between Chapters](Moving-Games-between-Chapters#move-games-between-chapters):
 
+<img src="https://github.com/czbar/ChessForge/assets/110824781/f97485ee-3890-4b16-9056-6c1c5c164fab" Width=650 />
 
-* Delete Comments - user has an option to delete comments from a specific chapter (red below) or from all chapters (green below)
-* Delete Engine Evaluations - user has an option to delete engine evaluations from a specific chapter (red below) or from all chapters (green below)
-* Delete Games - user can delete all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
-* Delete Exercises - user can delete all exercises in a chapter (red below), specific exercises in a chapter (blue below) or skip the chapter altogether (green below)
+&nbsp;
+
+## Delete Comments
+
+user has an option to delete comments from a specific chapter (red below) or from all chapters (green below)
+
+## Delete Engine Evaluations
+
+user has an option to delete engine evaluations from a specific chapter (red below) or from all chapters (green below)
+
+## Delete Games
+
+user can delete all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
+
+## Delete Exercises
+
+user can delete all exercises in a chapter (red below), specific exercises in a chapter (blue below) or skip the chapter altogether (green below)
