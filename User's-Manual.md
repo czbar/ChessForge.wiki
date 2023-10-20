@@ -20,7 +20,7 @@
 * [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
 * [Managing Duplicate Positions](Identical-Positions)
 ## Chapter
-* [Working with Chapters](Working-with-Chapter)
+* [Working with Chapters](Working-with-Chapters)
 * [Manage Chapter](Manage-Chapter)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
