@@ -26,9 +26,9 @@ Allows user to copy all games or exercises in a chapter (red below), specific ga
 
 &nbsp;
 
-### Move Games/Exercises between Chapters
+## Move Games/Exercises between Chapters
 
-Allows user to move all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Moving Games between Chapters](Moving-Games-between-Chapters#move-games-between-chapters):
+Allows user to move all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Moving Games between Chapters](Moving-Games-between-Chapters#move-games-between-chapters) and [Moving Games between Chapters](Moving-Exercises-between-Chapters#move-exercises-between-chapters):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/f97485ee-3890-4b16-9056-6c1c5c164fab" Width=650 />
 
