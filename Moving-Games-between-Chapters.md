@@ -25,7 +25,7 @@ From the `Main Menu` run `Move Games and Exercises Between Chapters` (red below)
 
 System will display the list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the games you want to move (green below) and press OK (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/85d09ae5-598b-4a83-8043-cc3f6aa5d701" Width=700 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8ced3e43-1733-4693-aeae-be0e05824e9b" Width=700 />
 
 &nbsp;
 
