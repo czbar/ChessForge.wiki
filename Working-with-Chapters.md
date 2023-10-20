@@ -17,8 +17,19 @@ Allows user to evaluate all games in a chapter (red below), specific games in a 
 
 &nbsp;
 
-* Copy Games/Exercises between Chapters - user can copy all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
-* Move Games/Exercises between Chapters - user can move all games or exercises from a chapter (red below), specific games  from a chapter (blue below) or skip a chapter altogether (green below)
+## Copy Games/Exercises between Chapters
+
+Allows user to copy all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook)
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ccc15a8f-8ca8-4a1f-b457-6c6f603ec1ea" Width=650 />
+
+&nbsp;
+
+### Move Games/Exercises between Chapters
+
+Allows user to move all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Moving Games between Chapters](Moving-Games-between-Chapters#move-games-between-chapters):
+
+
 * Delete Comments - user has an option to delete comments from a specific chapter (red below) or from all chapters (green below)
 * Delete Engine Evaluations - user has an option to delete engine evaluations from a specific chapter (red below) or from all chapters (green below)
 * Delete Games - user can delete all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
