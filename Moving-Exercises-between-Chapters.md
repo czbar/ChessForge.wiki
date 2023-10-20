@@ -47,10 +47,7 @@ Chess Forge found 3 games (green below). Use Move option (red below) to move the
 * item check box (green below) will select/deselect a specific game/exercise
 If you have many chapters with many items you can double click on the Chapter name (purple below) to collapse/expand the items in that chapter:  
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/94774267-9daa-408d-8e93-12ec2ab75191" Width=500 />
-
-![image](https://github.com/czbar/ChessForge/assets/110824781/441de088-3015-47bb-a5db-366b1e18ff1e)
-
+<img src="https://github.com/czbar/ChessForge/assets/110824781/441de088-3015-47bb-a5db-366b1e18ff1e" Width=500 />
 
 &nbsp;
 
