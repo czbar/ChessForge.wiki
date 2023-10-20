@@ -13,7 +13,7 @@ In the Game view open the specific game and select `Move Game to Chapter` from t
 
 ## Moving multiple games to another chapter
 
-This can be achieved using 2 ways:
+There are 2 ways to move multiple games between the chapters. First will be used if you know specific games you want to move. Second will be used if you know the position but want the system to find all the games with it and move to another chapter:
 
 ### Move Games and Exercises between Chapters
 
