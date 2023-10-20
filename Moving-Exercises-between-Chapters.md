@@ -68,5 +68,5 @@ Once all the required games are selected press OK (yellow above). System will op
 
 System created a new chapter (red below) and moved 3 exercises there (green below):
 
-<img src=https://github.com/czbar/ChessForge/assets/110824781/48916fdd-21fb-4357-9aa9-1f858974a0c0" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/48916fdd-21fb-4357-9aa9-1f858974a0c0" Width=500 />
 
