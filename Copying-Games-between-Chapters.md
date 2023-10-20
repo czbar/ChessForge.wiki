@@ -36,7 +36,7 @@ In Study, Game or Exercise view identify a position present in all the games you
 
 Chess Forge found 258 games (green below). Use Move option (red below) to move the games to another chapter:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/14d2fbef-2822-4ac1-bafe-e216f3d6b9cb" Width=700 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/14d2fbef-2822-4ac1-bafe-e216f3d6b9cb" Width=750 />
 
 &nbsp;
 
@@ -55,7 +55,7 @@ If the chapter is collapsed the chapter tick box indicates how the games in this
 * a tick in a white square indicates that all games in the chapter are selected (blue below)
 * empty white square indicates that no games in the chapter are selected
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/4238227c-91b9-4ebd-8561-08785e4a7b3b)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/4238227c-91b9-4ebd-8561-08785e4a7b3b" Width=300 />
 
 &nbsp;
 
