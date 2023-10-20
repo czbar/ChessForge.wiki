@@ -67,10 +67,10 @@ If you have many chapters with many items you can double click on the Chapter na
 
 If the chapter is collapsed the chapter tick box indicates how the games in this chapter are selected:
 * a tick in a grey square indicates that some items in the chapter are selected (red below)
-* a tick in a white square indicates that all items in the chapter are selected (blue below)
-* empty white square indicates that no items in the chapter are selected
+* a tick in a white square indicates that all items in the chapter are selected (green below)
+* empty white square indicates that no items in the chapter are selected (blue below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/4238227c-91b9-4ebd-8561-08785e4a7b3b" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/25944e7e-9fbe-483d-9b44-c7cc3594f8b2" Width=300 />
 
 &nbsp;
 
