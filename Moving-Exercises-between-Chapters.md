@@ -1,11 +1,11 @@
 
-There are 2 ways to move exercises between the chapters. First will be used if you know specific exercise you want to move. Second will be used if you know the specific position but want the system to find all the exercises with it and move to another chapter:
+There are 2 ways to move exercises between the chapters. First will be used if you know which exercises you want to move. Second will be used if you know the position but want the system to find all the exercises with it and move to another chapter:
 
 ### Move Exercises between Chapters
 
 From the `Main Menu` run `Move Games and Exercises between Chapters` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e86f4024-9dfb-4092-a6bc-677e26563846" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ef021c9a-41d0-4c1a-8821-06e9c2538332" Width=900 />
 
 &nbsp;
 
