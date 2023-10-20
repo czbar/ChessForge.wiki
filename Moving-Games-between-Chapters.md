@@ -13,7 +13,7 @@ In the Game view open the specific game and select `Move Game to Chapter` from t
 
 ## Moving multiple games to another chapter
 
-There are 2 ways to move multiple games between the chapters. First will be used if you know specific games you want to move. Second will be used if you know the specific position but want the system to find all the games with it and move to another chapter:
+There are 2 ways to move games between the chapters. First will be used when you know the games you want to move. Second will be used when you know the position and want the system to find all the games with it and move to another chapter:
 
 ### Move Games between Chapters
 
@@ -23,7 +23,7 @@ From the `Main Menu` run `Move Games and Exercises between Chapters` (red below)
 
 &nbsp;
 
-System will display a list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the game or exercise you want to move (green below) and press OK (red below):
+System will display the list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the games you want to move (green below) and press OK (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/85d09ae5-598b-4a83-8043-cc3f6aa5d701" Width=700 />
 
