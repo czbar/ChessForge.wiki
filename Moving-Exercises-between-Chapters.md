@@ -52,21 +52,21 @@ If you have many chapters with many items you can double click on the Chapter na
 &nbsp;
 
 If the chapter is collapsed the chapter tick box indicates how the games in this chapter are selected:
-* tick in a grey square indicates that some games in the chapter are selected (red below)
-* tick in a white square indicates that all games in the chapter are selected (green below)
+* a tick in a grey square indicates that some games in the chapter are selected (red below)
+* a tick in a white square indicates that all games in the chapter are selected (green below)
 * empty white square indicates that no games in the chapter are selected (blue below)
 
 ![image](https://github.com/czbar/ChessForge/assets/110824781/7ec1b09d-e06b-41ee-9518-c7dce26b53c3)
 
 &nbsp;
 
-Once all the required games are selected press OK (yellow above). System will open the `Select Chapters` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (red below):
+Once all the required games are selected press OK (yellow above). System will open the `Select Chapters` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (red below). In our example we will use New Chapter option:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6a342159-1d6a-4179-8a37-03f270c999f5" Width=300 />
 
 &nbsp;
 
-System created a new chapter (red below) and moved 258 games there (green below):
+System created a new chapter (red below) and moved 3 exercises there (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6a761ab0-87f5-4f6f-8955-f870e727cd25" Width=600 />
+<img src=https://github.com/czbar/ChessForge/assets/110824781/48916fdd-21fb-4357-9aa9-1f858974a0c0" Width=500 />
 
