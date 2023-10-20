@@ -52,7 +52,7 @@ Populate the required options:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/dae3141e-87fb-4c2b-96ff-b6127e90f0cc" Width=400 />
 
-**Entire Workbook** - if selected system will be deleting all comments in the workbook. User can decide if comments are to be deleted only in all studies, all games or all exercises (purple below):
+**Entire Workbook** - if selected system will be deleting all evaluations in the workbook. User can decide if evaluations are to be deleted only in all studies, all games or all exercises (purple below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6f3ac88d-8773-4e13-9148-af8eca9b7ba0" Width=400 />
 
