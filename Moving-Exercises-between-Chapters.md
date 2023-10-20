@@ -24,7 +24,6 @@ In the `Select Chapter` dialog choose the chapter to move the games to (blue bel
 System moved the selected exercises (red below) to the new Chapter 2 (green below). 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/a61bdbe5-e535-405c-8edb-0d9b36b502c7" Width=350 />
-
 &nbsp;
 
 ### Identical Positions
