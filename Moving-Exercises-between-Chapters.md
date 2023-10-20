@@ -28,13 +28,13 @@ System moved the selected exercises (red below) to the new Chapter 2 (green belo
 
 ### Identical Positions
 
-In Study, Game or Exercise view identify a position present in all the exercises you want to move to another chapter. In our example, we have a workbook with just one chapter with 13 exercises. We look at the position from Exercise 11 where the Black King is trapped within its own camp. We want to move this exercise and any other that have identical position to a new chapter. We go to Exercise 11 (blue below) and using the right click menu select `Find Identical Position` option (alternatively the shortcut F3 can be used):
+In Study, Game or Exercise view identify a position present in all the exercises you want to move to another chapter. In our example, we have a workbook with just one chapter with 13 exercises. We look at the position from Exercise 11 where the Black King is trapped within its own camp. We want to move this exercise and any other that has identical position to a new chapter. We go to Exercise 11 (blue below) and using the right click menu select `Find Identical Position` option (alternatively the shortcut F3 can be used):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/7a3630b9-5e6f-476a-ab72-94f6ecac4e3b" Width=900 />
 
 &nbsp;
 
-Chess Forge found 3 games (green below). Use Move option (red below) to move the exercises to another chapter:
+Chess Forge found 3 exercises (green below). Use Move option (red below) to move the exercises to another chapter:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/84909feb-d385-410c-b15c-8e74942c569d" Width=600 />
 
