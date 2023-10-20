@@ -42,6 +42,7 @@
 * [Moving Games between Chapters](Moving-Games-between-Chapters)
 * [Copying Games between Chapters](Copying-Games-between-Chapters)
 * [Game Thumbnail](Game-Thumbnail)
+* [Deleting Games](Deleting-Games)
 ## Exercises
 * [Navigating Exercises](Navigating-Exercises)
 * [Exercises View](Exercises-View)
