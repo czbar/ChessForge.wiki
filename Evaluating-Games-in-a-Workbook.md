@@ -1,6 +1,6 @@
-In Chapters view select the required chapter (blue below) and under `Tools` menu (green below) run `Evaluate Games in Chapter` (red below):
+In Chapters view select the required chapter (blue below) and under `Tools` menu (green below) run `Evaluate Games in Workbook` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/eb4a000b-6f1f-4efa-af0e-16f827442a3b" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/299ca06f-fc63-45c6-b6d1-058a5441b8b4" Width=800 />
 
 &nbsp;
 
