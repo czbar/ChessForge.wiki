@@ -10,7 +10,7 @@ From the `Main Menu` run `Copy Games and Exercises between Chapters` (red below)
 
 System will display the list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the exercises you want to copy (green below) and press OK (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1091d34b-a89a-4877-be05-cd0c80426dd1" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b756ff04-0213-496f-bd16-3feb7bccf7f8" Width=500 />
 
 &nbsp;
 
