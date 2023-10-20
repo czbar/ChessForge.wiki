@@ -1,8 +1,10 @@
+here are 2 ways to copy games between the chapters. First will be used when you know the games you want to copy. Second will be used when you know the position and want the system to find all the games with it and copy to another chapter:
+
 ## Copying Games between Chapters
 
 From the `Main Menu` run `Copy Games and Exercises between Chapters` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e86f4024-9dfb-4092-a6bc-677e26563846" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7c9b9e2e-2a6e-4faa-8963-6d511f691b9a" Width=900 />
 
 &nbsp;
 
