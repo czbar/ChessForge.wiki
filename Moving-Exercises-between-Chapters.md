@@ -60,7 +60,7 @@ If the chapter is collapsed the chapter tick box indicates how the items in this
 
 &nbsp;
 
-Once all the required games are selected press OK (yellow above). System will open the `Select Chapters` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (red below). In our example we will use New Chapter option:
+Once all the required exercises are selected press OK (yellow above). System will open the `Select Chapters` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (red below). In our example we will use New Chapter option:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6a342159-1d6a-4179-8a37-03f270c999f5" Width=300 />
 
@@ -69,4 +69,3 @@ Once all the required games are selected press OK (yellow above). System will op
 System created a new chapter (red below) and moved 3 exercises there (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/48916fdd-21fb-4357-9aa9-1f858974a0c0" Width=350 />
-
