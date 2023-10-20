@@ -12,7 +12,7 @@ Allows user to download games fulfilling specific criteria from chess.com or lic
 ## Evaluate Games in Workbook
 
 Allows user to evaluate all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook)
-
+<img src="https://github.com/czbar/ChessForge/assets/110824781/084f9a29-9d21-41dd-ac2c-400e16fab247)" Width=250 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/b0e534f5-88b0-4bcd-b102-25a9bbbf07eb" Width=650 />
 
 &nbsp;
