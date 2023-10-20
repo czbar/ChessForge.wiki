@@ -1,5 +1,5 @@
 
-There are 2 ways to move exercises between the chapters. First will be used if you know which exercises you want to move. Second will be used if you know the position but want the system to find all the exercises with it and move to another chapter:
+There are 2 ways to move exercises between the chapters. First will be used when you know the exercises you want to move. Second will be used when you know the position and want the system to find all the exercises with it and move to another chapter:
 
 ### Move Exercises between Chapters
 
@@ -9,7 +9,7 @@ From the `Main Menu` run `Move Games and Exercises between Chapters` (red below)
 
 &nbsp;
 
-System will display a list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the exercise you want to move (green below) and press OK (red below):
+System will display the list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the exercises you want to move (green below) and press OK (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/c8b34113-8aad-4e9c-a222-043b6b2a4793" Width=700 />
 
