@@ -55,7 +55,7 @@ If the chapter is collapsed the chapter tick box indicates how the games in this
 * a tick in a white square indicates that all games in the chapter are selected (blue below)
 * empty white square indicates that no games in the chapter are selected
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/db94e83d-7d75-465a-81db-d5479cecac51" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/db94e83d-7d75-465a-81db-d5479cecac51" Width=800 />
 
 &nbsp;
 
