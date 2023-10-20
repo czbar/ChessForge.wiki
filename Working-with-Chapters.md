@@ -1,0 +1,19 @@
+Each Workbook contains one or more Chapters. A Chapter will have one Study Tree and any number of Model Games, Exercises and Bookmarks and optionally Intro section.
+
+There are many functions which allow user to create chapters when a specific action is performed or select items from chosen chapters to perform the actions on:
+
+## Merge Chapters
+
+Allows user to select multiple chapters that will then be merged by combining study trees, games and exercises from all of them.
+
+## Download Games from a Website
+Allows user to download games fulfilling specific criteria from chess.com or lichess site (for example games of a specific player in a specific time range) and import them into a specific chapter or create new chapter/chapters. For more details see [Downloading Games of a player from Chess.com or Lichess](Importing-or-Downloading-Games#downloading-games-of-a-player-from-chesscom-or-lichess)
+
+Many functions in Chess Forge allow user to work on items such as games or exercises by chapter:
+* Evaluate Games in Workbook - user can evaluate all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
+* Copy Games/Exercises between Chapters - user can copy all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
+* Move Games/Exercises between Chapters - user can move all games or exercises from a chapter (red below), specific games  from a chapter (blue below) or skip a chapter altogether (green below)
+* Delete Comments - user has an option to delete comments from a specific chapter (red below) or from all chapters (green below)
+* Delete Engine Evaluations - user has an option to delete engine evaluations from a specific chapter (red below) or from all chapters (green below)
+* Delete Games - user can delete all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
+* Delete Exercises - user can delete all exercises in a chapter (red below), specific exercises in a chapter (blue below) or skip the chapter altogether (green below)
