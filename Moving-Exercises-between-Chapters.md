@@ -15,7 +15,7 @@ System will display the list of all games and exercises in the current chapter. 
 
 &nbsp;
 
-In the `Select Chapter` dialog choose the chapter to move the games to (blue below) or use Create New Chapter (green below) to move the exercises to a brand new chapter. In our example we will use an option to create a new chapter.
+In the `Select Chapter` dialog choose the chapter to move the exercises to (blue below) or use Create New Chapter (green below) to move the exercises to a brand new chapter. In our example we will use an option to create a new chapter.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/f8c2c047-43e4-4eb8-873d-0818976c8362" Width=450 />
 
