@@ -9,8 +9,14 @@ Allows user to select multiple chapters that will then be merged by combining st
 ## Download Games from a Website
 Allows user to download games fulfilling specific criteria from chess.com or lichess site (for example games of a specific player in a specific time range) and import them into a specific chapter or create new chapter/chapters. For more details see [Downloading Games of a player from Chess.com or Lichess](Importing-or-Downloading-Games#downloading-games-of-a-player-from-chesscom-or-lichess)
 
-Many functions in Chess Forge allow user to work on items such as games or exercises by chapter:
-* Evaluate Games in Workbook - user can evaluate all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
+## Evaluate Games in Workbook
+
+Allows user to evaluate all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b0e534f5-88b0-4bcd-b102-25a9bbbf07eb" Width=650 />
+
+&nbsp;
+
 * Copy Games/Exercises between Chapters - user can copy all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
 * Move Games/Exercises between Chapters - user can move all games or exercises from a chapter (red below), specific games  from a chapter (blue below) or skip a chapter altogether (green below)
 * Delete Comments - user has an option to delete comments from a specific chapter (red below) or from all chapters (green below)
