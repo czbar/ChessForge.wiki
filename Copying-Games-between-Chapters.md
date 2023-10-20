@@ -20,7 +20,7 @@ In the `Select Chapter` dialog choose the chapter to copy the games to (blue bel
 
 &nbsp;
 
-System moved the selected games (red below) to the new Chapter 2 (green below). 
+System copied the selected games (red below) to the new Chapter 2 (green below). 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6499c540-8b7f-4304-8aa4-a2288ac97888" Width=450 />
 
