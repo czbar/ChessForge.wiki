@@ -15,7 +15,7 @@ In the Game view open the specific game and select `Move Game to Chapter` from t
 
 There are 2 ways to move games between the chapters. First will be used when you know the games you want to move. Second will be used when you know the position and want the system to find all the games with it and move to another chapter:
 
-### Move Games between Chapters
+### Moving Games between Chapters
 
 From the `Main Menu` run `Move Games and Exercises between Chapters` (red below):
 
