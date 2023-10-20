@@ -1,8 +1,4 @@
-## Moving multiple games to another chapter
-
-There are 2 ways to move games between the chapters. First will be used when you know the games you want to move. Second will be used when you know the position and want the system to find all the games with it and move to another chapter:
-
-### Copying Games between Chapters
+## Copying Games between Chapters
 
 From the `Main Menu` run `Copy Games and Exercises between Chapters` (red below):
 
