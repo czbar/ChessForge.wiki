@@ -20,7 +20,7 @@ Allows user to evaluate all games in a chapter (red below), specific games in a 
 
 ## Copy Games/Exercises between Chapters
 
-Allows user to copy all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook)
+Allows user to copy all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Copying Games between Chapters](Copying-Games-between-Chapters#copying-games-between-chapters) and [Copying Exercises between Chapters](Copying-Exercises-between-Chapters#copying-exercises-between-chapters):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/ccc15a8f-8ca8-4a1f-b457-6c6f603ec1ea" Width=650 />
 
