@@ -1,4 +1,4 @@
-here are 2 ways to copy games between the chapters. First will be used when you know the games you want to copy. Second will be used when you know the position and want the system to find all the games with it and copy to another chapter:
+There are 2 ways to copy games between the chapters. First will be used when you know the games you want to copy. Second will be used when you know the position and want the system to find all the games with it and copy to another chapter:
 
 ## Copying Games between Chapters
 
