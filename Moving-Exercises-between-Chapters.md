@@ -1,7 +1,7 @@
 
 There are 2 ways to move exercises between the chapters. First will be used when you know the exercises you want to move. Second will be used when you know the position and want the system to find all the exercises with it and move to another chapter:
 
-### Move Exercises between Chapters
+### Moving Exercises between Chapters
 
 From the `Main Menu` run `Move Games and Exercises between Chapters` (red below):
 
