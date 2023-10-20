@@ -39,9 +39,9 @@
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook)
 * [Blunder Detection](Blunder-Detection)
-* [Game Thumbnail](Game-Thumbnail)
 * [Moving Games between Chapters](Moving-Games-between-Chapters)
 * [Copying Games between Chapters](Copying-Games-between-Chapters)
+* [Game Thumbnail](Game-Thumbnail)
 ## Exercises
 * [Navigating Exercises](Navigating-Exercises)
 * [Exercises View](Exercises-View)
@@ -50,6 +50,8 @@
 * [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)
 * [Solving an Exercise](Solving-an-Exercise)
 * [Importing Exercises](Importing-Exercises)
+* [Moving Exercises between Chapters](Moving-Exercises-between-Chapters)
+* [Copying Exercises between Chapters](Copying-Exercises-between-Chapters)
 * [Exercise Thumbnail](Exercise-Thumbnail)
 ## Bookmarks
 * [Creating Bookmarks](Creating-Bookmarks)
