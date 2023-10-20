@@ -32,5 +32,32 @@ In the Exercises view (green below) position evaluation is also available but on
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/08ee9aee-09b8-4af9-a809-27928285e843" Width=800 />
 
+### Deleting Engine Evaluations
 
+To delete evaluations run `Delete Engine Evaluations` function (red below):
 
+<img src="https://github.com/czbar/ChessForge/assets/110824781/39566890-f96b-48d3-8c7d-a2cc11553248" Width=900 />
+
+&nbsp;
+
+Populate the required options:
+
+**Current View** - if selected system will be deleting all comments in the current view. For example, if we run Delete Comments while viewing Game 1 the system will delete all comments in that game (green below)
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/4059d02f-7763-41b7-88d2-a5e8f62170dd" Width=400 />
+
+&nbsp;
+
+**Current Chapter** - if selected system will be deleting all comments in the current chapter. User can decide if comments are to be deleted only in chapter study, all chapter games or all chapter exercises (blue below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/dae3141e-87fb-4c2b-96ff-b6127e90f0cc" Width=400 />
+
+**Entire Workbook** - if selected system will be deleting all comments in the workbook. User can decide if comments are to be deleted only in all studies, all games or all exercises (purple below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/6f3ac88d-8773-4e13-9148-af8eca9b7ba0" Width=400 />
+
+&nbsp;
+
+System will delete all comments in the selected `Scope` and `Item Type`. In our example we had 2 comments in Game 9 (orange above) and now we do not have any (orange below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7fd41d64-e89f-42d6-a2c9-9f832cf8f704" Width=900 />
