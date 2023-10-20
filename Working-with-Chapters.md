@@ -1,19 +1,19 @@
 Each Workbook contains one or more Chapters. A Chapter will have one Study Tree and any number of Model Games, Exercises and Bookmarks and optionally Intro section.
 
-There are many functions which allow user to create chapters when a specific action is performed or select items from chosen chapters to perform the actions on:
+There are many functions under `Tools Menu` which allow user to create chapters when a specific action is performed or select items from chosen chapters to perform the actions on:
 
 ## Merge Chapters
 
 Allows user to select multiple chapters that will then be merged by combining study trees, games and exercises from all of them.
 
 ## Download Games from a Website
+
 Allows user to download games fulfilling specific criteria from chess.com or lichess site (for example games of a specific player in a specific time range) and import them into a specific chapter or create new chapter/chapters. For more details see [Downloading Games of a player from Chess.com or Lichess](Importing-or-Downloading-Games#downloading-games-of-a-player-from-chesscom-or-lichess)
 
 ## Evaluate Games in Workbook
 
 Allows user to evaluate all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/084f9a29-9d21-41dd-ac2c-400e16fab247)" Width=250 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/ae5c9524-677f-4637-9f86-43b3c10b0260" Width=600 />
 
 &nbsp;
