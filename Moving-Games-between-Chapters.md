@@ -53,6 +53,9 @@ Chess Forge found 258 games (green below). Use Move or Copy option (red below) t
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/f24fb119-5591-40e1-aca0-86d608815b23" Width=700 />
 
+![image](https://github.com/czbar/ChessForge/assets/110824781/14d2fbef-2822-4ac1-bafe-e216f3d6b9cb)
+
+
 &nbsp;
 
 Use check boxes to select all the games you need:
