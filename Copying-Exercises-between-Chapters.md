@@ -14,13 +14,13 @@ System will display the list of all games and exercises in the current chapter. 
 
 &nbsp;
 
-In the `Select Chapter` dialog choose the chapter to copy the exercises to (blue below) or use Create New Chapter (green below) to copy the exercises to a brand new chapter. In our example we will use an option to create a new chapter.
+In the `Select Chapter` dialog choose the chapter to copy the exercises to (blue below) or use Create New Chapter (green below) to copy the exercises to a brand new chapter. In our example we will use an option to create a new chapter:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/f8c2c047-43e4-4eb8-873d-0818976c8362" Width=450 />
 
 &nbsp;
 
-System moved the selected exercises (red below) to the new Chapter 2 (green below). The original exercises can still be seen in the Chapter 1 (orange below):
+System copied the selected exercises (red below) to the new Chapter 2 (green below). The original exercises can still be seen in the Chapter 1 (orange below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/ccaa76fc-59ed-463d-a741-f1179113cc76" Width=350 />
 
