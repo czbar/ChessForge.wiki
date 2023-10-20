@@ -66,6 +66,6 @@ Once all the required exercises are selected press OK (yellow above). System wil
 
 &nbsp;
 
-System created a new chapter (red below) and moved 3 exercises there (green below):
+System created a new chapter (red below) and moved 3 exercises there (green below). The original exercises can still be seen in the Chapter 1 (orange below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/8caced74-140d-4b48-a486-c913d15ea1af" Width=350 />
