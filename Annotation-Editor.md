@@ -22,17 +22,17 @@ To delete comments entered via Annotation Editor run `Delete Comments` function 
 
 Populate the required options:
 
-**Current View** - if selected system will be deleting all comments in the current view. For example, if we run Delete Comments while viewing Game 1 the system will delete all comments in that game (green below)
+**Current View** - if selected, the system will be deleting all comments in the current view. For example, if we run Delete Comments while viewing Game 1 the system will delete all comments in that game (green below)
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4059d02f-7763-41b7-88d2-a5e8f62170dd" Width=400 />
 
 &nbsp;
 
-**Current Chapter** - if selected system will be deleting all comments in the current chapter. User can decide if comments are to be deleted only in chapter study, all chapter games or all chapter exercises (blue below):
+**Current Chapter** - if selected, the system will be deleting all comments in the current chapter. User can decide if comments are to be deleted only in chapter study, all chapter games or all chapter exercises (blue below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/dae3141e-87fb-4c2b-96ff-b6127e90f0cc" Width=400 />
 
-**Entire Workbook** - if selected system will be deleting all comments in the workbook. User can decide if comments are to be deleted only in all studies, all games or all exercises (purple below):
+**Entire Workbook** - if selected, the system will be deleting all comments in the workbook. User can decide if comments are to be deleted only in all studies, all games or all exercises (purple below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6f3ac88d-8773-4e13-9148-af8eca9b7ba0" Width=400 />
 
