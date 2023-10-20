@@ -49,6 +49,9 @@ If you have many chapters with many items you can double click on the Chapter na
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/94774267-9daa-408d-8e93-12ec2ab75191" Width=500 />
 
+![image](https://github.com/czbar/ChessForge/assets/110824781/441de088-3015-47bb-a5db-366b1e18ff1e)
+
+
 &nbsp;
 
 If the chapter is collapsed the chapter tick box indicates how the games in this chapter are selected:
