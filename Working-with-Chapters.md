@@ -53,13 +53,13 @@ Allows user to delete engine evaluations from a specific chapter (red below) or 
 
 ## Delete Games
 
-Allows user to delete all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below)
+Allows user to delete all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Deleting Multiple Games](Deleting-Games#deleting-multiple-games):
 
 ![image](https://github.com/czbar/ChessForge/assets/110824781/58beadb4-0be9-497c-827d-0a8b439c31cd)
 
 
 ## Delete Exercises
 
-user can delete all exercises in a chapter (red below), specific exercises in a chapter (blue below) or skip the chapter altogether (green below)
+Allows user to delete all exercises in a chapter (red below), specific exercises in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Deleting Multiple Exercises](Deleting-Exercises#deleting-multiple-exercises):
 
 ![image](https://github.com/czbar/ChessForge/assets/110824781/b583f8c1-d516-4596-aae4-9f5eff435c6b)
