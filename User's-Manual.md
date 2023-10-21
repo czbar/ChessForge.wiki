@@ -4,7 +4,7 @@
 * [User Interface](Graphical-User-Interface)
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
 * [Application Options](Application-Options-Dialog)
-* [Engine Options](Engine-Options)
+* [Engine Options](Engine-Options-Dialog)
 * [Analysis Engine](Analysis-Engine)
 ## Workbooks
 * [Workbook Options](Workbook-Options)
