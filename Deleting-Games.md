@@ -11,15 +11,11 @@ When the system asks for confirmation press OK (red below):
 <img src="https://github.com/czbar/ChessForge/assets/110824781/07f6d923-5f0f-41e5-87a5-3c7cdf1f181b" Width=300 />
 
 
-## Moving multiple games to another chapter
+## Deleting multiple games
 
-There are 2 ways to move games between the chapters. First will be used when you know the games you want to move. Second will be used when you know the position and want the system to find all the games with it and move to another chapter:
+From the `Main Menu` run `Delete Games` (red below):
 
-### Moving Games between Chapters
-
-From the `Main Menu` run `Move Games and Exercises Between Chapters` (red below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e86f4024-9dfb-4092-a6bc-677e26563846" Width=900 />
+<img src=https://github.com/czbar/ChessForge/assets/110824781/1723b6d3-5aa1-4d2a-9bec-42e43113bf52" Width=900 />
 
 &nbsp;
 
