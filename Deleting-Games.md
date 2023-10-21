@@ -16,7 +16,7 @@ When the system asks for confirmation press OK (red below):
 
 From the `Main Menu` run `Delete Games` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/347cc42e-ee06-450b-ad6e-c7e458986963" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/789bcb3c-c26a-4aaf-8523-332297d4b175" Width=900 />
 
 &nbsp;
 
