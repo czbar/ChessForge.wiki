@@ -1,8 +1,8 @@
-## Moving a single game to another chapter
+## Deleting a single game to another chapter
 
-In the Game view open the specific game and select `Move Game to Chapter` from the right click menu
+In the Game view select `Move Game to Chapter` from the right click menu
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8cd3e69f-98ce-4474-9f53-ba4054c141de" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/11fccfbb-27fb-408e-ab83-5d22c23541ee" Width=900 />
 
 &nbsp;
 
