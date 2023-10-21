@@ -9,4 +9,9 @@ to combine Study, Games, Exercises from multiple chapters into one. In our examp
 
 &nbsp;
 
+System deleted 3 selected chapters and created a new one at the end. The new chapter title is copied form the first selected chapter (red below). Study, games and exercises from all 3 chapters were merged into the new one. You can see 5 games in the new chapter (yellow below) while the old chapters had 2, 1 and 2 games respectively (yellow above):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/37522d2a-7b11-4b12-bd70-ef27a95feef5" Width=900 />
+
+
 
