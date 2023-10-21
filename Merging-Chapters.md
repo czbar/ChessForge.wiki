@@ -1,7 +1,7 @@
 
 Use `Merge Chapters` function in the `Main Menu` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/a8087662-70fa-4589-b975-9fb041952ee2" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/a8087662-70fa-4589-b975-9fb041952ee2" Width=300 />
 
 &nbsp;
 
