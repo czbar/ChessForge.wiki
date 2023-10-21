@@ -1,6 +1,6 @@
 There are 2 ways to copy exercises between the chapters. First will be used when you know the exercises you want to copy. Second will be used when you know the position and want the system to find all the exercises with it and copy to another chapter:
 
-### Copying Exercises between Chapters
+## Copying Exercises between Chapters
 
 From the `Main Menu` run `Copy Games and Exercises between Chapters` (red below):
 
@@ -26,7 +26,7 @@ System copied the selected exercises (red below) to the new Chapter 2 (green bel
 
 &nbsp;
 
-### Identical Positions
+## Identical Positions
 
 In Study, Game or Exercise view identify a position present in all the exercises you want to copy to another chapter. In our example, we have a workbook with just one chapter with 13 exercises. We look at the position from Exercise 11 where the Black King is trapped within its own camp. We want to copy this exercise and any other that has identical position to a new chapter. We go to Exercise 11 (blue below) and using the right click menu select `Find Identical Position` option (red below) (alternatively the shortcut F3 can be used):
 
