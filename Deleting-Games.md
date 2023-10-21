@@ -2,13 +2,15 @@
 
 In the Game view select `Delete This Game` from the right click menu (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/11fccfbb-27fb-408e-ab83-5d22c23541ee" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8f4cf4ab-c1e2-4344-a9e4-5d3d99761e75" Width=900 />
 
 &nbsp;
 
 When the system asks for confirmation press OK (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/07f6d923-5f0f-41e5-87a5-3c7cdf1f181b" Width=300 />
+
+
 
 
 ## Deleting multiple games
