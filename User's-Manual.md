@@ -21,8 +21,8 @@
 * [Managing Duplicate Positions](Identical-Positions)
 ## Chapter
 * [Working with Chapters](Working-with-Chapters)
-* [Merge Chapters](Merge-Chapters)
-* [Manage Chapter](Manage-Chapter)
+* [Merging Chapters](Merging-Chapters)
+* [Managing Chapter](Managing-Chapter)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
