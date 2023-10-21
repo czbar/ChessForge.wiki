@@ -25,7 +25,7 @@ You can hover over any move (e.g. the move you missed to play, an alternative mo
 
 You can also click on any move and the system will restart the training as you played that move. In our example clicking on the alternative 5.f4 (red above) moves the training to the position as you have played that move (red below).
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/a3e217ce-653e-42ee-a43d-7742beca228e" Width=750 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/a3e217ce-653e-42ee-a43d-7742beca228e" Width=700 />
 
 &nbsp;
 
