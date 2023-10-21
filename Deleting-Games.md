@@ -28,4 +28,4 @@ System will display the list of all games in the current chapter. You can use Sh
 
 The selected games were deleted. You can see that Chapter 2 has no games now (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/43d9dcf2-3025-44de-8182-4a8f40b4e1f1" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/43d9dcf2-3025-44de-8182-4a8f40b4e1f1" Width=350 />
