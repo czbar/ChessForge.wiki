@@ -10,20 +10,19 @@ When the system asks for confirmation press OK (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/07f6d923-5f0f-41e5-87a5-3c7cdf1f181b" Width=300 />
 
-
-https://github.com/czbar/ChessForge/assets/110824781/8f4cf4ab-c1e2-4344-a9e4-5d3d99761e75
+&nbsp;
 
 ## Deleting multiple games
 
 From the `Main Menu` run `Delete Games` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1723b6d3-5aa1-4d2a-9bec-42e43113bf52" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/347cc42e-ee06-450b-ad6e-c7e458986963" Width=900 />
 
 &nbsp;
 
-System will display the list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the games you want to move (green below) and press OK (red below):
+System will display the list of all games in the current chapter. You can use Show All Chapters box to show games from all chapters (blue below). Place a checkmark against the games you want to delete (green below) and press OK (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8ced3e43-1733-4693-aeae-be0e05824e9b" Width=700 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/467b4214-ab6d-45d7-9f14-6705cb2cf786" Width=700 />
 
 &nbsp;
 
