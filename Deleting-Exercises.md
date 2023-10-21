@@ -16,7 +16,7 @@ When the system asks for confirmation press OK (red below):
 
 From the `Main Menu` run `Delete Exercises` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8f647e5c-278a-4f76-97c9-c5ea8e194135" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8bdd8572-d700-4a8a-90fc-ed1a9ca5dd0c" Width=900 />
 
 &nbsp;
 
