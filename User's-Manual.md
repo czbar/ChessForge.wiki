@@ -30,8 +30,8 @@
 * [Creating Study Tree](Creating-Study-Tree)
 * [Importing Study Tree](Importing-Study-Tree)
 * [Working with Moves and Lines](Working-with-Moves-and-Lines)
-* [Chapter Thumbnail](Chapter-Thumbnail)
 * [Referencing Game or Exercise](Referencing-Game-or-Exercise)
+* [Chapter Thumbnail](Chapter-Thumbnail)
 ## Games
 * [Games View](Games-View)
 * [Creating a New Game](Creating-a-New-Game)
