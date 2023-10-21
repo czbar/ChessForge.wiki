@@ -23,6 +23,7 @@
 * [Working with Chapters](Working-with-Chapters)
 * [Merging Chapters](Merging-Chapters)
 * [Managing Chapter](Managing-Chapter)
+* [Chapter Thumbnail](Chapter-Thumbnail)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
@@ -31,7 +32,6 @@
 * [Importing Study Tree](Importing-Study-Tree)
 * [Working with Moves and Lines](Working-with-Moves-and-Lines)
 * [Referencing Game or Exercise](Referencing-Game-or-Exercise)
-* [Chapter Thumbnail](Chapter-Thumbnail)
 ## Games
 * [Games View](Games-View)
 * [Creating a New Game](Creating-a-New-Game)
