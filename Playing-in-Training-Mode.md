@@ -11,9 +11,9 @@ When the move you make:
 
 * is in the Workbook, Game, Exercise - system will notify you including the move comments (dark green below) and mention any existing alternatives (light green below). It will select a response only from the variations recorded in the Workbook, Games or Exercise (dark blue below) and list all alternative moves if multiple variations exists (light blue below)
 
-* is not in the Workbook, Game, Exercise - system will notify you (red below) and turn on the Stockfish Engine to play against you (orange below). It will also notify you what move or moves were in the Workbook, Game or Exercise (brown below):
+* is not in the Workbook, Game, Exercise - system will notify you (red below) and turn on the Stockfish Engine to play against you (orange below). It will also notify you what move or moves were in the Workbook, Game or Exercise (yellow below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/ff38526e-c052-4e57-8405-90d06ec56440" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/163c7de4-e256-42e9-9384-a7f8114302b2" Width=1000 />
 
 &nbsp;
 
