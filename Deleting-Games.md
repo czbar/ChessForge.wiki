@@ -11,13 +11,13 @@ When the system asks for confirmation press OK (red below):
 <img src="https://github.com/czbar/ChessForge/assets/110824781/07f6d923-5f0f-41e5-87a5-3c7cdf1f181b" Width=300 />
 
 
-
+https://github.com/czbar/ChessForge/assets/110824781/8f4cf4ab-c1e2-4344-a9e4-5d3d99761e75
 
 ## Deleting multiple games
 
 From the `Main Menu` run `Delete Games` (red below):
 
-<img src=https://github.com/czbar/ChessForge/assets/110824781/1723b6d3-5aa1-4d2a-9bec-42e43113bf52" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1723b6d3-5aa1-4d2a-9bec-42e43113bf52" Width=900 />
 
 &nbsp;
 
