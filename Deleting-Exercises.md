@@ -22,7 +22,7 @@ From the `Main Menu` run `Delete Exercises` (red below):
 
 System will display the list of all exercises in the current chapter. You can use Show All Chapters box to show exercises from all chapters (blue below). Place a checkmark against the exercises you want to delete (green below) and press OK (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/2303338a-328b-4dd0-8acb-262e437396d5" Width=700 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/2303338a-328b-4dd0-8acb-262e437396d5" Width=400 />
 
 &nbsp;
 
