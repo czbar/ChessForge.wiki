@@ -4,7 +4,7 @@ There are many functions under `Tools Menu` which allow user to create chapters 
 
 ## Merge Chapters
 
-Allows user to select multiple chapters that will then be merged by combining study trees, games and exercises from all of them.
+Allows user to select multiple chapters that will then be merged by combining study trees, games and exercises from all of them. For more details see [Merging Chapters](Merging-Chapters).
 
 ## Download Games from a Website
 
