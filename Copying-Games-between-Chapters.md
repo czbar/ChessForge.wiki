@@ -26,7 +26,7 @@ System copied the selected games (red below) to the new Chapter 2 (green below).
 
 &nbsp;
 
-### Identical Positions
+## Identical Positions
 
 In Study, Game or Exercise view identify a position present in all the games you want to copy to another chapter. In our example, we have a workbook with just one chapter with 827 games of Fisher. We want to create a new chapter and copy all the games where the Sicilian Defence was played. We found one game in this opening and highlight the move 1... c5 which determines our opening (green below). Using the right click menu we select `Find Identical Position` option (alternatively the shortcut F3 can be used):
 
