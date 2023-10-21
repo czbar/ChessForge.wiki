@@ -16,4 +16,6 @@ the move will be considered a blunder.
 
 When the program detects a blunder, it will indicate it with a red double question mark.
 
+![image](https://github.com/czbar/ChessForge/assets/110824781/97031e70-cca2-47e3-866d-9f4fa0c8adfa)
+
 ![image](https://github.com/czbar/ChessForge/assets/7270924/1f50c27e-17a3-4a9c-8903-276c39809530)
