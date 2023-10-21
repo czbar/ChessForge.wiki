@@ -6,7 +6,7 @@ In the Game view select `Delete This Game` from the right click menu (red below)
 
 &nbsp;
 
-System will ask for confirmation so press OK (red below):
+When the system asks for confirmation press OK (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/07f6d923-5f0f-41e5-87a5-3c7cdf1f181b" Width=300 />
 
