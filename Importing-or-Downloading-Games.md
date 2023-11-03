@@ -38,7 +38,7 @@ To use this option, make sure that the `Explorers` are on (red below) so that th
 
 &nbsp;
 
-Click on any of the listed games (green above) to open the `Game Preview` dialog. The program will start the replay of the selected (yellow below). By default, the Replay Speed is Medium, however you can change this if desired (green below). You can also stop a replay and go through the game at your own pace using the arrows below the chessboard (blue below). You can use the Top Games list (purple below) to select any of the 15 games provided by Lichess: 
+Click on any of the listed games (green above) to open the `Game Preview` dialog. The program will start the replay of the selected (yellow below). By default, the Replay Speed is Medium, however you can change this if desired (green below). You can also stop a replay and go through the game at your own pace using the arrows below the chessboard (blue below). You can use the Top Games list (purple below) to select any of the 15 games provided by Lichess. Once the desired game is selected use `Import into Chapter` button (red below) to import the game into your Chess Forge workbook:
 
 ![image](https://user-images.githubusercontent.com/110824781/215374493-ddb55e76-d646-4550-851e-4dc8396a01e9.png)
 
