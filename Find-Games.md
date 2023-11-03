@@ -21,7 +21,7 @@ Chess Forge opens the list of found games. In our example system found 9 games i
 
 &nbsp;
 
-In the `Select Items to Copy or Move` box you can further exclude the listed game by deselecting left boxes. In our example we exclude games where Alekhine's Defence (B04) or Caro Kann Defence (B19) was played (red below):
+In the `Select Items to Copy or Move` box you can further exclude the listed games by deselecting left boxes. In our example we exclude games where Alekhine's Defence (B04) or Caro Kann Defence (B19) were played (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/ec7f08c5-4653-44fc-8f9e-9ec5d5d8c4ee" Width=600 />
 
