@@ -1,6 +1,6 @@
 You can use `Find Games` function (red below) to find games meeting specific criteria run 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/864a5e97-33dd-42b1-900a-be33318cfba0" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/864a5e97-33dd-42b1-900a-be33318cfba0" Width=250 />
 
 &nbsp;
 
@@ -11,17 +11,17 @@ Specify the required criteria:
 * `Eco` - use `from` and `to` boxes to look for games with specific openings. In our example, we will search for games with opening that have ECO code starting from "B" (yellow below).
 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/528e52a9-2971-40aa-8536-0bee7034ad17" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/528e52a9-2971-40aa-8536-0bee7034ad17" Width=900 />
 
 &nbsp;
 
 Chess Forge opens the list of found games. In our example system found 9 games in 1 chapter (green below). If You want to work on those games further use `Select to Copy or Move` button (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1ecb87f2-86df-4807-bb43-c7777673b3c6" Width=700 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1ecb87f2-86df-4807-bb43-c7777673b3c6" Width=800 />
 
 In the `Select Items to Copy or Move` box you can further exclude the listed game by deselecting left boxes. In our example we exclude games where Alekhine's Defence (B04) or Caro Kann Defence (B19) was played (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/ec7f08c5-4653-44fc-8f9e-9ec5d5d8c4ee" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ec7f08c5-4653-44fc-8f9e-9ec5d5d8c4ee" Width=600 />
 
 Finally, use Copy or Move buttons (blue above) to decide if the are to stay or not in the original chapter, and press OK (black above). In our example we move the games from the original chapter (dark blue above):
 
