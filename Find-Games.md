@@ -31,4 +31,11 @@ Finally, use Copy or Move buttons (blue above) to decide if the are to stay or n
 
 In the `Select Target Chapter` dialog choose the chapter to copy or move the games to (red below) or use Create New Chapter button (green below). note that our workbook has only one chapter so the list of chapters to move the games to is empty (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/89f36c3f-8d9f-4e92-9623-27fd141e9e5b" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/89f36c3f-8d9f-4e92-9623-27fd141e9e5b" Width=350 />
+
+Chapter 2 with 7 games was created (green below). Chapter 1 that had 827 games has only 820 of them (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ec105977-0c58-4ae5-892e-cdbfc89b78a4" Width=500 />
+
+
+
