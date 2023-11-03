@@ -29,9 +29,9 @@ In the `Select Items to Copy or Move` box you can further exclude the listed gam
 
 Finally, use Copy or Move buttons (blue above) to decide if the games are to stay or not in the original chapter, and press OK (purple above). In our example we move the games from the original chapter (dark blue above):
 
-In the `Select Target Chapter` dialog choose the chapter to copy or move the games to (red below) or use Create New Chapter button (green below). note that our workbook has only one chapter so the list of chapters to move the games to is empty (red below):
+In the `Select Target Chapter` dialog choose the chapter to copy or move the games to (red below) or use Create New Chapter button (green below). Note that our workbook has only one chapter so the list of chapters to move the games to is empty (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/89f36c3f-8d9f-4e92-9623-27fd141e9e5b" Width=350 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/89f36c3f-8d9f-4e92-9623-27fd141e9e5b" Width=400 />
 
 &nbsp;
 
