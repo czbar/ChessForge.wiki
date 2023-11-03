@@ -15,7 +15,7 @@ Specify the required criteria:
 
 &nbsp;
 
-Chess Forge opens the list of found games. In our example system found 9 games in 1 chapter (green below). If You want to work on those games further use `Select to Copy or Move` button (red below):
+Chess Forge opens the list of found games. In our example system found 9 games in 1 chapter (green below). If you want to work on those games further use `Select to Copy or Move` button (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/1ecb87f2-86df-4807-bb43-c7777673b3c6" Width=750 />
 
