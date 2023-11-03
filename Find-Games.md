@@ -2,6 +2,8 @@ You can use `Find Games` function (red below) to find games meeting specific cri
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/864a5e97-33dd-42b1-900a-be33318cfba0" Width=300 />
 
+&nbsp;
+
 Specify the required criteria:
 * `Players` - use `White` or `Black` boxes (red below) to nominate player's names that played a specific side. If you are interested in player's game regardless of the side use `Ignore Colors` tick box (orange below). In our example we search for all games where Fischer played White (red below)
 * `Result` - specify if you want to see games ended in White's win, Black's win, draw and others. In our example we will search only for Fischer's wins (green below)
@@ -10,3 +12,10 @@ Specify the required criteria:
 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/528e52a9-2971-40aa-8536-0bee7034ad17" Width=800 />
+
+&nbsp;
+
+Chess Forge opens the list of found games. In our example system found 9 games in 1 chapter (green below). If You want to work on those games further use `Select to Copy or Move` button (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1ecb87f2-86df-4807-bb43-c7777673b3c6" Width=800 />
+
