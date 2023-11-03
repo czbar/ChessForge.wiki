@@ -4,10 +4,12 @@ If your PC is connected to the Internet, you can access Chess Forge's online lib
 
 &nbsp;
 
-The Library is divided into `Bookcases` (for example, Bookcase B includes workbooks on openings while Bookcase C includes workbooks on end games and exercises), `Shelfs` (for example, Shelf B2 includes workbooks on openings for White while Shelf B3 includes workbooks on openings for Black) and `Books` (each book corresponds to specific Chess Forge Workbook). For easy viewing use left hand arrows to collapse or expand specific Bookcase or Bookshelf. For example:
+The Library is divided into `Bookcases` (for example, Bookcase B includes workbooks on openings while Bookcase C includes workbooks on end games and exercises), `Shelfs` (for example, Shelf B2 includes workbooks on openings for White while Shelf B3 includes workbooks on openings for Black) and `Books` (each book corresponds to specific Chess Forge Workbook).
+
+For easy viewing use left hand arrows to collapse or expand specific Bookcase or Bookshelf. For example:
 * Bookcase A is collapsed and left hand arrow pointing down (red below) indicates that it can be expanded.
-* Bookcase B is expended and left hand arrow pointing up (dark green below) indicates that it can be collapsed. Shelf in that bookcase are however collapsed and left hand arrows pointing down (light green below) indicate that they can be expanded.
-* Bookcase C and its only shelf are expanded and left hand arrows pointing up (purple below) indicate that they can be collapsed. Expanded shelves allow you to see specific workbook (yellow below):
+* Bookcase B is expanded and left hand arrow pointing up (dark green below) indicates that it can be collapsed. Shelves in that bookcase are however collapsed and left hand arrows pointing down (light green below) indicate that they can be expanded.
+* Bookcase C and its only shelf are expanded and left hand arrows pointing up (purple below) indicate that they can be collapsed. Expanded shelves allow you to see specific workbooks (yellow below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e937bb54-daa5-4daf-905b-dbf68d93c7c3" Width=750 />
 
