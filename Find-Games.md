@@ -1,4 +1,4 @@
-You can use `Find Games` function (red below) to find games meeting specific criteria run 
+You can use `Find Games` function (red below) to find games meeting specific criteria:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/864a5e97-33dd-42b1-900a-be33318cfba0" Width=250 />
 
