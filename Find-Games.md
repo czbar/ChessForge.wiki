@@ -7,7 +7,7 @@ You can use `Find Games` function (red below) to find games meeting specific cri
 Specify the required criteria:
 * `Players` - use `White` or `Black` boxes (red below) to nominate player's names that played a specific side. If you are interested in player's game regardless of the side use `Ignore Colors` tick box (orange below). In our example we search for all games where Fischer played White (red below)
 * `Result` - specify if you want to see games ended in White's win, Black's win, draw and others. In our example we will search only for Fischer's wins (green below)
-* `Moves` - use `Min` and `Max` boxes to look for games that lasted for the specific moves range. In our example, we will search for games that lasted 20 moves or less (purple below)
+* `Moves` - use `min` and `max` boxes to look for games that lasted for the specific moves range. In our example, we will search for games that lasted 20 moves or less (purple below)
 * `Eco` - use `from` and `to` boxes to look for games with specific openings. In our example, we will search for games with opening that have ECO code starting from "B" (yellow below).
 
 
@@ -29,4 +29,6 @@ In the `Select Items to Copy or Move` box you can further exclude the listed gam
 
 Finally, use Copy or Move buttons (blue above) to decide if the are to stay or not in the original chapter, and press OK (black above). In our example we move the games from the original chapter (dark blue above):
 
- 
+In the `Select Target Chapter` dialog choose the chapter to copy or move the games to (red below) or use Create New Chapter button (green below). note that our workbook has only one chapter so the list of chapters to move the games to is empty (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/89f36c3f-8d9f-4e92-9623-27fd141e9e5b" Width=400 />
