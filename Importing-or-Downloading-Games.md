@@ -58,9 +58,9 @@ Specify the filter options and click the `Download` button (purple below):
 
 The filter options are as follows:
 * Site - from the drop down list select chess.com or lichess.org (green above)
-* User - type in the user name (red below)
+* User - type in the user name (red above)
 * Max Games - Chess Forge will return the number of games specified here or fewer depends how many meet the criteria (blue above)
-* Date Range / Most Recent Games - you can download the most recent games (yellow below) or games within the specified date range (orange above)
+* Date Range / Most Recent Games - you can download the most recent games (yellow above) or games within the specified date range (orange above)
 
 In the `Downloaded Games` window press OK or manually deselect games you do not need (green below):
 
