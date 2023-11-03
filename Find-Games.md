@@ -1,3 +1,12 @@
-To find games meeting specific criteria run `Find Games` function (red below):
+You can use `Find Games` function (red below) to find games meeting specific criteria run 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/864a5e97-33dd-42b1-900a-be33318cfba0" Width=300 />
+
+Specify the required criteria:
+* `Players` - use `White` or `Black` boxes (red below) to nominate player's names that played a specific side. If you are interested in player's game regardless of the side use `Ignore Colors` tick box (orange below). In our example we search for all games where Fischer played White (red below)
+* `Result` - specify if you want to see games ended in White's win, Black's win, draw and others. In our example we will search only for Fischer's wins (green below)
+* `Moves` - use `Min` and `Max` boxes to look for games that lasted for the specific moves range. In our example, we will search for games that lasted 20 moves or less (purple below)
+* `Eco` - use `from` and `to` boxes to look for games with specific openings. In our example, we will search for games with opening that have ECO code starting from "B" (yellow below).
+
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/528e52a9-2971-40aa-8536-0bee7034ad17" Width=800 />
