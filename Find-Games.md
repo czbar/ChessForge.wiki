@@ -27,7 +27,7 @@ In the `Select Items to Copy or Move` box you can further exclude the listed gam
 
 &nbsp;
 
-Finally, use Copy or Move buttons (blue above) to decide if the are to stay or not in the original chapter, and press OK (black above). In our example we move the games from the original chapter (dark blue above):
+Finally, use Copy or Move buttons (blue above) to decide if the games are to stay or not in the original chapter, and press OK (black above). In our example we move the games from the original chapter (dark blue above):
 
 In the `Select Target Chapter` dialog choose the chapter to copy or move the games to (red below) or use Create New Chapter button (green below). note that our workbook has only one chapter so the list of chapters to move the games to is empty (red below):
 
