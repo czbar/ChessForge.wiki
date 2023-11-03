@@ -17,5 +17,12 @@ Specify the required criteria:
 
 Chess Forge opens the list of found games. In our example system found 9 games in 1 chapter (green below). If You want to work on those games further use `Select to Copy or Move` button (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1ecb87f2-86df-4807-bb43-c7777673b3c6" Width=800 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1ecb87f2-86df-4807-bb43-c7777673b3c6" Width=700 />
 
+In the `Select Items to Copy or Move` box you can further exclude the listed game by deselecting left boxes. In our example we exclude games where Alekhine's Defence (B04) or Caro Kann Defence (B19) was played (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ec7f08c5-4653-44fc-8f9e-9ec5d5d8c4ee" Width=500 />
+
+Finally, use Copy or Move buttons (blue above) to decide if the are to stay or not in the original chapter, and press OK (black above). In our example we move the games from the original chapter (dark blue above):
+
+ 
