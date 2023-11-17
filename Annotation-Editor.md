@@ -1,4 +1,10 @@
-You can annotate a move in the Study Tree, Game or Exercise by double clicking on it and opening Annotation Editor. A move annotation comprises a free text comment and up to 2 so-called NAGs (Numeric Annotation Glyphs). NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group.
+You can annotate a move in the Study Tree, Game or Exercise by highlighting it and then double clicking it or using pen icon (red below) which will open `Annotation Editor`. You can also use a Annotation shortcuts by highlighting a move and clicking a specific NAG (green below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/133d4527-a525-45c2-aeca-a745099266a4" Width=600 />
+
+&nbsp;
+
+A move annotation comprises a free text comment and up to 2 so-called NAGs (Numeric Annotation Glyphs). NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/1b87ee06-ac6e-42c3-9963-ec8b0b6b5b74" Width=600 />
 
