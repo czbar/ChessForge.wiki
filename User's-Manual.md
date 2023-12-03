@@ -14,6 +14,7 @@
 ## Main Views
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
+* [Comment Before Move Editor](Comment-Before-Move-Editor)
 * [Scoresheet](Scoresheet)
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
