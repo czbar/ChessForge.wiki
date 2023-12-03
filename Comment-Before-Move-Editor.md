@@ -4,9 +4,13 @@ In Study, Game or Exercise view you can also enter the text before a specific mo
 
 In the dialog box type in the desired text and press OK button (red below):
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/488f67d7-f8a9-4d70-aaef-451ba97b9a9e)
+![image](https://github.com/czbar/ChessForge/assets/110824781/b60a84ce-f1cf-4b5a-9c66-7a94aee1ee8e)
+
+Your text will appear as a comment before your selected move (green below):
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/a6a240e1-7f87-4537-841a-cf414dd45ef1)
 
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/f244e25c-cf74-435d-b39f-6cda74d28703)
+
 
 
