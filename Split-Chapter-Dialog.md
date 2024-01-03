@@ -8,8 +8,17 @@ The Granularity section of the dialog allows you to choose how exactly to divide
 
 If you choose the `A0..E9` or the `A00..E99` option you may produce up to 50 chapters for the former or up to 500 chapters for the latter. For example, if the former is chosen, codes like A00 and A01 will be placed in the same chapter but A00 and A10 in separate ones. If the latter, the all codes will be placed in their own chapters.
 
+Since Exercises do not have ECO assigned to them, if there are any, they will be placed in a separate chapter.
+
 ## Split by Date
+
+![image](https://github.com/czbar/ChessForge/assets/7270924/f8b04257-df85-46b3-9f10-be2064695d1a)
+
+When splitting by `Date`, you can choose whether newly created chapters will contain games from the same year, month or day.
 
 ## Split by Round Number
 
+![image](https://github.com/czbar/ChessForge/assets/7270924/a198875a-ecff-4842-8cec-600af199ea35)
+
+And finally, you can divide the chapter into chapters with games and exercises from the same round. 
   
