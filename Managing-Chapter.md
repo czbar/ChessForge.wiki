@@ -6,7 +6,16 @@ The `Manage Chapter` function (red below) enables you sort the chapter games and
 
 Populate the options as required:
 
-<img src="https://github.com/czbar/ChessForge/assets/7270924/5109c10a-0a80-48ba-b196-0882a0fc40ed" Width=650 />
+![image](https://github.com/czbar/ChessForge/assets/7270924/c68839a5-8177-4da2-bbaf-a3e149da1b77)
+
+&nbsp;
+
+## Games
+This option allows the user to sort games in the current chapter for easier browsing:
+
+**Sort By** - select Date, ECO, White Name or Black Name option
+
+**Direction** - select Ascending or Descending order
 
 &nbsp;
 
@@ -19,9 +28,6 @@ Study options are useful if the chapter contains games of a player that the user
 
 &nbsp;
 
-## Games
-This option allows the user to sort games in the current chapter for easier browsing:
+## Split Chapter button
 
-**Sort By** - select Date, ECO, White Name or Black Name option
-
-**Direction** - select Ascending or Descending order
+This is a convenience button to open the Split Chapter dialog without taking any action from this one.
