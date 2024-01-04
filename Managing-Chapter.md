@@ -28,6 +28,6 @@ Study options are useful if the chapter contains games of a player that the user
 
 &nbsp;
 
-## Split Chapter button
+## Split Chapter
 
-This is a convenience button to open the Split Chapter dialog without taking any action from this one.
+This button opens closes the current dialog, without taking any action, and opens the [Split Chapter dialog](Split-Chapter-Dialog).
