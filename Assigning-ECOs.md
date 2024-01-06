@@ -11,7 +11,7 @@ Select the required options:
 * Scope - you can assign ECO codes to a specific game using `Current View`, or to the `Current Chapter` or `Entire Workbook` (blue below)
 * Item Type - If you select a scope of the Chapter or Workbook, you can decide if ECO codes are to be assigned in the `Study` or `Games` or `Exercises` (purple below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/07a701ed-b34f-46fc-9025-d9ff02f9a6a4" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/07a701ed-b34f-46fc-9025-d9ff02f9a6a4" Width=400 />
 
 &nbsp;
 
