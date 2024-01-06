@@ -42,6 +42,7 @@
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook)
 * [Blunder Detection](Blunder-Detection)
+* [Assigning ECOs](Assigning-ECOs)
 * [Find Games](Find-Games)
 * [Moving Games between Chapters](Moving-Games-between-Chapters)
 * [Copying Games between Chapters](Copying-Games-between-Chapters)
