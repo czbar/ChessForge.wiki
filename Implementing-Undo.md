@@ -21,7 +21,7 @@ At the point where the Copy/Move operation takes place:
 
 ## Step 3: Implement the Undo method
 
-In the `Undo()` method of `WorkbookOperationsManager.cs` implement the logic for undoing the operation. Typically, it will be a call to another method taking the stored operation's data as parameters.
+Naturally, the undo method for each operation is custom implemented and the code can be placed anywhere. It must be invoked from the `Undo()` method in `WorkbookOperationsManager.cs`. The custom undo method will be called with the operation's data saved when the operation was executed, for example:
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/57af1917-3f8b-44b5-8409-08ef92fba137)
 
