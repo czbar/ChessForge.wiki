@@ -6,9 +6,7 @@ You can run a function to automatically assign ECO code (Encyclopedia of Chess O
 
 Note that 1st Chapter has many games but none has ECO code assigned (green above).
 
-Select the required options:
-
-### Scope
+Select the required `Scope` and `Items Type`:
 
 `Current View` (red below) assigns ECO code to a game or an exercise (green below) from which the function was evoked:
 
@@ -28,14 +26,7 @@ Select the required options:
 
 &nbsp;
 
-
-`Items Type` - If you select a scope of the Chapter or Workbook, you can decide if ECO codes are to be assigned in the `Study` or `Games` or `Exercises` (purple below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/07a701ed-b34f-46fc-9025-d9ff02f9a6a4" Width=400 />
-
-&nbsp;
-
-ECO codes will be assigned to the user specified selection. In our example, all games in Current Chapter have ECO codes assigned now (green below): 
+ECO codes will be assigned to the user specified selection. In our example, all games in the Current Chapter have ECO codes assigned now (green below): 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/ce4fb968-4de7-4c11-bc20-ce4be5e2d737" Width=900 />
 
