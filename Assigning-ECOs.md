@@ -10,7 +10,7 @@ Select the required options:
 
 * Scope:
 &nbsp;
-       * Current View - assigns ECO code to a game or an exercise from which the function was evoked
+> Current View - assigns ECO code to a game or an exercise from which the function was evoked
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3a338d38-a84d-40e0-b719-f2f7ab492684" Width=700 />
 
