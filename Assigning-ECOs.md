@@ -8,7 +8,7 @@ Note that 1st Chapter has many games but none has ECO code assigned (green above
 
 Select the required options:
 
-* `**Scope**`:
+* `Scope`:
 &nbsp;
 
      `Current View`- assigns ECO code to a game or an exercise from which the function was evoked
