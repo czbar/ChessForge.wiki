@@ -14,9 +14,13 @@ Select the required options:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3a338d38-a84d-40e0-b719-f2f7ab492684" Width=800 />
 
+&nbsp;
+
 `Current Chapter` (red below) assigns ECO code to all games or all exercises (green below) in the chapter from which the function was evoked:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/51aa92ff-8b20-4738-bd8a-139ceb3c3467" Width=500 />
+
+&nbsp;
 
 `Entire Workbook` (red below) assigns ECO code to all games or all exercises (green below) in the workbook:
 
@@ -25,7 +29,7 @@ Select the required options:
 &nbsp;
 
 
-* Item Type - If you select a scope of the Chapter or Workbook, you can decide if ECO codes are to be assigned in the `Study` or `Games` or `Exercises` (purple below):
+`Items Type` - If you select a scope of the Chapter or Workbook, you can decide if ECO codes are to be assigned in the `Study` or `Games` or `Exercises` (purple below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/07a701ed-b34f-46fc-9025-d9ff02f9a6a4" Width=400 />
 
