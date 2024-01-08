@@ -21,8 +21,6 @@ Assigns ECO code to all games or all exercises (green below) in the chapter from
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/51aa92ff-8b20-4738-bd8a-139ceb3c3467" Width=400 />
 
-&nbsp;
-
 ### Entire Workbook
 
 Assigns ECO code to all games or all exercises (green below) in the workbook:
