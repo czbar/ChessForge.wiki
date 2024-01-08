@@ -22,6 +22,7 @@ In `Granularity` section you can choose whether newly created chapters will cont
 
 ## Split by Round Number
 
-Divides the chapter into chapters with games and exercises from the same round. 
+Divides the chapter into chapters with games and exercises from the same round.
+
 <img src="https://github.com/czbar/ChessForge/assets/110824781/a26c23fd-9178-4cf7-a772-90f30bf99306" Width=300 />
   
