@@ -15,7 +15,6 @@ Assigns ECO code to a game or an exercise (green below) from which the function 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3a338d38-a84d-40e0-b719-f2f7ab492684" Width=800 />
 
 &nbsp;
-
 ### Current Chapter
 
 Assigns ECO code to all games or all exercises (green below) in the chapter from which the function was evoked:
