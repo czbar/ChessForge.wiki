@@ -8,18 +8,17 @@ Note that 1st Chapter has many games but none has ECO code assigned (green above
 
 Select the required options:
 
-* `Scope`:
-&nbsp;
+### Scope
 
-     Current View (red below) assigns ECO code to a game or an exercise (green below) from which the function was evoked:
+`Current View` (red below) assigns ECO code to a game or an exercise (green below) from which the function was evoked:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3a338d38-a84d-40e0-b719-f2f7ab492684" Width=800 />
 
-     Current Chapter (red below) assigns ECO code to all games or all exercises (green below) in the chapter from which the function was evoked:
+`Current Chapter` (red below) assigns ECO code to all games or all exercises (green below) in the chapter from which the function was evoked:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/51aa92ff-8b20-4738-bd8a-139ceb3c3467" Width=500 />
 
-     Entire Workbook(red below) assigns ECO code to all games or all exercises (green below) in the workbook:
+`Entire Workbook` (red below) assigns ECO code to all games or all exercises (green below) in the workbook:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/74a16996-8f35-4b37-8eeb-580dcfc3ce7b" Width=500 />
 
