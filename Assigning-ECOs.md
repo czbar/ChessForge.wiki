@@ -1,4 +1,4 @@
-You can run a function to automatically assign ECO code (Encyclopedia of Chess Openings) to a Game or an Exercise. From `Tools `menu run `Assign ECOs` function (red below):
+You can run a function to automatically assign ECO code (Encyclopedia of Chess Openings) to a Game or an Exercise. From `Tools` menu run `Assign ECOs` function (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/5c74287f-9f15-4a16-b72d-256908f3a45b" Width=900 />
 
