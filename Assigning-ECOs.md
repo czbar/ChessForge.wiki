@@ -16,13 +16,13 @@ Select the required `Scope` and `Items Type`:
 
 `Current Chapter` (red below) assigns ECO code to all games or all exercises (green below) in the chapter from which the function was evoked:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/51aa92ff-8b20-4738-bd8a-139ceb3c3467" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/51aa92ff-8b20-4738-bd8a-139ceb3c3467" Width=400 />
 
 &nbsp;
 
 `Entire Workbook` (red below) assigns ECO code to all games or all exercises (green below) in the workbook:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/74a16996-8f35-4b37-8eeb-580dcfc3ce7b" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/74a16996-8f35-4b37-8eeb-580dcfc3ce7b" Width=400 />
 
 &nbsp;
 
