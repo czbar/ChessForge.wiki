@@ -17,5 +17,5 @@ If there was a player, or players, participating in more than half of all the ga
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/15f1d6d3-5134-411f-9a95-7dfc19a312d6)
 
-
+As per the common convention, text like `+12 -10 = 3` represents 12 wins, 10 losses and 3 draws.
 
