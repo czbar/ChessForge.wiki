@@ -1,11 +1,13 @@
-This dialog pops up when you double click on an item in the Remove Duplicates dialog's list. It shows the clicked item and all its duplicates. Note that the Remove Duplicates dialog did not list what it considered "originals" while here you can check the original too so that it shown back in the Remove Duplicates dialog.
+This dialog identifies duplicates in your workbook and shows them in a convenient form for you to choose which to delete and which to keep. A duplicate is a game or an exercise that has the players' names as well as the main text line identical to another game or exercise. 
 
-![image](https://github.com/czbar/ChessForge/assets/7270924/e660fb6b-df78-4c92-8e72-d9500e655973)
+You can easily end up with duplicates in your workbook if you import multiple times from the same source or download your games multiple times from the Web.
 
-You will notice that the first item is unchecked and this is the default "original" that was not shown in the Remove Duplicates dialog. If you check it here, it will be shown in the Remove Duplicates dialog when you return to it.
+Typically, you want to keep one copy and delete the others.
 
-The logic behind this seemingly convoluted logic is that most of the time you want to have the originals and the duplicates identified automatically and remove just the latter. You achieve that by invoking the Remove Duplicates dialog, selecting all items there and clicking OK to delete them. Convenient and easy.
+![image](https://github.com/czbar/ChessForge/assets/7270924/8721db2b-446e-4599-82cc-390c3ade449b)
 
-However, on occasions, you may want to nominate another item as "original", or all items as "duplicates", and thus modify the list in the Remove Duplicates dialog.
+Chess Forge makes a guess at which item in each set of duplicates you want to keep and deselects those items in the dialog's list. If you do nothing with the list, and simply click Delete, the selected items will be deleted and one copy from each duplicate set will be kept.
 
-Note that the items selected here are not deleted when you click OK. You will be taken back to the Remove Duplicates dialog where you will make the final selection.
+Naturally, you may change the selections as you wish. Remember that the selected items will be deleted and the unselected ones will be kept. As always in Chess Forge, if you delete more than you wanted, invoke `Undo` (CTRL-Z)
+ 
+How does Chess Forge initially determine the item in the duplicate set that you probably don't want to delete? If the items are identical, it will be the earliest item found in the workbook in terms of its chapter number and position on the chapter's list. Otherwise, the program will compare the number of moves, number of comments and finally the number of engine evaluations. The assumption is that the item with more extra info inside it was likely edited/analyzed and is the one you want to keep. 
