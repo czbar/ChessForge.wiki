@@ -3,10 +3,10 @@
 
 `←` - in the Games, Study and Exercises views, activates the previous move
 
-`↑` - in the Games, Study and Exercises views, when the cursor is on the move where a variation splits, activates the previous branch variation
+`↑` - in the Games, Study and Exercises views, when the cursor is on the move where a variation splits, activates the previous branch variation;
       in Chapters View activates the previous Chapter, Game or Exercise
 
-`↓` - in the Games, Study and Exercises views, when the cursor is on the move where a variation splits, activates the next branch variation
+`↓` - in the Games, Study and Exercises views, when the cursor is on the move where a variation splits, activates the next branch variation;
       in Chapters View activates the next Chapter, Game or Exercise
 
 `Shift` + `↑` - in the Games, Study and Exercises views, activates the first move of the current line
@@ -31,8 +31,7 @@
 
 `Ctrl` + `T` - creates a thumbnail for the current chapter, game or exercise. For more details see [Chapter Thumbnail](Chapter-Thumbnail), [Game Thumbnail](Game-Thumbnail), [Exercise Thumbnail](Exercise-Thumbnail)
 
-
-There are also 6 keyboard shortcuts that can be used with a mouse drag to draw circles and arrows on the board to nominate the specific colour:
+There are also 6 keyboard shortcuts that can be used to nominate the specific colour while drawing circles and arrows on the board with a mouse drag:
 * `LEFT SHIFT` for yellow
 * `LEFT CTRL` for red
 * `LEFT ALT` for blue
