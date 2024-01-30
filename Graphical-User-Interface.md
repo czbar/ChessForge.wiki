@@ -26,7 +26,7 @@ Most of the user interactions will occur in this tabbed view. There 6 types of v
 
 &nbsp;
 
-When the application switches to the Training mode, all these views will be hidden and the Training view will be shown instead (for more details see [Training mode](Playing-in-Training-Mode)).
+When the application switches to the Training mode, all these views will be hidden and the Training view will be shown instead (for more details see [Playing in Training Mode](Playing-in-Training-Mode)).
 
 ### Scoresheet
 
