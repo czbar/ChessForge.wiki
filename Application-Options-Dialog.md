@@ -26,7 +26,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 &nbsp;
 
-**Sound on** - whether to play move sounds. 
+**Sound on** - determines whether to play move sounds. 
 
 ## Move Replay
 
