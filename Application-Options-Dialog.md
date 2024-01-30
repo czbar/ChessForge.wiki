@@ -12,7 +12,7 @@ This dialog allows you to set application-wide configuration parameters.
 
 **Language list** - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
 
-**Use Figurines** - the program will use Unicode symbols for the pieces rather than letters: ♖♘♗♕♔
+**Use Figurines** - the program will use Unicode symbols for the pieces rather than letters: ♔♕♖♗♘♚♛♜♝♞
 
 ## Engine Options Button
 
