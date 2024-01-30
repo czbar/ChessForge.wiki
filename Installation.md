@@ -18,8 +18,6 @@ Here it may warn you again
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/7c8495ca-28b5-4902-854d-1ecece69ffac" Width=300 />
 
-<img src="https://user-images.githubusercontent.com/7270924/234274422-11004fec-5c57-4e77-b588-a33a77e4cfa4.png" Width=200 />
-
 where you need to click `Show More` and then choose `Keep Anyway`.
 
 Once you have downloaded the distribution over the browser's objection and start the installation, you may get this message:
