@@ -26,6 +26,6 @@ Click on the ellipsis button to open a dialog that will allow you to select the 
 
 ### Process Parameters
 
-**Thread Count** - number of threads used by the engine. Most engines will perform best if this is equals the number of cores on the PC.
+**Thread Count** - the number of threads used by the engine. Most engines will perform best if this equals the number of cores on the PC.
 
-**Hash Table** - memory size to use by the engine for caching.
+**Hash Table** - memory size allocated to the engine for caching purposes.
