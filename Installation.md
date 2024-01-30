@@ -3,7 +3,8 @@
 * Run the downloaded file e.g., by double clicking it, or by selecting `Install` from the context (right click) menu.
 * Once the installation has finished, start **Chess Forge** by double clicking its desktop icon or searching for it in your Windows Start menu.
 
-### Windows and Browser Warnings
+**Windows and Browser Warnings**
+
 Your Windows system and your browser will likely warn you that you are running an application from an "unknown source".
 
 For example, it you are using the Edge browser you may see this warning first
