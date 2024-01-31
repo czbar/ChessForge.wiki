@@ -10,7 +10,7 @@ Adjust various settings to optimize your learning experience:
 
 &nbsp;
 
-### Workbook's Title
+### Workbook Title
 
 Specify a title for your workbook. It will help you easily identify and categorize your workbooks, making it simpler to manage multiple studies.
 
