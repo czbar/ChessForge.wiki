@@ -10,6 +10,8 @@ The engine returns a number of top lines for the side on the move as specified i
 
 &nbsp;
 
+## Recording Engine Evaluations
+
 In any position selected in the Study or Games view (red below), you can choose from the Right Click Menu functions to `Evaluate Position` (green below) or `Evaluate Line` (blue below).
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4b73c9ee-352b-4d15-af54-601d305b5d12" Width=1000 />
@@ -32,7 +34,7 @@ In the Exercises view (green below) position evaluation is also available but on
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/08ee9aee-09b8-4af9-a809-27928285e843" Width=800 />
 
-### Deleting Engine Evaluations
+## Deleting Engine Evaluations
 
 To delete evaluations run `Delete Engine Evaluations` function (red below):
 
