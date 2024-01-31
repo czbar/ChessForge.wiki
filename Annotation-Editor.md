@@ -1,4 +1,4 @@
-You can annotate a move in the Study Tree, Game or Exercise by highlighting it and then double clicking it or using pen icon (red below) which will open `Annotation Editor`. You can also use a Annotation shortcuts by highlighting a move and clicking a specific NAG (green below):
+You can annotate a move in the Study Tree, Game or Exercise by highlighting it and then double clicking (red below) it or using pen icon (blue below) which will open `Annotation Editor`. You can also use a Annotation shortcuts by highlighting a move and clicking a specific NAG (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/133d4527-a525-45c2-aeca-a745099266a4" Width=900 />
 
