@@ -1,3 +1,5 @@
+## Engine
+
 The distribution package of Chess Forge by default installs the Stockfish engine. If desired, the user can [connect Chess Forge to another engine](Connecting-Chess-Forge-to-Engine).
 
 In the Study, Games and Exercises views, you can turn on the engine analysis by clicking the `Engine` On/Off button (green below). 
@@ -10,7 +12,9 @@ The engine returns a number of top lines for the side on the move as specified i
 
 &nbsp;
 
-## Recording Engine Evaluations
+## Evaluation
+
+### Recording Evaluation
 
 In any position selected in the Study or Games view (red below), you can choose from the Right Click Menu functions to `Evaluate Position` (green below) or `Evaluate Line` (blue below).
 
@@ -34,7 +38,7 @@ In the Exercises view (green below) position evaluation is also available but on
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/08ee9aee-09b8-4af9-a809-27928285e843" Width=800 />
 
-## Deleting Engine Evaluations
+### Deleting Evaluation
 
 To delete evaluations run `Delete Engine Evaluations` function (red below):
 
