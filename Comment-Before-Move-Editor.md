@@ -4,9 +4,9 @@ In Study, Game or Exercise view you can also enter the text before a specific mo
 
 &nbsp;
 
-In the dialog box type in the desired text and press OK button (red below):
+In the dialog box type in the desired text (green below) and press OK button:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/b60a84ce-f1cf-4b5a-9c66-7a94aee1ee8e" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/c11d7dc6-c1eb-4ecd-ada2-5cae3569033e" Width=500 />
 
 &nbsp;
 
