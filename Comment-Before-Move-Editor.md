@@ -12,4 +12,4 @@ In the dialog box type in the desired text (green below) and press OK button:
 
 Your text will appear as a comment before your selected move (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/a6a240e1-7f87-4537-841a-cf414dd45ef1" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/2681b629-88d2-46b6-b02c-1323002c8fed" Width=500 />
