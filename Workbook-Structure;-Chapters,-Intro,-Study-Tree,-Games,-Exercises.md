@@ -4,7 +4,7 @@ Chess Forge operates on one Workbook at a time.
 
 # Chapters
 
-Each Workbook contains one or more Chapters. A `Chapter` will have one `Study` Tree and any number of Model `Games`, `Exercises` and `Bookmarks` and optionally `Intro` section:
+Each Workbook contains one or more Chapters. A `Chapter` will have one `Study Tree` and any number of Model `Games`, `Exercises` and `Bookmarks` and optionally `Intro` section:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/88376659-5e69-4646-80d9-03f821a0008b" Width=350 />
 
