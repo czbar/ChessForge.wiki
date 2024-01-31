@@ -24,7 +24,7 @@ It can be done using `Analysis Engine` in the `Main Menu` or `Engine Executable`
 
 &nbsp;
 
-In the `Help->About` dialog, you can check what engine Chess Forge is running. See the screenshots below for before (blue) and after (red) `About` dialog.
+In the `Help->About` dialog, you can check which engine Chess Forge is running. See the screenshots of the `About` dialog box taken before (blue below) and after (red below) our engine change.
 
 ![image](https://github.com/czbar/ChessForge/assets/110824781/801ff827-6670-40a0-abd2-9f2586dbc593)
 
