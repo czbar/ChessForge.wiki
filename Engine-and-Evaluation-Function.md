@@ -48,22 +48,22 @@ To delete evaluations run `Delete Engine Evaluations` function (red below):
 
 Populate the required options:
 
-**Current View** - if selected, the system will be deleting all evaluations in the current view. For example, if we run Delete Engine Evaluations while viewing Study Tree, the system will delete all evaluations in that study (green below)
+**Current View** - if selected, the system will delete all evaluations in the current view. For example, if we run Delete Engine Evaluations while viewing Study Tree, the system will delete all evaluations in that study (green below)
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6c2e27f2-aee5-45a0-b99d-f465f37ef629" Width=400 />
 
 &nbsp;
 
-**Current Chapter** - if selected, the system will be deleting all evaluations in the current chapter. User can decide if evaluations are to be deleted only in chapter study, all chapter games or all chapter exercises (blue below):
+**Current Chapter** - if selected, the system will delete all evaluations in the current chapter. User can decide if evaluations are to be deleted only in the chapter study, all chapter games or all chapter exercises (blue below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/77c82eff-3641-46ed-a451-dffe2b3daf72" Width=400 />
 
-**Entire Workbook** - if selected system will be deleting all evaluations in the workbook. User can decide if evaluations are to be deleted only in all studies, all games or all exercises (purple below):
+**Entire Workbook** - if selected system will delete all evaluations in the workbook. User can decide if evaluations are to be deleted only in all studies, all games or, all exercises (purple below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/eac37f8e-0949-4f4f-8cc6-39750b1bc63b" Width=400 />
 
 &nbsp;
 
-System will delete all evaluations in the selected `Scope` and `Item Type`. In our example we had the main variation evaluated in the Study (orange above) and now evaluations are gone (orange below):
+System will delete all evaluations in the selected `Scope` and `Item Type`. In our example, we had the main variation evaluated in the Study (orange above), and now the evaluations are gone (orange below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/a3910d5e-178d-484f-9639-95280f4ba463" Width=800 />
