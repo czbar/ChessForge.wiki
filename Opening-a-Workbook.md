@@ -15,7 +15,7 @@ Most of the time, you will want to open a regular Chess Forge Workbook.  A Chess
 
 If you selected a non-ChessForge, "generic" PGN file, the program would identify `Games` and `Exercises` where the former is a regular PGN entity, namely a game starting from the initial position, while the latter is a commonly used extension of the PGN standard, allowing game fragments starting from any position. You can select all items using a checkbox on the left-hand side of the header row (red below) or specific items using a checkbox on the left-hand side of the respective item (green below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7f82614c-0381-4d5a-a8ae-1e18da476982" Width=750 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b8b014a7-9a82-4327-8095-a31c38158532" Width=750 />
 
 &nbsp;
 
