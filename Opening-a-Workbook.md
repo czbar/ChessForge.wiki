@@ -1,12 +1,7 @@
 To open a Workbook, select `File -> Open Workbook` from the Main Menu:
 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/d03ed4fb-c8d6-4d24-ab99-befd6ef4d6ca" Width=250 />
-
-
-
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/a0e9d1ad-e980-4aa2-9545-2d83889bb7d4" Width=250 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/d03ed4fb-c8d6-4d24-ab99-befd6ef4d6ca" Width=300 />
 
 &nbsp;
 
