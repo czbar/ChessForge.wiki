@@ -4,9 +4,9 @@ You can annotate a move in the Study Tree, Game or Exercise by highlighting it a
 
 &nbsp;
 
-A move annotation comprises a free text comment and up to 2 so-called NAGs (Numeric Annotation Glyphs). NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group.
+A move annotation comprises a free text comment (blue below) and up to 2 so-called NAGs (Numeric Annotation Glyphs) (green below). NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1b87ee06-ac6e-42c3-9963-ec8b0b6b5b74" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/c8353f19-45db-4a43-bbc6-d6b4e7b8163c" Width=600 />
 
 &nbsp;
 
