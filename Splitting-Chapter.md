@@ -42,8 +42,4 @@ If you check the `Move games to other chapters per ECO` box, the `Split` related
 
 Pressing `OK` now will prompt the program to search for the most suitable chapters to host the games from the current chapter, based on their ECO codes.
 
-One scenario where this function is extremely useful is when working on openings from games downloaded for a particular player. For instance, if you have downloaded all recent games from your (or another player's) account on lichess.org, saved them to a new workbook, and then split the chapter (there will be just one at that point of the scenario) by ECO.
-
-Then, after you played some more games, you download those new games to a new chapter in the same workbook. At this point you probably don't want to split this new chapter into specific openings' chapters. That would likely create extra chapters for games with openings that were already placed in another chapter.
-
-Instead, you can request the program to find the best existing chapter for each of the newly downloaded games. Chess Forge will do its best to locate the right chapter, but if it cannot find it for some of the games, those will be left in the original download chapter.
+This function is useful when organizing games downloaded from chess.com or lichess.org for a particular player. If you've downloaded recent games from a player's account, saved them to a new workbook, and split the chapter by ECO, you can use this function. After playing additional games, when you download them to a new chapter in the same workbook, you might not want to split this new chapter into specific opening chapters as this could create extra chapters for games with openings already placed elsewhere. Instead, the program helps you find the best existing chapter for each new game, leaving any unmatched games in the original download chapter."
