@@ -1,4 +1,4 @@
-Each Workbook contains one or more Chapters. A Chapter will have one Study Tree and any number of Model Games, Exercises and Bookmarks and optionally Intro section.
+Each Workbook contains one or more Chapters. A Chapter will have one `Study` Tree and any number of Model `Games`, `Exercises` and `Bookmarks` and optionally `Intro` section.
 
 There are many functions under `Tools Menu` which allow user to create chapters when a specific action is performed or select items from chosen chapters to perform the actions on:
 
