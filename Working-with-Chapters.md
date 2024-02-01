@@ -8,7 +8,7 @@ Enables users to select multiple chapters to merge by combining study trees, gam
 
 ## Manage Chapters
 
-Enables user to sort the current chapter's games and create or recreate the chapter's Study Tree based on those games. For more details see [Managing Chapters](Managing-Chapters).
+Enables user to sort the current chapter's games and create or recreate the chapter's Study Tree based on those games. For more details see [Managing Chapters](Managing-Chapter).
 
 ## Split Chapters
 
