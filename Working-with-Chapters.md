@@ -1,14 +1,14 @@
-Each Workbook contains one or more Chapters. A Chapter will have one `Study` Tree and any number of Model `Games`, `Exercises` and `Bookmarks` and optionally `Intro` section.
+Each Workbook contains one or more Chapters. Each Chapter will have one `Study` Tree, and and any number of Model `Games`, `Exercises` and `Bookmarks` and optionally `Intro` section.
 
-There are many functions under `Tools Menu` which allow user to create chapters when a specific action is performed or select items from chosen chapters to perform the actions on:
+The Tools menu offers various functions enabling users to create chapters or select items from chosen chapters to perform the actions on:
 
 ## Merge Chapters
 
-Allows user to select multiple chapters that will then be merged by combining study trees, games and exercises from all of them. For more details see [Merging Chapters](Merging-Chapters).
+Enables users to select multiple chapters to merge by combining study trees, games and exercises from all of them. For more details see [Merging Chapters](Merging-Chapters).
 
 ## Download Games from a Website
 
-Allows user to download games fulfilling specific criteria from chess.com or lichess site (for example games of a specific player in a specific time range) and import them into a specific chapter or create new chapter/chapters. For more details see [Downloading Games of a player from Chess.com or Lichess](Importing-or-Downloading-Games#downloading-games-of-a-player-from-chesscom-or-lichess)
+Enables users to retrieve games meeting specific criteria from chess.com or lichess site (such as games of a particular player within a specified time range) and seamlessly import them into a designated chapter or create new chapters as needed. For more details see [Downloading Games of a player from Chess.com or Lichess](Importing-or-Downloading-Games#downloading-games-of-a-player-from-chesscom-or-lichess)
 
 ## Evaluate Games in Workbook
 
