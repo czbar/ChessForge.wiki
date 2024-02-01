@@ -14,7 +14,7 @@ Enables users to retrieve games meeting specific criteria from chess.com or lich
 
 Allows user to evaluate all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/cf3c0d5d-8daa-416c-b0fe-e2514788b3e9" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/cf3c0d5d-8daa-416c-b0fe-e2514788b3e9" Width=750 />
 
 &nbsp;
 
