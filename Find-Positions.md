@@ -4,4 +4,4 @@ To find studies/games/exercises with a particular position, select `Edit->Find P
 
 A dialog showing the current position will pop up. You can edit the position, if you like, and press `Search` to look for items with that exact position. Note that only the placement of the pieces is checked, not which side is on the move, neither en-passant nor castling rights.
 
-If any positions are found, they will be presented as described on the [Identical Positions](Identical-Positions) page.     
+If any positions are found, they will be presented as described on the [Identical Positions](Identical-Positions) Wiki page.     
