@@ -40,4 +40,6 @@ Allows users to automatically generate game thumbnails (blue above). Users can s
 
 **Overwrite Existing** - whether to generate thumbnails only for games without existing thumbnails or for all games, replacing any present thumbnails. For more details on working with game thumbnails see [Game Thumbnail](Game-Thumbnail).
 
-## Apply to All Chapters - checking this option will apply the requested operations to all chapters, not just the current one (purple above).
+## Apply to All Chapters
+
+Checking this option will apply the requested operations to all chapters, not just the current one (purple above).
