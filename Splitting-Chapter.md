@@ -2,7 +2,7 @@ The `Split Chapter` function enables users to split the current chapter into mul
 
 ## Split the current chapter into multiple new chapters
 
-Populate the options as required:
+Populate the `Split By` (red below) and `Granularity` (green below) options as required:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3209111d-65eb-4158-80c5-8a81b060cf95" Width=300 />
 
