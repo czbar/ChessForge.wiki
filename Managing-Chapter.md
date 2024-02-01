@@ -36,7 +36,7 @@ Allows users to automatically generate game thumbnails (blue above). Users can s
 
 **Create at Move** - the move on which the thumbnail will be generated
 
-**White or Black** - whether the thumbnail is to be generated on the White or Black move
+**White** or **Black** - whether the thumbnail is to be generated on the White or Black move
 
 **Overwrite Existing** - whether to generate thumbnails only for games without existing thumbnails or for all games, replacing any present thumbnails. For more details on working with game thumbnails see [Game Thumbnail](Game-Thumbnail).
 
