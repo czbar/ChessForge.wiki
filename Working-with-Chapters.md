@@ -6,6 +6,14 @@ The Tools menu offers various functions enabling users to create chapters or sel
 
 Enables users to select multiple chapters to merge by combining study trees, games and exercises from all of them. For more details see [Merging Chapters](Merging-Chapters).
 
+## Manage Chapters
+
+Enables user to sort the current chapter's games and create or recreate the chapter's Study Tree based on those games. For more details see [Managing Chapters](Managing-Chapters).
+
+## Split Chapters
+
+Enables users to split the current chapter into multiple new chapters based on specific criteria such as Encyclopedia of Chess Openings code (ECO), Date, or Round Number. For more details see [Splitting Chapters](Splitting-Chapters).
+
 ## Download Games from a Website
 
 Enables users to retrieve games meeting specific criteria from chess.com or lichess site (such as games of a particular player within a specified time range) and seamlessly import them into a designated chapter or create new chapters as needed. For more details see [Downloading Games of a player from Chess.com or Lichess](Importing-or-Downloading-Games#downloading-games-of-a-player-from-chesscom-or-lichess)
