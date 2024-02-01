@@ -10,11 +10,6 @@ Populate the options as required:
 
 &nbsp;
 
-
-&nbsp;
-
-Note the `Apply to All Chapters` box, when checked, will apply the requested operations to all chapters, not just the current one.
-
 ## Games
 
 This option allows users to sort games in the current chapter for easier browsing (red above):
@@ -45,4 +40,4 @@ Allows users to automatically generate game thumbnails (blue above). Users can s
 
 **Overwrite Existing** - whether to generate thumbnails only for games without existing thumbnails or for all games, replacing any present thumbnails. For more details on working with game thumbnails see [Game Thumbnail](Game-Thumbnail).
 
-## Apply to All Chapters - this option enables users to apply Games Order, Study and Game Thumbnails actions to all chapters; otherwise they will only be applied to the current chapter.
+## Apply to All Chapters - checking this option will apply the requested operations to all chapters, not just the current one (purple above).
