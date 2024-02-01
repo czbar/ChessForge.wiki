@@ -4,6 +4,6 @@ To visually represent the key position of a chapter's Study, locate the required
 
 &nbsp;
 
-Now, in `Chapters` view you can hover over chapter's name, intro or study lines (red below) and the thumbnail will pop up:
+Now, in the `Chapters` view you can hover over chapter's name, intro or study lines (red below) and the thumbnail will pop up:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/7f5bcaf6-6367-4518-8181-2b71ca327519" Width=900 />
