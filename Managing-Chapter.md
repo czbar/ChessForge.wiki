@@ -6,7 +6,7 @@ The `Manage Chapter` function (red below) enables you to sort the current chapte
 
 Populate the options as required:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/b5e9f094-11ad-483c-ab3a-1e21740ac89d" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b5e9f094-11ad-483c-ab3a-1e21740ac89d" Width=700 />
 
 &nbsp;
 
