@@ -8,11 +8,11 @@ Enables users to select multiple chapters to merge by combining study trees, gam
 
 ## Manage Chapters
 
-Enables user to sort the current chapter's games and create or recreate the chapter's Study Tree based on those games. For more details see [Managing Chapters](Managing-Chapter).
+Enables user to sort the current chapter's games and create or recreate the chapter's Study Tree based on those games. For more details see [Managing Chapter](Managing-Chapter).
 
 ## Split Chapters
 
-Enables users to split the current chapter into multiple new chapters based on specific criteria such as Encyclopedia of Chess Openings code (ECO), Date, or Round Number. For more details see [Splitting Chapters](Splitting-Chapters).
+Enables users to split the current chapter into multiple new chapters based on specific criteria such as Encyclopedia of Chess Openings code (ECO), Date, or Round Number. For more details see [Splitting Chapter](Splitting-Chapter).
 
 ## Download Games from a Website
 
