@@ -20,7 +20,7 @@ If there are any Exercises, since they do not have ECO's, they will be placed in
 
 &nbsp;
 
-## Split by Date
+### Split by Date
 
 In the `Granularity` section, you can choose whether newly created chapters will contain games from the same year, month or day:
 
@@ -28,13 +28,13 @@ In the `Granularity` section, you can choose whether newly created chapters will
 
 &nbsp;
 
-## Split by Round Number
+### Split by Round Number
 
 Divides the chapter into chapters containing games and exercises from the same round.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/a26c23fd-9178-4cf7-a772-90f30bf99306" Width=300 />
  
-# Move games to existing chapters according to their ECO
+## Move games to existing chapters according to their ECO
 
 If you check the `Move games to other chapters per ECO` box, the `Split` related part of the dialog will turn blank as it is no longer relevant.
 
