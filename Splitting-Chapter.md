@@ -2,7 +2,9 @@ The `Split Chapter` function enables users to split the current chapter into mul
 
 ## Split the current chapter into multiple new chapters
 
-The sub-sections below describe the available criteria.
+Populate the options as required:
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/3209111d-65eb-4158-80c5-8a81b060cf95" Width=300 />
 
 ### Split by ECO
 
@@ -15,8 +17,6 @@ Splits the chapter using the Encyclopedia of Chess Openings code (`ECO`). The `G
 **A00..E99** - generates up to 500 chapters, consolidating all games marked as A00 into a single chapter. Similarly, games with codes A01 will be placed in another single chapter, following the same pattern for A02, A03, ..., E98, E99.
 
 If there are any Exercises, since they do not have ECO's, they will be placed in a separate chapter.
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3209111d-65eb-4158-80c5-8a81b060cf95" Width=300 />
 
 &nbsp;
 
