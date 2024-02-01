@@ -1,6 +1,4 @@
-One purpose of this dialog is to allow the user to split the current chapter into multiple new chapters based on certain criteria. One can choose the Encyclopedia of Chess Openings code (`ECO`), the `Date`, or the `Round Number` as the criterion.
-
-The other purpose is to find appropriate chapters to move the games to, based on their ECO codes.
+The `Split Chapter` function enables users to split the current chapter into multiple new chapters based on specific criteria (`ECO`, `Date`, `Round Number`) or to find appropriate chapters to move the games to based on their ECO codes.
 
 # Split the current chapter into multiple new chapters
 
