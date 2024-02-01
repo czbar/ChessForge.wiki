@@ -18,15 +18,11 @@ Splits the chapter using the Encyclopedia of Chess Openings code (`ECO`). The `G
 
 If there are any Exercises, since they do not have ECO's, they will be placed in a separate chapter.
 
-&nbsp;
-
 ### Split by Date
 
 In the `Granularity` section, you can choose whether newly created chapters will contain games from the same year, month or day:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/a48c12a5-e37a-49c1-8ddd-b2b60de392cb" Width=300 />
-
-&nbsp;
 
 ### Split by Round Number
 
