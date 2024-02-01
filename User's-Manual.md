@@ -24,7 +24,7 @@
 * [Working with Chapters](Working-with-Chapters)
 * [Managing Chapter](Managing-Chapter)
 * [Merging Chapters](Merging-Chapters)
-* [Splitting Chapter](Split-Chapter-Dialog)
+* [Splitting Chapter](Splitting-Chapter)
 * [Chapter Thumbnail](Chapter-Thumbnail)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
