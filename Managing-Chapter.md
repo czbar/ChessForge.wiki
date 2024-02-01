@@ -44,3 +44,5 @@ Allows users to automatically generate game thumbnails (blue above). Users can s
 **White or Black** - whether the thumbnail is to be generated on the White or Black move
 
 **Overwrite Existing** - whether to generate thumbnails only for games without existing thumbnails or for all games, replacing any present thumbnails. For more details on working with game thumbnails see [Game Thumbnail](Game-Thumbnail).
+
+## Apply to All Chapters - this option enables users to apply Games Order, Study and Game Thumbnails actions to all chapters; otherwise they will only be applied to the current chapter.
