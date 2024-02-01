@@ -60,7 +60,7 @@ Allows user to delete engine evaluations from a specific chapter (red below) or 
 
 ## Assign ECOs
 
-Automatically assigns Encyclopedia of Chess Openings code (ECO) to a Game or an Exercise. For more details see [Assigning ECOs](Assigning-ECOs):
+Automatically assigns Encyclopedia of Chess Openings code (ECO) to selected Games or an Exercises. For more details see [Assigning ECOs](Assigning-ECOs):
 
 ## Delete Games
 
