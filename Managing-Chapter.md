@@ -1,6 +1,6 @@
 The `Manage Chapter` function (red below) enables you to sort the current chapter's games and create (or recreate) the chapter's Study Tree from those games:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/0626554d-9e5d-462c-8514-c53b29364fd2" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b4f853fc-20a3-4855-9796-04d8cdd10cda" Width=300 />
 
 &nbsp;
 
