@@ -45,7 +45,7 @@ Place the cursor where you want the move to be inserted (green below) and then m
 
 &nbsp;
 
-System inserts the move (red below). By default system also adds the move number but this can be changed by double clicking on the move (red below) and overwriting or deleting the relevant part in the `Edit Move `dialog box (green below):
+The system inserts the move (red below). By default, the system also adds the move number, but this can be changed by double clicking on the move (red below) and overwriting or deleting the relevant part in the `Edit Move `dialog box (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3cfb085a-6a39-4908-97b7-a6bde6ab9cbb" Width=900 />
 
