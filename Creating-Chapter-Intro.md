@@ -6,6 +6,6 @@ To create a `Chapter Intro`, in the `Chapters` view (green below), navigate to t
 
 &nbsp;
 
-This creates and `Intro` tab (green below) where you can write down information, including moves and chess positions relevant to that chapter (red below). See [Intro Editor](Intro-Editor):
+This creates and `Intro` tab (green below) where you can write down information, including moves and chess positions relevant to that chapter (red below). For more details see [Intro Editor](Intro-Editor):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4345771f-4c10-4007-8e7a-2cfd92506e67" Width=800 />
