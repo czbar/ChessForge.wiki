@@ -1,6 +1,6 @@
 In Study, Game or Exercise view you can also enter the text before a specific move. Simply highlight the move (red below) and use `Comment Before Move` menu option (blue below) or `Comment before Move` shortcut (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/2a7d30e2-85dc-4e4a-96b3-b1c09b90751b" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/544f90c4-4b1a-466f-a023-8c28b76a83e5" Width=1000 />
 
 &nbsp;
 
