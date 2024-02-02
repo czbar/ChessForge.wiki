@@ -1,4 +1,4 @@
-`Intro Editor` enables you to create introductions to the specific chapter. Note that this tool is very flexible by design, consequently no check on the legality of the position or moves is done. This allows you for example to create a Chapter Intro detailing ideas and moves for one side only. An example of sophisticated Chapter Intro below:
+The `Intro Editor` allows you to create introductions to the specific chapter. Note that this tool is intentionally very flexible, and as such, it does not check the legality of position or moves. This flexibility enables you, for example, to create a Chapter Intro outlining ideas and moves for one side only. Below is an example of a sophisticated Chapter Intro:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/d0ccb3f3-03d6-41d5-9be0-605b60cec091" Width=900 />
 
