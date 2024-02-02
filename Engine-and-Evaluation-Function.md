@@ -42,7 +42,7 @@ In the Exercises view (green below) position evaluation is also available but on
 
 To delete evaluations run `Delete Engine Evaluations` function (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7d0a115a-cd9e-471e-8a53-f3b54ea887db" Width=950 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8a9ae59d-a5ce-4cd8-beba-33c0bebd272c" Width=950 />
 
 &nbsp;
 
