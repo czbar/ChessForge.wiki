@@ -21,7 +21,7 @@ If you selected a non-ChessForge, "generic" PGN file, the program would identify
 
 The games and exercises you select will be added to the Games and Exercises in a new Workbook (green below). You can then use `Manage Chapter` (red below) to create Study Tree from the games, see [Managing Chapter](Managing-Chapter) for more details:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1c41f9e9-3d39-419b-b51d-64d8c6b9f92a" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/db097e20-14db-4ce6-a6ee-c3f7b8ed9023" Width=900 />
 
 &nbsp;
 
