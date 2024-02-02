@@ -24,7 +24,7 @@ If there are any Exercises, since they do not have ECO's, they will be placed in
 
 In the `Granularity` section, you can choose whether newly created chapters will contain games from the same year, month or day:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/85e8e918-b915-456f-8246-8c6861ea3cee)" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/85e8e918-b915-456f-8246-8c6861ea3cee)" Width=350 />
 
 &nbsp;
 
@@ -32,7 +32,7 @@ In the `Granularity` section, you can choose whether newly created chapters will
 
 Divides the chapter into chapters containing games and exercises from the same round.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7a2b1dc2-a899-4371-b4c8-f1e21bb57a9a)" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7a2b1dc2-a899-4371-b4c8-f1e21bb57a9a)" Width=350 />
  
 &nbsp;
 
@@ -40,7 +40,7 @@ Divides the chapter into chapters containing games and exercises from the same r
 
 If you check the `Move games to other chapters per ECO` box, the `Split` related part of the dialog will turn blank as it is no longer relevant.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7bbf689d-fbd3-4a51-a4f2-84556fd61124" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7bbf689d-fbd3-4a51-a4f2-84556fd61124" Width=350 />
 
 Pressing `OK` now will prompt the program to search for the most suitable chapters to host the games from the current chapter, based on their ECO codes.
 
