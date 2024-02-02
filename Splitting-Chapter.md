@@ -4,7 +4,7 @@ The `Split Chapter` function enables users to split the current chapter into mul
 
 Populate the `Split By` (red below) and `Granularity` (green below) options as required:
 
-###Split by ECO
+### Split by ECO
 
 Splits the chapter using the Encyclopedia of Chess Openings code (`ECO`). The `Granularity` section allows you to choose how exactly to divide the chapter:
 
