@@ -22,7 +22,7 @@ If there are any Exercises, since they do not have ECO's, they will be placed in
 
 In the `Granularity` section, you can choose whether newly created chapters will contain games from the same year, month or day:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/a48c12a5-e37a-49c1-8ddd-b2b60de392cb" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/85e8e918-b915-456f-8246-8c6861ea3cee)" Width=300 />
 
 ### Split by Round Number
 
