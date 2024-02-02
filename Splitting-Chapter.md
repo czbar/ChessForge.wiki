@@ -4,11 +4,11 @@ The `Split Chapter` function enables users to split the current chapter into mul
 
 Populate the `Split By` (red below) and `Granularity` (green below) options as required:
 
-### Split by ECO
+###Split by ECO
 
 Splits the chapter using the Encyclopedia of Chess Openings code (`ECO`). The `Granularity` section allows you to choose how exactly to divide the chapter:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/b78edb6b-8ce7-4611-8c6a-617dc7c87301" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b78edb6b-8ce7-4611-8c6a-617dc7c87301" Width=350 />
 
 &nbsp;
 
@@ -40,7 +40,7 @@ Divides the chapter into chapters containing games and exercises from the same r
 
 If you check the `Move games to other chapters per ECO` box, the `Split` related part of the dialog will turn blank as it is no longer relevant.
 
-![image](https://github.com/czbar/ChessForge/assets/7270924/33660207-391a-4e44-951f-26d95dfbca41)
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7bbf689d-fbd3-4a51-a4f2-84556fd61124" Width=300 />
 
 Pressing `OK` now will prompt the program to search for the most suitable chapters to host the games from the current chapter, based on their ECO codes.
 
