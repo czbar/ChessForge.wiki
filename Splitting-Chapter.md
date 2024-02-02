@@ -1,6 +1,6 @@
 The `Split Chapter` function (red below) enables users to split the current chapter into multiple new chapters based on specific criteria (`ECO`, `Date`, `Round Number`) or to find appropriate chapters to move the games to based on their ECO codes:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/02813a6e-0628-4e73-94b5-171f36a89330" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/02813a6e-0628-4e73-94b5-171f36a89330" Width=300 />
 
 ## Split the current chapter into multiple new chapters
 
