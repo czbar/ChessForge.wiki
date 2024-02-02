@@ -4,11 +4,11 @@ The `Split Chapter` function enables users to split the current chapter into mul
 
 Populate the `Split By` (red below) and `Granularity` (green below) options as required:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3209111d-65eb-4158-80c5-8a81b060cf95" Width=300 />
-
 ### Split by ECO
 
 Splits the chapter using the Encyclopedia of Chess Openings code (`ECO`). The `Granularity` section allows you to choose how exactly to divide the chapter:
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b78edb6b-8ce7-4611-8c6a-617dc7c87301" Width=300 />
 
 **A..E** - generates up to 5 chapters, consolidating all games marked as Axx (whether A00 or A99) into a single chapter.  Similarly, games with codes from B00 to B99 will be placed in another single chapter, following the same pattern for Cxx, Dxx, and Exx.
 
