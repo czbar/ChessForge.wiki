@@ -24,7 +24,7 @@ If you want to make a specific alternative move a main line, navigate to the mov
 
 &nbsp;
 
-In the above example, system converted sub-variation 3...g5 to main line (red below) and demoted sub-variation 3...d6 to alternative line (green below):
+In the above example, the system converted sub-variation 3...g5 to the main line (red below) and demoted sub-variation 3...d6 to the alternative line (green below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215479407-5b5ccd24-0813-4ed2-b55b-a321ca75cf61.png" Width=1000 />
 
@@ -32,13 +32,13 @@ In the above example, system converted sub-variation 3...g5 to main line (red be
 
 ### Moving Line to another Chapter
 
-If want to move a specific line into a new Chapter, go to the relevant move and using right click menu select Create New Chapter from Line (red below):
+If want to move a specific line into a new Chapter, navigate to the relevant move and, using the right-click menu, select `Create New Chapter from Line` (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215464045-b7a600ae-e508-4641-af3d-6dd49d7a2adb.png" Width=1000 />
 
 &nbsp;
 
-In Create New Chapter dialog box fill in Chapter Title (red below) and select required option to delete/keep line in the original chapter and to open new chapter (green below):
+In the `Create New Chapter` dialog box, fill in the Chapter Title (red below) and select the required option to delete/keep the line in the original chapter and to open the new chapter (green below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215465074-d0a34f12-3f17-4f76-acbf-827be433dad4.png" Width=1000 />
 
