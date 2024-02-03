@@ -1,12 +1,12 @@
 ### Alternative Moves
 
-To add alternative moves to the Study Tree, go to a specific position on a chess board (red below) and play through all sub-variations so the system can write them down (green below). If there are more than 2 alternatives, Chess Forge will display a table for an easy reference (blue below).
+To add alternative moves to the Study Tree, navigate to a specific position on the chess board (red below) and play through all sub-variations so the system can write them down (green below). If there are more than 2 alternatives, Chess Forge will display a table for easy reference (blue below).
 
 <img src="https://user-images.githubusercontent.com/110824781/215440242-e868237d-8d33-4b25-8288-721081077cba.png" Width=1000 />
 
 ### Deleting Moves
 
-To delete a move, highlight it and using right click menu select Delete Moves from Here option (red below)
+To delete a move, highlight it and using right-click menu select `Delete Moves from Here` option (red below)
 
 <img src="https://user-images.githubusercontent.com/110824781/215482265-6bc7976e-0698-4ae5-a611-65cff1482876.png" Width=1000 />
 
@@ -18,7 +18,7 @@ System will delete the selected move and all moves following it. In our example 
 
 ### Promoting Line
 
-If you want to make a specific alternative move a main line, go to the move and using right click menu select Promote Line option (red below):
+If you want to make a specific alternative move a main line, navigate to the move and, using-right click menu, select `Promote Line` option (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215459179-7bb6420b-5d96-4131-9097-fa92606c7505.png" Width=1000 />
 
@@ -27,6 +27,8 @@ If you want to make a specific alternative move a main line, go to the move and 
 In the above example, system converted sub-variation 3...g5 to main line (red below) and demoted sub-variation 3...d6 to alternative line (green below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215479407-5b5ccd24-0813-4ed2-b55b-a321ca75cf61.png" Width=1000 />
+
+&nbsp;
 
 ### Moving Line to another Chapter
 
