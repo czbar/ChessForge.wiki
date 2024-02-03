@@ -19,7 +19,7 @@ Chess Forge opens a dialog listing:
 
 &nbsp;
 
-* **If the selected file is not a Chess Forge Workbook** - all Games and Exercises found in the file. Select the items that you would like to import into the new workbook using tick boxes on the left hand side of the window (red below). Decide if you want to create Chapter with Study Tree only, Games only or both (green below). When ready, press OK (blue below):
+* **If the selected file is not a Chess Forge Workbook** - all Games and Exercises found in the file. Select the items that you would like to import into the new workbook using tick boxes on the left hand side of the window (red below). Decide if you want to create a Chapter with Study Tree only, Games only or both (green below). When ready, press OK (blue below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215456634-88d4a40c-8060-4557-88b8-a3feff302749.png" Width=750 />
 
