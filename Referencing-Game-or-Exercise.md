@@ -28,6 +28,6 @@ You can click on the reference mark to view the linked Games and Exercises:
 
 &nbsp;
 
-In the list, you can click on a specific Game or Exercise (red above), and the system will open the Preview window and start replying it:
+In the list, you can click on a specific Game or Exercise (red above), and the system will open the `Game Preview` window and start replying it:
 
 <img src="https://user-images.githubusercontent.com/110824781/216737071-c5347b4c-2a41-4dfc-9663-72c6ad94cf1e.png" Width=500 />
