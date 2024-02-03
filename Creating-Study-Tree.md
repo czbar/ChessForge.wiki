@@ -10,4 +10,4 @@ Make moves on the chess board, go back and forth as needed, to create a variatio
 
 &nbsp;
 
-For more details on working with Study Tree see [Working with Moves and Lines](github.com/czbar/ChessForge/wiki/Working-with-Moves-and-Lines)
+For more details on working with Study Tree see [Working with Moves and Lines](Working-with-Moves-and-Lines)
