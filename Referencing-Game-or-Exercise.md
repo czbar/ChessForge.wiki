@@ -1,10 +1,10 @@
-You can insert a reference to a Game or Exercise in the Study Tree. Simply find the relevant position and using right click menu select Game/Exercise References (red below):
+You can insert a reference to a Game or Exercise in the Study Tree. Simply find the relevant position, and using right-click menu, select `Game/Exercise References` (red below):
 
 ![image](https://user-images.githubusercontent.com/110824781/216606244-68be6e66-f7fa-43b8-9713-00703521f792.png)
 
 &nbsp;
 
-System displays the list of all Games and Exercises from the current Chapter (green below). You can use Show All Chapters (red below) to view Games and Exercises from all chapters:
+The system displays the list of all Games and Exercises from the current Chapter (green below). You can use the `Show All Chapters` tick box (red below) to view Games and Exercises from all chapters:
 
 <img src="https://user-images.githubusercontent.com/110824781/216737527-ac5ff8b9-85da-46ff-a68c-14603bb7d118.png" Width=750 />
 
@@ -28,6 +28,6 @@ You can click on the reference mark to view the linked Games and Exercises:
 
 &nbsp;
 
-In the list, you can click on a specific Game or Exercise (red above) and the system will open Preview window and start replying it:
+In the list, you can click on a specific Game or Exercise (red above), and the system will open the Preview window and start replying it:
 
 <img src="https://user-images.githubusercontent.com/110824781/216737071-c5347b4c-2a41-4dfc-9663-72c6ad94cf1e.png" Width=500 />
