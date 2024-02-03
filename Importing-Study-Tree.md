@@ -1,10 +1,10 @@
-You can create Study Tree by importing external PGN file into a New Chapter in Chess Forge. To do this, go to Chapters list (green below), bring the right click menu and select Import New Chapter (red below):
+You can create a `Study` Tree by importing external PGN file into a New Chapter in Chess Forge. To do this, go to the Chapters list (green below), use right-click menu, and select `Import New Chapter` (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215454133-d90eef1e-78ee-4886-baa2-bda5d2ff92b5.png" Width=800 />
 
 &nbsp;
 
-In the dialog box select the PGN file with games from which you want to build your study and open it (red below):
+In the dialog box, select the PGN file with games from which you want to build your study and open it (red below):
 
 <img src="https://user-images.githubusercontent.com/110824781/215454786-04487978-4767-4b5c-bf62-a33552a0e057.png" Width=650 />
 
