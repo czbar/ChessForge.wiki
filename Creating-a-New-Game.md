@@ -6,6 +6,9 @@ Select the `Games` tab (green frame below) and then `Create New Game` from the r
 
 System will open Game Header box. Populate it as required. See [Game Header Editor](Game-Header-Editor)
 
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1ddfef3e-2f77-458b-b9c2-e1883368211c" Width=600 />
+
+
 <img src="https://user-images.githubusercontent.com/110824781/215404243-5def7dd7-d627-4bde-acb5-d79f2cecc3ac.png" Width=600 />
 
 &nbsp;
