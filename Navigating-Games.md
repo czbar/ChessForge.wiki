@@ -1,6 +1,6 @@
 To see the list of games in a specific chapter go to `Chapters` view (green below) and click on `Games` (red below). Alternatively you can bring up the right click menu and select `Expand All` (blue below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/d9c94f83-2d3e-4d70-bf6a-cea7f84b9195" Width=900 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ea80b4ed-79be-40bd-ab87-a4f2ad0cb823" Width=900 />
 
 &nbsp;
 
