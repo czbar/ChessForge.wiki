@@ -7,3 +7,4 @@
 * [UI Controls for Engine Evaluation](UI-Controls-for-Engine-Evaluation)
 * [Chapters View - Mouse Events](Chapters-View-mouse-events)
 * [Implementing Undo](Implementing-Undo)
+* [Study Tree Layout](Study-Tree-Layout)
