@@ -6,6 +6,7 @@
 * [Application Options](Application-Options-Dialog)
 * [Engine Options](Engine-Options-Dialog)
 * [Analysis Engine](Analysis-Engine)
+* [Chessboard Colors](Chessboard-Selection-Dialog)
 ## Workbooks
 * [Workbook Options](Workbook-Options)
 * [Opening a Workbook](Opening-a-Workbook)
