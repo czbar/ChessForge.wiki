@@ -1,7 +1,7 @@
 It can be accessed from `Main Menu` in `View` group:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/a2f85117-2934-40e4-8bab-e344e7df82e4" Width=200 />
-<img src="https://github.com/czbar/ChessForge/assets/110824781/aaef6999-329b-49cc-bd67-f0c203fb94cc" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/aaef6999-329b-49cc-bd67-f0c203fb94cc" Width=600 />
 
 &nbsp;
 
