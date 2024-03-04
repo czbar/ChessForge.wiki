@@ -1,6 +1,6 @@
 Choose `View->Chessboards...` to invoke the `Select Chessboards` dialog.   
 
-![image](https://github.com/czbar/ChessForge/assets/7270924/f42d08a0-54c7-424c-8961-8643c976dc5d)
+![image](https://github.com/czbar/ChessForge/assets/7270924/2ba37b1d-edd3-465a-b510-27336fbe4538)
 
 Click on the button representing a view you want to change the board colors for and then click one of the small chessboard "icons" to assign the board with those colors to the view.
 
