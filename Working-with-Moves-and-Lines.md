@@ -24,9 +24,9 @@ If you want to make a specific alternative move a main line, navigate to the mov
 
 &nbsp;
 
-In the above example, the system converted sub-variation 3...g5 to the main line (red below) and demoted sub-variation 3...d6 to the alternative line (green below):
+In the above example, the system converted sub-variation 3...Bc5 to the main line (red below) and demoted sub-variation 3...d6 to the alternative line (green below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215479407-5b5ccd24-0813-4ed2-b55b-a321ca75cf61.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/e981afe9-2e5c-402d-8af1-124c30c6325e" Width=1000 />
 
 &nbsp;
 
