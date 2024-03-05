@@ -6,7 +6,7 @@ When the study tree is created the system automatically self indexes the existin
 
 Use arrows to expand Variation Index to more levels (red above) or collapse it (purple above). You can expand the variation index to maximum 7 levels, for example A.1.2.1.3.1.1 (red below) and minimum 0 levels with (purple below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/65347bf1-4222-4912-9a54-51501b016a3c" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/146c73e8-f1bf-41ae-88dd-7f0b10dfc3e4" Width=500 />
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/678fa91f-f6e0-4b15-90fe-1b2a47748ef8" Width=500 />
 
