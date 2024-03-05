@@ -33,7 +33,7 @@ New Chapter was created from all selected games (red below):
 
 Click on Study Tree (green above) to open Study window (green below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215457637-8ab98245-9782-4688-832d-2bd4fe8c6e2d.png" Width=950 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/df61d5fe-6fcc-434b-955f-fe8c058c06c2" Width=950 />
 
 &nbsp;
 
