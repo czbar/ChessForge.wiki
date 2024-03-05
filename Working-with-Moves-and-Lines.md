@@ -12,9 +12,9 @@ To delete a move, highlight it and using right-click menu select `Delete the Sel
 
 &nbsp;
 
-System will delete the selected move and all moves following it. In our example above, the sub-variation 3...d5 was deleted (red below)
+System will delete the selected move and all moves following it. In our example above, the sub-variation 2...d5 was deleted (red below)
 
-<img src="https://user-images.githubusercontent.com/110824781/215483196-abfd905d-cb30-4fb5-86b1-4f2f5fe18114.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7ac147d3-8e0a-40fd-a905-6fd1a5cbe640" Width=1000 />
 
 ### Promoting Line
 
