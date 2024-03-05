@@ -2,7 +2,7 @@
 
 To add alternative moves to the Study Tree, navigate to a specific position on the chess board (red below) and play through all sub-variations so the system can write them down (green below). If there are more than 2 alternatives, Chess Forge will display a table for easy reference (blue below).
 
-<img src="https://user-images.githubusercontent.com/110824781/215440242-e868237d-8d33-4b25-8288-721081077cba.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/60f42183-d41f-43d4-a3a0-8b906cee2706" Width=1000 />
 
 ### Deleting Moves
 
