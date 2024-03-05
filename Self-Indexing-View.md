@@ -13,4 +13,4 @@ Use arrows to expand the `Variation Index` to more levels (red above) or collaps
 
 When the `Variation Index` shows 0 levels (purple above), clicking the collapse arrow (green above ) will hide the `Variation Index` altogether (green below). To show it again, simply click the Chapter Title (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/9e6762ca-42b8-478d-82cc-11a5fcf9bf55" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/9e6762ca-42b8-478d-82cc-11a5fcf9bf55" Width=600 />
