@@ -6,9 +6,9 @@ To add alternative moves to the Study Tree, navigate to a specific position on t
 
 ### Deleting Moves
 
-To delete a move, highlight it and using right-click menu select `Delete Moves from Here` option (red below)
+To delete a move, highlight it and using right-click menu select `Delete the Selected Move and All Moves that Follow` option (red below)
 
-<img src="https://user-images.githubusercontent.com/110824781/215482265-6bc7976e-0698-4ae5-a611-65cff1482876.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/42a24af1-cdc8-4b7f-8a11-0955d5bb43c6" Width=1000 />
 
 &nbsp;
 
