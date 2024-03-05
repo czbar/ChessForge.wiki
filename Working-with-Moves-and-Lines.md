@@ -38,9 +38,9 @@ If want to move a specific line into a new Chapter, navigate to the relevant mov
 
 &nbsp;
 
-In the `Create New Chapter` dialog box, fill in the Chapter Title (red below) and select the required option to delete/keep the line in the original chapter and to open the new chapter (green below):
+In the `Create New Chapter from Line` dialog box, fill in the Chapter Title (red below) and select the required option to delete/keep the line in the original chapter and to open the new chapter (green below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215465074-d0a34f12-3f17-4f76-acbf-827be433dad4.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/c71e07e9-c0ed-4490-8e94-66175e98d5d4" Width=1000 />
 
 &nbsp;
 
