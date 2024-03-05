@@ -20,7 +20,7 @@ System will delete the selected move and all moves following it. In our example 
 
 If you want to make a specific alternative move a main line, navigate to the move and, using-right click menu, select `Promote Line` option (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215459179-7bb6420b-5d96-4131-9097-fa92606c7505.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/27d9c56a-fc86-4ebf-9380-54a1ad9a77c1" Width=1000 />
 
 &nbsp;
 
