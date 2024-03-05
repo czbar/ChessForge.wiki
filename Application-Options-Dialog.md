@@ -6,7 +6,8 @@ To open Application Option select `View > Application Options` (red below):
 
 This dialog allows you to set application-wide configuration parameters.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/712121a7-b4a6-4c18-aaa8-db9bc00c21f2)" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/7270924/95e09da4-3639-437e-8510-ef9395b147d4" Width=400 />
+
 
 ## Language / Notation
 
@@ -27,6 +28,10 @@ See [Engine Options](Engine-Options-Dialog)
 &nbsp;
 
 **Sound on** - determines whether to play move sounds. 
+
+**Large Menu Font** - if checked, a larger font size will be used in the main menu bar and in the context menus. 
+
+**Default Index Depth" - determines the default maximum number of indexing levels to apply in newly created Studies. If set to 0, no index will be shown initially.  Note that while in the view, you can freely increase/decrease the number of levels. This value only sets the initial limit on the depth of the index.  
 
 ## Move Replay
 
