@@ -46,4 +46,4 @@ In the `Create New Chapter from Line` dialog box, fill in the Chapter Title (red
 
 In our example above, system created a new Chapter (red below) and deleted 1.e4 line from the original Chapter.
 
-![image](https://user-images.githubusercontent.com/110824781/215465798-cfa48d3d-d90c-480a-bfe9-cc84387d503b.png)
+![image](https://github.com/czbar/ChessForge/assets/110824781/cb7593c0-54d6-4b81-b2b8-b99e8abb105c)
