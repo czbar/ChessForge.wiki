@@ -34,7 +34,7 @@ In the above example, the system converted sub-variation 3...Bc5 to the main lin
 
 If want to move a specific line into a new Chapter, navigate to the relevant move and, using the right-click menu, select `Create New Chapter from Line` (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215464045-b7a600ae-e508-4641-af3d-6dd49d7a2adb.png" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/a978e44e-8ecd-4f6e-98c9-0b6669062f5f" Width=1000 />
 
 &nbsp;
 
