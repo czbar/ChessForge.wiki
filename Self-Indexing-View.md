@@ -17,7 +17,9 @@ When the `Variation Index` shows 0 levels (purple above), clicking the collapse 
 
 ### Collapsing/Expanding Indexed Variations
 
-All indexed variations in the `Study` tree (those that have a specific index assigned, e.g., A.1) can be collapsed or expanded. Simply click on an index tag of a shown variation (red below) to collapse it (green below). All collapsed variations display a first move and are indicated by three dots (purple below), suggesting that there is more content or moves within that variation:
+All indexed variations in the `Study` tree (those that have a specific index assigned, e.g., A.1) can be collapsed or expanded. To collapse a fully shown indexed variation, simply click on an index tag (red below). The system will collapse the variation (green below), displaying its first move and three dots (purple below), suggesting that there is more content or moves within that variation:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/bf185ea4-1160-41a6-b622-72bf6108e0b8" Width=445 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/0f460c06-be5a-4d5b-9423-abf1294d4e9b" Width=445 />
+
+To expand a collapsed indexed variation, simply click on an index tag (red below). The system will expand the variation (green below), displaying its all moves:
