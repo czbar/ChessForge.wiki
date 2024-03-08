@@ -24,7 +24,7 @@ All indexed variations in the `Study` tree (those that have a specific index ass
 
 &nbsp;
 
-To expand a collapsed indexed variation, simply click on an index tag (red below). The system will expand the variation (green below), displaying its all moves:
+To expand a collapsed indexed variation, simply click on an index tag (red below). In our example, the variation B is collapsed, which is indicated by three dots (purple below). The system will expand the variation (green below), displaying all its moves:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/def6b14c-7084-4dd8-bc0e-89f1dcee7f8c" Width=445 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8491aa5a-d3dc-4193-9365-f87ca4bf9474" Width=445 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/8afce41d-9ae0-4534-b540-8122d5ba589f" Width=445 />
