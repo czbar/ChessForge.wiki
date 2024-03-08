@@ -22,4 +22,9 @@ All indexed variations in the `Study` tree (those that have a specific index ass
 <img src="https://github.com/czbar/ChessForge/assets/110824781/bf185ea4-1160-41a6-b622-72bf6108e0b8" Width=445 />
 <img src="https://github.com/czbar/ChessForge/assets/110824781/0f460c06-be5a-4d5b-9423-abf1294d4e9b" Width=445 />
 
+&nbsp;
+
 To expand a collapsed indexed variation, simply click on an index tag (red below). The system will expand the variation (green below), displaying its all moves:
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/def6b14c-7084-4dd8-bc0e-89f1dcee7f8c" Width=445 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8afce41d-9ae0-4534-b540-8122d5ba589f" Width=445 />
