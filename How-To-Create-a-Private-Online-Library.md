@@ -1,10 +1,21 @@
-Online libraries allow the user to access PGN workbooks directly on the Internet. Chess Forge comes with one such library, referred to as **Public**, that can be accessed from the main menu `File -> Online Library - Public`.
+Online libraries allow the user to access PGN workbooks directly from the Internet. Chess Forge comes with one such library, referred to as **Public**, that can be accessed from the main menu `File -> Online Library - Public`.
 
 In addition, users can create their own libraries, referred to as **Private**, that can then be accessed from the main menu as well `File -> Online Library - Private`.
 
-To create a Private Chess Forge Library, you need a public location on the Internet that can be accessed with the `http/https` protocol. For example, you can configure a location on your OneDrive or Google Drive for that purpose.
+## Find or create an Http/Https location
 
-For such a location to work as a private Chess Forge library, it needs to contain a plain text file named LibraryContent.txt.
+To create a **Private Chess Forge Library**, you need a public location on the Internet that can be accessed using the `http/https` protocol. For example, you can configure a location on your OneDrive or Google Drive for that purpose, or, of course, on your web site if you have one hosted.
+
+## Create the content listing
+
+The location needs to contain a plain text file named `LibraryContent.txt`. The file lists the content of the library which is built of 3 tiers:
+  1. `Bookcases` - each Bookcase contains one or more shelves.
+  2. `Shelves` - each Shelf contains one or more Books.
+  3. `Books` - each Book entry contains a relative link to the book's file. Note that here, the term `Book` refers to a Chess Forge PGN workbook.
+
+## Example of LibraryContent.txt file
+ 
+Here's a sample content of the `LibraryContent.txt` file:
 
     Bookcase:Tournaments
     Description: Games from tournaments and matches.
@@ -33,4 +44,17 @@ For such a location to work as a private Chess Forge library, it needs to contai
           Book:Black King into the Line of Fire
           Description: Black king hides in open view (semi-open b-file) on the queenside.
           File: Strategy/Strategy Ke8-d8-c7.pgn
+
+## Notes on LibraryContent.txt format
+
+* As already noted, the file is in the plain text format.
+* There can be multiple `Bookcases` specified in the file.
+* The `Bookcase/Shelf/Books` ordering must be observed where a `Shelf` can have multiple `Books` and a `Bookcase` can have multiple `Shelves`.  
+* The `Description` entries are optional and can be empty or omitted altogether. 
+* The `File` entry points to the relative location of the PGN workbook at the library's address. Chess Forge will concatenate the library's Http/Https address with the value in the `File` entry to locate the workbook.
+* All the indents are optional, and they are only used to improve human readability of the content. Chess Forge ignores them.
+
+## Upload Workbooks 
+
+Place your PGN workbooks in the library, making sure that the `File` values specified in each workbook's entry match the actual location of the workbook. 
 
