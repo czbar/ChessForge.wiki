@@ -2,7 +2,7 @@ Online Libraries allow a Chess Forge user to download workbooks from online repo
 
 One such repository is maintained by the Chess Forge team and is referred to as a **public** `Chess Forge Library`. However, anyone can create a **private** library and point Chess Forge to it.
 
-Refer to [How to Create a Private Online Library](How-To-Create-a-Private-Online-Library) for details on how to deploy one.
+Refer to [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library) for details on how to deploy one.
 ## Configure Online Libraries
 
 Select `View -> Online Libraries` from the main menu to invoke the `Online Libraries` dialog. 
