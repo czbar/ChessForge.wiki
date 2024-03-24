@@ -58,3 +58,11 @@ Here's a sample content of the `LibraryContent.txt` file:
 
 Place your PGN workbooks in the library, making sure that the `File` values specified in each workbook's entry match the actual location of the workbook. 
 
+## Accessing the library from Chess Forge
+
+Make Chess Forge aware of your library by adding the library's address via the [Online Libraries dialog](Managing-Online-Libraries). 
+
+You can now access your library directly from the main menu `File -> Online Library - Private` or via the above-mentioned dialog.
+
+If you configure more than one private library, the main menu will open the one that was accessed last. 
+
