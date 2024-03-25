@@ -36,7 +36,7 @@ If you want to change an order of multiple lines (e.g. move the 5th alternative 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/484029d1-991f-4ea7-a863-8c3835759c6f" Width=1000 />
 
-The system will open `Reorder Lines` dialog box. Select the line you want to move (red below) and use Arrow Up and Arro Down buttons (green below) to get the desired order. Once finished press OK button to confirm the change (blue below):
+&nbsp;
 
 The system will open the `Reorder Lines` dialog box. Select the line you want to move (red below) and use the `˄` and `˅` buttons (green below) to achieve the desired order. Once finished, press the `OK` button to confirm the change (blue below):
 
@@ -44,7 +44,7 @@ The system will open the `Reorder Lines` dialog box. Select the line you want to
 
 &nbsp;
 
-In the above example, we selected the 3rd alternative 7... Be5 (red above) and pressed the `˄` button to move it so it becomes the 2nd alternative (red below):
+In the above example, we selected the 3rd alternative 7... Be5 (red above) and pressed the `˄` button to move it, so it becomes the 2nd alternative - Line B (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6e54d4f6-aa0d-4430-abe1-c108d08574e4" Width=1000 />
 
