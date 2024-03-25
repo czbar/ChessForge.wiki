@@ -35,7 +35,6 @@ In the above example, the system converted sub-variation 3...Bc5 to the main lin
 If you want to change an order of multiple lines (e.g. move the 5th alternative to the 3rd one and move the 2nd alternative to the 4th one), navigate to the move where the lines are branching out and, the using-right click menu, select `Reorder Lines` option (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/484029d1-991f-4ea7-a863-8c3835759c6f" Width=1000 />
-
 &nbsp;
 
 The system will open the `Reorder Lines` dialog box. Select the line you want to move (red below) and use the `˄` and `˅` buttons (green below) to achieve the desired order. Once finished, press the `OK` button to confirm the change (blue below):
@@ -45,8 +44,7 @@ The system will open the `Reorder Lines` dialog box. Select the line you want to
 
 In the above example, we selected the 3rd alternative 7... Be5 (red above) and pressed the `˄` button to move it, so it becomes the 2nd alternative - Line B (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6e54d4f6-aa0d-4430-abe1-c108d08574e4" Width=800 />
-
+<img src="https://github.com/czbar/ChessForge/assets/110824781/6e54d4f6-aa0d-4430-abe1-c108d08574e4" Width=700 />
 &nbsp;
 
 ### Moving Line to another Chapter
@@ -54,13 +52,11 @@ In the above example, we selected the 3rd alternative 7... Be5 (red above) and p
 If want to move a specific line into a new Chapter, navigate to the relevant move and, using the right-click menu, select `Create New Chapter from Line` (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/a978e44e-8ecd-4f6e-98c9-0b6669062f5f" Width=1000 />
-
 &nbsp;
 
 In the `Create New Chapter from Line` dialog box, fill in the Chapter Title (red below) and select the required option to delete/keep the line in the original chapter and to open the new chapter (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/c71e07e9-c0ed-4490-8e94-66175e98d5d4" Width=1000 />
-
 &nbsp;
 
 In our example above, system created a new Chapter (red below) and deleted 1.e4 line from the original Chapter.
