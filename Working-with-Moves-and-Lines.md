@@ -18,7 +18,7 @@ System will delete the selected move and all moves following it. In our example 
 
 ### Promoting Line
 
-If you want to make a specific alternative move a main line, navigate to the move and, using-right click menu, select `Promote Line` option (red below):
+If you want to make a specific alternative move a main line, navigate to the move and, using the right-click menu, select `Promote Line` option (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/27d9c56a-fc86-4ebf-9380-54a1ad9a77c1" Width=1000 />
 
@@ -27,6 +27,26 @@ If you want to make a specific alternative move a main line, navigate to the mov
 In the above example, the system converted sub-variation 3...Bc5 to the main line (red below) and demoted sub-variation 3...d6 to the alternative line (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e981afe9-2e5c-402d-8af1-124c30c6325e" Width=1000 />
+
+&nbsp;
+
+### Reordering Lines
+
+If you want to change an order of multiple lines (e.g. move the 5th alternative to the 3rd one and move the 2nd alternative to the 4th one), navigate to the move where the lines are branching out and, the using-right click menu, select `Reorder Lines` option (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/484029d1-991f-4ea7-a863-8c3835759c6f" Width=1000 />
+
+The system will open `Reorder Lines` dialog box. Select the line you want to move (red below) and use Arrow Up and Arro Down buttons (green below) to get the desired order. Once finished press OK button to confirm the change (blue below):
+
+The system will open the `Reorder Lines` dialog box. Select the line you want to move (red below) and use the `˄` and `˅` buttons (green below) to achieve the desired order. Once finished, press the `OK` button to confirm the change (blue below):
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/be26a09b-0976-429c-8cc2-3fd4827ad4f5)
+
+&nbsp;
+
+In the above example, we selected the 3rd alternative 7... Be5 (red above) and pressed the `˄` button to move it so it becomes the 2nd alternative (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/6e54d4f6-aa0d-4430-abe1-c108d08574e4" Width=1000 />
 
 &nbsp;
 
