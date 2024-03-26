@@ -46,20 +46,20 @@ A sample content of the `LibraryContent.txt` file is shown below:
           File: Strategy/Strategy Ke8-d8-c7.pgn
 
 Note that:
-* LibraryContent.txt file is in the plain text format.
+* The LibraryContent.txt file is in the plain text format.
 * There can be multiple `Bookcases` specified in the file.
-* The `Bookcase/Shelf/Books` ordering must be observed where a `Shelf` can have multiple `Books` and a `Bookcase` can have multiple `Shelves`.  
+* The `Bookcase/Shelf/Books` ordering must be observed, where a `Shelf` can have multiple `Books` and a `Bookcase` can have multiple `Shelves`.  
 * The `Description` entries are optional and can be empty or omitted altogether. 
 * The `File` entry points to the relative location of the PGN workbook at the library's address. Chess Forge will concatenate the library's Http/Https address with the value in the `File` entry to locate the workbook.
 * All the indents are optional, and they are only used to improve human readability of the content. Chess Forge ignores them.
 
 ## 3. Upload Workbooks
 
-Place your PGN workbooks in the repository of your private library, making sure that the `File` values specified in each workbook's entry in the LibraryContent.txt file match the actual location of the workbook. 
+Place your PGN workbooks in the repository of your private library, ensuring that the `File` values specified in each workbook's entry in the LibraryContent.txt file match the actual location of the workbook. 
 
 ## 4. Set up a repository as a Chess Forge Private Library:
 
-Use the `Online Library - Private` option from the `File` menu (red below) or Online Libraries option from the `View` menu (green below):
+Use the `Online Library - Private` option from the `File` menu (red below) or the `Online Libraries` option from the `View` menu (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/8a0cddc1-e02b-41c0-bc55-8a584b52bfb9" Width=500 />
 
@@ -71,10 +71,10 @@ In the `Online Libraries` dialog box use the `Add` button (red below):
 
 &nbsp;
 
-In the `Enter Library URL` dialog box type in the URL where your private workbooks were uploaded (green below)
+In the `Enter Library URL` dialog box, type in the URL where your private workbooks were uploaded (green below)
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/074574a0-e2b9-4087-85ec-5c70ffdde9cc" Width=400 />
 
 &nbsp;
 
-Chess Forge Private Online Library is ready to use.
+Your Chess Forge `Private Online Library` is now ready to use.
