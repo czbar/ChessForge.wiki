@@ -1,5 +1,6 @@
+Ro create Private Library follow the steps below:
 
-## Find or create an Http/Https location
+## 1. Find or create an Http/Https location
 
 To create a **Private Chess Forge Library**, you need access to a Web server where you can deploy files that can be accessed using the `http/https` protocol. If you already have a web site hosted somewhere, you can create a library there.
 
@@ -7,7 +8,7 @@ However, if you are not hosting any web sites yet, there are some options to do 
 
 _Unfortunately, shared locations on OneDrive or Google Drive will not work, as they do not offer access to the stored files by concatenating the shared location with the file name._
 
-## Create the content listing
+## 2. Create the content listing
 
 The repository location needs to contain a plain text file named `LibraryContent.txt`. The file lists the content of the library, which is built of 3 tiers:
   1. `Bookcases` - each Bookcase contains one or more shelves.
@@ -44,7 +45,6 @@ A sample content of the `LibraryContent.txt` file is shown below:
           Description: Black king hides in open view (semi-open b-file) on the queenside.
           File: Strategy/Strategy Ke8-d8-c7.pgn
 
-
 Note that:
 * LibraryContent.txt file is in the plain text format.
 * There can be multiple `Bookcases` specified in the file.
@@ -53,13 +53,17 @@ Note that:
 * The `File` entry points to the relative location of the PGN workbook at the library's address. Chess Forge will concatenate the library's Http/Https address with the value in the `File` entry to locate the workbook.
 * All the indents are optional, and they are only used to improve human readability of the content. Chess Forge ignores them.
 
-## Upload Workbooks 
+## 3. Upload Workbooks
 
-Place your PGN workbooks in the library, making sure that the `File` values specified in each workbook's entry match the actual location of the workbook. 
+Place your PGN workbooks in the repository of your private library, making sure that the `File` values specified in each workbook's entry in the LibraryContent.txt file match the actual location of the workbook. 
 
-## Accessing the library from Chess Forge
+## 4. Setting up a repository as Chess Forge Private Library:
 
 Make Chess Forge aware of your library by adding the library's address via the [Online Libraries dialog](Managing-Online-Libraries). 
+
+
+![image](https://github.com/czbar/ChessForge/assets/110824781/eb9c8579-7f79-41b7-8b96-0d3e6df5a837)
+
 
 You can now access your library directly from the main menu `File -> Online Library - Private` or via the above-mentioned dialog.
 
