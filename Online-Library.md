@@ -1,6 +1,31 @@
-If your PC is connected to the Internet, you can access on line library. There are 2 types of such repositories:
+If your PC is connected to the Internet, you can access `online libraries`. Each `Library Content` is divided into:
+* `Bookcases` - for example, Bookcase B below includes workbooks on openings while Bookcase C includes workbooks on end games and exercises
+* `Shelfs` - for example, Shelf B2 below includes workbooks on openings for White while Shelf B3 includes workbooks on openings for Black
+* `Books` - each book corresponds to specific Chess Forge Workbook.
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/e937bb54-daa5-4daf-905b-dbf68d93c7c3" Width=750 />
+
+&nbsp;
+
+For easy viewing use left hand arrows to collapse or expand specific Bookcase or Bookshelf. For example:
+* Bookcase A is collapsed and left hand arrow pointing down (red above) indicates that it can be expanded.
+* Bookcase B is expanded and left hand arrow pointing up (dark green above) indicates that it can be collapsed. Shelves in that bookcase are however collapsed and left hand arrows pointing down (light green above) indicate that they can be expanded.
+* Bookcase C and its only shelf are expanded and left hand arrows pointing up (purple above) indicate that they can be collapsed. Expanded shelves allow you to see specific workbooks (yellow above):
+
+Click the blue link corresponding to the Workbook of interest to download it. Once downloaded, the program will offer to save the Workbook on your local drive.
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/fc553e83-0e5a-4a02-b7c8-8de5094993f6" Width=300 />
+
+&nbsp;
+
+Select `Yes` if you want to make a local copy, edit the Workbook and preserve your changes.
+
+Select `No` if you just want to view it. If you select `No`, but then edit the Workbook, the program will ask you on closing the Workbook if you want to save it.
+
+
+There are 2 types of `online libraries`:
 * Public Library - maintained by the Chess Forge team and available to all Chess Forge users
-* Private Library - can be created by the user created by the user and link to it is setup in Chess FOrge
+* Private Library - can be created by the user and linked under the Chess Forge setup.
 
 ## Public Library
 
@@ -16,35 +41,9 @@ Alternatively, you can use the `Online Libraries` option from the `View` menu an
 
 &nbsp;
 
-The system opens the `Library Content` page which is divided into:
-* `Bookcases` - for example, Bookcase B includes workbooks on openings while Bookcase C includes workbooks on end games and exercises
-* `Shelfs` - for example, Shelf B2 includes workbooks on openings for White while Shelf B3 includes workbooks on openings for Black
-* `Books` - each book corresponds to specific Chess Forge Workbook.
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e937bb54-daa5-4daf-905b-dbf68d93c7c3" Width=750 />
-
-&nbsp;
-
-For easy viewing use left hand arrows to collapse or expand specific Bookcase or Bookshelf. For example:
-* Bookcase A is collapsed and left hand arrow pointing down (red above) indicates that it can be expanded.
-* Bookcase B is expanded and left hand arrow pointing up (dark green above) indicates that it can be collapsed. Shelves in that bookcase are however collapsed and left hand arrows pointing down (light green above) indicate that they can be expanded.
-* Bookcase C and its only shelf are expanded and left hand arrows pointing up (purple above) indicate that they can be collapsed. Expanded shelves allow you to see specific workbooks (yellow above):
-
-
-Click the blue link corresponding to the Workbook of interest to download it. Once downloaded, the program will offer to save the Workbook on your local drive.
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/fc553e83-0e5a-4a02-b7c8-8de5094993f6" Width=300 />
-
-&nbsp;
-
-Select `Yes` if you want to make a local copy, edit the Workbook and preserve your changes.
-
-Select `No` if you just want to view it. If you select `No`, but then edit the Workbook, the program will ask you on closing the Workbook if you want to save it.
-
-
 ## Private Library
 
-Users can create their own libraries, referred to as Private, that can then be accessed using the `Online Library - Private` option from the `File` menu (red below). Note that if multiple private libraries exist the system will open the most recently used one.
+Users can create their own libraries, referred to as Private. For more information on how to set up `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is setup you can access it using the `Online Library - Private` option from the `File` menu (red below). Note that if multiple private libraries exist the system will open the most recently used one.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/29a00688-fbf1-4fa7-a438-80e03bd812ed)" Width=300 />
 
