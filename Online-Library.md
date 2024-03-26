@@ -2,17 +2,18 @@ If your PC is connected to the Internet, you can access on line library. There a
 * Public Library - maintained by the Chess Forge team and available to all Chess Forge users
 * Private Library - can be created by the user created by the user and link to it is setup in Chess FOrge
 
-
 ## Public Library
 
 To access the public library use the `Online Library - Public` option from the `File` menu (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/29a00688-fbf1-4fa7-a438-80e03bd812ed)" Width=300 />
+
 &nbsp;
 
 Alternatively, you can use the `Online Libraries` option from the `View` menu and then press `Open` button (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4c5411eb-d66a-403f-a96b-13296908bfa9" Width=700 />
+
 &nbsp;
 
 
