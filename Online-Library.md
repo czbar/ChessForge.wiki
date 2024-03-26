@@ -12,7 +12,7 @@ To access the public library use the `Online Library - Public` option from the `
 
 Alternatively, you can use the `Online Libraries` option from the `View` menu and then press `Open` button (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/4c5411eb-d66a-403f-a96b-13296908bfa9" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/4c5411eb-d66a-403f-a96b-13296908bfa9" Width=700 />
 
 &nbsp;
 
@@ -33,7 +33,7 @@ For easy viewing use left hand arrows to collapse or expand specific Bookcase or
 
 Click the blue link corresponding to the Workbook of interest to download it. Once downloaded, the program will offer to save the Workbook on your local drive.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/fc553e83-0e5a-4a02-b7c8-8de5094993f6" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/fc553e83-0e5a-4a02-b7c8-8de5094993f6" Width=300 />
 
 &nbsp;
 
