@@ -36,7 +36,7 @@ To open the public library content use the `Online Library - Public` option from
 
 &nbsp;
 
-Alternatively, you can use the `Online Libraries` option from the `View` menu and then press `Open` button (red below):
+Alternatively, you can use the `Online Libraries` option from the `View` menu and then press the `Open` button (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/4c5411eb-d66a-403f-a96b-13296908bfa9" Width=700 />
 
@@ -44,11 +44,13 @@ Alternatively, you can use the `Online Libraries` option from the `View` menu an
 
 ## Private Library
 
-Users can create their own libraries, referred to as Private. For more information on how to set up `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is setup you can open its content page using the `Online Library - Private` option from the `File` menu (red below). Note that if multiple private libraries exist the system will open the most recently used one.
+Users can create their own libraries, referred to as Private. For more information on how to set up a `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is set up, you can open its content page using the `Online Library - Private` option from the `File` menu (red below). Note that if multiple private libraries exist, the system will open the most recently used one.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/29a00688-fbf1-4fa7-a438-80e03bd812ed)" Width=300 />
 
-Alternatively, you can use the `Online Libraries` option from the `View` menu (red below), highlight the relevant private library and press `Open` button (green below):
+&nbsp;
+
+Alternatively, you can use the `Online Libraries` option from the `View` menu (red below), highlight the relevant private library, and press the `Open` button (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/00793580-a14c-46b0-aca6-20563ae85e90" Width=700 />
 
