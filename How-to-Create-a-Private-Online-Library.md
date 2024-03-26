@@ -67,13 +67,13 @@ Use the `Online Library - Private` option from the `File` menu (red below) or On
 
 In the `Online Libraries` dialog box use the `Add` button (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/b47a94cf-17f3-4679-90e6-9ca192ff69c1" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b47a94cf-17f3-4679-90e6-9ca192ff69c1" Width=500 />
 
 &nbsp;
 
 In the `Enter Library URL` dialog box type in the URL where your private workbooks were uploaded (green below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/074574a0-e2b9-4087-85ec-5c70ffdde9cc" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/074574a0-e2b9-4087-85ec-5c70ffdde9cc" Width=400 />
 
 &nbsp;
 
