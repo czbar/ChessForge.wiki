@@ -1,13 +1,13 @@
 If your PC is connected to the Internet, you can access on line library. There are 2 types of such repositories:
 * Public Library - maintained by the Chess Forge team and available to all Chess Forge users
-* Private Library - created by the user and link to it is setup in Chess FOrge
+* Private Library - can be created by the user created by the user and link to it is setup in Chess FOrge
 
 
+## Public Library
 
+To access the public library use the `Online Library - Public` option from the `File` menu (red below):
 
-Chess Forge's online library from inside the application by running `Online Library` from the `Main Menu`:
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/0dd2b7f3-3237-4ce9-aeab-e7e6f29143bf" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/29a00688-fbf1-4fa7-a438-80e03bd812ed)" Width=300 />
 
 &nbsp;
 
@@ -31,3 +31,6 @@ Click the blue link corresponding to the Workbook of interest to download it. On
 Select `Yes` if you want to make a local copy, edit the Workbook and preserve your changes.
 
 Select `No` if you just want to view it. If you select `No`, but then edit the Workbook, the program will ask you on closing the Workbook if you want to save it.
+
+
+## Private Library
