@@ -12,3 +12,5 @@ Select `View -> Online Libraries` from the main menu to invoke the `Online Libra
 In the box at the top, there is nothing to edit and the only option is to click the `Open` button to view the content of Chess Forge's public library.
 
 In the box below you can add one or more URLs pointing to the locations of other, "private" libraries. Clicking the Open button next to that box will let you view the content of that library. 
+
+Click the `Add...` button to add a new URL or `Delete` to remove the currently selected one.  Double clicking on an item will allow you to edit it.
