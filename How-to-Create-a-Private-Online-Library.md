@@ -61,19 +61,19 @@ Place your PGN workbooks in the repository of your private library, making sure 
 
 Use the `Online Library - Private` option from the `File` menu (red below) or Online Libraries option from the `View` menu (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8a0cddc1-e02b-41c0-bc55-8a584b52bfb9" Width=750 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8a0cddc1-e02b-41c0-bc55-8a584b52bfb9" Width=500 />
 
 &nbsp;
 
 In the `Online Libraries` dialog box use the `Add` button (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/b47a94cf-17f3-4679-90e6-9ca192ff69c1" Width=750 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b47a94cf-17f3-4679-90e6-9ca192ff69c1" Width=400 />
 
 &nbsp;
 
 In the `Enter Library URL` dialog box type in the URL where your private workbooks were uploaded (green below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/074574a0-e2b9-4087-85ec-5c70ffdde9cc" Width=750 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/074574a0-e2b9-4087-85ec-5c70ffdde9cc" Width=300 />
 
 &nbsp;
 
