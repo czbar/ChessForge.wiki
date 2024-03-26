@@ -9,14 +9,12 @@ _Unfortunately, shared locations on OneDrive or Google Drive will not work, as t
 
 ## Create the content listing
 
-The location needs to contain a plain text file named `LibraryContent.txt`. The file lists the content of the library which is built of 3 tiers:
+The repository location needs to contain a plain text file named `LibraryContent.txt`. The file lists the content of the library, which is built of 3 tiers:
   1. `Bookcases` - each Bookcase contains one or more shelves.
   2. `Shelves` - each Shelf contains one or more Books.
-  3. `Books` - each Book entry contains a relative link to the book's file. Note that here, the term `Book` refers to a Chess Forge PGN workbook.
+  3. `Books` - each Book entry contains a relative link to the Chess Forge PGN workbook.
 
-## Example of LibraryContent.txt file
- 
-Here's a sample content of the `LibraryContent.txt` file:
+A sample content of the `LibraryContent.txt` file is shown below:
 
     Bookcase:Tournaments
     Description: Games from tournaments and matches.
