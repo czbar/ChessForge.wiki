@@ -1,4 +1,11 @@
-If your PC is connected to the Internet, you can access Chess Forge's online library from inside the application by running `Online Library` from the `Main Menu`:
+If your PC is connected to the Internet, you can access on line library. There are 2 types of such repositories:
+* Public Library - maintained by the Chess Forge team and available to all Chess Forge users
+* Private Library - created by the user and link to it is setup in Chess FOrge
+
+
+
+
+Chess Forge's online library from inside the application by running `Online Library` from the `Main Menu`:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/0dd2b7f3-3237-4ce9-aeab-e7e6f29143bf" Width=300 />
 
