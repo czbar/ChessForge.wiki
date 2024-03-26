@@ -26,14 +26,14 @@ The system opens the `Library Content` page which is divided into:
 &nbsp;
 
 For easy viewing use left hand arrows to collapse or expand specific Bookcase or Bookshelf. For example:
-* Bookcase A is collapsed and left hand arrow pointing down (red below) indicates that it can be expanded.
-* Bookcase B is expanded and left hand arrow pointing up (dark green below) indicates that it can be collapsed. Shelves in that bookcase are however collapsed and left hand arrows pointing down (light green below) indicate that they can be expanded.
-* Bookcase C and its only shelf are expanded and left hand arrows pointing up (purple below) indicate that they can be collapsed. Expanded shelves allow you to see specific workbooks (yellow below):
+* Bookcase A is collapsed and left hand arrow pointing down (red above) indicates that it can be expanded.
+* Bookcase B is expanded and left hand arrow pointing up (dark green above) indicates that it can be collapsed. Shelves in that bookcase are however collapsed and left hand arrows pointing down (light green above) indicate that they can be expanded.
+* Bookcase C and its only shelf are expanded and left hand arrows pointing up (purple above) indicate that they can be collapsed. Expanded shelves allow you to see specific workbooks (yellow above):
 
 
 Click the blue link corresponding to the Workbook of interest to download it. Once downloaded, the program will offer to save the Workbook on your local drive.
 
-<img src="https://github.com/czbar/ChessForge/assets/7270924/2399de5e-ac4d-4802-be7d-ddb4d319b8cb" Width=400 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/fc553e83-0e5a-4a02-b7c8-8de5094993f6" Width=400 />
 
 &nbsp;
 
