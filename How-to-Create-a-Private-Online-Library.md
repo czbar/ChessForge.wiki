@@ -1,6 +1,3 @@
-Online libraries allow the user to access PGN workbooks directly from the Internet. Chess Forge comes with one such library, referred to as **Public**, that can be accessed from the main menu `File -> Online Library - Public`.
-
-In addition, users can create their own libraries, referred to as **Private**, that can then be accessed from the main menu as well `File -> Online Library - Private`.
 
 ## Find or create an Http/Https location
 
