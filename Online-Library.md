@@ -43,3 +43,13 @@ Select `No` if you just want to view it. If you select `No`, but then edit the W
 
 
 ## Private Library
+
+Users can create their own libraries, referred to as Private, that can then be accessed using the `Online Library - Private` option from the `File` menu (red below). Note that if multiple private libraries exist the system will open the most recently used one.
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/29a00688-fbf1-4fa7-a438-80e03bd812ed)" Width=300 />
+
+Alternatively, you can use the `Online Libraries` option from the `View` menu (red below), highlight the relevant private library and press `Open` button (green below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/00793580-a14c-46b0-aca6-20563ae85e90" Width=700 />
+
+&nbsp;
