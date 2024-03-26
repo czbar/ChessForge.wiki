@@ -57,15 +57,24 @@ Note that:
 
 Place your PGN workbooks in the repository of your private library, making sure that the `File` values specified in each workbook's entry in the LibraryContent.txt file match the actual location of the workbook. 
 
-## 4. Setting up a repository as Chess Forge Private Library:
+## 4. Set up a repository as a Chess Forge Private Library:
 
-Make Chess Forge aware of your library by adding the library's address via the [Online Libraries dialog](Managing-Online-Libraries). 
+Use the `Online Library - Private` option from the `File` menu (red below) or Online Libraries option from the `View` menu (green below):
 
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8a0cddc1-e02b-41c0-bc55-8a584b52bfb9" Width=750 />
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/eb9c8579-7f79-41b7-8b96-0d3e6df5a837)
+&nbsp;
 
+In the `Online Libraries` dialog box use the `Add` button (red below):
 
-You can now access your library directly from the main menu `File -> Online Library - Private` or via the above-mentioned dialog.
+<img src="https://github.com/czbar/ChessForge/assets/110824781/b47a94cf-17f3-4679-90e6-9ca192ff69c1" Width=750 />
 
-If you configure more than one private library, the main menu will open the one that was accessed last. 
+&nbsp;
 
+In the `Enter Library URL` dialog box type in the URL where your private workbooks were uploaded (green below)
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/074574a0-e2b9-4087-85ec-5c70ffdde9cc" Width=750 />
+
+&nbsp;
+
+Chess Forge Private Online Library is ready to use.
