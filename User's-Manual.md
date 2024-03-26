@@ -11,7 +11,8 @@
 * [Workbook Options](Workbook-Options)
 * [Opening a Workbook](Opening-a-Workbook)
 * [Workbook Structure: Chapters, Intro, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Intro,-Study-Tree,-Games,-Exercises)
-* [Online Library](Online-Library)
+* [Online Libraries](Online-Libraries)
+* [Online Libraries](Online-Libraries)
 ## Main Views
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor](Annotation-Editor)
