@@ -44,9 +44,9 @@ A sample content of the `LibraryContent.txt` file is shown below:
           Description: Black king hides in open view (semi-open b-file) on the queenside.
           File: Strategy/Strategy Ke8-d8-c7.pgn
 
-## Notes on LibraryContent.txt format
 
-* As already noted, the file is in the plain text format.
+Note that:
+* LibraryContent.txt file is in the plain text format.
 * There can be multiple `Bookcases` specified in the file.
 * The `Bookcase/Shelf/Books` ordering must be observed where a `Shelf` can have multiple `Books` and a `Bookcase` can have multiple `Shelves`.  
 * The `Description` entries are optional and can be empty or omitted altogether. 
