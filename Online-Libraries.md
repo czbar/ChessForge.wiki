@@ -1,7 +1,7 @@
 If your PC is connected to the Internet, you can access `online libraries`. Each `Library Content` is divided into:
 * `Bookcases` - for example, Bookcase B below includes workbooks on openings, while Bookcase C includes workbooks on end games and exercises
-* `Shelfs` - for example, Shelf B2 below includes workbooks on openings for White, while Shelf B3 includes workbooks on openings for Black
-* `Books` - each book corresponds to specific Chess Forge Workbook.
+* `Shelves` - for example, Shelf B2 below includes workbooks on openings for White, while Shelf B3 includes workbooks on openings for Black
+* `Books` - each book corresponds to a specific Chess Forge Workbook.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e937bb54-daa5-4daf-905b-dbf68d93c7c3" Width=750 />
 
