@@ -32,3 +32,9 @@ Implementation of the `UndoMoveArticles()` and `UndoCopyArticles()` methods will
 If required, postprocessing logic can be added to the `UndoWorkbookOperation()` method in `MainWindowMenuEvents.cs`
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/9d29f227-b294-4108-b40f-adfc4de88aba)
+
+## Step 5: Reflect the operation in Confirm Undo
+
+Edit the ConfirmUndoDialog.cs to handle the Undo notification appropriately.
+
+
