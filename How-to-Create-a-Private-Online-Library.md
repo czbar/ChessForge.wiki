@@ -1,10 +1,10 @@
-Ro create Private Library follow the steps below:
+To create a Private Library follow the steps below:
 
 ## 1. Find or create an Http/Https location
 
 To create a **Private Chess Forge Library**, you need access to a Web server where you can deploy files that can be accessed using the `http/https` protocol. If you already have a web site hosted somewhere, you can create a library there.
 
-However, if you are not hosting any web sites yet, there are some options to do it for free.  We recommend that you [create a GitHub account for yourself](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) and build a [GitHub Pages](https://docs.github.com/en/pages/quickstart) web site. Creating a site on Github Pages does require a certain degree of technical skills. 
+However, if you are not hosting any web sites yet, there are some options to do it for free.  We recommend that you [create a GitHub account for yourself](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) and build a [GitHub Pages](https://docs.github.com/en/pages/quickstart) web site. Creating a site on Github Pages is free but does require a certain degree of technical skills. 
 
 _Unfortunately, shared locations on OneDrive or Google Drive will not work, as they do not offer access to the stored files by concatenating the shared location with the file name._
 
