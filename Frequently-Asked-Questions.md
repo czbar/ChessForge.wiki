@@ -15,7 +15,7 @@ For detailed information see [the installation info page.](Installation)
 
 # Functionality
 ## What is the main purpose of Chess Forge?
-The goal of developing Chess Forge was to allow chess players to combine the ability to build or collect opening repertoires, study tactics, endgames and be able to test the acquired knowledge using a single program.
+The goal of developing Chess Forge was to provide chess players of different levels with a single program that combines the ability to build or collect opening repertoires, study tactics, endgames with the option to test the acquired knowledge.
 
 ## How does Chess Forge test my knowledge?
 
@@ -35,7 +35,7 @@ Chess Forge imports PGN files and converts them to the workbook format (in essen
 
 Of course, you can create the content yourself or extend the existing one. Chess Forge has rich editing capabilities, can merge multiple sources together, whole or per line, etc.
 
-Last but not least, there is a curated collection of Chess Forge workbooks at [the Chess Forge web site](https://chessforge.sourceforge.io/). 
+Also, there is a small, curated collection of Chess Forge workbooks available online directly from the program via `File->Online Library - Public` menu option. 
 
 ## Is Chess Forge a database of chess games?
 
