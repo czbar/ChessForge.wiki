@@ -48,6 +48,9 @@ Users can create their own libraries, referred to as Private. For more informati
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/29a00688-fbf1-4fa7-a438-80e03bd812ed)" Width=300 />
 
+![image](https://github.com/czbar/ChessForge/assets/110824781/c7a2c19f-1601-46c3-b564-95a901ed61f5)
+
+
 &nbsp;
 
 Alternatively, you can use the `Online Libraries` option from the `View` menu (red below), highlight the relevant private library, and press the `Open` button (green below):
