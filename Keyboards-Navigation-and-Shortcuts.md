@@ -9,17 +9,29 @@
 `↓` - in the Games, Study and Exercises views, when the cursor is on the move where a variation splits, activates the next branch variation;
       in Chapters View activates the next Chapter, Game or Exercise
 
+
 `Shift` + `↑` - in the Games, Study and Exercises views, activates the first move of the current line
                
 `Shift` + `↓` - in the Games, Study and Exercises views, activates the last move of the current line
+
+
+'F3' - runs the `Find Identical Positions` function, which finds all occurrences of this position in the workbook."
+
+`Shift` + `F3` - runs the 'Identical Positions' function, where the user enters a specific FEN, and the system finds all its occurrences in the workbook
 
 `Home` - in the Games, Study and Exercises views, activates the starting position
                
 `End` - in the Games, Study and Exercises views activates the ending position of the current line
 
-`Ctrl` + `A` - in the Games, Study and Exercises views highlights the line from the current move including all sub-variations
+`Ctrl` + `L` - in the Games, Study, and Exercises views, highlights the whole line of the selected move and copies it to the clipboard.
+
+`Ctrl` + `A` - in the Games, Study, and Exercises views, highlights the tree from the selected move and copies it to the clipboard.
+
+`Ctrl` + `E` - in the Games, Study, and Exercises views, copy FEN to the clipboard.
 
 `Ctrl` + `C` - in the Games, Study and Exercises views copies highlighted moves to the clipboard
+
+`Ctrl` + `X` - in the Games, Study and Exercises views cuts the highlighted moves to the clipboard
 
 `Ctrl` + `V` - in the Games, Study and Exercises views, pastes moves stored in the clipboard into the current position. This will only happen when all the moves are legal, otherwise Chess Forge will return an error providing details of the illegal move ("Error pasting variation from the Clipboard")
 
