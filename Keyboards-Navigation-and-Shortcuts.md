@@ -36,6 +36,7 @@
 
 `Ctrl` + `V` - in the Games, Study and Exercises views, pastes moves stored in the clipboard into the current position. This will only happen when all the moves are legal, otherwise Chess Forge will return an error providing details of the illegal move ("Error pasting variation from the Clipboard")
 
+`Ctrl` + `S` - saves the current Workbook
 
 `Ctrl` + `D` - in the Chapters view, moves the chapter, game or exercise down the list
 
