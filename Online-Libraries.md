@@ -46,9 +46,9 @@ Alternatively, you can use the `Online Libraries` option from the `View` menu an
 
 Users can create their own libraries, referred to as Private. For more information on how to set up a `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is set up, you can open its content page using the `Online Library - Private` option from the `File` menu (red below). Note that if multiple private libraries exist, the system will open the most recently used one.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/29a00688-fbf1-4fa7-a438-80e03bd812ed)" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/c7a2c19f-1601-46c3-b564-95a901ed61f5" Width=300 />
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/c7a2c19f-1601-46c3-b564-95a901ed61f5)
+
 
 
 &nbsp;
