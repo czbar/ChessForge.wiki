@@ -46,7 +46,7 @@
 `Ctrl` + `T` - creates a thumbnail for the current chapter, game or exercise. For more details see [Chapter Thumbnail](Chapter-Thumbnail), [Game Thumbnail](Game-Thumbnail), [Exercise Thumbnail](Exercise-Thumbnail)
 
 
-There are also 6 keyboard shortcuts that can be used to nominate the specific color while drawing circles and arrows on the board with a mouse drag:
+There are also 6 keyboard shortcuts that can be used to nominate the specific color while drawing circles and arrows on the board with a mouse drag,fFor more details see [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles):
 * `LEFT SHIFT` for yellow
 * `LEFT CTRL` for red
 * `LEFT ALT` for blue
