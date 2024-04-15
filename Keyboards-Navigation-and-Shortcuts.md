@@ -14,14 +14,15 @@
                
 `Shift` + `↓` - in the Games, Study and Exercises views, activates the last move of the current line
 
-
-'F3' - runs the `Find Identical Positions` function, which finds all occurrences of this position in the workbook."
-
-`Shift` + `F3` - runs the 'Identical Positions' function, where the user enters a specific FEN, and the system finds all its occurrences in the workbook
-
 `Home` - in the Games, Study and Exercises views, activates the starting position
                
 `End` - in the Games, Study and Exercises views activates the ending position of the current line
+
+
+`F3` - runs the `Find Identical Positions` function, which finds all occurrences of this position in the workbook."
+
+`Shift` + `F3` - runs the 'Identical Positions' function, where the user enters a specific FEN, and the system finds all its occurrences in the workbook
+
 
 `Ctrl` + `L` - in the Games, Study, and Exercises views, highlights the whole line of the selected move and copies it to the clipboard.
 
@@ -35,6 +36,7 @@
 
 `Ctrl` + `V` - in the Games, Study and Exercises views, pastes moves stored in the clipboard into the current position. This will only happen when all the moves are legal, otherwise Chess Forge will return an error providing details of the illegal move ("Error pasting variation from the Clipboard")
 
+
 `Ctrl` + `D` - in the Chapters view, moves the chapter, game or exercise down the list
 
 `Ctrl` + `U` - in Chapters view, moves the chapter, game or exercise up the list
@@ -42,6 +44,7 @@
 `Ctrl` + `F` - flips the main chessboard
 
 `Ctrl` + `T` - creates a thumbnail for the current chapter, game or exercise. For more details see [Chapter Thumbnail](Chapter-Thumbnail), [Game Thumbnail](Game-Thumbnail), [Exercise Thumbnail](Exercise-Thumbnail)
+
 
 There are also 6 keyboard shortcuts that can be used to nominate the specific color while drawing circles and arrows on the board with a mouse drag:
 * `LEFT SHIFT` for yellow
