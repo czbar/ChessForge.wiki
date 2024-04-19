@@ -10,3 +10,4 @@ April 2024
 * Reorder lines
 * Warning/Info when undoing workbook operations
 * Undo for insert/import games/exercises/chapters 
+* Private Libraries
