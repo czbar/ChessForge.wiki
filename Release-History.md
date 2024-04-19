@@ -11,3 +11,4 @@ April 2024
 * Warning/Info when undoing workbook operations
 * Undo for insert/import games/exercises/chapters 
 * Private Libraries
+* Short cut 'P' to promote current line
