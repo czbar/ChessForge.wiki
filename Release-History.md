@@ -1,5 +1,3 @@
-# Release History
-
 ## Version 1.8.0
 April 2024
 
