@@ -22,6 +22,5 @@ April 2024
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/7e84545f-ed08-4be3-af6f-45051c4ce8e7)
 
+* **[Private Libraries](https://github.com/czbar/ChessForge/wiki/Online-Libraries#private-library)**
 * **Undo for insert/import games/exercises/chapters** 
-* **Private Libraries**
-* **Short cut 'P' to promote current line**
