@@ -1,6 +1,6 @@
 # Release History
 
-## Version 1.8.0 (yet to be released)
+## Version 1.8.0
 April 2024
 
 ### New Features
