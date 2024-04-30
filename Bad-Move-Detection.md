@@ -2,9 +2,10 @@ During the game or line evaluation, Chess Forge can perform "bad move" detection
 
 The parameters of the detection can be edited in the `Bad Move Detection` dialog:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/66b8a1ee-c170-4c1f-a57a-83dac70666cc" Width=250 />
+<img src="https://github.com/czbar/ChessForge/assets/7270924/d093e952-dd7a-4578-9fc2-a0e97244bd1b" Width=200 />
 
 <img src="https://github.com/czbar/ChessForge/assets/7270924/18a324ba-d65e-4b35-9741-2a9351e48ea5" Width=320 />
+
 
 &nbsp;
 
