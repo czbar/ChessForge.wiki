@@ -14,6 +14,7 @@ the move will be considered a blunder. If it drops between 1 or 2, the move will
 
 * `No Detection Beyond` is the threshold, in centipawns, beyond which the above logic will be ignored. For example, if this value is 500 centipawns (i.e., 5 pawns) and after the move the player's position evaluation drops by 2 or more (e.g. from 10 to 6 for White or from -10 to -6 for Black), the detection will not be triggered. This is to prevent unnecessary detections where despite the drop in evaluation, the position remains clearly winning (or losing).
 
-When the program detects a mistake or a blunder, it will indicate it with a single or double question mark, respectively, and will include the move that it considered best in the position.
+When the program detects a mistake or a blunder, it will indicate it with a single or double question mark, respectively, and will report the move that it considered best in the position.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/97031e70-cca2-47e3-866d-9f4fa0c8adfa" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/7270924/07b8c49e-f05b-43fd-9eee-9ce37963486f" Width=600 />
+
