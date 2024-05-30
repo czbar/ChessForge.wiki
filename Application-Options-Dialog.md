@@ -31,7 +31,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Large Menu Font** - if checked, a larger font size will be used in the main menu bar and in the context menus. 
 
-**Default Index Depth** - determines the default maximum number of indexing levels to apply in newly created Studies. If set to 0, no index will be shown initially.  Note that while in the view, you can freely increase/decrease the number of levels. This value only sets the initial limit on the depth of the index.  
+**Default Index Depth** - determines the default maximum number of indexing levels to apply in newly created Studies and has no effect on already existing studies. If set to 0, no index will be shown initially. Note that while in the view, you can freely increase or decrease the number of levels.  
 
 ## Move Replay
 
