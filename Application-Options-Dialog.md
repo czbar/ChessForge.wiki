@@ -21,7 +21,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 ## Views
 
-**Show Moves at Fork** - determines whether to display a helper table (a.k.a. `EdytaMatrix`), with options when there are more than 2 branches in the variation tree at the selected move.
+**Show Moves at Fork** - determines whether to display a helper table (a.k.a. `EdytaMatrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/1fd25a5f-c257-4406-baac-79db6a6668e4" Width=600 />
 
