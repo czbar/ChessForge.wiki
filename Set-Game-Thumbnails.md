@@ -10,4 +10,4 @@ Specify the following:
 
 ![image](https://github.com/czbar/ChessForge/assets/7270924/d12c8ea0-7ad1-4af4-bac8-5d9d500b83ea)
 
-Check the `Apply to All Chapters` box if you wish to sort games in each chapter. Otherwise, only the games in the current chapter will be sorted.  
+Check the `Apply to All Chapters` box if you wish to generate the thumbnails in all chapters rather than only in the one currently open. 
