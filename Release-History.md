@@ -1,3 +1,52 @@
+## Version 1.9.0
+August 2024
+
+### New Features
+* **Engine Lines and Evaluation Chart can be displayed simultaneously** *
+
+![image](https://github.com/user-attachments/assets/ac6f47c5-3f61-4d0a-9945-25bfea843d7c)
+
+In earlier versions only one or the other could be shown at a time.
+
+* **Export to RTF**
+
+This new feature is released as Beta in this version. Invoke from the main menu `File -> Export as RTF`
+
+* **Re-worked automated blunder detection**
+
+It is now less visually intrusive (no bold red question marks) and includes the engine's best move at the point the blunder was made.
+
+![image](https://github.com/user-attachments/assets/cbf86295-55d8-4b75-ba96-4f798282c408)
+
+* **No evaluation overwrite mode**
+
+Under some circumstances, the user may want to run the engine and see its lines but may not want to have the evaluations updated in the Scoresheet view (e.g. because those evaluations were were carefully worked out previously).  The user can select "Do not update position evaluations" from the Scoresheet's context menu, or press `CTRL-K`.  The engine toggle will turn gray.
+
+* **Quasi-Dark Mode**
+
+Main views (but not dialogs) can be switched to the Dark Mode via `View -> Dark Mode` in the main menu.
+
+* **Re-worked Exit from Training**
+
+Depending on far the training went, exiting it may need responding to multiple prompts. In this version, some convenient shortcuts are offered. 
+
+If the training extended beyond the lines in the source (Study, Game or Exercise), 3 buttons are shown below the Training tab allowing immediate exit with the preferred option.
+
+![image](https://github.com/user-attachments/assets/1a31d26c-1c41-4478-b990-2e2476852333)
+
+Note that the old method is still available from the context menu. There, the user is prompted to selected exit options. 
+
+* **Manually replacing an engine move in Training**
+
+During a training session, the user may want to revisit a certain position and force the engine to make a particular move. This is now available from the Training's context menu "`Replace engine move`". 
+
+* **Persistent "Show All Solutions" configuration**
+
+In some types of Workbooks/Chapters, we do not want to show "Exercises" with the "solutions" hidden by default. Therefore, in this version, the default can be changed via the main menu's `Chapter -> Show Solutions`.
+
+(Note that the Exercises' context menu's  "Show/Hide All Solutions in Chapter" is different in that it is not persisted between sessions.) 
+
+
 ## Version 1.8.0
 April 2024
 
