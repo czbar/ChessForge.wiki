@@ -2,7 +2,7 @@
 August 2024
 
 ### New Features
-* **Engine Lines and Evaluation Chart can be displayed simultaneously** *
+* **Engine Lines and Evaluation Chart can be displayed simultaneously**
 
 ![image](https://github.com/user-attachments/assets/ac6f47c5-3f61-4d0a-9945-25bfea843d7c)
 
@@ -10,7 +10,7 @@ In earlier versions only one or the other could be shown at a time.
 
 * **Export to RTF**
 
-This new feature is released as Beta in this version. Invoke from the main menu `File -> Export as RTF`
+This new feature is released as Beta in this version. Invoked from the main menu `File -> Export as RTF`
 
 * **Re-worked automated blunder detection**
 
