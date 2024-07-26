@@ -1,5 +1,5 @@
 ## Version 1.9.0
-August 2024
+July 2024
 
 ### New Features
 * **Engine Lines and Evaluation Chart can be displayed simultaneously**
