@@ -33,7 +33,7 @@
 
 `Ctrl` + `F` - flips the main chessboard
 
-`Ctrl` + `K` - when Engine function is on it stops/starts overwriting the existing evaluations. This is helpful when you've previously run the "Evaluate" function with a long time-per-move and now want to briefly check engine suggestions without losing the detailed evaluation. A message will appear below the main board: "Position Evaluation will no longer be updated"/"Position Evaluation will now be updated.
+`Ctrl` + `K` - When the Engine function is on, it enables or disables overwriting of the existing evaluations. This is helpful if you've previously run the 'Evaluate' function with a long time-per-move and now want to briefly check engine suggestions without losing the detailed evaluation. A message will appear below the main board: 'Position evaluation will no longer be updated' or 'Position evaluation will now be updated.
 
 `Ctrl` + `L` - in the Games, Study, and Exercises views, highlights the whole line of the selected move and copies it to the clipboard.
 
