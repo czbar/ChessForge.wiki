@@ -13,6 +13,10 @@ The main menu of the application.
 
 This is always visible, showing the position selected in the `Main View`, or the initial position if none selected. The color of the board changes depending of what type of the `Main View` is currently open.
 
+### Evaluation Bar
+
+Visually shows which side has an advantage. It is displayed only if the evaluation has been performed by the engine for the current position.
+
 ### Main View
 
 Most of the user interactions will occur in this tabbed view. There 6 types of views that can be opened here:
