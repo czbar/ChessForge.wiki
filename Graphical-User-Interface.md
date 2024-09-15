@@ -33,11 +33,15 @@ When the application switches to the Training mode, all these views will be hidd
 
 Keeps track of the line currently selected in the `Main View`. It is only visible when the Study or Games view is open.
 
-### Hints Box
+### Hints / Engine Lines
 
 Displays contextual hints and information for the user.
 
 When the engine is running, depending on the current application mode, this box may show engine lines instead. For example, the lines will be shown when the user is browsing the `Study Tree` or `Games` but will be hidden when the user is solving an Exercise.
+
+### Evaluation Chart
+
+A visual representation of position evaluation in a chess game, allowing you to track shifts in a side's dominance move by move.
 
 ### Explorer
 
