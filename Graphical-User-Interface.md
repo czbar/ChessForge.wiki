@@ -17,6 +17,16 @@ This is always visible, showing the position selected in the `Main View`, or the
 
 Visually shows which side has an advantage. It is displayed only if the evaluation has been performed by the engine for the current position.
 
+### Evaluation Chart
+
+A visual representation of position evaluation in a chess game, allowing you to track shifts in a side's dominance move by move.
+
+### Hints / Engine Lines
+
+Displays contextual hints and information for the user.
+
+When the engine is running, depending on the current application mode, this box may show engine lines instead. For example, the lines will be shown when the user is browsing the `Study Tree` or `Games` but will be hidden when the user is solving an Exercise.
+
 ### Main View
 
 Most of the user interactions will occur in this tabbed view. There 6 types of views that can be opened here:
@@ -36,16 +46,6 @@ When the application switches to the Training mode, all these views will be hidd
 ### Scoresheet
 
 Keeps track of the line currently selected in the `Main View`. It is only visible when the Study or Games view is open.
-
-### Evaluation Chart
-
-A visual representation of position evaluation in a chess game, allowing you to track shifts in a side's dominance move by move.
-
-### Hints / Engine Lines
-
-Displays contextual hints and information for the user.
-
-When the engine is running, depending on the current application mode, this box may show engine lines instead. For example, the lines will be shown when the user is browsing the `Study Tree` or `Games` but will be hidden when the user is solving an Exercise.
 
 ### Explorer
 
