@@ -21,13 +21,20 @@ Once inserted the context menu will change to allow inverting the diagram (so th
 
 The previous approach with references being merely marked in a comment and edited via a separate dialog, was deemed inconvenient. Now, the games' titles (white and black players' names) are shown as a clickable link to the referenced game.
 
-Chapter references have been implemented in a similar manner.
+![image](https://github.com/user-attachments/assets/4c914ff1-b77e-4ad1-adb1-c0fb4fa12acc)
 
-References are now set in the annotations dialog.
+Chapter references have been implemented in a similar manner. Both Game and Chapter references are now set in the annotations dialog.
+
+![image](https://github.com/user-attachments/assets/e1cab899-737c-4f25-8b9e-18cfa57c5f72)
+
 
 * **Insert null moves**
 
 In some situations, e.g. illustrating a threat while commenting a game, it may be useful to skip a move for one side and thus play 2 moves for the same side. The empty move will be marked with `---` 
+
+<img src="https://github.com/user-attachments/assets/3d995775-4b8d-49bc-9abf-591699e5dcad" Width=200 />
+
+Use context menu item `Enter null move`.
 
 * **A new line for a comment on the main line**
 
