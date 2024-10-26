@@ -1,3 +1,39 @@
+## Version 1.10.1
+November 2024
+
+### New Features
+* **Insert illustrative diagrams anywhere**
+
+At any move in Study, Games or Exercise tabs you can insert a static diagram. 
+
+![image](https://github.com/user-attachments/assets/6d7b5e06-7050-4a35-9f9c-b6a603c8c26b)
+
+It can be placed before or after any textual comment that may be present using the context menu or a keyboard shortcut.
+
+![image](https://github.com/user-attachments/assets/0170d16e-8d5b-4616-904e-1af4f21d46ed)
+
+Once inserted the context menu will change to allow inverting the diagram (so that the black pieces are at the bottom) or swapping with the textual comment.
+
+![image](https://github.com/user-attachments/assets/8719fc2d-ee8a-42ce-8079-3e69ffe0b72f)
+
+
+* **Reworked game references. Introduced chapter references**
+
+The previous approach with references being merely marked in a comment and edited via a separate dialog, was deemed inconvenient. Now, the games' titles (white and black players' names) are shown as a clickable link to the referenced game.
+
+Chapter references have been implemented in a similar manner.
+
+References are now set in the annotations dialog.
+
+* **Insert null moves**
+
+In some situations, e.g. illustrating a threat while commenting a game, it may be useful to skip a move for one side and thus play 2 moves for the same side. The empty move will be marked with `---` 
+
+* **A new line for a comment on the main line**
+
+By default, a comment on a move in the main line will be shown on a separate line. The previous behavior can be restored via the `Application Options` dialog.
+
+
 ## Version 1.9.0
 July 2024
 
