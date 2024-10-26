@@ -1,5 +1,5 @@
 ## Version 1.10.1
-November 2024
+November 2024 (to be released soon)
 
 ### New Features
 * **Insert illustrative diagrams anywhere**
