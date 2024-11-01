@@ -1,6 +1,6 @@
 # Entering Comments
 
-You can annotate a move in the Study Tree, Game or Exercise by highlighting it and then double clicking it (red below) or using pen icon (blue below) which will open `Annotation Editor`. You can also use a Annotation shortcuts by highlighting a move and clicking a specific NAG (green below):
+You can annotate a move in the Study Tree, Game or Exercise by highlighting it and then double clicking it (red below) or using pen icon (blue below) which will open `Annotation Editor`. 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/8dbf5015-9ecb-4baa-84ec-ae2575f58cc1" Width=900 />
 
@@ -26,6 +26,10 @@ Comments entered into the Main Line of a game or exercise will be inserted by Ch
 NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group (green below):
 
 <img src="https://github.com/user-attachments/assets/b21be492-db82-43f0-b144-5c4c7197bbe9" Width=500 />
+
+You can also use a Annotation shortcuts by highlighting a move (red below) and clicking a specific NAG (green below):
+
+<img src="https://github.com/user-attachments/assets/4848c043-dba3-45c0-9b25-4e4dc5e42921" Width=500 />
 
 &nbsp;
 
