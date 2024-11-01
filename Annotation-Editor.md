@@ -2,7 +2,7 @@
 
 You can annotate a move in the Study Tree, Game or Exercise by highlighting it and then double clicking it (red below) or using pen icon (blue below) which will open `Annotation Editor`. 
 
-<img src="https://github.com/user-attachments/assets/2d6c9f11-bc1c-424b-b152-67cb5dd42b4b" Width=900 />
+<img src="https://github.com/user-attachments/assets/2d6c9f11-bc1c-424b-b152-67cb5dd42b4b" Width=1000 />
 
 &nbsp;
 
