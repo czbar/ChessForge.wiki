@@ -4,17 +4,35 @@ You can annotate a move in the Study Tree, Game or Exercise by highlighting it a
 
 &nbsp;
 
-A move annotation comprises a free text comment (blue below) and up to 2 so-called NAGs (Numeric Annotation Glyphs) (green below). NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group.
+A move annotation can include:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/c8353f19-45db-4a43-bbc6-d6b4e7b8163c" Width=600 />
+## Free text comment
+
+Simply type in the required comment (blue below)
+
+<img src="https://github.com/user-attachments/assets/543dcb38-796b-43d2-91de-7d0028a1c2c4" Width=600 />
+
+### Main Line Comments
+
+Comments entered into the Main Line of a game or exercise will be inserted by Chess Forge either continuously or on a new line, depending on the Application Options selected under New Line for Comments (red below):
+
+<img src="https://github.com/user-attachments/assets/b735f65c-bb2f-4223-a0d2-27beb85eac86" Width=600 />
+
+
+### Numeric Annotation Glyphs (NAGs)
+
+NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group (green below):
+
+<img src="https://github.com/user-attachments/assets/b21be492-db82-43f0-b144-5c4c7197bbe9" Width=600 />
 
 &nbsp;
 
 ### Quiz Points
 
-If the editor is invoked while editing an exercise, you can enter a numeric value for `Quiz Points` that will be used when assessing solutions to exercises. The value must be an integer between 0 and 100.
+If the editor is invoked while editing an exercise, you can enter a numeric value for `Quiz Points` that will be used when assessing solutions to exercises. The value must be an integer between 0 and 100 (purple below). If the editor is invoked in another context, the Quiz Points text box is hidden.
 
-If the editor is invoked in another context, the Quiz Points text box is hidden.
+<img src="https://github.com/user-attachments/assets/f7ba1e3f-3e94-4cba-bba4-54cb5ed54c38" Width=900 />
+
 
 &nbsp;
 
