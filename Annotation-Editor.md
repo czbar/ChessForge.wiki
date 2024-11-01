@@ -34,7 +34,7 @@ NAGs are divided in 2 types, the move evaluation that uses `!` and `?` character
 
 You can also use a Annotation shortcuts by highlighting a move (red below) and clicking a specific NAG (green below):
 
-<img src="https://github.com/user-attachments/assets/4848c043-dba3-45c0-9b25-4e4dc5e42921" Width=500 />
+<img src="https://github.com/user-attachments/assets/4848c043-dba3-45c0-9b25-4e4dc5e42921" Width=900 />
 
 &nbsp;
 
