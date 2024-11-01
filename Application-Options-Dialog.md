@@ -6,8 +6,7 @@ To open Application Option select `View > Application Options` (red below):
 
 This dialog allows you to set application-wide configuration parameters.
 
-<img src="https://github.com/czbar/ChessForge/assets/7270924/95e09da4-3639-437e-8510-ef9395b147d4" Width=400 />
-
+<img src="https://github.com/czbar/ChessForge/assets/7270924/1b1cfe91-6a51-4bfc-a364-d8986161ef28" Width=400 />
 
 ## Language / Notation
 
@@ -20,6 +19,8 @@ This dialog allows you to set application-wide configuration parameters.
 See [Engine Options](Engine-Options-Dialog)
 
 ## Views
+
+**Line break before comment** - if checked, a line break will be added before and after comments for moves on the main line (Game or Exercise). Otherwise they will be placed inline.
 
 **Show Moves at Fork** - determines whether to display a helper table (a.k.a. `EdyMatrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
