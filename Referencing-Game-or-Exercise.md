@@ -1,6 +1,6 @@
 You can insert a reference to a Game/Exercise or to a Chapter in the Study Tree. Simply find the relevant position, and double click on the move (red below) to open Annotations Dialog Box (purple below):
 
-<img src=https://github.com/user-attachments/assets/54411294-0044-44aa-a8c8-ab10a0093d25" Width=800 />
+<img src="https://github.com/user-attachments/assets/54411294-0044-44aa-a8c8-ab10a0093d25" Width=800 />
 
 &nbsp;
 
