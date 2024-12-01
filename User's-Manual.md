@@ -21,7 +21,7 @@
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
 * [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
-* [Managing Duplicate Positions](Identical-Positions)
+* [Identical Positions](Identical-Positions)
 ## Chapter
 * [Working with Chapters](Working-with-Chapters)
 * [Managing Chapter](Managing-Chapter)
