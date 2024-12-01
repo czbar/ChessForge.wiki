@@ -35,7 +35,7 @@
 * [Creating Study Tree](Creating-Study-Tree)
 * [Importing Study Tree](Importing-Study-Tree)
 * [Working with Moves and Lines](Working-with-Moves-and-Lines)
-* [Referencing Game or Exercise](Referencing-Game-or-Exercise)
+* [Referencing Game, Exercise or Chapter](Referencing-Game,-Exercise-or-Chapter)
 * [Self Indexing](Self-Indexing-View)
 ## Games
 * [Games View](Games-View)
