@@ -59,3 +59,13 @@ The reference to Chapter 3 has been inserted in the `Study` (red below):
 &nbsp;
 
 You can click on the reference to navigate to the linked Chapter.
+
+## Facilitating References with Find Identical Positions
+
+In complex workbooks with numerous chapters, study tree variations, games, and exercises, the Find Identical Positions function can simplify the referencing process. By identifying where a specific position appears across the workbook, you can easily find chapters, games, or exercises to use as references for your current position. For example, if you are working on a position after 9.h3 in Chapter 1 (red below) and invoke this function, the system will reveal that the same position occurs in Chapter 1 - Game 2 and Chapter 1 - Exercise 1 (green below). You can then insert references to these locations in your position in Chapter 1, creating a more interconnected and comprehensive study experience.
+
+<img src="https://github.com/user-attachments/assets/18c0bb9f-92ef-4f0a-bf20-b6fff661f5c8" Width=900 />
+
+&nbsp;
+
+For more details see [Identical Positions](Identical-Positions).
