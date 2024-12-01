@@ -1,18 +1,20 @@
-You can insert a reference to a Game or Exercise in the Study Tree. Simply find the relevant position, and using right-click menu, select `Game/Exercise References` (red below):
+You can insert a reference to a Game/Exercise or to a Chapter in the Study Tree. Simply find the relevant position, and double click on the move (red below) to open Annotations Dialog Box (purple below):
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/2fd105cf-36d9-4061-aee0-537c6cc20e1d)
-
-&nbsp;
-
-The system displays the list of all Games and Exercises from the current Chapter (green below). You can use the `Show All Chapters` tick box (red below) to view Games and Exercises from all chapters:
-
-<img src="https://user-images.githubusercontent.com/110824781/216737527-ac5ff8b9-85da-46ff-a68c-14603bb7d118.png" Width=750 />
+<img src=https://github.com/user-attachments/assets/54411294-0044-44aa-a8c8-ab10a0093d25" Width=800 />
 
 &nbsp;
 
-Select Games and Exercises you want to reference in your study and press OK (red below):
+## Inserting Reference to Game or Exercise
 
-<img src="https://user-images.githubusercontent.com/110824781/216737339-877dd2a0-8777-4b9c-bee7-5db78c40d36c.png" Width=750 />
+In the Annotations dialog box click anywhere in the Game and Exercise References section (green below):
+
+<img src="https://github.com/user-attachments/assets/0255f3cd-26d1-4bc8-b32e-ba23abf75197" Width=500 />
+
+&nbsp;
+
+Select Reference Games and/or Exercises window listing all games and exercises in all chapters will open. Find a game or exercise you want to insert reference to and tick the box on the right-hand side of that line (green below). When finished click OK button (red below):
+
+<img src="https://github.com/user-attachments/assets/7081302b-81c3-47d3-8062-f2cce77c58e8" Width=750 />
 
 &nbsp;
 
