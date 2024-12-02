@@ -1,4 +1,4 @@
-You can insert a reference to a Game/Exercise or a Chapter in the `Study Tree`. Simply find the relevant position, then double-click on the move (red below) to open the `Annotations` dialog box (purple below):
+You can insert a reference to a Game/Exercise or a Chapter in the `Study Tree`, `Games` and `Exercises` views. Simply find the relevant position, then double-click on the move (red below) to open the `Annotations` dialog box (purple below):
 
 <img src="https://github.com/user-attachments/assets/54411294-0044-44aa-a8c8-ab10a0093d25" Width=900 />
 
