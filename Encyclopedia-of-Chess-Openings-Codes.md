@@ -1,0 +1,3 @@
+The ECO codes for games and opening stats downloaded from `lichess.org` are extracted from those downloads. Hence, all ECO codes and opening names shown in the Explorer are obtained directly from `lichess.org`.
+
+When using the `Assign ECO` menu option to set ECOs on games, the ECO codes are obtained from the Chess Forge's static dictionary pre-built from [the Lichess's source file.](https://github.com/czbar/ChessForge/blob/master/Documentation/OpeningClassification.txt) 
