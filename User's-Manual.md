@@ -20,6 +20,7 @@
 * [Scoresheet](Scoresheet)
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
+* [Pasting Engine Lines into View](Paste-Engine-Lines-Dialog)
 * [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
 * [Identical Positions](Identical-Positions)
 ## Chapter
