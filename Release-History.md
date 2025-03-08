@@ -1,3 +1,33 @@
+## Version 1.11.0
+March 2025
+
+### New Features
+* **Ability to paste engine lines into a View**
+
+Invoke the `Paste Engine Lines` dialog by right-clicking over the Engine Lines window. 
+The list of engine lines will be displayed for the user to select from.
+
+![image](https://github.com/user-attachments/assets/5976a0ac-06b0-429a-9126-a8680f08357a)
+
+https://github.com/czbar/ChessForge/wiki/Paste-Engine-Lines-Dialog
+
+* **Auto-placement of References**
+
+When editing Studies, we often insert references to Games. Then we may add moves to lines or otherwise edit the view which may leave the reference in a sub-optimal location. Now, the user can request optimal placement of individual references, all references at a given move or all references in the view.
+
+To briefly explain the `optimal placement`: Let's say you entered moves 1.e4 e5 and then added a reference (e.g. via Top Games dialog) to a game in Ruy Lopez between, say, Carlsen and Caruana. Later on, you added moves 2.Nf3 Nc6 3.Bb5 and so on. Now the reference at 1...e5 looks out of place. The program will find the last move in the variation that matches that Carlsen-Caruana game and move the reference there.  
+
+The function is available by right clicking on any reference in the view.
+
+* **Import from multiple PGN files at once**
+
+When importing games from PGN, you can now select multiple PGN files at once. The program will merge in memory them and process in one go.
+
+
+* **Loosened syntax checks in imported PGN files**
+
+There are all sorts of invalid PGN files out there. While Chess Forge is already quite tolerant (e.g. with regard to numbering moves) it has been brought to our attention that a certain chess application put "illegal" characters in between moves. Chess Forge will now ignore such characters rather than reporting an error and abandoning further processing.
+
 ## Version 1.10.1
 October 2024
 
