@@ -1,5 +1,5 @@
 Invoke the `Paste Engine Lines` dialog by right-clicking over the Engine Lines window. 
-The list of engine lines will be displayed for he user to select from.
+The list of engine lines will be displayed for the user to select from.
 
 &nbsp;
 
