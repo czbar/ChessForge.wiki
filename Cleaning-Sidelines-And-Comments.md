@@ -6,7 +6,7 @@ However, you just want the text of the game without any comments or move attribu
 
 ![image](https://github.com/user-attachments/assets/66d843e3-c54d-4b61-9bbf-5219b5534d83)
 
-In the dialog select the type of items you want to remove and the scope of the action. In the example above, we selected all types of item and chose to only apply the action to the current view.
+In the dialog, select the type of items you want to remove and the scope of the action. In the example above, we selected all types of item and chose to only apply the action to the current view.
 
 The result is shown in the picture below. 
 
