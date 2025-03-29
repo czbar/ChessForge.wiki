@@ -24,6 +24,7 @@
 * [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
 * [Identical Positions](Identical-Positions)
 * [Cleaning Sidelines and Comments](Cleaning-Sidelines-And-Comments)
+* [Save Diagrams to Image Files](Save-Diagram)
 ## Chapter
 * [Working with Chapters](Working-with-Chapters)
 * [Managing Chapter](Managing-Chapter)
