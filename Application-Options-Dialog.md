@@ -24,8 +24,9 @@ See [Engine Options](Engine-Options-Dialog)
 
 ![image](https://github.com/user-attachments/assets/a1897ad9-5560-4e48-be24-bede69f2da07)
 
-
 **Extra spacing** - only applicable if Line break before comment is checked; it increases the space above and below the comment line.
+
+![image](https://github.com/user-attachments/assets/48ca116f-e01f-40d6-abbc-11cee2c202c6)
 
 **Show Moves at Fork** - determines whether to display a helper table (a.k.a. `EdyMatrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
@@ -39,7 +40,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Wide Scrollbar** - if checked, a wider scrollbar will be used in the main view.
 
-<img src="https://github.com/user-attachments/assets/435c778c-f0dd-4682-b9c6-60c92100aa90" Width=300 />
+<img src="https://github.com/user-attachments/assets/6adc125c-c098-4970-a3d7-bc79f5c56842" Width=500 />
 
 &nbsp;
 
