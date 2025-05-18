@@ -7,4 +7,4 @@ It can be accessed from the `Main Menu` in the `View` group:
 
 Click on the button representing the view you want to change the board colors for, and then click one of the small chessboard icons to assign those colors to the view.
 
-Note that the board selected for the `Study` view will also be used in the `Chapters` and `Bookmarks` views (in both those views, the main chessboard is effectively inactive).
+Note that the chessboard colors set for the `Study` view are also used for the main board in the `Chapters` and `Bookmarks` views, since there the main board is inactive and has no separate color settings.
