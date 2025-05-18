@@ -47,7 +47,7 @@ See [Engine Options](Engine-Options-Dialog)
 **Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
 
 
-## Auto Thumbnails for Games
+## Auto-Thumbnails for Games
 
 **After Move No.** - specifies the move number after which the thumbnails will be inserted when using the Chapter > Set Game Thumbnails function.
 
