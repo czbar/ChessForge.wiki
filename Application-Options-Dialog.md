@@ -24,11 +24,11 @@ See [Engine Options](Engine-Options-Dialog)
 
 ![image](https://github.com/user-attachments/assets/a1897ad9-5560-4e48-be24-bede69f2da07)
 
-**Extra spacing** - only applicable if Line break before comment is checked; it increases the space above and below the comment line.
+**Extra spacing** - only applicable if Line break before comment is checked; it increases the space above and below the comment line (purple below).
 
 ![image](https://github.com/user-attachments/assets/48ca116f-e01f-40d6-abbc-11cee2c202c6)
 
-**Show Moves at Fork** - determines whether to display a helper table (a.k.a. `EdyMatrix`) with options when there are more than 2 branches in the variation tree at the selected move.
+**Show Moves at Fork** - determines whether to display a helper table (a.k.a. `Edytrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/1fd25a5f-c257-4406-baac-79db6a6668e4" Width=500 />
 
