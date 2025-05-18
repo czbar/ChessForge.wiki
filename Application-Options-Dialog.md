@@ -1,12 +1,12 @@
 To open Application Option select `View > Application Options` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/0ffa8b3b-601f-4b9c-86b4-557b5c355a83" Width=250 />
+<img src="https://github.com/user-attachments/assets/d53b0203-9c2b-43d8-950b-daf47e21a54d" Width=250 />
 
 &nbsp;
 
 This dialog allows you to set application-wide configuration parameters.
 
-<img src="https://github.com/czbar/ChessForge/assets/7270924/1b1cfe91-6a51-4bfc-a364-d8986161ef28" Width=400 />
+<img src="https://github.com/user-attachments/assets/ae2687d5-e864-49e7-a9ee-e93f5c3f504d" Width=400 />
 
 ## Language / Notation
 
@@ -30,7 +30,9 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Sound on** - determines whether to play move sounds. 
 
-**Large Menu Font** - if checked, a larger font size will be used in the main menu bar and in the context menus. 
+**Large Menu Font** - if checked, a larger font size will be used in the main menu bar and in the context menus.
+
+**Wide Scrollbar** - if checked, a wider scrollbar will be used in the main view.  
 
 **Default Index Depth** - determines the default maximum number of indexing levels to apply in newly created Studies and has no effect on already existing studies. If set to 0, no index will be shown initially. Note that while in the view, you can freely increase or decrease the number of levels.  
 
