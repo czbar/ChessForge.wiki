@@ -12,7 +12,7 @@ In our example, Leela Engine files are saved in **C:\Leela**
 
 It can be done using `Analysis Engine` in the `Main Menu` or `Engine Executable` field in the `Engine Options` dialog:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/ff2705a7-afb6-4f4f-b67d-8de8b16c36ab" Width=200 />
+<img src="https://github.com/user-attachments/assets/6b2d6eb5-4fde-4c59-bb5f-0b5de7caa4cf" Width=200 />
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6718319a-c6b5-4f72-a4a2-ca643d8f91ee" Width=500 />
 
@@ -24,7 +24,11 @@ It can be done using `Analysis Engine` in the `Main Menu` or `Engine Executable`
 
 &nbsp;
 
-In the `Help->About` dialog, you can check which engine Chess Forge is running. See the screenshots of the `About` dialog box taken before (blue below) and after (red below) our engine change.
+In the `Help->About` dialog:
+
+![image](https://github.com/user-attachments/assets/ba4e1659-5eca-4d91-b475-cf1d389829ac)
+
+you can check which engine Chess Forge is running. See the screenshots of the `About` dialog box taken before (blue below) and after (red below) our engine change.
 
 ![image](https://github.com/czbar/ChessForge/assets/110824781/801ff827-6670-40a0-abd2-9f2586dbc593)
 
