@@ -18,6 +18,8 @@
 `Shift` + `↓` - in the Games, Study and Exercises views, activates the last move of the current line
 
 
+`F2` - enables or disables the engine (same as using the `Engine` toggle button)
+
 `F3` - runs the `Find Identical Positions` function, which finds all occurrences of this position in the workbook."
 
 `Shift` + `F3` - runs the 'Identical Positions' function, where the user enters a specific FEN, and the system finds all its occurrences in the workbook
