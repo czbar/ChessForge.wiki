@@ -36,6 +36,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 <img src="https://github.com/user-attachments/assets/435c778c-f0dd-4682-b9c6-60c92100aa90" Width=300 />
 
+&nbsp;
 
 **Default Index Depth** - determines the default maximum number of indexing levels to apply in newly created Studies and has no effect on already existing studies. If set to 0, no index will be shown initially. Note that while in the view, you can freely increase or decrease the number of levels.  
 
@@ -44,3 +45,10 @@ See [Engine Options](Engine-Options-Dialog)
 **Auto Speed** - the pace at which the game is auto-replayed (e.g., after the user double clicks a move in the Scoresheet)
 
 **Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
+
+
+## Auto Thumbnails for Games
+
+**After Move No.** - specifies the move number after which the thumbnails will be inserted when using the Chapter > Set Game Thumbnails function.
+
+**Made by White** - specifies whether the thumbnail is added after a White or Black move when using the Chapter > Set Game Thumbnails function.
