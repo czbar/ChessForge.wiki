@@ -24,7 +24,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 ![image](https://github.com/user-attachments/assets/a1897ad9-5560-4e48-be24-bede69f2da07)
 
-**Extra spacing** - only applicable if Line break before comment is checked; it increases the space above and below the comment line (purple below).
+**Extra spacing** - only applicable if `Line break before comment` is checked; it increases the space above and below the comment line (purple below).
 
 ![image](https://github.com/user-attachments/assets/48ca116f-e01f-40d6-abbc-11cee2c202c6)
 
@@ -55,6 +55,6 @@ See [Engine Options](Engine-Options-Dialog)
 
 ## Auto-Thumbnails for Games
 
-**After Move No.** - specifies the move number after which the thumbnails will be inserted when using the Chapter > Set Game Thumbnails function.
+**After Move No.** - specifies the move number after which the thumbnails will be inserted when using the `Chapter > Set Game Thumbnails` function.
 
-**Made by White** - specifies whether the thumbnail is added after a White or Black move when using the Chapter > Set Game Thumbnails function.
+**Made by White** - specifies whether the thumbnail is added after a White or Black move when using the `Chapter > Set Game Thumbnails` function.
