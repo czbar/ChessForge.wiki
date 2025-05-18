@@ -24,7 +24,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Show Moves at Fork** - determines whether to display a helper table (a.k.a. `EdyMatrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1fd25a5f-c257-4406-baac-79db6a6668e4" Width=600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1fd25a5f-c257-4406-baac-79db6a6668e4" Width=500 />
 
 &nbsp;
 
@@ -34,7 +34,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Wide Scrollbar** - if checked, a wider scrollbar will be used in the main view.
 
-<img src="https://github.com/user-attachments/assets/435c778c-f0dd-4682-b9c6-60c92100aa90" Width=400 />
+<img src="https://github.com/user-attachments/assets/435c778c-f0dd-4682-b9c6-60c92100aa90" Width=300 />
 
 
 **Default Index Depth** - determines the default maximum number of indexing levels to apply in newly created Studies and has no effect on already existing studies. If set to 0, no index will be shown initially. Note that while in the view, you can freely increase or decrease the number of levels.  
