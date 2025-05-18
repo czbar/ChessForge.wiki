@@ -20,7 +20,12 @@ See [Engine Options](Engine-Options-Dialog)
 
 ## Views
 
-**Line break before comment** - if checked, a line break will be added before and after comments for moves on the main line (Game or Exercise). Otherwise they will be placed inline.
+**Line break before comment** - if checked, a line break will be added before and after comments for moves on the main line of Game or Exercise (purple below). Otherwise they will be placed inline (green below).
+
+![image](https://github.com/user-attachments/assets/a1897ad9-5560-4e48-be24-bede69f2da07)
+
+
+**Extra spacing** - only applicable if Line break before comment is checked; it increases the space above and below the comment line.
 
 **Show Moves at Fork** - determines whether to display a helper table (a.k.a. `EdyMatrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
