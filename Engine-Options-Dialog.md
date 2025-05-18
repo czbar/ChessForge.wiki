@@ -1,8 +1,8 @@
 This dialog can be opened from `Main Menu` or by using the `Engine Options` button from the `Application Options`:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/9f67a250-cb4b-4efc-87b3-f97e77db6b4d" Width=200 />     
+<img src="https://github.com/user-attachments/assets/42614e0e-1387-4965-9211-f6aad82f278a" Width=200 />     
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/508d6cbb-6c2a-4c22-984e-9325dd951a64" Width=300 />
+<img src="https://github.com/user-attachments/assets/45ef08c6-e1a7-404f-8432-3df6a74f6cbe" Width=300 />
 
 &nbsp;
 
