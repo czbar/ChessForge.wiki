@@ -26,7 +26,7 @@ It can be done using `Analysis Engine` in the `Main Menu` or `Engine Executable`
 
 In the `Help->About` dialog:
 
-![image](https://github.com/user-attachments/assets/ba4e1659-5eca-4d91-b475-cf1d389829ac)
+<img src="https://github.com/user-attachments/assets/ba4e1659-5eca-4d91-b475-cf1d389829ac" Width = 300 />
 
 you can check which engine Chess Forge is running. See the screenshots of the `About` dialog box taken before (blue below) and after (red below) our engine change.
 
