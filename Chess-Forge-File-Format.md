@@ -82,8 +82,8 @@ The Study Tree is essentially a dummy PGN "game" containing the chapter's traini
 * `Index Depth` stores the level of the Variation Index used by the Study Tree the last time it was viewed (See [Self Indexing View](Self-Indexing-View) for more details). 
 * `White` - not required by Chess Forge however required by other PGN viewers to read the file
 * `Black` - not required by Chess Forge however needed by other PGN viewers to read the file
-* `Result`- not required by Chess Forge however needed by other PGN viewers to read the file. PGN-legal values are **1-0**, **0-1**, **1/2-1/2**, *  
-* `Preamble "Line"` - they will be combined into a single text and shown in the GUI below the Chapter Title and Self Indexing section.
+* `Result`- not required by Chess Forge however needed by other PGN viewers to read the file. PGN-legal values are 1-0, 0-1, 1/2-1/2, *  
+* `Preamble "Line N"` - multiple preamble lines will be combined into a single text and shown in the GUI below the Chapter Title and Self Indexing section.
 
 ### Model Games 
 
