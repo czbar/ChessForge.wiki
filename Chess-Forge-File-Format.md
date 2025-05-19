@@ -102,7 +102,7 @@ A chapter may or may not include Model Games. These are regular PGN games with s
     [BlackElo ""]
     [Annotator "John Smith"]
     [Result "1-0"]
-    [Preamble "Line 1"]
+    [Preamble "Line 1"]`
      ...
     [Preamble "Line N"]
     
