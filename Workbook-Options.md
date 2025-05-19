@@ -1,6 +1,6 @@
 To tailor the workbook to your preferences, you can utilize the `Workbook Options` feature:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/ee718229-692f-4274-8356-833f0c4382fd" Width=200 />
+<img src="https://github.com/user-attachments/assets/dcf447bf-11e9-497c-b462-e3bcded79956" Width=200 />
 
 &nbsp;
 
