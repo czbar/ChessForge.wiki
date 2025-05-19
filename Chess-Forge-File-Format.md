@@ -59,7 +59,7 @@ Each chapter contains
 
 ### Study Tree 
 
-The Study Tree is essentially a dummy PGN "game" containing the chapter's training variation tree. It must be the first "game" in the chapter, with `ContentType` set to "Study Tree" (see below):
+The Study Tree is essentially a dummy PGN "game" containing the chapter's training variation tree. It must be the first "game" in the chapter:
 
     [ChapterTitle "Intro Chapter"]
     [Guid "af11501c-d428-4082-aa38-d971fb259f8a"]
