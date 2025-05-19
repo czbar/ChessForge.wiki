@@ -46,14 +46,14 @@ Other values should be populated as explained below. However, if they are left b
 
 ## Chapters
 
-The rest of the file comprises 1 or more Chapters.  
+The rest of the file comprises one or more Chapters.  
 
 Each chapter contains
-* Exactly one study tree.
+* Exactly one study tree – this is essentially a dummy "game" and must be the first "game" in the chapter, with a `ChapterTitle` (which will be displayed in the Chess Forge interface) and `ContentType` set to "Study Tree" (see below).
 * Zero, one or multiple model games.
 * Zero, one or multiple exercises.
-
-The first "game" in the chapter must be of type "Study Tree" (see below). The chapter's title should be included in its headers.
+* Zero, one or multiple bookmarks.
+* Optional introduction
 
 ### Study Tree 
 
