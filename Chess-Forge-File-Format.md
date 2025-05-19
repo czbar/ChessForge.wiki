@@ -15,26 +15,33 @@ A Chess Forge workbook file consists of multiple PGN "games". A game may represe
 This is a dummy "game" with headers that identify the file as a Chess Forge workbook.
 The game does not contain any moves but may contain a comment.
 
-    [ChessForgeWorkbook "My Favorite Opening"]
-    [TrainingSide "Black"]
-    [Date "2022.10.03"]
-    [White "Chess Forge"]
-    [Black "Workbook File"]
+    [ChessForgeWorkbook "My Favourite Opening"]
+    [Annotator ""]
+    [WorkbookVersion "1.2"]
+    [Guid "4305aca6-ddd6-40b6-93a4-0832ca11b02d"]
+    [TrainingSide "White"]
+    [StudyBoardOrientation "White"]
+    [GameBoardOrientation "White"]
+    [ExerciseBoardOrientation "None"]
+    [White "CHESS FORGE"]
+    [Black "WORKBOOK"]
     [Result "*"]
-    
-    {This is a Chess Forge training workbook for your favorite opening}
+    {This PGN Workbook is optimized for viewing in Chess Forge https://sourceforge.net/projects/chessforge/.   Chess Forge is a Free and Open Source 
+    Windows application.}
     
     *
+    
+The `ChessForgeWorkbook` tag is mandatory for the file to be recognized as a Chess Forge workbook. It will be treated as the title of the workbook and displayed in the Chess Forge interface.
 
-All the above headers, except `Date` are mandatory. In particular, the `ChessForgeWorkbook` header must be present, for the file to be recognized as a Chess Forge workbook.
+Other values should be populated as explained below. However, if they are left blank, the system will prompt the user with the Application Options dialog box to fill them in:
 
-The value in the `ChessForgeWorkbook` header will be considered the title of the workbook and displayed in Chess Forge's interface.
-
-The value for `TrainingSide` could be `White`, `Black` or `None`.
-
-The value for `Result` as well as the result in the game's body should be `*`. Other values do not make sense there but as long as they are PGN-legal they won't break anything.  
-
-The values for `White` and `Black` are not interpreted. They serve to satisfy requirements of other PGN viewers.
+* `TrainingSide` could be **White**, **Black** or **None**. Any other value will be interpreted by Chess Forge as White
+* `StudyBoardOrientation` could be **White** or **Black**
+* `GameBoardOrientation` could be **White** or **Black**
+* `ExerciseBoardOrientation`could be **White**, **Black** or **None** where none means that Chess forge will orient the board so the side on the move is at the bottom
+* `White` - not required by Chess Forge however required by other pgn viewers to read the file
+* `Black` - not required by Chess Forge however needed by other pgn viewers to read the file
+* `Result`- not required by Chess Forge however needed by other pgn viewers to read the file. PGN-legal values are **1-0**, **0-1**, **1/2-1/2**, *****  
 
 ## Chapters
 
