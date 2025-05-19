@@ -58,15 +58,7 @@ Each chapter contains
 
 ### Study Tree 
 
-The Study Tree is essentially a dummy PGN "game" containing the chapter's training variation tree. It must be the first "game" in the chapter, with `ContentType` set to "Study Tree" and `ChapterTitle`, which will be displayed in the Chess Forge interface (see below).
-
-`Guid` is internally generated value when saving the workbook.
-
-`Annotator` represents the author of the Chapter.
-
-`Index Depth` stores the level of the Variation Index used by the Study Tree the last time it was viewed (See [Self Indexing View](Self-Indexing-View) for more details). 
-
-`White`, `Black` and `Result` are used for compatibility with other PGN viewers and `Preamble "Line"` tags are planned for future use.
+The Study Tree is essentially a dummy PGN "game" containing the chapter's training variation tree. It must be the first "game" in the chapter, with `ContentType` set to "Study Tree" (see below):
 
     [ChapterTitle "Intro Chapter"]
     [Guid "af11501c-d428-4082-aa38-d971fb259f8a"]
@@ -83,17 +75,15 @@ The Study Tree is essentially a dummy PGN "game" containing the chapter's traini
     1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
     (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 *
 
-The chapter Id's are maintained internally by the program and may change from session to session. They are saved by the program in the file purely to help with human readability. They are ignored by the program when reading the file.
-
-The value of `ChapterTitle` will be displayed in the program's GUI.
-
-The value of `Content` must be set to "Study Tree".
-
-The values for `White` and `Black` are not interpreted. They serve to satisfy requirements of other PGN viewers.
-
-The value for `Result` as well as the result in the game's body should be `*`. Other values do not make sense there but as long as they are PGN-legal they can be used.  
-
-The header may contain multiple `Preamble` lines. They will be combined into a single text and shown in the GUI in the Study Tree's description.
+* `ChapterTitle` will be displayed in the Chess Forge interface.
+* `Guid` is internally generated value when saving the workbook.
+* `Annotator` represents the author of the Chapter.
+* `ContentType` must be set to "Study Tree".
+* `Index Depth` stores the level of the Variation Index used by the Study Tree the last time it was viewed (See [Self Indexing View](Self-Indexing-View) for more details). 
+* `White` - not required by Chess Forge however required by other PGN viewers to read the file
+* `Black` - not required by Chess Forge however needed by other PGN viewers to read the file
+* `Result`- not required by Chess Forge however needed by other PGN viewers to read the file. PGN-legal values are **1-0**, **0-1**, **1/2-1/2**, *  
+* `Preamble "Line"` tags are planned for future use.
 
 ### Model Games 
 
