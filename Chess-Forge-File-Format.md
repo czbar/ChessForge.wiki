@@ -9,6 +9,7 @@ A Chess Forge workbook file consists of multiple PGN "games". A game may represe
 * A study tree.
 * A model game.
 * An exercise.
+* An Introduction.
 
 ## Workbook Preface
 
@@ -126,8 +127,6 @@ A chapter may or may not include Model Games. These are regular PGN games with s
 
 A chapter may or may not include Exercises. An exercise uses the same format as a regular PGN game except that it may start from any position.
 
-The starting position is defined by the `FEN` header.
-
     [ContentType "Exercise"]
     [Event "Tournament"]
     [Round "2"]
@@ -139,7 +138,6 @@ The starting position is defined by the `FEN` header.
     [WhiteElo "2450"]
     [BlackElo "2375"]
     [Annotator "Adam Smith"]
-    [FEN "rnbqkbnr/pppp1ppp/8/4p3/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 2"]
     [Result "0-1"]
     [FEN "r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N1P/PP2QPP1/R1B2RK1 b kq - 0 1"]
     [Preamble "Line 1"]
@@ -159,9 +157,23 @@ The starting position is defined by the `FEN` header.
 * `WhiteElo` - Elo rating of the white player.
 * `BlackElo` - Elo rating of the black player.
 * `Annotator` - represents the author of the Chapter.
-* `Result`- result of the game. Allowed values are 1-0, 0-1, 1/2-1/2, *  
+* `Result`- result of the game. Allowed values are 1-0, 0-1, 1/2-1/2, *
+* `FEN` - defines the starting position of the exercise.
 * `Preamble "Line N"` - multiple preamble lines will be combined into a single text and shown after the exercise solution.
 
+### Intro
+
+A chapter may or may not include Intro, a descriptive introduction into the chapter.
+
+    [Guid "af11501c-d428-4082-aa38-d971fb259f8a"]
+    [ContentType "Intro"]
+    [White "Chapter"]
+    [Black "Introduction"]
+
+* `Content` - must be set to **Intro**.
+* `Guid` - internally generated value when saving the workbook.
+* `White` - not required by Chess Forge however required by other PGN viewers to read the file
+* `Black` - not required by Chess Forge however needed by other PGN viewers to read the file
 
 # PGN Format Extensions
 
