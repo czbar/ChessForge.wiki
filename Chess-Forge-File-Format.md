@@ -49,7 +49,7 @@ Other values should be populated as explained below. However, if they are left b
 The rest of the file comprises one or more Chapters.  
 
 Each chapter contains
-* Exactly one study tree – this is essentially a dummy "game" and must be the first "game" in the chapter, with a `ChapterTitle` (which will be displayed in the Chess Forge interface) and `ContentType` set to "Study Tree" (see below).
+* Exactly one study tree.
 * Zero, one or multiple model games.
 * Zero, one or multiple exercises.
 * Zero, one or multiple bookmarks.
@@ -57,13 +57,19 @@ Each chapter contains
 
 ### Study Tree 
 
-The Study Tree is a PGN "game" with the chapter's training variation tree.
+The Study Tree is essentially a dummy PGN "game" with the chapter's training variation tree. It must be the first "game" in the chapter, with a `ChapterTitle` which will be displayed in the Chess Forge interface and `ContentType` set to "Study Tree" (see below).
 
-    [ChapterId "1"]
+`Index Depth` stores the level of Variation Index used by the Study Tree the last time it was viewed (See [Self Indexing View](Self-Indexing-View) for more details). 
+
+`White`, `Black` and `Result` are used for compatibility with other pgn viewers and `Preamble "Line"` tags are planned for future use.
+
     [ChapterTitle "Intro Chapter"]
+    [Guid "af11501c-d428-4082-aa38-d971fb259f8a"]
+    [Annotator ""]
     [ContentType "Study Tree"]
-    [White "Chess Forge"]
-    [Black "Study Tree"]
+    [White "CHAPTER"]
+    [Black "Intro Chapter"]
+    [IndexDepth "4"]
     [Result "*"]
     [Preamble "Line 1"]
      ...
