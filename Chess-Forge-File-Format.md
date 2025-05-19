@@ -30,20 +30,20 @@ The Workbook Header is essentially a dummy "game" with headers that identify the
     
     *
     
-The `ChessForgeWorkbook` tag is mandatory for the file to be recognized as a Chess Forge workbook. It will be treated as the title of the workbook and displayed in the Chess Forge interface.
-
-`WorkbookVersion`, `Guid` are internally generated values when saving the workbook.
+* `ChessForgeWorkbook` tag is mandatory for the file to be recognized as a Chess Forge workbook. It will be treated as the title of the workbook and displayed in the Chess Forge interface.
+* `Annotator` represents the author of the Workbook 
+* `WorkbookVersion` - internally generated value when saving the workbook.
+* Guid` - internally generated value when saving the workbook.
+* `White` - not required by Chess Forge however required by other PGN viewers to read the file
+* `Black` - not required by Chess Forge however needed by other PGN viewers to read the file
+* `Result`- not required by Chess Forge however needed by other PGN viewers to read the file. PGN-legal values are **1-0**, **0-1**, **1/2-1/2**, *  
 
 Other values should be populated as explained below. However, if they are left blank, the system will prompt the user with the Workbook Options dialog box to fill them in:
 
-* `Annotator` represents the author of the Workbook 
 * `TrainingSide` could be **White**, **Black** or **None**. Any other value will be interpreted by Chess Forge as White
 * `StudyBoardOrientation` could be **White** or **Black**
 * `GameBoardOrientation` could be **White** or **Black**
 * `ExerciseBoardOrientation`could be **White**, **Black** or **None** where none means that Chess forge will orient the board so the side on the move is at the bottom
-* `White` - not required by Chess Forge however required by other PGN viewers to read the file
-* `Black` - not required by Chess Forge however needed by other PGN viewers to read the file
-* `Result`- not required by Chess Forge however needed by other PGN viewers to read the file. PGN-legal values are **1-0**, **0-1**, **1/2-1/2**, *  
 
 ## Chapters
 
