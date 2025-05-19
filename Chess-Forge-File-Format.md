@@ -41,9 +41,9 @@ Other values should be populated as explained below. However, if they are left b
 * `StudyBoardOrientation` could be **White** or **Black**
 * `GameBoardOrientation` could be **White** or **Black**
 * `ExerciseBoardOrientation`could be **White**, **Black** or **None** where none means that Chess forge will orient the board so the side on the move is at the bottom
-* `White` - not required by Chess Forge however required by other pgn viewers to read the file
-* `Black` - not required by Chess Forge however needed by other pgn viewers to read the file
-* `Result`- not required by Chess Forge however needed by other pgn viewers to read the file. PGN-legal values are **1-0**, **0-1**, **1/2-1/2**, *  
+* `White` - not required by Chess Forge however required by other PGN viewers to read the file
+* `Black` - not required by Chess Forge however needed by other PGN viewers to read the file
+* `Result`- not required by Chess Forge however needed by other PGN viewers to read the file. PGN-legal values are **1-0**, **0-1**, **1/2-1/2**, *  
 
 ## Chapters
 
@@ -66,7 +66,7 @@ The Study Tree is essentially a dummy PGN "game" containing the chapter's traini
 
 `Index Depth` stores the level of the Variation Index used by the Study Tree the last time it was viewed (See [Self Indexing View](Self-Indexing-View) for more details). 
 
-`White`, `Black` and `Result` are used for compatibility with other pgn viewers and `Preamble "Line"` tags are planned for future use.
+`White`, `Black` and `Result` are used for compatibility with other PGN viewers and `Preamble "Line"` tags are planned for future use.
 
     [ChapterTitle "Intro Chapter"]
     [Guid "af11501c-d428-4082-aa38-d971fb259f8a"]
