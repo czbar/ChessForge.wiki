@@ -12,8 +12,7 @@ A Chess Forge workbook file consists of multiple PGN "games". A game may represe
 
 ## Workbook Preface
 
-This is a dummy "game" with headers that identify the file as a Chess Forge workbook.
-The game does not contain any moves but may contain a comment.
+The Workbook Header is essentially a dummy "game" with headers that identify the file as a Chess Forge workbook. It does not contain any moves but may include a comment.
 
     [ChessForgeWorkbook "My Favourite Opening"]
     [Annotator ""]
