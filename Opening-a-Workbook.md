@@ -7,7 +7,7 @@ To open a Workbook, select `File -> Open Workbook` from the Main Menu:
 
 The standard `Open File` dialog will appear. Locate the file on your computer (red below), then click the OK button (green below):
 
-<img src="https://github.com/user-attachments/assets/858246f0-c005-4413-87e6-0d9ad780e5cb" Width=500 />
+<img src="https://github.com/user-attachments/assets/858246f0-c005-4413-87e6-0d9ad780e5cb" Width=600 />
 
 &nbsp;
 
