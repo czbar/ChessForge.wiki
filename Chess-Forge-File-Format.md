@@ -26,7 +26,8 @@ The game does not contain any moves but may contain a comment.
     [White "CHESS FORGE"]
     [Black "WORKBOOK"]
     [Result "*"]
-    {This PGN Workbook is optimized for viewing in Chess Forge https://sourceforge.net/projects/chessforge/.   Chess Forge is a Free and Open Source 
+    {This PGN Workbook is optimized for viewing in Chess Forge https://sourceforge.net/projects/chessforge/.
+    Chess Forge is a Free and Open Source 
     Windows application.}
     
     *
