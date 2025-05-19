@@ -30,10 +30,10 @@ The Workbook Header is essentially a dummy "game" with headers that identify the
     
     *
     
-* `ChessForgeWorkbook` tag is mandatory for the file to be recognized as a Chess Forge workbook. It will be treated as the title of the workbook and displayed in the Chess Forge interface.
+* `ChessForgeWorkbook` - mandatory for the file to be recognized as a Chess Forge workbook. It will be treated as the title of the workbook and displayed in the Chess Forge interface.
 * `Annotator` represents the author of the Workbook 
 * `WorkbookVersion` - internally generated value when saving the workbook.
-* Guid` - internally generated value when saving the workbook.
+* `Guid` - internally generated value when saving the workbook.
 * `White` - not required by Chess Forge however required by other PGN viewers to read the file
 * `Black` - not required by Chess Forge however needed by other PGN viewers to read the file
 * `Result`- not required by Chess Forge however needed by other PGN viewers to read the file. PGN-legal values are **1-0**, **0-1**, **1/2-1/2**, *  
