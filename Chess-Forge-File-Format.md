@@ -76,10 +76,10 @@ The Study Tree is essentially a dummy PGN "game" containing the chapter's traini
     (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 *
 
 * `ChapterTitle` will be displayed in the Chess Forge interface.
-* `Guid` is internally generated value when saving the workbook.
-* `Annotator` represents the author of the Chapter.
-* `ContentType` must be set to "Study Tree".
-* `Index Depth` stores the level of the Variation Index used by the Study Tree the last time it was viewed (See [Self Indexing View](Self-Indexing-View) for more details). 
+* `Guid` - internally generated value when saving the workbook.
+* `Annotator` - represents the author of the Chapter.
+* `ContentType` - must be set to **Study Tree**.
+* `Index Depth` - stores the level of the Variation Index used by the Study Tree the last time it was viewed (See [Self Indexing View](Self-Indexing-View) for more details). 
 * `White` - not required by Chess Forge however required by other PGN viewers to read the file
 * `Black` - not required by Chess Forge however needed by other PGN viewers to read the file
 * `Result`- not required by Chess Forge however needed by other PGN viewers to read the file. PGN-legal values are 1-0, 0-1, 1/2-1/2, *  
@@ -89,12 +89,17 @@ The Study Tree is essentially a dummy PGN "game" containing the chapter's traini
 
 A chapter may or may not include Model Games. These are regular PGN games with some additional headers.
 
-    [ChapterId "1"]
-    [ChapterTitle "Intro Chapter"]
-    [Event "Some Place"]
     [ContentType "Model Game"]
+    [Event "Some Place"]
+    [Round "6"]
+    [ECO "B21"]
+    [Guid "Rf0dbb400136447fab4896d823d73377f"]
+    [Date "2012.06.10"]
     [White "Player 1"]
     [Black "Player 2"]
+    [WhiteElo ""]
+    [BlackElo ""]
+    [Annotator "John Smith"]
     [Result "1-0"]
     [Preamble "Line 1"]
      ...
@@ -103,11 +108,19 @@ A chapter may or may not include Model Games. These are regular PGN games with s
     1. d4 Nf6 2. c4 g6 3. Nc3 (3. Bg5 Bg7 4. Nc3 d6 (4... d5 5. Bxf6 Bxf6 6. Nxd5 
     (6. cxd5 c5 7. dxc5 Nd7 (7... Na6)) 8. e3 1-0
 
-The value of `Content` must be set to `Model Game`.
-
-The `ChapterTitle` is only included for human readability and will be ignored by the program.  Only the value from the Study Tree is used by the program. 
-
-As in the Study Tree, the header may contain multiple `Preamble` lines. They will be combined into a single text and shown in the GUI in the Games's description.
+* `Content` - must be set to **Model Game**.
+* `Event` - name of the tournament.
+* `Round` - round number in which the game was played.
+* `ECO` - Encyclopaedia of Chess Openings code, consisting of a letter (A–E) followed by a two-digit number (00–99).
+* `Guid` - internally generated value when saving the workbook.
+* `Date` - the date the game was played.
+* `White` - name of the player with the white pieces.
+* `Black` - name of the player with the black pieces.
+* `WhiteElo` - Elo rating of the white player.
+* `BlackElo` - Elo rating of the black player.
+* `Annotator` - represents the author of the Chapter.
+* `Result`- result of the game. Allowed values are 1-0, 0-1, 1/2-1/2, *  
+* `Preamble "Line N"` - multiple preamble lines will be combined into a single text and shown after the game header and before the game moves.
 
 ### Exercises 
 
@@ -115,23 +128,39 @@ A chapter may or may not include Exercises. An exercise uses the same format as 
 
 The starting position is defined by the `FEN` header.
 
-    [ChapterId "1"]
-    [ChapterTitle "Intro Chapter"]
-    [Event "Intro Chapter"]
     [ContentType "Exercise"]
+    [Event "Tournament"]
+    [Round "2"]
+    [ECO ""]
+    [Guid "R7b89fce83ce44303a561050da6a8476f"]
+    [Date "2025.04.01"]
     [White "Player 1"]
     [Black "Player 2"]
+    [WhiteElo "2450"]
+    [BlackElo "2375"]
+    [Annotator "Adam Smith"]
     [FEN "rnbqkbnr/pppp1ppp/8/4p3/5PP1/8/PPPPP2P/RNBQKBNR b KQkq - 0 2"]
     [Result "0-1"]
+    [FEN "r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N1P/PP2QPP1/R1B2RK1 b kq - 0 1"]
     [Preamble "Line 1"]
      ...
     [Preamble "Line N"]
     
     1. ... Qh4# 0-1
 
-The value of `Content` must be set to `Exercise`.
-
-As in the Study Tree, the header may contain multiple `Preamble` lines. They will be combined into a single text and shown in the GUI in the Exercise's description.
+* `Content` - must be set to **Exercise**.
+* `Event` - name of the tournament.
+* `Round` - round number in which the game was played.
+* `ECO` - Encyclopaedia of Chess Openings code, consisting of a letter (A–E) followed by a two-digit number (00–99).
+* `Guid` - internally generated value when saving the workbook.
+* `Date` - the date the game was played.
+* `White` - name of the player with the white pieces.
+* `Black` - name of the player with the black pieces.
+* `WhiteElo` - Elo rating of the white player.
+* `BlackElo` - Elo rating of the black player.
+* `Annotator` - represents the author of the Chapter.
+* `Result`- result of the game. Allowed values are 1-0, 0-1, 1/2-1/2, *  
+* `Preamble "Line N"` - multiple preamble lines will be combined into a single text and shown after the exercise solution.
 
 
 # PGN Format Extensions
