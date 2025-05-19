@@ -32,10 +32,11 @@ The Workbook Header is essentially a dummy "game" with headers that identify the
     
 The `ChessForgeWorkbook` tag is mandatory for the file to be recognized as a Chess Forge workbook. It will be treated as the title of the workbook and displayed in the Chess Forge interface.
 
-`Annotator`, `WorkbookVersion`, `Guid` are internally generated values when saving the workbook.
+`WorkbookVersion`, `Guid` are internally generated values when saving the workbook.
 
-Other values should be populated as explained below. However, if they are left blank, the system will prompt the user with the Application Options dialog box to fill them in:
+Other values should be populated as explained below. However, if they are left blank, the system will prompt the user with the Workbook Options dialog box to fill them in:
 
+* `Annotator` represents the author of the Workbook 
 * `TrainingSide` could be **White**, **Black** or **None**. Any other value will be interpreted by Chess Forge as White
 * `StudyBoardOrientation` could be **White** or **Black**
 * `GameBoardOrientation` could be **White** or **Black**
@@ -57,9 +58,13 @@ Each chapter contains
 
 ### Study Tree 
 
-The Study Tree is essentially a dummy PGN "game" with the chapter's training variation tree. It must be the first "game" in the chapter, with a `ChapterTitle` which will be displayed in the Chess Forge interface and `ContentType` set to "Study Tree" (see below).
+The Study Tree is essentially a dummy PGN "game" containing the chapter's training variation tree. It must be the first "game" in the chapter, with `ContentType` set to "Study Tree" and `ChapterTitle`, which will be displayed in the Chess Forge interface (see below).
 
-`Index Depth` stores the level of Variation Index used by the Study Tree the last time it was viewed (See [Self Indexing View](Self-Indexing-View) for more details). 
+`Guid` is internally generated value when saving the workbook.
+
+`Annotator` represents the author of the Chapter.
+
+`Index Depth` stores the level of the Variation Index used by the Study Tree the last time it was viewed (See [Self Indexing View](Self-Indexing-View) for more details). 
 
 `White`, `Black` and `Result` are used for compatibility with other pgn viewers and `Preamble "Line"` tags are planned for future use.
 
