@@ -1,7 +1,7 @@
 To open a Workbook, select `File -> Open Workbook` from the Main Menu:
 
 
-<img src="https://github.com/user-attachments/assets/fb43e861-2256-47c4-82c3-a5aa3bcd571d" Width=300 />
+<img src="https://github.com/user-attachments/assets/fb43e861-2256-47c4-82c3-a5aa3bcd571d" Width=200 />
 
 &nbsp;
 
