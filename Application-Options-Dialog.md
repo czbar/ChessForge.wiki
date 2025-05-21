@@ -25,7 +25,6 @@ See [Engine Options](Engine-Options-Dialog)
 **Wide Scrollbar** - if checked, a wider scrollbar will be used in the main view.
 
 <img src="https://github.com/user-attachments/assets/6adc125c-c098-4970-a3d7-bc79f5c56842" Width=300 />
-
 &nbsp;
 
 ## Views
@@ -33,7 +32,6 @@ See [Engine Options](Engine-Options-Dialog)
 **Show Moves at Fork** - determines whether to display a helper table (a.k.a. `Edytrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/1fd25a5f-c257-4406-baac-79db6a6668e4" Width=500 />
-
 &nbsp;
 
 **Show Material Imbalance** - determines whether the top border of the main chessboard displays pieces captured by each side (White on the left, Black on the right) that have not been matched by the opponent. For example, if both sides captured one pawn each, nothing will be shown. But if White captured a bishop and Black captured a knight, the left side will display the bishop and the right side the knight.
