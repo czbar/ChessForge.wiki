@@ -24,7 +24,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Wide Scrollbar** - if checked, a wider scrollbar will be used in the main view.
 
-<img src="https://github.com/user-attachments/assets/6adc125c-c098-4970-a3d7-bc79f5c56842" Width=500 />
+<img src="https://github.com/user-attachments/assets/6adc125c-c098-4970-a3d7-bc79f5c56842" Width=300 />
 
 &nbsp;
 
