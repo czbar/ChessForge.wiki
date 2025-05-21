@@ -36,7 +36,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Show Material Imbalance** - determines whether the top border of the main chessboard displays pieces captured by each side (White on the left, Black on the right) that have not been matched by the opponent. For example, if both sides captured one pawn each, nothing will be shown. But if White captured a knight and Black captured a bishop, the left side will display the knight and the right side the bishop (red below):
 
-<img src="https://github.com/user-attachments/assets/d8b89d68-4361-41ec-9b41-fee8de8e515a" Width=500 />
+<img src="https://github.com/user-attachments/assets/f2c7df2b-a194-4cca-b4a8-05afd21d4248" Width=350 />
 &nbsp;
 
 **Sound on** - determines whether to play move sounds
