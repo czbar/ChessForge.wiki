@@ -6,7 +6,7 @@ To open Application Option select `View > Application Options` (red below):
 
 This dialog allows you to set application-wide configuration parameters.
 
-<img src="https://github.com/user-attachments/assets/ae2687d5-e864-49e7-a9ee-e93f5c3f504d" Width=400 />
+<img src="https://github.com/user-attachments/assets/58020b0f-e6a9-4b9b-aab2-24e078fb50b5" Width=400 />
 
 ## Language / Notation
 
