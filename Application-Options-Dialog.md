@@ -18,23 +18,7 @@ This dialog allows you to set application-wide configuration parameters.
 
 See [Engine Options](Engine-Options-Dialog)
 
-## Views
-
-**Line break before comment** - if checked, a line break will be added before and after comments for moves on the main line of Game or Exercise (purple below). Otherwise they will be placed inline (green below).
-
-![image](https://github.com/user-attachments/assets/a1897ad9-5560-4e48-be24-bede69f2da07)
-
-**Extra spacing** - only applicable if `Line break before comment` is checked; it increases the space above and below the comment line (purple below).
-
-![image](https://github.com/user-attachments/assets/48ca116f-e01f-40d6-abbc-11cee2c202c6)
-
-**Show Moves at Fork** - determines whether to display a helper table (a.k.a. `Edytrix`) with options when there are more than 2 branches in the variation tree at the selected move.
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1fd25a5f-c257-4406-baac-79db6a6668e4" Width=500 />
-
-&nbsp;
-
-**Sound on** - determines whether to play move sounds. 
+## Interface
 
 **Large Menu Font** - if checked, a larger font size will be used in the main menu bar and in the context menus.
 
@@ -44,7 +28,23 @@ See [Engine Options](Engine-Options-Dialog)
 
 &nbsp;
 
-**Default Index Depth** - determines the default maximum number of indexing levels to apply in newly created Studies and has no effect on already existing studies. If set to 0, no index will be shown initially. Note that while in the view, you can freely increase or decrease the number of levels.  
+## Views
+
+**Show Moves at Fork** - determines whether to display a helper table (a.k.a. `Edytrix`) with options when there are more than 2 branches in the variation tree at the selected move.
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/1fd25a5f-c257-4406-baac-79db6a6668e4" Width=500 />
+
+&nbsp;
+
+**Show Material Imbalance** - determines whether the top border of the main chessboard displays pieces captured by each side (White on the left, Black on the right) that have not been matched by the opponent. For example, if both sides captured one pawn each, nothing will be shown. But if White captured a bishop and Black captured a knight, the left side will display the bishop and the right side the knight.
+
+**Sound on** - determines whether to play move sounds
+
+## Auto-Thumbnails for Games
+
+**After Move No.** - specifies the move number after which the thumbnails will be inserted when using the `Chapter > Set Game Thumbnails` function.
+
+**Made by White** - specifies whether the thumbnail is added after a White or Black move when using the `Chapter > Set Game Thumbnails` function.
 
 ## Move Replay
 
@@ -52,9 +52,18 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Allow Mouse Wheel** - if checked, the mouse wheel can be used to scroll through the game notation.
 
+## Studies
 
-## Auto-Thumbnails for Games
+**Default Index Depth** - determines the default maximum number of indexing levels to apply in newly created Studies and has no effect on already existing studies. If set to 0, no index will be shown initially. Note that while in the view, you can freely increase or decrease the number of levels.  
 
-**After Move No.** - specifies the move number after which the thumbnails will be inserted when using the `Chapter > Set Game Thumbnails` function.
+## Games and Exercises
 
-**Made by White** - specifies whether the thumbnail is added after a White or Black move when using the `Chapter > Set Game Thumbnails` function.
+
+**Line break before comment** - if checked, a line break will be added before and after comments for moves on the main line of Game or Exercise (purple below). Otherwise they will be placed inline (green below).
+
+![image](https://github.com/user-attachments/assets/a1897ad9-5560-4e48-be24-bede69f2da07)
+
+**Extra spacing** - only applicable if `Line break before comment` is checked; it increases the space above and below the comment line (purple below).
+
+![image](https://github.com/user-attachments/assets/48ca116f-e01f-40d6-abbc-11cee2c202c6)
+
