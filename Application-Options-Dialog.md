@@ -32,11 +32,13 @@ See [Engine Options](Engine-Options-Dialog)
 **Show Moves at Fork** - determines whether to display a helper table (a.k.a. `Edytrix`) with options when there are more than 2 branches in the variation tree at the selected move.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/1fd25a5f-c257-4406-baac-79db6a6668e4" Width=450 />
+
 &nbsp;
 
 **Show Material Imbalance** - determines whether the top border of the main chessboard displays pieces captured by each side (White on the left, Black on the right) that have not been matched by the opponent. For example, if both sides captured one pawn each, nothing will be shown. But if White captured a knight and Black captured a bishop, the left side will display the knight and the right side the bishop (red below):
 
 <img src="https://github.com/user-attachments/assets/f2c7df2b-a194-4cca-b4a8-05afd21d4248" Width=400 />
+
 &nbsp;
 
 **Sound on** - determines whether to play move sounds
