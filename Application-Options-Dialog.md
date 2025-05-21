@@ -34,7 +34,10 @@ See [Engine Options](Engine-Options-Dialog)
 <img src="https://github.com/czbar/ChessForge/assets/110824781/1fd25a5f-c257-4406-baac-79db6a6668e4" Width=500 />
 &nbsp;
 
-**Show Material Imbalance** - determines whether the top border of the main chessboard displays pieces captured by each side (White on the left, Black on the right) that have not been matched by the opponent. For example, if both sides captured one pawn each, nothing will be shown. But if White captured a bishop and Black captured a knight, the left side will display the bishop and the right side the knight.
+**Show Material Imbalance** - determines whether the top border of the main chessboard displays pieces captured by each side (White on the left, Black on the right) that have not been matched by the opponent. For example, if both sides captured one pawn each, nothing will be shown. But if White captured a knight and Black captured a bishop, the left side will display the knight and the right side the bishop (red below):
+
+<img src=""https://github.com/user-attachments/assets/d8b89d68-4361-41ec-9b41-fee8de8e515a" Width=500 />
+&nbsp;
 
 **Sound on** - determines whether to play move sounds
 
