@@ -1,3 +1,47 @@
+## Version 1.12.0
+June 2025 (yet to be released)
+
+### New Features
+
+* **Visualized material imbalance**
+
+The material differences between White and Black are displayed above the main chessboard. This is on by default and can be hidden via the Application Options dialog.
+
+![image](https://github.com/user-attachments/assets/d73aec41-18c0-4837-be4d-17e05ae295f5)
+
+* **Partial position search**
+
+* **Export diagrams as images**
+
+In order to help with authoring chess publications using Chess Forge, the ability to save diagrams has been added. Any diagram in the Intro, Study, Games or Exercises views can be exported via the `Save Diagram as Picture` context menu option.
+
+![image](https://github.com/user-attachments/assets/51eab0e3-5652-467c-ae8c-4d6a84dd4d73)
+
+The colors and borders are configurable.  
+
+![image](https://github.com/user-attachments/assets/1c1e7187-0f6c-45f3-8817-3bf4b7eaf680)
+
+Additionally, the `Chapters -> Save Diagrams as Pictures` main menu option makes it possible to save multiple images with one command.
+
+![image](https://github.com/user-attachments/assets/a218a48a-36ee-46af-9159-ce5ddf8133b8)
+
+
+
+* **Text exports**
+
+The Workbooks (or chapters or individual views) can now be exported as plain text from the main menu selecting `File->Export->as Text`.  
+
+![image](https://github.com/user-attachments/assets/61f564bf-a1d1-4817-8814-d4a5cfdd2dd2)
+
+* **Auto thumbnails**
+
+* **Reworked application options dialog**
+
+The Application Options dialog has been reworked to support the new configuration options.
+
+![image](https://github.com/user-attachments/assets/7a947b56-3fc0-4374-a209-c20ae319b393)
+
+
 ## Version 1.11.0
 March 2025
 
