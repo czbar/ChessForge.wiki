@@ -11,35 +11,48 @@ The material differences between White and Black are displayed above the main ch
 
 * **Partial position search**
 
+The **partial** position search allows the user to look for games/exercises where the specified pieces occupy specified squares.  Additionally, it is possible to select squares that must be empty.
+
+<img src="https://github.com/user-attachments/assets/2d2b516c-143a-4207-8ab8-3b93feb35d46" Width=400 />
+
+For example, search configured as above will find all games/exercises where the white bishop can take the h7-pawn with a check.
+
+
 * **Export diagrams as images**
 
 In order to help with authoring chess publications using Chess Forge, the ability to save diagrams has been added. Any diagram in the Intro, Study, Games or Exercises views can be exported via the `Save Diagram as Picture` context menu option.
 
-![image](https://github.com/user-attachments/assets/51eab0e3-5652-467c-ae8c-4d6a84dd4d73)
+<img src="https://github.com/user-attachments/assets/51eab0e3-5652-467c-ae8c-4d6a84dd4d73" Width=250 />
 
 The colors and borders are configurable.  
 
-![image](https://github.com/user-attachments/assets/1c1e7187-0f6c-45f3-8817-3bf4b7eaf680)
+<img src="https://github.com/user-attachments/assets/1c1e7187-0f6c-45f3-8817-3bf4b7eaf680" Width=350 />
+
 
 Additionally, the `Chapters -> Save Diagrams as Pictures` main menu option makes it possible to save multiple images with one command.
 
-![image](https://github.com/user-attachments/assets/a218a48a-36ee-46af-9159-ce5ddf8133b8)
-
+<img src="https://github.com/user-attachments/assets/a218a48a-36ee-46af-9159-ce5ddf8133b8" Width=350 />
 
 
 * **Text exports**
 
 The Workbooks (or chapters or individual views) can now be exported as plain text from the main menu selecting `File->Export->as Text`.  
 
-![image](https://github.com/user-attachments/assets/61f564bf-a1d1-4817-8814-d4a5cfdd2dd2)
+<img src="https://github.com/user-attachments/assets/61f564bf-a1d1-4817-8814-d4a5cfdd2dd2" Width=350 />
+
+In the output text files, the diagrams will be represented by the FEN coded strings.
 
 * **Auto thumbnails**
+
+If the user has not set a thumbnail for the game or the exercise, it will be assumed to be set at a position configured in the Application Options.
+
+This impacts the positions shown on the "floating boards" when hovering over a game / exercise in the Chapters View. Previously, in the absence of a user defined thumbnail, the final position of the game/exercise was shown.
 
 * **Reworked application options dialog**
 
 The Application Options dialog has been reworked to support the new configuration options.
 
-![image](https://github.com/user-attachments/assets/7a947b56-3fc0-4374-a209-c20ae319b393)
+<img src="https://github.com/user-attachments/assets/7a947b56-3fc0-4374-a209-c20ae319b393" Width=300 />
 
 
 ## Version 1.11.0
