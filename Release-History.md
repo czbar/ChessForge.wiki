@@ -1,5 +1,5 @@
 ## Version 1.12.0
-June 2025 (yet to be released)
+June 2025
 
 ### New Features
 
