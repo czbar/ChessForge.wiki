@@ -1,3 +1,21 @@
+## Version 1.12.4
+June 2025
+
+Fixes **a blocking issue in Training** introduced in version 1.12.0
+
+### New Features
+
+* **Export to PGN**
+
+Available from the main menu `File->Export->as PGN` 
+
+* **Extended scope of `fork tables`**
+
+In the Study view, fork tables will now show even at 2-way forks (previously a minimum of 3 branches was required).
+
+<img src="https://github.com/user-attachments/assets/f5719cb3-153f-4fb2-8150-54d356215454" Width=600 />
+
+
 ## Version 1.12.0
 June 2025
 
