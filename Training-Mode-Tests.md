@@ -34,6 +34,22 @@ The starting point of a Training Session is always a move that exists in the Stu
 
 # Verify Line Auto-Selection Logic
 
+## Training Line Ordering
+
+Each branch of the training variation tree, beginning at the training start node and ending in a leaf node is a Training Line.
+
+Consider the following variation tree: `1.e4 c5 (1...e6 2.d4 d5) 2.Nf3 d6 (2...Nc6 3.Bb5) 3.d4`
+
+The **first** Training Line is the line where the first child of each node is selected. In our example this is: `1.e4 c5 2.Nf3 d6 3.d4` 
+
+The second child of the last fork (at 2.Nf3) defines the **next** line, which is: `1.e4 c5 2.Nf3 Nc6 3.Bb5` 
+
+There is no third child at the last fork, so the **next** line is the one with the second child at the previous fork i.e.:  `1.e4 e6 2.d4 d5`
+
+This is also the **last** Training Line as there are no more children at the 1.e4 fork and no other forks in the tree.
+
+## Training Line Selection Logic
+
 During a Training Session the user will have up to 3 options to request an automatic switch to another training line. Typically, this will take place when the user finished the current line and wants to test the next one. However, the option(s) to change the training will be available at other points as well.
 
 Options to change the training line from the context menu or main menu (under `Training`).
