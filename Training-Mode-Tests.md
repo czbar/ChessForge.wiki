@@ -32,6 +32,15 @@ The starting point of a Training Session is always a move that exists in the Stu
 6. When getting to the next move that has alternatives, the program should respond with the next move on the alternatives list.
 7. Continue until the end of the line and observe the game against the engine being started.
 
+# Verify Line Auto-Selection Logic
+
+During a Training Session the user will have up to 3 options to request an automatic switch to another training line. Typically, this will take place when the user finished the current line and wants to test the next one. However, the option(s) to change the training will be available at other points as well.
+
+Options to change the training line from the context menu or main menu (under `Training`).
+
+A. `Go to the beginning` - restarts the training at the entry point. The next training line (i.e. the line that follows the current one) will be selected. If the current line is the last one, then the first line will be selected again.
+B. `Next Training Line` - if exists, the next training line will be selected. Otherwise, this option will be grayed out.
+C. `Previous Training Line` - if exists, the previous training line will be selected. Otherwise, this option will be grayed out.
 
 # Behavior while outside of the Workbook's Content
 
@@ -65,3 +74,5 @@ Repeat the above steps while the engine is thinking.
 
 # Exit Training
 
+1. Select Exit Training from the context menu.
+2. Click one of the buttons at the bottom of the screen.
