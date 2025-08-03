@@ -101,7 +101,7 @@ You can rollback to an earlier move in the game by either left clicking on the m
 1. Right click anywhere in the Training area and select `Exit Training` from the context menu.
 2. When prompted confirm exit.
 3. If the training is in the game mode, the program will ask the user whether to merge the new moves (i.e. the game moves) into the source variation tree.
-4. Choose `Yes` and verify that the move have been correctly merged.
+4. Run the above twice, first choosing `No` and verifying that the source variation tree is unchanged. The second time around choose `Yes` and verify that the moves have been correctly merged.
 
 ## Quick Exit
 
