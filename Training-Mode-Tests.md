@@ -90,12 +90,25 @@ Repeat the above steps while the engine is thinking.
 
 ## Rollbacks within Game
 
-Right click on game move to invoke the context menu.
-1. From the context menu roll back the game to a user move.
-2. From the context menu roll back the game to an engine move.
-3. From the context menu, roll back training to a move before the game started.
+You can rollback to an earlier move in the game by either left clicking on the move or right clicking on it and making a selection from the context menu.
+1. Verify rollback to a user move.
+2. Verify rollback to an engine move.
 
 # Exit Training
 
-1. Select Exit Training from the context menu.
-2. Click one of the buttons at the bottom of the screen.
+## Exit via the Context Menu
+
+1. Right click anywhere in the Training area and select `Exit Training` from the context menu.
+2. When prompted confirm exit.
+3. If the training is in the game mode, the program will ask the user whether to merge the new moves (i.e. the game moves) into the source variation tree.
+4. Choose `Yes` and verify that the move have been correctly merged.
+
+## Quick Exit
+
+For the user's convenience, the program offers a one click from the Training Session which saves responding to prompts. The one click exit is available by pressing one of the prominent buttons at the bottom of the screen (where the Explorers appear in other contexts).
+
+If the training is currently within the Workbook's scope, there is just one button facilitating an instant exit. If the training reached the Game Mode, there will be 3 buttons:
+
+1. `Do Not Save Session` - exists training without saving.
+2. `Merge Session Line to Source` - merges the game line with the source variation tree and exits.
+3. `Create Game From Session's Last Line` - Creates a new game in the current chapter from the training game moves. Exits the training session.
