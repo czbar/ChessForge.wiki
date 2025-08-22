@@ -12,5 +12,12 @@ A Workbook is a text file containing a variation tree in the PGN format. Workboo
 * [Technical Notes](Technical-Notes)
 
 ## Testing
-* [Test Cases](Test-Cases)
-* [Training Mode Tests](Training-Mode-Tests)
+* [Core Functionality](Test-Cases)
+* [Editing Game](Editing-Game-Tests)
+* [Editing Exercise](Editing-Exercise-Tests)
+* [Editing Intro](Editing-Intro-Tests)
+* [Editing Study](Editing-Study-Tests)
+* [Training Mode](Training-Mode-Tests)
+* [Bookmarks](Bookmark-Tests)
+* [Chapter Specific Functionality](Chapter-Functionality-Tests)
+* [Tools](Tools-Tests)
