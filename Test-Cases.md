@@ -9,17 +9,26 @@ Here's a screenshot of the current version for convenience.
 ![image](https://user-images.githubusercontent.com/7270924/188813935-bd4b9daa-842b-4152-901c-46980f5e6e18.png)
 
 
-# Overall State and Mode Transitions Verification
+# Core Functionality
 
 This test case is intended for verification that the program's basic functionality has not regressed.
 
-### Start Chess Forge application
+### Starting the application
 * Remove config.txt 
 * Start the application
-* The program is now in the IDLE learning mode. **Check GUI and states**.
+* The program is now in the IDLE mode. **Check GUI and states**.
 
 ### Open a PGN workbook (`File->Open Workbook`).
-The program is now in the MANUAL REVIEW Learning Mode and in the IDLE Evaluation Mode. **Check GUI and states**.
+* Verify that the workbook has been successfully opened.
+* In the Chapters view, verify the presence of all chapters.
+* Verify the ability to reorder the chapters using the keyboard shortcuts `CTRL-U` and `CTRL-D` as well as with drag-ang-drop.
+* Open Studies of all chapters one by one and verify the content.
+* Use the chapter arrows in the Study view to navigate to Studies in other chapters.
+* Open some games and exercise, verify their content, navigate around using the chapter arrows and game/exercise arrows.
+* Use the forward/back arrows in the top right corner to verify the navigation support.
+
+
+The program is now in the MANUAL REVIEW Mode and in the IDLE Evaluation Mode. **Check GUI and states**.
 
 ### Use the context menu to start a Position Evaluation. 
 **Check GUI and states** while the evaluation is running.
@@ -32,70 +41,21 @@ Stop the evaluation by clicking on the Evaluation Toggle.
 The evaluation should stop once it reaches the end of the line under evaluation. 
 **Check GUI and states**.
 
-### Play a game against the engine
+**Check GUI and states** after the engine made its move and is awaiting user's move.
+
+# Game Mode
 
 Select Play against Computer/Engine from the context menu. While the engine is working out its move, **check GUI and states**. To make it easier, you may want to increase engine's thinking time via `View->Application Options` menu: option `Engine Time per Move / In Game`.
 
-**Check GUI and states** after the engine made its move and is awaiting user's move.
+# Training Mode
 
-
-### Start a Training session
-Start a training session by right clicking on a move and selecting `Start Training from Here` in the context menu. (Choose any response you like if/when prompted to save the selected position as a Bookmark.)
-
-**Check GUI and states**.
-
-Make a move that is in the Workbook. Verify the "coach's response".
-Repeat at least once so that there are at least 2 full (yours and engine's) moves made according to the Workbook.
-
-Make a move that is not in the Workbook. Verify that an engine game starts.
-Make a few moves.
-**Check GUI and states**.
-
-### Click on a game move and request position evaluation.
-**Check GUI and states** while the evaluation is running.
-Click on another move and check that the states have not changed. The evaluation will continue.
-Stop the evaluation by clicking on the Evaluation Toggle. 
-**Check GUI and states**.
-
-### Click on a game move and request line evaluation.
-**Check GUI and states** while the evaluation is running.
-The evaluation should stop once it reaches the end of the line under evaluation. 
-**Check GUI and states**.
-
-### From the context menu roll back the game to a user move.
-
-**Check GUI and states**.
-
-### From the context menu roll back the game to an engine move.
-**Check GUI and states**.
-
-### From the context menu, roll back training to a move before the game started.
-**Check GUI and states**.
-
-### Replace your move with the coach's suggestion.
-**Check GUI and states**.
-
-### Exit Training
-
-The program is now in the IDLE learning mode. 
-**Check GUI and states**.
+Refer to the [Training Mode Tests](Training-Mode-Tests) document.
 
 ### Close the Workbook
 
 **Check GUI and states**.
 
 # Intra Learning Modes tests
-
-The following test cases are designed to verify detailed operations within each Learning Mode.
-
-## Idle Learning Mode
-
-- Open PGN file
-  - 1 game inside
-  - 0 games inside
-  - multiple games inside   
-- Open CHF file
-- Generate Bookmarks
 
 ## Manual Review Learning Mode
 
