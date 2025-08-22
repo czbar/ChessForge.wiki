@@ -6,18 +6,8 @@ Its key differentiating feature is a special training mode where users can test 
 
 A Workbook is a text file containing a variation tree in the PGN format. Workbooks can be prepared by 3rd parties (e.g. chess coaches) or by the users themselves. A PGN file can be used as an initial input allowing the Workbook's author to insert additional moves, games and exercises.
 
-## Manuals
+## Content
 * [User's Manual](User's-Manual)
 * [FAQs](Frequently-Asked-Questions)
 * [Technical Notes](Technical-Notes)
-
-## Testing
-* [Core Functionality](Test-Cases)
-* [Editing Game](Editing-Game-Tests)
-* [Editing Exercise](Editing-Exercise-Tests)
-* [Editing Intro](Editing-Intro-Tests)
-* [Editing Study](Editing-Study-Tests)
-* [Training Mode](Training-Mode-Tests)
-* [Bookmarks](Bookmark-Tests)
-* [Chapter Specific Functionality](Chapter-Functionality-Tests)
-* [Tools](Tools-Tests)
+* [List of Tests](List-of-Tests)
