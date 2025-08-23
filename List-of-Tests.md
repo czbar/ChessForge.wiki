@@ -8,3 +8,5 @@
 * [Bookmarks](Bookmark-Tests)
 * [Chapter Specific Functionality](Chapter-Functionality-Tests)
 * [Tools](Tools-Tests)
+* [Import from PGN](Import-from-PGN)
+* [Copy / Paste Moves](Copy-Paste-Moves)
