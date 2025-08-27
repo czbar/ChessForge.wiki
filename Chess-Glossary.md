@@ -1,5 +1,7 @@
 # Glossary of chess
 
+## A
+
 ### absolute pin
 A pin against the king is called _absolute_ since the pinned piece cannot legally move out of
 the line of attack (as moving it would expose the king to check).[^1 ] Cf. _relative pin_.
@@ -41,9 +43,6 @@ space, time, material, and threats.[^2 ]
 ### Alekhine's gun
 
 A special form of battery in which a queen backs up two rooks on the same file.[^7 ]
-
-## A
-
 
 ### algebraic notation
 The standard way to record the moves of a chess
@@ -149,7 +148,7 @@ whose secret of human control was kept for a long
 time. The first true automaton El Ajedrecista was
 created by Leonardo Torres y Quevedo.
 
-### B
+## B
 
 Symbol used for the bishop when recording chess moves in English.[^22 ]
 
@@ -165,7 +164,6 @@ attack on the player's second rank.[^23 ] Also called _back-row mate_.
 
 ### back-rank weakness
 
-## B
 
 ### backward pawn
 A pawn that is behind a pawn of the same color on an adjacent file and that cannot be
@@ -390,6 +388,9 @@ an odd number of players. A bye is normally scored as a win (1 point), although 
 tournaments a player is permitted to choose to take a bye (usually in the first or last
 round) and score it as a draw (½ point).[^58 ]
 
+## C
+
+
 ### Caïssa
 Known as the goddess or muse of chess, whose name is taken from a nymph in a 1763
 poem, _Caïssa or The Game at Chess_ , by Sir William Jones.[^59 ]
@@ -411,13 +412,6 @@ analysis.[^61 ]
 A knockout match in the Candidates Tournament.[^62 ]
 
 ### Candidates Tournament
-
-## C
-
-
-Caïssa, the patron goddess of
-chess (author unknown, 19th
-century)
 
 A tournament organized by the FIDE, the third and last
 qualifying cycle of the World Chess Championship. The
@@ -978,11 +972,12 @@ Dynamism stemmed from the teachings of the Hypermodern school and challenged the
 dogma found in more classical teachings, such as those put forward by Wilhelm Steinitz
 and Siegbert Tarrasch.[^144 ]
 
+## E
+
+
 ### eat
 [slang] To remove the opponent's piece or pawn from the board by taking it with one's own
 piece or pawn.[^145 ][^146 ] Synonym: _capture_.
-
-## E
 
 ### ECF
 
@@ -1113,6 +1108,9 @@ A Forsyth–Edwards Notation derivative format that contains the position on the
 chessboard, but not the game. It is primarily used to test chess engines.[^165 ] Abbr. EPD.
 
 
+## F
+
+
 ### family fork
 A knight fork that simultaneously attacks the enemy king (giving check), queen, and
 possibly other pieces. Also known as a _family check_ .[^166 ]
@@ -1172,8 +1170,6 @@ or releasing a piece on the wrong square, forcing the player to move that piece 
 accordance with the touch-move rule.[^174 ]
 
 ### first board
-
-## F
 
 
 ### first-move advantage
@@ -1304,6 +1300,9 @@ An imaginary line dividing the board into two halves, passing between the fourth
 ranks.[^189 ][^190 ] The frontier line separates White's side of the board from Black's side.
 Coined by Nimzowitsch.[^191 ][^192 ]
 
+## G
+
+
 ### gambit
 A sacrifice (usually of a pawn) used to gain an early advantage in space or time in the
 opening.[^5 ] See also _countergambit_.
@@ -1346,15 +1345,15 @@ between grandmasters, but the term can now refer to any such game.[^198 ]
 A typical sacrifice of a bishop by White playing Bxh7+ or by Black playing ...Bxh2+ against
 a castled king to initiate a mating attack. Also known as the _classical bishop sacrifice_ .[^199 ]
 
+## H
+
+
 ### half-open file
 
 A file on which only one player has pawns.[^200 ] Also called semi-open file.
 
+
 ### handicap
-
-## G
-
-## H
 
 
 ### hanging
@@ -1428,6 +1427,9 @@ directly with pawns. Two major proponents of
 hypermodernism were Richard Réti and Aron
 Nimzowitsch.[^212 ] See also _classical_.
 
+## I
+
+
 ### IA
 
 An abbreviation for International Arbiter.
@@ -1480,9 +1482,6 @@ See _check_.
 Refers to the amount of time added to each player's time before each move. For instance,
 rapid chess might be played with "25 minutes plus 10 second per move increment",
 meaning that each player starts with 25 minutes on their clock, and this increments by 10
-
-## I
-
 
 ### Indian bishop
 A fianchettoed bishop, characteristic of the Indian
@@ -1595,6 +1594,8 @@ characteristic of the Ruy Lopez. "Italian" may be used
 as an adjective for an opening where one or both
 players have Italian bishops.[^223 ]
 
+## J
+
 ### j'adoube
 
 (from French, "I adjust", pronounced [ʒa.dub]) The international signal of the intention to
@@ -1604,11 +1605,9 @@ touched piece rule. The verb adouber , literally "to dub" (raise to the knightho
 used in contemporary French outside of this context. A local language equivalent, e.g. "I
 am adjusting", is generally also acceptable.[^5 ]
 
-## J
 
 
 ### K
-
 
 Symbol used for the king when recording chess moves in English.[^22 ]
 
@@ -1733,6 +1732,8 @@ The symbol sometimes used for the knight when recording chess moves in descripti
 notation, mainly in older literature. An _N_ is used instead in algebraic notation and in later
 descriptive notation to avoid confusion with _K_ , the symbol for the king.[^22 ]
 
+## L
+
 
 ### last rank
 See _eighth rank_.
@@ -1799,8 +1800,6 @@ tournament director. In chess, a zero-sum game, this results in a win for the ot
 player.[^236 ]
 
 ### Lucena position
-
-## L
 
 
 A well-known rook and pawn versus rook endgame
@@ -1952,7 +1951,7 @@ on an open file, or it may alternatively hinder the opponent's intentions (proph
 meaning of the word has since expanded to refer to any rook move that appears to have a
 hidden purpose.[^255 ][^256 ]
 
-### N
+## N
 
 1. Symbol used for the knight when recording chess moves in English.
 2. An abbreviation for novelty.
@@ -1986,8 +1985,7 @@ _annotation_.
 ### novelty
 See _theoretical novelty_.
 
-## N
-
+## O
 
 ### occupation
 Occupation of a rank or file means a rook or queen controls it; occupation of a square
@@ -2047,8 +2045,6 @@ The set of openings played by a particular player. The breadth of different play
 repertoires varies from very narrow to very broad.[^267 ]
 
 ### opening system
-
-## O
 
 
 An opening that is defined by one player's moves and that can be played generally
@@ -2132,7 +2128,7 @@ Abbr. OTB.
 
 See overloaded .[^277 ]
 
-### P
+## P
 
 Symbol used for the pawn when recording chess positions in English; a lowercase p is
 typically used for a Black pawn. Also used for the pawn when recording chess moves in
@@ -2176,7 +2172,6 @@ calculation. It uses intuitive thinking that is familiar to humans, but is forei
 It can be developed by studying chess puzzles. It has been studied by Adriaan de Groot,
 and other scientists, who have attempted to discover how chess players think.[^281 ][^282 ]
 
-## P
 
 ### patzer
 
@@ -2410,7 +2405,7 @@ See _sham sacrifice_.
 1. _v_. To move a pawn forward.
 2. _n_. A pawn move forward.
 
-### Q
+## Q
 
 
 Symbol used for the queen when recording chess moves in English.[^22 ]
@@ -2471,11 +2466,9 @@ The same as sudden death .[^309 ]
 
 ### quiet move
 
-## Q
-
 A move that does not attack or capture an enemy piece.[^310 ]
 
-### R
+## R
 
 Symbol used for the rook when recording chess moves in English.[^22 ]
 
@@ -2528,7 +2521,6 @@ problems or endgame studies is often called a _cook_ .[^316 ]
 ### related squares
 See _corresponding squares_.
 
-## R
 
 ### relative pin
 A pin where it is legal to move the pinned piece out of the line of attack. In other words,
@@ -2604,7 +2596,7 @@ Scholar's mate
 A king or queen.[^83 ] In chess variants, the term refers to any piece that must be protected
 from capture; under this definition, only the king is royal in orthodox chess.
 
-### S
+## S
 
 [from German: Springer , "jumper"] Alternative notation for the knight. Used rather than K ,
 which means king.
@@ -2660,7 +2652,6 @@ Adjournment (games).
 An assistant hired to help a player in preparation for and during a major match or
 tournament. The second assists in areas such as opening preparation. The second also
 
-## S
 
 
 A score sheet
@@ -2886,6 +2877,8 @@ White's move.[^346 ]
 ### system
 See _opening system_.
 
+## T
+
 ### tabia
 
 [from Arabic: طبيعة ṭabīʕa, "essence"] Also tabiya. In
@@ -2926,8 +2919,6 @@ An abbreviation for tournament director.[^349 ]
 The manner in which a player converts an advantageous position into a win.
 
 ### tempo
-
-## T
 
 
 A unit of time considered as one move. A player may gain a tempo in the opening when
@@ -2993,7 +2984,6 @@ systems that are used to break ties, and thus designate a single winner, where m
 players or teams tie for the same place in a Swiss system chess tournament.
 
 ### time
-
 
 
 Tata Steel Tournament 2013
@@ -3119,7 +3109,6 @@ advantage.[^365 ]
 
 ## U
 
-
 A tactic (also known as "removal of the guard") in which a defensive piece is captured,
 leaving one of the opponent's pieces undefended or underdefended.[^366 ]
 
@@ -3148,6 +3137,8 @@ Antonym of _sound_.
 ### USCF
 An abbreviation for the United States Chess Federation.
 
+## V
+
 ### vacating sacrifice
 A sacrifice made for the purpose of clearing a square for a different piece of the same
 color.
@@ -3173,11 +3164,9 @@ opening. For an example, the Dragon Variation is part of the Sicilian Defense.[^
 ### vertical line
 See _file_.
 
-### waiting move
-
-## V
-
 ## W
+
+### waiting move
 
 
 A move whose sole purpose is to oblige the opponent to move. A waiting move is effective
@@ -3298,6 +3287,7 @@ suffers critical loss of utility in the game position. See also _wrong rook pawn
 With a bishop, a rook pawn may be the _wrong rook pawn_ , depending on whether or not
 the bishop controls its promotion square.[^382 ]
 
+## X
 
 ### X-ray
 When the power of a piece, either to attack or to
@@ -3311,6 +3301,8 @@ to be captured. An X-ray defense occurs when one
 piece is defended by another piece through an
 attacking enemy piece standing between the two.[^383 ]
 
+## Z
+
 ### zeitnot
 [from German, "time need"] Having very little time on
 the clock to complete the remaining moves of a timed
@@ -3323,10 +3315,6 @@ Championship. Each zonal tournament features top players of a certain geographic
 zone. Up until 1993 the winners went on to Interzonal tournaments. This was replaced by
 a system where the winners now play each other in knockout-style competitions to
 determine who goes on to the Candidates Tournament.[^385 ]
-
-## X
-
-## Z
 
 ### zugzwang
 
