@@ -11,7 +11,7 @@ This dialog can be opened from `Main Menu` or by using the `Engine Options` butt
 
 ### Engine Executable
 
-Click on the ellipsis button to open a dialog that will allow you to select the engine executable. The distribution package of Chess Forge by default installs the Stockfish engine. Using this option, the user can [Connect Chess Forge to another engine](Connecting-Chess-Forge-to-Engine).
+Click on the ellipsis button to open a dialog that will allow you to select the engine executable. The distribution package of Chess Forge by default installs the Stockfish engine. Using this option, the user can [connect Chess Forge to another engine](Analysis-Engine).
 
 ### During Evaluation
 
