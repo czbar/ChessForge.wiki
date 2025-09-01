@@ -45,9 +45,11 @@ See [Engine Options](Engine-Options-Dialog)
 
 ## Auto-Thumbnails for Games
 
-**After Move No.** - specifies the move number after which the thumbnails will be inserted when using the `Chapter > Set Game Thumbnails` function.
+These settings apply only to games where the user has not manually set a thumbnail using the `Chapter > Set Game Thumbnail` function. When the user hovers over a specific game in the games list, the system automatically shows a thumbnail of the position determined by the parameters below:
 
-**Made by White** - specifies whether the thumbnail is added after a White or Black move when using the `Chapter > Set Game Thumbnails` function.
+**After Move No.** – Specifies after which move the position is shown in the automatically generated thumbnail.
+
+**Made by White** – Specifies whether the automatic thumbnail shows the position after a White or Black move.
 
 ## Move Replay
 
