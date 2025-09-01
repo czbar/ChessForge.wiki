@@ -71,7 +71,7 @@ Shows or hides the `Explorer` window along with the `Top Games` one.
 
 ### Engine On/Off
 
-The user can use this switch to turn the engine on or off when permitted (e.g., the program will not allow the user to turn the engine on during a game against it).
+The user can use this switch to turn the engine on or off when permitted (e.g., the program will not allow the user to turn the engine on while solving an exercise).
 
 ### Chart On/Off
 
