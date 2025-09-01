@@ -27,7 +27,6 @@ Default orientation of the chessboard. The color declared as the Training Side, 
 **Exercise** - sets the default orientation of the chessboard for exercises. The available options are White, Black, and Side to Move. The last option ensures that the side to move at the beginning of the exercise is displayed at the bottom.
 
 &nbsp;
-
 The board setting is just a convenience and has no other significance. In any Workbook you can train from any position as White or Black, create exercises for White and Black etc. When you start training the initial position of the chessboard will be set according to which side you are training as rather then the setting selected in this dialog.
 
 And of course, you can always flip the board by pressing `CTRL-F` or using the `View -> Flip Board` menu.  
