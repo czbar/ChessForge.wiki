@@ -30,7 +30,7 @@ There are 2 types of `online libraries`:
 
 ## Public Library
 
-To open the public library content use the `Online Library - Public` option from the `File` menu (red below) or the `Online Libraries` option from the `View` menu (green below):
+To open the public library content use the `Online Library - Public` option from the `File` menu or the `Online Libraries` option from the `View` menu (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/29a00688-fbf1-4fa7-a438-80e03bd812ed)" Width=300 />
 <img src="https://github.com/user-attachments/assets/f0e131dd-538b-4836-88fa-8fc6416456e7" Width=250 />
@@ -45,9 +45,12 @@ and then press the `Open` button in the Public section (red below):
 
 ## Private Library
 
-Users can create their own libraries, referred to as Private. For more information on how to set up a `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is set up, you can open its content page using the `Online Library - Private` option from the `File` menu (red below). Note that if multiple private libraries exist, the system will open the most recently used one.
+Users can create their own libraries, referred to as Private. For more information on how to set up a `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is set up, you can open its content page using the `Online Library - Private` option from the `File` menu or (green below). Note that if multiple private libraries exist, the system will open the most recently used one.
 
 <img src="https://github.com/user-attachments/assets/63fb7987-3a9b-4125-943b-438dc5ea2af0" Width=300 />
+
+<img src="https://github.com/user-attachments/assets/bdb8d311-ef89-44fb-8697-c56b7a55f18f" Width=300 />
+
 
 &nbsp;
 
