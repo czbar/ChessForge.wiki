@@ -20,11 +20,11 @@ Default orientation of the chessboard. The color declared as the Training Side, 
 
 ### Initial Board Orientation
 
-**Study** - default orientation of the chessboard for studies
+**Study** - sets the default orientation of the chessboard for studies. The available options are White and Black.
 
-**Games** - default orientation of the chessboard for games
+**Games** - sets the default orientation of the chessboard for games. The available options are White and Black.
 
-**Exercise** - default orientation of the chessboard for exercises
+**Exercise** - sets the default orientation of the chessboard for exercises. The available options are White, Black, and Side to Move. The last option ensures that the side to move at the beginning of the exercise is displayed at the bottom.
 
 &nbsp;
 
