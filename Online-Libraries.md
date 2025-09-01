@@ -54,6 +54,6 @@ Users can create their own libraries, referred to as Private. For more informati
 
 Highlight the relevant private library, and press the `Open` button (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/00793580-a14c-46b0-aca6-20563ae85e90" Width=700 />
+<img src="https://github.com/user-attachments/assets/fbead3b2-6a7c-42e8-84ac-ec58b5a0d187" Width=700 />
 
 &nbsp;
