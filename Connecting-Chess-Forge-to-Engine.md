@@ -1,4 +1,4 @@
-To connect Chess Forge to another engine follow these steps:
+To connect Chess Forge to another engine:
 
 **1. Save the engine files on your computer.**
 
@@ -8,9 +8,9 @@ In our example, Leela Engine files are saved in **C:\Leela**
 
 &nbsp;
 
-**2. Evoke `Open` dialog**
+**2. Show the `Open` dialog**
 
-It can be done using `Analysis Engine` in the `Main Menu` or `Engine Executable` field in the `Engine Options` dialog:
+It can be done using `View > Analysis Engine` menu or the ellipsis button in `Engine Executable` field of the `Engine Options` dialog box (red below):
 
 <img src="https://github.com/user-attachments/assets/6b2d6eb5-4fde-4c59-bb5f-0b5de7caa4cf" Width=200 />
 
@@ -18,7 +18,7 @@ It can be done using `Analysis Engine` in the `Main Menu` or `Engine Executable`
 
 &nbsp;
 
-**3. Point to the engine executable and click `Open` button (red below)**
+**3. Point to the engine executable file and click `Open` button (red below)**
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width = 500 />
 
