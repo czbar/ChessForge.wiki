@@ -6,7 +6,7 @@ It can be accessed from the `Main Menu` or from the `Engine Executable` field in
 
 &nbsp;
 
-In the `Open` dialog point to the engine executable and click `Open` (red below)**:
+In the `Open` dialog point to the engine executable and click `Open` (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width = 500 />
 
