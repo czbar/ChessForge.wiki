@@ -33,7 +33,7 @@ There are 2 types of `online libraries`:
 To open the public library content use the `Online Library - Public` option from the `File` menu (red below) or the `Online Libraries` option from the `View` menu (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/29a00688-fbf1-4fa7-a438-80e03bd812ed)" Width=300 />
-<img src="https://github.com/user-attachments/assets/66272f4c-6bb9-49b1-8a09-ac0dfd9cc489" Width=250 />
+<img src="https://github.com/user-attachments/assets/f0e131dd-538b-4836-88fa-8fc6416456e7" Width=250 />
 
 &nbsp;
 
