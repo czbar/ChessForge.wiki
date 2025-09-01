@@ -45,16 +45,14 @@ and then press the `Open` button in the Public section (red below):
 
 ## Private Library
 
-Users can create their own libraries, referred to as Private. For more information on how to set up a `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is set up, you can open its content page using the `Online Library - Private` option from the `File` menu or (green below). Note that if multiple private libraries exist, the system will open the most recently used one.
-
-<img src="https://github.com/user-attachments/assets/63fb7987-3a9b-4125-943b-438dc5ea2af0" Width=300 />
+Users can create their own libraries, referred to as Private. For more information on how to set up a `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is set up, you can open its content page using the `Online Library - Private` option from the `File` menu or the `Online Libraries` option from the `View` menu (green below). Note that if multiple private libraries exist, the system will open the most recently used one.
 
 <img src="https://github.com/user-attachments/assets/bdb8d311-ef89-44fb-8697-c56b7a55f18f" Width=300 />
-
+<img src="https://github.com/user-attachments/assets/83cc799e-aaec-4e67-9912-bf47b2cccf20" Width=250 />
 
 &nbsp;
 
-Alternatively, you can use the `Online Libraries` option from the `View` menu (red below), highlight the relevant private library, and press the `Open` button (green below):
+Highlight the relevant private library, and press the `Open` button (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/00793580-a14c-46b0-aca6-20563ae85e90" Width=700 />
 
