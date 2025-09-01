@@ -52,7 +52,7 @@ Users can create their own libraries, referred to as Private. For more informati
 
 &nbsp;
 
-Highlight the relevant private library, and press the `Open` button (green below):
+Highlight the relevant private library, and press the `Open` button in the Private section (green below):
 
 <img src="https://github.com/user-attachments/assets/fbead3b2-6a7c-42e8-84ac-ec58b5a0d187" Width=400 />
 
