@@ -27,6 +27,8 @@
 
 `Ctrl` + `A` - in the Games, Study, and Exercises views, highlights the tree from the selected move and copies it to the clipboard.
 
+`Ctrl` + `B` — In Training mode, when there are multiple variations at a specific move, this shortcut returns to the beginning of the training and, after the user’s move, advances to the next variation.
+
 `Ctrl` + `C` - in the Games, Study and Exercises views copies highlighted moves to the clipboard
 
 `Ctrl` + `D` - in the Chapters view, moves the chapter, game or exercise down the list
@@ -46,6 +48,10 @@ Inserting the diagram before the move 2.Nf3 solves the problem, as it shows the 
 `Ctrl` + `K` - When the Engine function is on, it enables or disables overwriting of the existing evaluations. This is helpful if you've previously run the 'Evaluate' function with a long time-per-move and now want to briefly check engine suggestions without losing the detailed evaluation. A message will appear below the main board: 'Position evaluation will no longer be updated' or 'Position evaluation will now be updated.
 
 `Ctrl` + `L` - in the Games, Study, and Exercises views, highlights the whole line of the selected move and copies it to the clipboard.
+
+`Ctrl` + `N` — In Training mode, when there are different variations at a specific move, this shortcut goes to the next variation after the system’s move is made. For example, after 1.e4 the study may include 1...c5 and 1...d5. In Training mode, if I play 1.e4 and the system responds with 1...c5, using this shortcut changes the system’s move to the next variation, 1...d5.
+
+`Ctrl` + `P` — In Training mode, when there are different variations at a specific move, this shortcut goes to the previous variation after the system’s move is made. For example, after 1.e4 the study may include 1...c5 and 1...d5. In Training mode, if I play 1.e4 and the system responds with 1...d5, using this shortcut changes the system’s move to the previous variation, 1...c5.
 
 `Ctrl` + `S` - saves the current Workbook
 
