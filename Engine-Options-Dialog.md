@@ -4,7 +4,8 @@ This dialog can be opened from `Main Menu` or by using the `Engine Options` butt
 
 <img src="https://github.com/user-attachments/assets/45ef08c6-e1a7-404f-8432-3df6a74f6cbe" Width=300 />
 
-<img src="https://github.com/user-attachments/assets/098f99d6-d220-4913-af4e-cd8b1721261b" Width=300 />
+<img src="https://github.com/user-attachments/assets/23a15f96-e7c0-4662-811b-6c483c7d4d0a" Width=300 />
+
 &nbsp;
 
 <img src="https://github.com/user-attachments/assets/ae98f3ee-0012-4de7-a51f-bea50ece5275" Width=550 />
