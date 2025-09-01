@@ -39,11 +39,9 @@
 
 `Ctrl` + `J` - in the Games, Study, and Exercises views, inserts a diagram before the move. This may be useful when there are multiple variations at a specific move, as inserting a diagram immediately after the move could be misleading.
 
-               For example, after 1.e4 we have two variations: 1...c5 2.Nf3 and 1...d5 2.exd5. 
-               If a diagram is inserted after 1...c5, the move 1...d5 would be shown next, even though it cannot be played in the position displayed on 
-               the diagram, since 1...c5 has already been made.
-               Inserting the diagram before the move 2.Nf3 solves the problem, as it shows the position after 1.e4 c5 and is followed by 2.Nf3, which can 
-               be played in that diagram position
+For example, after 1.e4 we have two variations: 1...c5 2.Nf3 and 1...d5 2.exd5.
+If a diagram is inserted after 1...c5, the move 1...d5 would be shown next, even though it cannot be played in the position displayed on the diagram, since 1...c5 has already been made.
+Inserting the diagram before the move 2.Nf3 solves the problem, as it shows the position after 1.e4 c5 and is followed by 2.Nf3, which can be played in that diagram position
 
 `Ctrl` + `K` - When the Engine function is on, it enables or disables overwriting of the existing evaluations. This is helpful if you've previously run the 'Evaluate' function with a long time-per-move and now want to briefly check engine suggestions without losing the detailed evaluation. A message will appear below the main board: 'Position evaluation will no longer be updated' or 'Position evaluation will now be updated.
 
