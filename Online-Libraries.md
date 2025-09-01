@@ -44,10 +44,7 @@ Alternatively, you can use the `Online Libraries` option from the `View` menu:
 
 and then press the `Open` button (red below):
 
-<img src="https://github.com/user-attachments/assets/3a48c6f5-5631-4e9b-bf44-a6e9d8f757b1" Width=700 />
-
-<img src="image" src="https://github.com/user-attachments/assets/36df9cb6-3db0-4f47-858c-9b6bff0d1bf5" Width=700 />
-
+<img src="https://github.com/user-attachments/assets/eea0c732-a83b-4f46-9c71-4aa31d8f91cb" Width=350 />
 
 &nbsp;
 
