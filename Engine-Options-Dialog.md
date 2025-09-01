@@ -2,8 +2,6 @@ This dialog can be opened from `Main Menu` or by using the `Engine Options` butt
 
 <img src="https://github.com/user-attachments/assets/42614e0e-1387-4965-9211-f6aad82f278a" Width=200 />     
 
-<img src="https://github.com/user-attachments/assets/45ef08c6-e1a7-404f-8432-3df6a74f6cbe" Width=300 />
-
 <img src="https://github.com/user-attachments/assets/23a15f96-e7c0-4662-811b-6c483c7d4d0a" Width=300 />
 
 &nbsp;
