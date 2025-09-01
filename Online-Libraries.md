@@ -38,13 +38,12 @@ To open the public library content use the `Online Library - Public` option from
 
 Alternatively, you can use the `Online Libraries` option from the `View` menu:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/4c5411eb-d66a-403f-a96b-13296908bfa9" Width=700 />
+<img src="https://github.com/user-attachments/assets/07af629f-6171-40ad-8c7a-73ccccb90627" Width=300 />
 
-<img src="https://github.com/user-attachments/assets/bba494bd-127c-4f93-bf90-cc4f7076515a" Width=700 />
 
 and then press the `Open` button (red below):
 
-<img src="https://github.com/user-attachments/assets/eea0c732-a83b-4f46-9c71-4aa31d8f91cb" Width=350 />
+<img src="https://github.com/user-attachments/assets/eea0c732-a83b-4f46-9c71-4aa31d8f91cb" Width=450 />
 
 &nbsp;
 
