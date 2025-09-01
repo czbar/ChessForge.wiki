@@ -39,7 +39,7 @@ To open the public library content use the `Online Library - Public` option from
 
 and then press the `Open` button in the Public section (red below):
 
-<img src="https://github.com/user-attachments/assets/eea0c732-a83b-4f46-9c71-4aa31d8f91cb" Width=300 />
+<img src="https://github.com/user-attachments/assets/eea0c732-a83b-4f46-9c71-4aa31d8f91cb" Width=400 />
 
 &nbsp;
 
@@ -54,6 +54,6 @@ Users can create their own libraries, referred to as Private. For more informati
 
 Highlight the relevant private library, and press the `Open` button (green below):
 
-<img src="https://github.com/user-attachments/assets/fbead3b2-6a7c-42e8-84ac-ec58b5a0d187" Width=700 />
+<img src="https://github.com/user-attachments/assets/fbead3b2-6a7c-42e8-84ac-ec58b5a0d187" Width=400 />
 
 &nbsp;
