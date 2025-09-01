@@ -75,4 +75,4 @@ The user can use this switch to turn the engine on or off when permitted (e.g., 
 
 ### Chart On/Off
 
-The user can use this switch to turn the chart on or off. The chart will only be displayed when there are at least 2 moves with evaluations. Turning the engine on hides the chart and turning it off while the chart toggle is on shows it again.
+The user can use this switch to turn the chart on or off.
