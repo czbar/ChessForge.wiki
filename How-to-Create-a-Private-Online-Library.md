@@ -61,7 +61,7 @@ Place your PGN workbooks in the repository of your private library, ensuring tha
 
 ## 4. Set up a repository as a Chess Forge Private Library:
 
-Use the `Online Library - Private` option from the `File` menu (red below) or the `Online Libraries` option from the `View` menu (green below):
+Use the `Online Library - Private` option from the `File` menu or the `Online Libraries` option from the `View` menu (red below):
 
 <img src="https://github.com/user-attachments/assets/15743083-5400-4cde-a78b-72b80d633970" Width=300 />
 <img src="https://github.com/user-attachments/assets/b520a43d-bba5-49c8-aef0-e059aad2105d" Width=200 />
