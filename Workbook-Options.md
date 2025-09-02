@@ -1,6 +1,6 @@
 To tailor the workbook to your preferences, you can utilize the `Workbook Options` feature:
 
-<img src="https://github.com/user-attachments/assets/dcf447bf-11e9-497c-b462-e3bcded79956" Width=200 />
+<img src="https://github.com/user-attachments/assets/7a30bc59-d1e5-4c1a-92f4-34311f694f63" Width=200 />
 
 &nbsp;
 
