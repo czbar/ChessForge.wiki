@@ -1,6 +1,6 @@
 # Entering Comments
 
-You can annotate a move in the Study Tree, Game or Exercise by highlighting it and then double clicking it (red below) or using pen icon (blue below) which will open `Annotation Editor`. 
+You can annotate a move or position in the Study Tree, Game or Exercise by highlighting it and then double clicking it (red below) or using pen icon (blue below) which will open `Annotation Editor`. 
 
 <img src="https://github.com/user-attachments/assets/2d6c9f11-bc1c-424b-b152-67cb5dd42b4b" Width=1000 />
 
@@ -37,6 +37,29 @@ Comments entered into the main line of a game or exercise will be inserted by Ch
 <img src="https://github.com/user-attachments/assets/50125bbf-dba9-4bf7-9ea5-07a73a910a6a" Width=400 />
 
 &nbsp;
+
+## Games and Exercise References
+
+You can insert a reference to a Game/Exercise in the `Study Tree`, `Games` and `Exercises` views. click anywhere in the `Game and Exercise References` section (green below).
+
+<img src="https://github.com/user-attachments/assets/0255f3cd-26d1-4bc8-b32e-ba23abf75197" Width=500 />
+
+&nbsp;
+
+The `Select Reference Games and/or Exercises` window, listing all games and exercises in all chapters, will open. Find the game or exercise you want to reference and check the box next to it. In our example, we will reference 2 games (green below). When finished, click the `OK` button (red below).
+
+<img src="https://github.com/user-attachments/assets/d3798b6e-dfb7-4627-a4cf-4e3617d553cb" Width=750 />
+
+&nbsp;
+
+Back in the `Annotations` dialog box, the system will list references to both games (green below). Click `OK` to close the window (red below):
+
+<img src="https://github.com/user-attachments/assets/3f2df943-551b-4d41-aab1-820245859caf" Width=600 />
+
+&nbsp;
+
+## Chapter References
+
 
 ## Quiz Points
 
