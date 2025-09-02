@@ -8,6 +8,20 @@ You can annotate a move in the Study Tree, Game or Exercise by highlighting it a
 
 A move annotation comprises:
 
+## Numeric Annotation Glyphs (NAGs)
+
+NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group (green below):
+
+<img src="https://github.com/user-attachments/assets/b21be492-db82-43f0-b144-5c4c7197bbe9" Width=500 />
+
+&nbsp;
+
+You can also use a Annotation shortcuts by highlighting a move (red below) and clicking a specific NAG (green below):
+
+<img src="https://github.com/user-attachments/assets/4848c043-dba3-45c0-9b25-4e4dc5e42921" Width=900 />
+
+&nbsp;
+
 ## Free text comment
 
 Simply type in the required comment (blue below)
@@ -20,21 +34,7 @@ Simply type in the required comment (blue below)
 
 Comments entered into the main line of a game or exercise will be inserted by Chess Forge either continuously or on a new line, with optional extra spacing available in the latter case, depending on the setting selected in Application Options under Games and Exercises section (red below). For more details see [Games and Exercises section](Application-Options-Dialog#Games-and-Exercises)
 
-<img src="https://github.com/user-attachments/assets/50125bbf-dba9-4bf7-9ea5-07a73a910a6a" Width=300 />
-
-&nbsp;
-
-## Numeric Annotation Glyphs (NAGs)
-
-NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group (green below):
-
-<img src="https://github.com/user-attachments/assets/b21be492-db82-43f0-b144-5c4c7197bbe9" Width=500 />
-
-&nbsp;
-
-You can also use a Annotation shortcuts by highlighting a move (red below) and clicking a specific NAG (green below):
-
-<img src="https://github.com/user-attachments/assets/4848c043-dba3-45c0-9b25-4e4dc5e42921" Width=900 />
+<img src="https://github.com/user-attachments/assets/50125bbf-dba9-4bf7-9ea5-07a73a910a6a" Width=400 />
 
 &nbsp;
 
