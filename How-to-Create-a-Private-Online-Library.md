@@ -63,8 +63,8 @@ Place your PGN workbooks in the repository of your private library, ensuring tha
 
 Use the `Online Library - Private` option from the `File` menu (red below) or the `Online Libraries` option from the `View` menu (green below):
 
-<img src="https://github.com/user-attachments/assets/1a7fbfa7-46d7-4f61-81f3-8f642af50ce1" Width=300 />
-<img src="https://github.com/user-attachments/assets/f0172cae-08bb-490c-bf89-b5b95ac7a986" Width=200 />
+<img src="https://github.com/user-attachments/assets/15743083-5400-4cde-a78b-72b80d633970" Width=300 />
+<img src="https://github.com/user-attachments/assets/b520a43d-bba5-49c8-aef0-e059aad2105d" Width=200 />
 
 &nbsp;
 
