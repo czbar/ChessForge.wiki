@@ -18,10 +18,12 @@ Simply type in the required comment (blue below)
 
 **Games and Exercises Main Line Comments**
 
-Comments entered into the main line of a game or exercise will be inserted by Chess Forge either continuously or on a new line, with optional extra spacing available in the latter case, depending on the setting selected in Application Options under Games and Exercises section (red below). For more information see [Application Options](Application-Options-Dialog)
+Comments entered into the main line of a game or exercise will be inserted by Chess Forge either continuously or on a new line, with optional extra spacing available in the latter case, depending on the setting selected in Application Options under Games and Exercises section (red below):
 
 
 <img src="https://github.com/user-attachments/assets/50125bbf-dba9-4bf7-9ea5-07a73a910a6a" Width=300 />
+
+For more details on working with Chapters see [Games and Exercises section in User's Manual](Application-Options-Dialog#Games-and-Exercises)
 
 &nbsp;
 
