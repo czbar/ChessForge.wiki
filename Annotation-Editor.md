@@ -120,4 +120,4 @@ Populate the required options:
 
 System will delete all comments in the selected `Scope` and `View`. In our example we had 2 comments in Study Tree (orange above) and now we do not have any (orange below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7fd41d64-e89f-42d6-a2c9-9f832cf8f704" Width=900 />
+<img src="https://github.com/user-attachments/assets/73ae09de-4f4b-4c15-8745-6862a5b1abb6" Width=900 />
