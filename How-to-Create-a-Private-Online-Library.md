@@ -74,7 +74,7 @@ In the `Online Libraries` dialog box use the `Add` button (red below):
 
 &nbsp;
 
-In the `Enter Library URL` dialog box, type in the URL where your private workbooks were uploaded (green below)
+In the `Enter Library URL` dialog box, type in the URL where your private workbooks were uploaded (red below)
 
 <img src="https://github.com/user-attachments/assets/f5b48e83-61af-4f77-916a-4e1cb6bac590" Width=400 />
 
