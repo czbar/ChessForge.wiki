@@ -46,7 +46,7 @@ You can insert a reference to a Game/Exercise in the `Study Tree`, `Games` and `
 
 &nbsp;
 
-The `Select Reference Games and/or Exercises` window, listing all games and exercises in all chapters, will open. Find the game or exercise you want to reference and check the box next to it. In our example, we will reference 2 games (green below). When finished, click the `OK` button (red below).
+The `Select Reference Games and/or Exercises` window, listing all games and exercises in all chapters, will open. Find the game or exercise you want to reference and check the box next to it. In our example, we will reference 2 games (green below). When finished, click the `OK` button (red below):
 
 <img src="https://github.com/user-attachments/assets/d3798b6e-dfb7-4627-a4cf-4e3617d553cb" Width=750 />
 
@@ -54,7 +54,7 @@ The `Select Reference Games and/or Exercises` window, listing all games and exer
 
 Back in the `Annotations` dialog box, the system will list references to both games (green below). Click `OK` to close the window (red below):
 
-<img src="https://github.com/user-attachments/assets/3f2df943-551b-4d41-aab1-820245859caf" Width=600 />
+<img src="https://github.com/user-attachments/assets/3f2df943-551b-4d41-aab1-820245859caf" Width=500 />
 
 &nbsp;
 
@@ -74,13 +74,13 @@ This can be useful when ideas relevant to your position in one chapter are alrea
 
 The `Select Chapter References` window, listing all chapters, will open. Highlight the relevant chapter (or use the Ctrl key to select multiple chapters) and click the `OK` button (red below). In our example, we will reference **Chapter 3: Black plays ♞ge7** (blue below):
 
-<img src="https://github.com/user-attachments/assets/0b78d3c5-2f02-4788-bb92-be4ae88141ea" Width=400 />
+<img src="https://github.com/user-attachments/assets/0b78d3c5-2f02-4788-bb92-be4ae88141ea" Width=350 />
 
 &nbsp;
 
 Back in the `Annotations` dialog box, the system lists the reference to Chapter 3 (blue below). Click `OK` to close the window (red below):
 
-<img src="https://github.com/user-attachments/assets/5d96ff95-bb0b-441d-8acc-98a6ca472009" Width=600 />
+<img src="https://github.com/user-attachments/assets/5d96ff95-bb0b-441d-8acc-98a6ca472009" Width=500 />
 
 &nbsp;
 
