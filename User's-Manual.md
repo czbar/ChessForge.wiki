@@ -21,7 +21,6 @@
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Engine and Evaluation Function](Engine-and-Evaluation-Function)
 * [Pasting Engine Lines into View](Paste-Engine-Lines-Dialog)
-* [Connecting Chess Forge to another engine](Connecting-Chess-Forge-to-Engine)
 * [Identical Positions](Identical-Positions)
 * [Cleaning Sidelines and Comments](Cleaning-Sidelines-And-Comments)
 * [Save Diagrams to Image Files](Save-Diagram)
