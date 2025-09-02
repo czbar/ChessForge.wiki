@@ -1,3 +1,38 @@
+## Version 1.13.0
+To Be Released Soon (September 2025)
+
+### New Features
+
+* **Diagrams before Move**
+
+In addition to the ability to insert diagrams immediately after a given move, the user can now insert a diagram **before** move.
+
+For example, when there is a fork with, say, two moves e.g. 15.e4 and 15.c4, the second line continues in the next paragraph while the first in the paragraph after the next one. Therefore, when we insert the diagram after 15.e4, the line immediately under the diagram will be the 15.c4 line rather than Black's response to 15.e4 which is not ideal. It is much better to insert the diagram immediately before the black's response i.e. after all white's alternatives to 15.e4. 
+
+* **Ability to Resize the Main Chessboard**
+
+The main chessboard can now be resized to make it smaller and to widen the window with the study/game/exercise text.
+
+* **Improved Logic for iterating training lines**
+
+The line selection after the user restarts training (via the context menu option `Go to Beginning`) is more intuitive and meets expectation of a typical user. 
+
+* **Ignoring null moves in Training**
+
+Null moves from the source view are no longer shown as alternatives in Training.
+
+* **Context Menus**
+
+Implemented context menus in all main views.
+
+* **Comments in `Guess the Move`**
+
+Comments from the Exercise will now be shown when the user makes their move in the `Guess the Move` solving mode.
+
+* **Hyperlinks in Preamble**
+
+A URL entered in a preamble is now detected and converted into a hyperlink (same way as it has been already in the comments).
+
 ## Version 1.12.4
 June 2025
 
