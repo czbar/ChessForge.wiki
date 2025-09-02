@@ -17,6 +17,8 @@ With this new option the user can insert a diagram **before** 26.Nc2!! showing t
 
 The main chessboard can now be resized to make it smaller and to widen the window with the study/game/exercise text.
 
+<img width="382" height="269" alt="image" src="https://github.com/user-attachments/assets/8a838b6c-abe6-4a61-9767-d59ce8c58250" />
+
 * **Improved Logic for iterating training lines**
 
 The line selection after the user restarts training (via the context menu option `Go to Beginning`) is more intuitive and meets expectation of a typical user. 
