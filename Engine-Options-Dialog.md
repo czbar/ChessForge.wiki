@@ -1,6 +1,6 @@
 This dialog can be opened from `Main Menu` or by using the `Engine Options` button from the `Application Options`:
 
-<img src="https://github.com/user-attachments/assets/84bcdf70-933b-4e4e-b816-e150173d9449" Width=150 />     
+<img src="https://github.com/user-attachments/assets/84bcdf70-933b-4e4e-b816-e150173d9449" Width=200 />     
 
 <img src="https://github.com/user-attachments/assets/23a15f96-e7c0-4662-811b-6c483c7d4d0a" Width=300 />
 
