@@ -1,6 +1,6 @@
 To open Application Option select `View > Application Options` (red below):
 
-<img src="https://github.com/user-attachments/assets/bb05f939-e361-453e-a52f-cda0f9351fd9" Width=250 />
+<img src="https://github.com/user-attachments/assets/bb05f939-e361-453e-a52f-cda0f9351fd9" Width=200 />
 
 &nbsp;
 
