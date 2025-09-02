@@ -74,7 +74,7 @@ This can be useful when ideas relevant to your position in one chapter are alrea
 
 The `Select Chapter References` window, listing all chapters, will open. Highlight the relevant chapter (or use the Ctrl key to select multiple chapters) and click the `OK` button (red below). In our example, we will reference **Chapter 3: Black plays ♞ge7** (blue below):
 
-<img src="https://github.com/user-attachments/assets/2cc6590b-ca29-4ece-a273-cbf688d6661f" Width=400 />
+<img src="https://github.com/user-attachments/assets/0b78d3c5-2f02-4788-bb92-be4ae88141ea" Width=400 />
 
 &nbsp;
 
