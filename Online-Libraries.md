@@ -45,7 +45,7 @@ and then press the `Open` button in the Public section (red below):
 
 ## Private Library
 
-Users can create their own libraries, referred to as Private. For more information on how to set up a `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is set up, you can open its content page using the `Online Library - Private` option from the `File` menu or the `Online Libraries` option from the `View` menu (green below). Note that if multiple private libraries exist, the system will open the most recently used one.
+Users can create their own libraries, referred to as Private. For more information on how to set up a `Private Library` see [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library). Once the private library is set up, you can open its content page using the `Online Library - Private` option from the `File` menu or the `Online Libraries` option from the `View` menu (green below). Note that if multiple private libraries exist, the `File `menu option will open the most recently used one.
 
 <img src="https://github.com/user-attachments/assets/bdb8d311-ef89-44fb-8697-c56b7a55f18f" Width=300 />
 <img src="https://github.com/user-attachments/assets/83cc799e-aaec-4e67-9912-bf47b2cccf20" Width=250 />
