@@ -102,7 +102,7 @@ If the editor is invoked while editing an exercise, you can enter a numeric valu
 
 You can delete a specific comment by opening the Annotation Editor and removing it directly. Alternatively, you can run the Clear Lines and Comments function (red below), which gives you more flexibility by allowing multiple comments to be deleted at once.
 
-<img src="https://github.com/user-attachments/assets/fc7221dd-c6cf-4909-aa5f-3f5b7b07a8ac" Width=900 />
+<img src="https://github.com/user-attachments/assets/699031bc-3bb6-438b-a7e1-63a97fc762cc" Width=900 />
 
 &nbsp;
 
@@ -114,7 +114,7 @@ Populate the required options:
 
 **Views to Apply to** - select whether you want to delete comments in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
 
-<img src="https://github.com/user-attachments/assets/553499d3-69c8-4063-b2fc-029e3fa8ae8d" Width=400 />
+<img src="https://github.com/user-attachments/assets/553499d3-69c8-4063-b2fc-029e3fa8ae8d" Width=300 />
 
 &nbsp;
 
