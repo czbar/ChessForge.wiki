@@ -60,7 +60,7 @@ Back in the `Annotations` dialog box, the system will list references to both ga
 
 Back in the relevant view system inserted a link to both games (red below):
 
-<img src="https://github.com/user-attachments/assets/741b6f3d-7451-43df-8df6-69d3afab606d" Width=600 />
+<img src="https://github.com/user-attachments/assets/741b6f3d-7451-43df-8df6-69d3afab606d" Width=500 />
 
 
 ## Chapter References
