@@ -86,7 +86,7 @@ Back in the `Annotations` dialog box, the system lists the reference to Chapter 
 
 The reference to Chapter 3 has been inserted in the `Study` (red below). You can click on the reference to navigate to the linked Chapter.
 
-<img src="https://github.com/user-attachments/assets/c89c183a-dd61-46a6-8ae9-fe99f843aaaf" Width=900 />
+<img src="https://github.com/user-attachments/assets/a3d9dae9-e1c7-4f88-93c1-86a4a41604a4" Width=900 />
 
 &nbsp;
 
