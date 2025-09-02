@@ -12,7 +12,7 @@ In our example, Leela Engine files are saved in **C:\Leela**
 
 It can be done using `View > Analysis Engine` menu or the ellipsis button in `Engine Executable` field of the `Engine Options` dialog box (red below):
 
-<img src="https://github.com/user-attachments/assets/6b2d6eb5-4fde-4c59-bb5f-0b5de7caa4cf" Width=200 />
+<img src="https://github.com/user-attachments/assets/cb48440e-41ae-45f8-b9f5-44addeab74e4" Width=200 />
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/6718319a-c6b5-4f72-a4a2-ca643d8f91ee" Width=500 />
 
