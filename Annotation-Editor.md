@@ -58,11 +58,7 @@ Back in the `Annotations` dialog box, the system will list references to both ga
 
 &nbsp;
 
-Back in the relevant view system inserted a link to both games (red below):
-
-<img src="https://github.com/user-attachments/assets/741b6f3d-7451-43df-8df6-69d3afab606d" Width=500 />
-
-References to both games have been inserted in the Study (red below):
+References to both games have been inserted in the Study (red below). You can click on the reference to navigate to the linked game.
 
 <img src="https://github.com/user-attachments/assets/c89c183a-dd61-46a6-8ae9-fe99f843aaaf" Width=900 />
 
@@ -70,6 +66,29 @@ References to both games have been inserted in the Study (red below):
 
 ## Chapter References
 
+This can be useful when ideas relevant to your position in one chapter are already described in a different chapter. In such a case, in the `Annotations` dialog box for your position, click anywhere in the Chapter References section (blue below):
+
+<img src="https://github.com/user-attachments/assets/ae10be58-d1d0-48f2-9829-ea898cb32e32" Width=500 />
+
+&nbsp;
+
+The `Select Chapter References` window, listing all chapters, will open. Highlight the relevant chapter (or use the Ctrl key to select multiple chapters) and click the `OK` button (red below). In our example, we will reference **Chapter 3: Black plays ♞ge7** (blue below):
+
+<img src="https://github.com/user-attachments/assets/2cc6590b-ca29-4ece-a273-cbf688d6661f" Width=400 />
+
+&nbsp;
+
+Back in the `Annotations` dialog box, the system lists the reference to Chapter 3 (blue below). Click `OK` to close the window (red below):
+
+<img src="https://github.com/user-attachments/assets/5d96ff95-bb0b-441d-8acc-98a6ca472009" Width=600 />
+
+&nbsp;
+
+The reference to Chapter 3 has been inserted in the `Study` (red below). You can click on the reference to navigate to the linked Chapter.
+
+<img src="https://github.com/user-attachments/assets/c89c183a-dd61-46a6-8ae9-fe99f843aaaf" Width=900 />
+
+&nbsp;
 
 ## Quiz Points
 
