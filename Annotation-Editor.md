@@ -62,6 +62,11 @@ Back in the relevant view system inserted a link to both games (red below):
 
 <img src="https://github.com/user-attachments/assets/741b6f3d-7451-43df-8df6-69d3afab606d" Width=500 />
 
+References to both games have been inserted in the Study (red below):
+
+<img src="https://github.com/user-attachments/assets/c89c183a-dd61-46a6-8ae9-fe99f843aaaf" Width=900 />
+
+&nbsp;
 
 ## Chapter References
 
