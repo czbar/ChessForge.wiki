@@ -7,7 +7,11 @@ To Be Released Soon (September 2025)
 
 In addition to the ability to insert diagrams immediately after a given move, the user can now insert a diagram **before** move.
 
-For example, when there is a fork with, say, two moves e.g. 15.e4 and 15.c4, the second line continues in the next paragraph while the first in the paragraph after the next one. Therefore, when we insert the diagram after 15.e4, the line immediately under the diagram will be the 15.c4 line rather than Black's response to 15.e4 which is not ideal. It is much better to insert the diagram immediately before the black's response i.e. after all white's alternatives to 15.e4. 
+<img width="459" height="251" alt="image" src="https://github.com/user-attachments/assets/4f01fd37-ac52-4998-8ac8-9ff5b4eaa45c" />
+
+As an example, in the screenshot below we want to insert a diagram with the position after 25...Bh5?! However, if we use the option to insert the diagram after this move, we would have it shown before the move 25...Bxd4! which is not ideal.
+
+With this new option the user can insert a diagram **before** 26.Nc2!! showing the position after 25...Bh5?! which is exactly what we want.
 
 * **Ability to Resize the Main Chessboard**
 
