@@ -100,32 +100,22 @@ If the editor is invoked while editing an exercise, you can enter a numeric valu
 
 # Deleting Comments
 
-To delete comments entered via Annotation Editor run `Delete Comments` function (red below):
+You can delete a specific comment by opening the Annotation Editor and removing it directly. Alternatively, you can run the Clear Lines and Comments function (red below), which gives you more flexibility by allowing multiple comments to be deleted at once.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8d8564c6-3fc0-4acb-b1fe-96f8e9227d1b" Width=900 />
+<img src="https://github.com/user-attachments/assets/fc7221dd-c6cf-4909-aa5f-3f5b7b07a8ac" Width=900 />
 
 &nbsp;
 
 Populate the required options:
 
-**Current View** - if selected, the system will be deleting all comments in the current view. For example, if we run Delete Comments while viewing Game 1 the system will delete all comments in that game (green below)
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/4059d02f-7763-41b7-88d2-a5e8f62170dd" Width=400 />
+<img src="https://github.com/user-attachments/assets/97fbdf1e-93fa-4571-84f5-23950edd2879" Width=400 />
 
 &nbsp;
 
-**Current Chapter** - if selected, the system will be deleting all comments in the current chapter. User can decide if comments are to be deleted only in chapter study, all chapter games or all chapter exercises (blue below):
+**Items to Delete** - select Comments to delete comments
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/dae3141e-87fb-4c2b-96ff-b6127e90f0cc" Width=400 />
+**Scope** - to delete comments in the study, game, or exercise you are currently working on, select Current View. To delete comments in the current chapter or in the entire workbook, select the corresponding option
 
-&nbsp;
-
-**Entire Workbook** - if selected, the system will be deleting all comments in the workbook. User can decide if comments are to be deleted only in all studies, all games or all exercises (purple below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6f3ac88d-8773-4e13-9148-af8eca9b7ba0" Width=400 />
-
-&nbsp;
-
-System will delete all comments in the selected `Scope` and `Item Type`. In our example we had 2 comments in Game 9 (orange above) and now we do not have any (orange below):
+System will delete all comments in the selected `Scope` and `View`. In our example we had 2 comments in Study Tree (orange above) and now we do not have any (orange below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/7fd41d64-e89f-42d6-a2c9-9f832cf8f704" Width=900 />
