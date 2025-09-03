@@ -24,9 +24,9 @@ You can also use a Annotation shortcuts by highlighting a move (red below) and c
 
 ## Free text comment
 
-Simply type in the required comment (blue below)
+You can enter a free-text comment either after or before a specific move. Most often comments are added after the move, summarizing what has happened so far and outlining the general plan (red below), for example: ‘White is fully developed and ready to push in the center.’ In some cases, though, it is clearer to place a note before the move to highlight a critical moment (blue below), for example: ‘Now comes the thematic break’, after which the move itself follows. (blue below)
 
-<img src="https://github.com/user-attachments/assets/543dcb38-796b-43d2-91de-7d0028a1c2c4" Width=500 />
+<img src="https://github.com/user-attachments/assets/a4e99ae3-14b5-405b-870a-fede3490bfa7" Width=500 />
 
 &nbsp;
 
