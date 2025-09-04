@@ -22,13 +22,14 @@ You can copy the engine lines into study, game or exercise. Select the relevant 
 &nbsp;
 
 Select the lines you want to copy using the tick boxes on the left-hand side (purple above), then press the `OK` button (orange above)
-The lines will be pasted (added as variation) to the view. Each line will be prefixed with the name of the engine that is being used.  
-
+The lines will be pasted (added as variation) to the view (green below). Each line will be prefixed with the name of the engine that is being used.  
 &nbsp;
 
 <img src="https://github.com/user-attachments/assets/8668b0eb-d0de-47f4-ab38-dbd0e5aa6f87" Width=600 />
    
 Note that a double click, instead of a right-click will immediately paste the top engine line, skipping the line selection dialog.
+
+&nbsp;
 
 ## Evaluation
 
