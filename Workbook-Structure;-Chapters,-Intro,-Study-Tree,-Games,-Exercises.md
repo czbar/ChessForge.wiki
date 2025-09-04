@@ -1,4 +1,4 @@
-Workbook is the topmost entity in the Chess Forge's data hierarchy. It is stored as a single file (see [Chess Forge File Format](Chess-Forge-File-Format)).
+Workbook is the topmost entity in the Chess Forge's data hierarchy. It is stored as a single file (see [Chess Forge File Format](Chess-Forge-File-Format)) and is effectively the document you are working on.
 
 Chess Forge operates on one Workbook at a time.
 
