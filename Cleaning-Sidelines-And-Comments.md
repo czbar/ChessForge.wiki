@@ -23,5 +23,5 @@ In the example above, we selected all types of items and chose to only apply the
 
 &nbsp;
 
-![image](https://github.com/user-attachments/assets/34b9ba10-7442-46c1-b866-33a6df832e10)
+<img src="https://github.com/user-attachments/assets/9aa88b3a-65a0-44ec-8fed-3b34bcfee504" Width=400 />
  
