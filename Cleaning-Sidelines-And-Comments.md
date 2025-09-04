@@ -22,6 +22,5 @@ Populate the required options:
 In the example above, we selected all types of items and chose to only apply the action to the current view which was our game. The result is shown in the picture below. 
 
 &nbsp;
-
-<img src="https://github.com/user-attachments/assets/9aa88b3a-65a0-44ec-8fed-3b34bcfee504" Width=400 />
+<img src="https://github.com/user-attachments/assets/9aa88b3a-65a0-44ec-8fed-3b34bcfee504" Width=500 />
  
