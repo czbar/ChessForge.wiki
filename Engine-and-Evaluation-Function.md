@@ -15,22 +15,20 @@ The engine returns a number of top lines for the side on the move (green above) 
 
 ### Paste Engine Lines Dialog
 
-You can copy the engine lines into study, game or exercise. Select the relevant position and right-clicking over the Engine Lines window to open the `Paste Engine Lines` dialog box:
+You can copy the engine lines into study, game or exercise. Select the relevant position (red below) and right-click over the Engine Lines window (green below) to open the `Paste Engine Lines` dialog box (blue below):
 
-<img src="https://github.com/user-attachments/assets/17ade122-fd2f-42e4-97b3-de5b8fa4eb55" Width=800 />
+<img src="https://github.com/user-attachments/assets/11d7f74d-4d8a-44fe-964d-6460551c272a" Width=800 />
 
 &nbsp;
 
-Select the lines you want to copy using the tick boxes on the left-hand side (red above), then press the `OK` button (green above)
+Select the lines you want to copy using the tick boxes on the left-hand side (purple above), then press the `OK` button (orange above)
 The lines will be pasted (added as variation) to the view. Each line will be prefixed with the name of the engine that is being used.  
 
-Note that a double click, instead of a right-click will immediately paste the top engine line, skipping the line selection dialog.
-
 &nbsp;
 
-<img src="https://github.com/user-attachments/assets/751c3b74-53db-4e9f-8ffc-3b326f1bd584" Width=600 />
+<img src="https://github.com/user-attachments/assets/8668b0eb-d0de-47f4-ab38-dbd0e5aa6f87" Width=600 />
    
-
+Note that a double click, instead of a right-click will immediately paste the top engine line, skipping the line selection dialog.
 
 ## Evaluation
 
