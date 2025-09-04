@@ -8,9 +8,9 @@
 * [Analysis Engine](Analysis-Engine)
 * [Chessboard Colors](Chessboard-Selection-Dialog)
 ## Workbooks
+* [Workbook Structure: Chapters, Intro, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Intro,-Study-Tree,-Games,-Exercises)
 * [Workbook Options](Workbook-Options)
 * [Opening a Workbook](Opening-a-Workbook)
-* [Workbook Structure: Chapters, Intro, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Intro,-Study-Tree,-Games,-Exercises)
 * [Online Libraries](Online-Libraries)
 * [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library)
 ## Main Views
