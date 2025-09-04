@@ -8,7 +8,7 @@ In the Study, Games and Exercises views, you can turn on the engine analysis by 
 
 The engine returns a number of top lines for the side on the move (green above) as specified in `Engine Options` dialog (green below). It also displays the `Evaluation Bar` (dark blue above), a visual representation of the position's evaluation. In the corner of the side with an advantage, the numeric representation of the evaluation rounded to one decimal place is also shown (light blue above). In our example, Black is on the move and the best continuation results in -0.68 (slight advantage for Black) so the system displays 0.7 on the top of the evaluation bar (representing Black's side).
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/84f315d2-5595-4804-a645-091b27e101c8" Width=500 />
+<img src="https://github.com/user-attachments/assets/1eb762ef-8486-40fe-9a4e-2e35773a4c47" Width=500 />
 
 &nbsp;
 
