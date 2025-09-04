@@ -12,11 +12,11 @@ However, you just want the text of the game without any comments or move attribu
 
 Populate the required options:
 
-**Items to Delete** - select items you want to delete, such as comments, references or diagrams.
+* **Items to Delete** - select items you want to delete, such as comments, references or diagrams.
 
-**Scope** - to delete items in the study, game, or exercise you are currently working on, select Current View. To delete comments in the current chapter or in the entire workbook, select the corresponding option (blue below)
+* **Scope** - to delete items in the study, game, or exercise you are currently working on, select Current View. To delete comments in the current chapter or in the entire workbook, select the corresponding option (blue below)
 
-**Views to Apply to** - select whether you want to delete items in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
+* **Views to Apply to** - select whether you want to delete items in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
 
 
 In the example above, we selected all types of items and chose to only apply the action to the current view which was our game. The result is shown in the picture below. 
