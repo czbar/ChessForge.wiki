@@ -14,4 +14,4 @@ If a current position is in the ending stage with up to 7 pieces on the board, t
 * DTZ - Depth to Zeroing representing the number of moves till a Pawn is pushed or a capture is made
 * DTM - Depth to Mate representing the number of moves to Mate
 
-<img src="https://user-images.githubusercontent.com/110824781/216210139-b30a73dd-3a2d-45b7-8bd6-34670acd77f3.png" Width=900 />
+<img src="https://github.com/user-attachments/assets/ed3ac047-57da-43c9-b5e8-57284af38ec7" Width=900 />
