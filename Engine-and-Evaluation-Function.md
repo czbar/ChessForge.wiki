@@ -34,15 +34,25 @@ Note that a double click, instead of a right-click will immediately paste the to
 
 ### Recording Evaluation
 
-In any position selected in the Study or Games view (red below), you can choose from the Right Click Menu functions to `Evaluate Position` (green below) or `Evaluate Line` (blue below).
+In any position selected in the Study, Games or Exercise view (red below), you can choose from the Right Click Menu two functions:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/4b73c9ee-352b-4d15-af54-601d305b5d12" Width=1000 />
+<img src="https://github.com/user-attachments/assets/6c59738c-69e8-4e97-b8c1-d28f6c06893d" Width=1000 />
 
 &nbsp;
 
-This will populate the `Ev` column of the Scoresheet for the current move (green below) or, in the case of the line evaluation, for all moves starting from the current one (blue below):
+## Evaluate Position
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1ae055fa-4911-422d-8dba-958a61c56426" Width=600 />
+`Evaluation Position` will populate the `Ev` column of the Scoresheet for the current move (green below):
+
+<img src="https://github.com/user-attachments/assets/f96bc3bd-280e-44fe-819c-fd2af7dd35fd" Width=600 />
+
+&nbsp;
+
+## Evaluate Line
+
+`Evaluation Line` will populate the `Ev` column for all moves starting from the current one (blue below):
+
+<img src="https://github.com/user-attachments/assets/cad44044-5f34-44bd-93e5-156769f96a9c" Width=600 />
 
 &nbsp;
 
