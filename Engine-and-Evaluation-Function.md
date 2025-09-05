@@ -40,13 +40,13 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 ### Evaluate Position
 
-`Evaluation Position` will populate the `Ev` column of the Scoresheet for the current move (green below):
+`Evaluation Position` (green above) will populate the `Ev` column of the Scoresheet for the current move (green below):
 
 <img src="https://github.com/user-attachments/assets/8be51ffe-b40f-4884-8206-d74367ac0cbd" Width=250 />
 
 ### Evaluate Line
 
-`Evaluation Line` will populate the `Ev` column for all moves starting from the current one (blue below):
+`Evaluation Line` (blue above) will populate the `Ev` column for all moves starting from the current one (blue below):
 
 <img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=250 />
 
@@ -54,13 +54,13 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 In Game view only, if any evaluated move significantly worsens the position for the side to move, the system will flag it as a mistake `?` or blunder using `??` (red below), and indicate the best move in that position (green below):
 
-<img src="https://github.com/user-attachments/assets/85c73511-6b9a-4e08-9303-9753239b4a40" Width=800 />
+<img src="https://github.com/user-attachments/assets/85c73511-6b9a-4e08-9303-9753239b4a40" Width=500 />
 
 &nbsp;
 
 The thresholds for bad move are set up in View menu under Bad Move Detection option (red below):
 
-<img src="https://github.com/user-attachments/assets/b0bdebec-d804-4d92-9b26-d09f1d36af44" Width=800 />
+<img src="https://github.com/user-attachments/assets/b0bdebec-d804-4d92-9b26-d09f1d36af44" Width=250 />
 
 
 
