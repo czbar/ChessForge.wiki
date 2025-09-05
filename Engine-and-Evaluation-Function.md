@@ -60,21 +60,20 @@ In Game view only, if any evaluated move significantly worsens the position for 
 
 The thresholds for bad move are set up in View menu under Bad Move Detection option (red below):
 
-<img src="https://github.com/user-attachments/assets/b0bdebec-d804-4d92-9b26-d09f1d36af44" Width=250 />
+<img src="https://github.com/user-attachments/assets/b0bdebec-d804-4d92-9b26-d09f1d36af44" Width=200 />
+<img src="https://github.com/user-attachments/assets/3a1c3e44-b55a-42d9-b47a-1efb563d9ff1" Width=300 />
 
 &nbsp;
 
 Populate the relevant options:
 
-<img src="https://github.com/user-attachments/assets/3a1c3e44-b55a-42d9-b47a-1efb563d9ff1" Width=250 />
+**Blunder (red above):**
+* Evaluation Drop - the threshold for an evaluation drop. For example, if Black is to move and the evaluation changes from +2 to +5 after their move, that is a change of 300 centipwans. If the `Evaluation Drop` is set to 300, the system will flag the move as a blunder
+* No Detection Beyond - a blunder will not be identified if the position is already clearly won or lost, since even suboptimal moves can still lead to an easy win or unavoidable loss.
 
-* Blunder:
-> * Evaluation Drop - the threshold for an evaluation drop. For example, if Black is to move and the evaluation changes from +2 to +5 after their move, that is a change of 300 centipwans. If the `Evaluation Drop` is set to 300, the system will flag the move as a blunder
-> * No Detection Beyond - a blunder will not be identified if the position is already clearly won or lost, since even suboptimal moves can still lead to an easy win or unavoidable loss.
-
-* Mistake:
-> * Evaluation Drop - the threshold for an evaluation drop. For example, if Black is to move and the evaluation changes from +2 to +3.5 after their move, that is a change of 150 centipwans. If the `Evaluation Drop` is set to 150, the system will flag the move as a mistake
-> * No Detection Beyond - a mistake will not be identified if the position is already clearly won or lost, since even suboptimal moves can still lead to an easy win or unavoidable loss.
+**Mistake (green above):**
+* Evaluation Drop - the threshold for an evaluation drop. For example, if Black is to move and the evaluation changes from +2 to +3.5 after their move, that is a change of 150 centipwans. If the `Evaluation Drop` is set to 150, the system will flag the move as a mistake
+* No Detection Beyond - a mistake will not be identified if the position is already clearly won or lost, since even suboptimal moves can still lead to an easy win or unavoidable loss.
 
 
 
