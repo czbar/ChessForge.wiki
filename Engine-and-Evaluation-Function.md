@@ -32,15 +32,13 @@ Note that a double click, instead of a right-click will immediately paste the to
 
 ## Evaluation
 
-### Recording Evaluation
-
 In any position selected in the Study, Games or Exercise view (red below), you can choose from the Right Click Menu two functions:
 
 <img src="https://github.com/user-attachments/assets/6c59738c-69e8-4e97-b8c1-d28f6c06893d" Width=1000 />
 
 &nbsp;
 
-## Evaluate Position
+# Evaluate Position
 
 `Evaluation Position` will populate the `Ev` column of the Scoresheet for the current move (green below):
 
@@ -48,13 +46,15 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 &nbsp;
 
-## Evaluate Line
+# Evaluate Line
 
 `Evaluation Line` will populate the `Ev` column for all moves starting from the current one (blue below):
 
 <img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=300 />
 
 &nbsp;
+
+# Blunder
 
 If any of the evaluated moves in the game significantly worsened the position for the side on the move, the system will flag that move as a blunder with 2 red question marks (red below). This is only available in Game view. For the details on how to set up the thresholds for blunders see [Blunder Detection](Blunder-Detection):
 
