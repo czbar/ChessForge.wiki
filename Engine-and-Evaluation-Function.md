@@ -50,13 +50,19 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 <img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=250 />
 
-### Blunder
+### Bad Move Detection
 
-If any of the evaluated moves in the game significantly worsened the position for the side on the move, the system will flag that move as a blunder with 2 red question marks (red below). This is only available in Game view. For the details on how to set up the thresholds for blunders see [Blunder Detection](Blunder-Detection):
+In Game view only, if any evaluated move significantly worsens the position for the side to move, the system will flag it as a mistake `?` or blunder using `??` (red below), and indicate the best move in that position (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/b3e09ca8-d7ee-4ddd-8914-4d24d5632c11" Width=800 />
+<img src="https://github.com/user-attachments/assets/85c73511-6b9a-4e08-9303-9753239b4a40" Width=800 />
 
 &nbsp;
+
+The thresholds for bad move are set up in View menu under Bad Move Detection option (red below):
+
+<img src="https://github.com/user-attachments/assets/b0bdebec-d804-4d92-9b26-d09f1d36af44" Width=800 />
+
+
 
 In the Exercises view (green below) position evaluation is also available but only in the `Engine Lines` box (orange below) after turning the `Engine` on (red below):
 
