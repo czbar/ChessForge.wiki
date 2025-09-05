@@ -44,7 +44,7 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 `Evaluation Position` will populate the `Ev` column of the Scoresheet for the current move (green below):
 
-<img src="https://github.com/user-attachments/assets/f96bc3bd-280e-44fe-819c-fd2af7dd35fd" Width=600 />
+<img src="https://github.com/user-attachments/assets/f96bc3bd-280e-44fe-819c-fd2af7dd35fd" Width=300 />
 
 &nbsp;
 
@@ -52,7 +52,7 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 `Evaluation Line` will populate the `Ev` column for all moves starting from the current one (blue below):
 
-<img src="https://github.com/user-attachments/assets/cad44044-5f34-44bd-93e5-156769f96a9c" Width=600 />
+<img src="https://github.com/user-attachments/assets/cad44044-5f34-44bd-93e5-156769f96a9c" Width=300 />
 
 &nbsp;
 
