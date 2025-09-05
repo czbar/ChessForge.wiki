@@ -38,23 +38,19 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 &nbsp;
 
-# Evaluate Position
+### Evaluate Position
 
 `Evaluation Position` will populate the `Ev` column of the Scoresheet for the current move (green below):
 
-<img src="https://github.com/user-attachments/assets/8be51ffe-b40f-4884-8206-d74367ac0cbd" Width=200 />
+<img src="https://github.com/user-attachments/assets/8be51ffe-b40f-4884-8206-d74367ac0cbd" Width=250 />
 
-&nbsp;
-
-# Evaluate Line
+### Evaluate Line
 
 `Evaluation Line` will populate the `Ev` column for all moves starting from the current one (blue below):
 
-<img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=200 />
+<img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=250 />
 
-&nbsp;
-
-# Blunder
+### Blunder
 
 If any of the evaluated moves in the game significantly worsened the position for the side on the move, the system will flag that move as a blunder with 2 red question marks (red below). This is only available in Game view. For the details on how to set up the thresholds for blunders see [Blunder Detection](Blunder-Detection):
 
