@@ -34,7 +34,7 @@ Note that a double click, instead of a right-click will immediately paste the to
 
 In any position selected in the Study, Games or Exercise view (red below), you can choose from the Right Click Menu two functions (green and blue below). Note that in the Exercise view, the evaluation will be hidden when the user enters any solving mode.
 
-<img src="https://github.com/user-attachments/assets/6c59738c-69e8-4e97-b8c1-d28f6c06893d" Width=800 />
+<img src="https://github.com/user-attachments/assets/e65f8ce2-fcd2-4372-a1cd-b322795d1971" Width=800 />
 
 &nbsp;
 
