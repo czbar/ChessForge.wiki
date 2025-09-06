@@ -102,7 +102,7 @@ If the editor is invoked while editing an exercise, you can enter a numeric valu
 
 You can delete a specific annotation by opening the Annotation Editor and removing it directly. Alternatively, you can run the Clear Lines and Comments function (red below), which gives you more flexibility by allowing multiple annotations to be deleted at once.
 
-<img src="https://github.com/user-attachments/assets/8dda8b4f-2d17-439f-beef-9739c82391fe" Width=900 />
+<img src="https://github.com/user-attachments/assets/d59782c9-9050-4ee2-be69-3987d87b67ac" Width=900 />
 
 &nbsp;
 
