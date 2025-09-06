@@ -16,28 +16,28 @@ In our example, a position was analysed with multiple continuations in Chapter 8
 
 The system will insert main line from identical position in chapter 8 (orange below):
 
-<img src="https://github.com/user-attachments/assets/5a3ede27-b081-43de-9fed-a1d432e04d3e" Width=800 />
+<img src="https://github.com/user-attachments/assets/5a3ede27-b081-43de-9fed-a1d432e04d3e" Width=600 />
 &nbsp;
 
 * **Copy all continuations from that position in Chapter 8 to Chapter 13**
 
 The system will insert all lines from identical position in chapter 8 (yellow below):
 
-<img src="https://github.com/user-attachments/assets/a06c34dd-3e6e-4751-859b-6fa4a7c4599a" Width=800 />
+<img src="https://github.com/user-attachments/assets/a06c34dd-3e6e-4751-859b-6fa4a7c4599a" Width=600 />
 &nbsp;
 
 * **Open Chapter 8 **
 
 The system will open identical position in Chapter 8 (red below):
 
-<img src="https://github.com/user-attachments/assets/82c6e46b-ef0e-4101-8f12-28f6e504f3bb" Width=800 />
+<img src="https://github.com/user-attachments/assets/82c6e46b-ef0e-4101-8f12-28f6e504f3bb" Width=600 />
 &nbsp;
 
 * **Insert an annotation with a Reference to Chapter 8**
 
 Open Annotation editor and populate it as below. For more information on using Annotations see [Chapter References section in Annotation Editor](Annotation-Editor#Chapter-References):
 
-<img src="https://github.com/user-attachments/assets/e7a2825e-d55c-4c17-adec-1639a08a3113" Width=800 />
+<img src="https://github.com/user-attachments/assets/e7a2825e-d55c-4c17-adec-1639a08a3113" Width=600 />
 &nbsp;
 
 
