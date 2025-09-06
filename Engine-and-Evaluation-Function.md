@@ -52,13 +52,13 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 ### Bad Move Detection
 
-In Game view only, if any evaluated move significantly worsens the position for the side to move, the system will flag it as a mistake `?` or blunder using `??` (red below), and indicate the best move in that position (green below):
+In Game view only, if any evaluated move in the main line significantly worsens the position for the side to move, the system will flag it as a mistake `?` or blunder using `??` (red below), and indicate the best move in that position (green below):
 
 <img src="https://github.com/user-attachments/assets/85c73511-6b9a-4e08-9303-9753239b4a40" Width=500 />
 
 &nbsp;
 
-The thresholds for bad move are set up in View menu under Bad Move Detection option (red below):
+The thresholds for bad moves are set up in the `View `menu under `Bad Move Detection` option (red below):
 
 <img src="https://github.com/user-attachments/assets/b0bdebec-d804-4d92-9b26-d09f1d36af44" Width=200 />
 <img src="https://github.com/user-attachments/assets/3a1c3e44-b55a-42d9-b47a-1efb563d9ff1" Width=300 />
