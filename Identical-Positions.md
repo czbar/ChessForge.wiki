@@ -1,4 +1,51 @@
-It is often useful to determine if a given position occurred elsewhere in the Workbook. Press `F3` or right click on a move and select `Find Identical Positions` from the menu. If any positions identical to the current position are found, Chess Forge will open a Window with the statistics (red below) and list of those duplicates:
+It is often useful to determine if a given position has already occurred elsewhere in the Workbook. If it has, Chess Forge can show you exactly where, so you don’t need to duplicate your work. Simply, select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below).
+
+<img src="https://github.com/user-attachments/assets/5a7419f7-3879-4f35-9798-58592e59d3ab" Width=800 />
+&nbsp;
+
+If any identical positions are found, Chess Forge will open a window with the statistics (red below) and a list of those duplicates (pink below):
+
+<img src="https://github.com/user-attachments/assets/e8e2ef8b-4a23-4470-b9bd-f32125984c55" Width=800 />
+&nbsp;
+
+In our example, a position was analysed with multiple continuations in Chapter 8, and in Chapter 13 (purple above) the play transposes into the very same position. Instead of redoing the analysis, you can use `Find Identical Positions` function to locate the identical position in Chapter 8 (purple above) and then choose to:
+
+* **Copy the main continuation from that position in Chapter 8 to Chapter 13 (orange above)**
+
+The system will insert main line from identical position in chapter 8 (orange below):
+
+<img src="https://github.com/user-attachments/assets/5a3ede27-b081-43de-9fed-a1d432e04d3e" Width=800 />
+&nbsp;
+
+* **Copy all continuations from that position in Chapter 8 to Chapter 13**
+
+The system will insert all lines from identical position in chapter 8 (yellow below):
+
+<img src="https://github.com/user-attachments/assets/a06c34dd-3e6e-4751-859b-6fa4a7c4599a" Width=800 />
+&nbsp;
+
+* **Open Chapter 8 **
+
+The system will open identical position in Chapter 8 (red below):
+
+<img src="https://github.com/user-attachments/assets/82c6e46b-ef0e-4101-8f12-28f6e504f3bb" Width=800 />
+&nbsp;
+
+* **Insert an annotation with a Reference to Chapter 8**
+
+Open Annotation editor and populate it as below. For more information on using Annotations see [Chapter References section in Annotation Editor](Annotation-Editor#Chapter-References):
+
+<img src="https://github.com/user-attachments/assets/e7a2825e-d55c-4c17-adec-1639a08a3113" Width=800 />
+&nbsp;
+
+
+
+
+The system will insert all lines from identical position in chapter 8 (yellow below):
+
+, so that if you later encounter the position while working through Chapter 13, you can simply follow the link to Chapter 8 and view all the continuations there.
+
+Press F3 or right-click on a move and select Find Identical Positions from the menu. If any identical positions are found, Chess Forge will open a window with the statistics (red below) and a list of those duplicates.
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/16192fbf-adf1-4cde-8e7b-0e51a5039ffb" Width=800 />
 
