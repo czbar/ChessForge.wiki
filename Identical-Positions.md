@@ -12,7 +12,7 @@ If any identical positions are found, Chess Forge will open a window with the st
 
 In our example, a position was analysed with multiple continuations in Chapter 8, and in Chapter 13 (purple above) the play transposes into the very same position. Instead of redoing the analysis, you can use `Find Identical Positions` function to locate the identical position in Chapter 8 (green above) and then choose to:
 
-* **Copy the main continuation from that position in Chapter 8 to Chapter 13 (orange above)**
+## Copy the main continuation from that position in Chapter 8 to Chapter 13 (orange above)
 
 The system will insert main line from identical position in Chapter 8 to Chapter 13 (orange below):
 
@@ -20,7 +20,7 @@ The system will insert main line from identical position in Chapter 8 to Chapter
 
 &nbsp;
 
-* **Copy all continuations from that position in Chapter 8 to Chapter 13**
+## Copy all continuations from that position in Chapter 8 to Chapter 13
 
 The system will insert all lines from identical position in Chapter 8 to Chapter 13 (yellow below):
 
@@ -28,7 +28,7 @@ The system will insert all lines from identical position in Chapter 8 to Chapter
 
 &nbsp;
 
-* **Open Chapter 8 **
+## Open Chapter 8
 
 The system will open identical position in Chapter 8 (red below):
 
@@ -36,7 +36,7 @@ The system will open identical position in Chapter 8 (red below):
 
 &nbsp;
 
-* **Insert an annotation with a Reference to Chapter 8**
+## Insert an annotation with a Reference to Chapter 8
 
 Open Annotation editor and populate it as below. For more information on using Annotations see [Chapter References section in Annotation Editor](Annotation-Editor#Chapter-References):
 
