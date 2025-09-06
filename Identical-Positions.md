@@ -6,7 +6,7 @@ It is often useful to determine if a given position has already occurred elsewhe
 
 If any identical positions are found, Chess Forge will open a window with the statistics (red below) and a list of those duplicates (pink below):
 
-<img src="https://github.com/user-attachments/assets/ee94698c-9c4e-4151-a989-a5b74590ac67" Width=400 />
+<img src="https://github.com/user-attachments/assets/ee94698c-9c4e-4151-a989-a5b74590ac67" Width=500 />
 
 &nbsp;
 
