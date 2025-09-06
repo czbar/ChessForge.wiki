@@ -4,33 +4,33 @@ It is often useful to determine if a given position has already occurred elsewhe
 
 &nbsp;
 
-If any identical positions are found, Chess Forge will open a window with the statistics (red below) and a list of those duplicates (pink below):
+If any identical positions are found, Chess Forge opens a window showing the statistics (red below) and a list of those duplicates (pink below):
 
 <img src="https://github.com/user-attachments/assets/e403c2c9-2920-4ed8-9ef8-e616ddeaacf4" Width=600 />
 
 &nbsp;
 
-In our example, a position was analysed with multiple continuations in Chapter 8, and in Chapter 13 (purple above) the play transposes into the very same position. Instead of redoing the analysis, you can use `Find Identical Positions` function to locate the identical position in Chapter 8 (green above) and then choose to:
+In our example, a position was analysed with multiple continuations in Chapter 8, and in Chapter 13 (purple above) the play transposes into the same position. Instead of redoing the analysis, you can use the `Find Identical Positions` function to locate that position in Chapter 8 (green above) and then choose to:
 
-## Copy the main line of identical position (orange above)
+## Copy Main Line (orange above)
 
-The system will insert main line of identical position from Chapter 13 to Chapter 8 (orange below):
+The system will insert main line from the identical position in Chapter 8 into Chapter 13 (orange below):
 
 <img src="https://github.com/user-attachments/assets/5a3ede27-b081-43de-9fed-a1d432e04d3e" Width=500 />
 
 &nbsp;
 
-## Copy all lines of identical position (yellow above)
+## Copy Variation Tree (yellow above)
 
-The system will insert all lines of identical position from Chapter 13 to Chapter 8 (yellow below):
+The system will insert all lines from the identical position from in Chapter 8 into Chapter 13 (yellow below):
 
 <img src="https://github.com/user-attachments/assets/a06c34dd-3e6e-4751-859b-6fa4a7c4599a" Width=500 />
 
 &nbsp;
 
-## Open Chapter 8 (brown above)
+## Open View (brown above)
 
-The system will open identical position in Chapter 8 (brown below):
+The system will open the identical position in Chapter 8 (brown below):
 
 <img src="https://github.com/user-attachments/assets/6188f46d-c9fe-41ef-803a-1a61156a40e5" Width=500 />
 
@@ -38,7 +38,7 @@ The system will open identical position in Chapter 8 (brown below):
 
 ## Insert an annotation with a Reference to Chapter 8
 
-Open Annotation editor and populate it as below. For more information on using Annotations see [Chapter References section in Annotation Editor](Annotation-Editor#Chapter-References):
+Open the Annotation editor and populate it as below. For more information on using Annotations see [Chapter References](Annotation-Editor#Chapter-References):
 
 <img src="https://github.com/user-attachments/assets/e7a2825e-d55c-4c17-adec-1639a08a3113" Width=500 />
 
