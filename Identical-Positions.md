@@ -12,7 +12,7 @@ If any identical positions are found, Chess Forge opens a window showing the sta
 
 In our example, a position was analysed with multiple continuations in Chapter 8, and in Chapter 13 (purple above) the play transposes into the same position. Instead of redoing the analysis, you can use the `Find Identical Positions` function to locate that position in Chapter 8 (green above) and then choose to:
 
-<img src="https://github.com/user-attachments/assets/2bfc1ded-2764-4bea-bfa9-bc3bd37b559e" Width=200 />
+<img src="https://github.com/user-attachments/assets/42d6d269-d733-479e-b888-a6bacd6a1ae7" Width=200 />
 
 &nbsp;
 
