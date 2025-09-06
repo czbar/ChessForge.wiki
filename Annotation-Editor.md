@@ -118,7 +118,7 @@ Populate the required options:
 
 &nbsp;
 
-The system will delete all comments in the selected `Scope` and `View`. In our example, the Study had:
+The system will delete all annotations in the selected `Scope` and `View`. In our example, the Study had:
 * 2 Comments (orange above), now none remain (orange arrows below)
 * 1 Game Reference (purple above), now none remain (purple arrow below)
 * 1 Diagram (yellow above), now none remain (yellow arrow below)
