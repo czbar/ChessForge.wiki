@@ -119,8 +119,8 @@ Populate the required options:
 &nbsp;
 
 System will delete all comments in the selected `Scope` and `View`. In our example our Study had:
-* 2 Comments (orange above) and now we do not have any (orange below)
-* 1 Game Reference (purple above) and now we do not have any (purple below)
-* 1 Diagram (yellow above) and now we do not have any (yellow below)
+* 2 Comments (orange above) and now we do not have any (orange arrows below)
+* 1 Game Reference (purple above) and now we do not have any (purple arrow below)
+* 1 Diagram (yellow above) and now we do not have any (yellow arrow below)
 
-<img src="https://github.com/user-attachments/assets/73ae09de-4f4b-4c15-8745-6862a5b1abb6" Width=900 />
+<img src="https://github.com/user-attachments/assets/21bb89fd-1b7f-446e-9c3f-bb6b9d37fa83" Width=900 />
