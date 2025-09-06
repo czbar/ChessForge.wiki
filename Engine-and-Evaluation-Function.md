@@ -68,14 +68,14 @@ The thresholds for bad moves are set up in the `View `menu under `Bad Move Detec
 Populate the relevant options:
 
 **Blunder (green above):**
-* Evaluation Drop - the threshold for an evaluation drop. If the `Evaluation Drop` is set to 200, any move with a drop of 200 centipawns or more will be flagged as a blunder. For example, if Black is to move and the evaluation changes from +2 to +4.01 after their move, that is a change of 201 centipawns and consequently will be marked as a blunder
+* Evaluation Drop - the threshold for an evaluation drop. If the `Evaluation Drop` is set to 200, any move with a drop of over 200 centipawns will be flagged as a blunder. For example, if Black is to move and the evaluation changes from +2 to +4.01 after their move, that is a change of 201 centipawns and consequently will be marked as a blunder
 
-* No Detection Beyond - only moves that exceed the Evaluation Drop and reduce a clearly won or equal position beyond this threshold will be flagged as blunders. Moves that worsen the position but keep it clearly won (if it was won before) or clearly lost (if it was lost before) remain unmarked.
+* No Detection Beyond - the threshold of the evaluation level, beyond which blunders are not flagged even if the `Evaluation Drop` is exceeded. For example, if the `Evaluation Drop` is set to 200 and the detection threshold to 300, a Black move that changes the position from -500 to -301 will not be marked as a blunder. This is because the evaluation dropped by 201 (beyond the `Evaluation Drop` of 200), but the position is still clearly won for Black since -301 is beyond the detection threshold of 300.
 
 **Mistake (blue above):**
 * Evaluation Drop - the threshold for an evaluation drop. If the Evaluation Drop is set to 150, any move with a drop of 150 centipawns or more will be flagged as a mistake. For example, if Black is to move and the evaluation changes from +2 to +3.5 after their move, that is a change of 150 centipawns and consequently will be marked as a mistake
 
-* No Detection Beyond - only moves that exceed the Evaluation Drop and reduce a clearly won or equal position beyond this threshold will be flagged as mistakes. Moves that worsen the position but keep it clearly won (if it was won before) or clearly lost (if it was lost before) remain unmarked.
+* No Detection Beyond - the threshold of the evaluation level, beyond which mistakes are not flagged even if the `Evaluation Drop` is exceeded. For example, if the `Evaluation Drop` is set to 100 and the detection threshold to 250, a Black move that changes the position from -350 to -251 will not be marked as a mistake. This is because the evaluation dropped by 101 (beyond the `Evaluation Drop` of 100), but the position is still clearly better for Black since -251 is beyond the detection threshold of 250.
 
 In the Exercises view (green below) position evaluation is also available but only in the `Engine Lines` box (orange below) after turning the `Engine` on (red below):
 
