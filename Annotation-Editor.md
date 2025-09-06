@@ -112,7 +112,7 @@ Populate the required options:
 
 * **Scope** - to delete comments in the study, game, or exercise you are currently working on, select Current View. To delete comments in the current chapter or in the entire workbook, select the corresponding option (blue below)
 
-* **Views to Apply to** - select whether you want to delete comments in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
+* **Views to Apply to** - select whether you want to delete comments in studies, games, or exercises (green below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
 
 <img src="https://github.com/user-attachments/assets/15a24d98-743a-4b8e-a986-cad62ca5e456" Width=300 />
 
