@@ -108,11 +108,11 @@ You can delete a specific annotation by opening the Annotation Editor and removi
 
 Populate the required options:
 
-**Items to Delete** - select type of annotation to delete. In our example we choose Comments (orange below), References (purple below), Diagrams (yellow below).
+* **Items to Delete** - select type of annotation to delete. In our example we choose Comments (orange below), References (purple below), and Diagrams (yellow below).
 
-**Scope** - to delete comments in the study, game, or exercise you are currently working on, select Current View. To delete comments in the current chapter or in the entire workbook, select the corresponding option (blue below)
+* **Scope** - to delete comments in the study, game, or exercise you are currently working on, select Current View. To delete comments in the current chapter or in the entire workbook, select the corresponding option (blue below)
 
-**Views to Apply to** - select whether you want to delete comments in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
+* **Views to Apply to** - select whether you want to delete comments in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
 
 <img src="https://github.com/user-attachments/assets/a7e949ba-00e9-4066-be95-ff429641007b" Width=300 />
 
