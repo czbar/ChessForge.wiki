@@ -1,11 +1,13 @@
 It is often useful to determine if a given position has already occurred elsewhere in the Workbook. If it has, Chess Forge can show you exactly where, so you don’t need to duplicate your work. Simply, select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below).
 
 <img src="https://github.com/user-attachments/assets/5a7419f7-3879-4f35-9798-58592e59d3ab" Width=800 />
+
 &nbsp;
 
 If any identical positions are found, Chess Forge will open a window with the statistics (red below) and a list of those duplicates (pink below):
 
-<img src="https://github.com/user-attachments/assets/e8e2ef8b-4a23-4470-b9bd-f32125984c55" Width=800 />
+<img src="https://github.com/user-attachments/assets/ee94698c-9c4e-4151-a989-a5b74590ac67" Width=400 />
+
 &nbsp;
 
 In our example, a position was analysed with multiple continuations in Chapter 8, and in Chapter 13 (purple above) the play transposes into the very same position. Instead of redoing the analysis, you can use `Find Identical Positions` function to locate the identical position in Chapter 8 (purple above) and then choose to:
