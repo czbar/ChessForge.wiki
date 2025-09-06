@@ -20,7 +20,6 @@
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Engine, Pasting Engine Lines into View and Evaluation Function](Engine-and-Evaluation-Function)
 * [Identical Positions](Identical-Positions)
-* [Cleaning Sidelines and Comments](Cleaning-Sidelines-And-Comments)
 * [Save Diagrams to Image Files](Save-Diagram)
 ## Chapter
 * [Working with Chapters](Working-with-Chapters)
