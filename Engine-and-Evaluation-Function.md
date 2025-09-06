@@ -97,6 +97,6 @@ Populate the required options:
 
 &nbsp;
 
-The system will delete all relevant evaluations in the selected `Scope` and `View`. In our example, both `Ev` columns were populated (green above) and now the columns are empty (green below)
+The system will delete all relevant evaluations in the selected `Scope` and `View`. In our example, both `Ev` columns were populated (green above) and now the columns are empty (green arrows below)
 
-<img src="https://github.com/user-attachments/assets/21bb89fd-1b7f-446e-9c3f-bb6b9d37fa83" Width=900 />
+<img src="https://github.com/user-attachments/assets/456cecc6-17ce-408b-b467-28afdeba010b" Width=900 />
