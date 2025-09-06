@@ -40,7 +40,7 @@ This option (brown above) will open the identical position in Chapter 8 (brown b
 
 &nbsp;
 
-## Insert an annotation with a Reference to Chapter 8
+## Insert Annotation with Chapter Reference
 
 Open the Annotation editor and populate it as below. For more information on using Annotations see [Chapter References](Annotation-Editor#Chapter-References):
 
