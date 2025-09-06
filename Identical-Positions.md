@@ -36,7 +36,7 @@ This option (yellow above) will insert all lines from the identical position fro
 
 This option (brown above) will open the identical position in Chapter 8 (brown below):
 
-<img src="https://github.com/user-attachments/assets/6188f46d-c9fe-41ef-803a-1a61156a40e5" Width=500 />
+<img src="https://github.com/user-attachments/assets/6188f46d-c9fe-41ef-803a-1a61156a40e5" Width=900 />
 
 &nbsp;
 
@@ -48,16 +48,9 @@ Open the Annotation editor and populate it as below. For more information on usi
 
 &nbsp;
 
+The system will annotate the move with a link to the identical position in Chapter 8
 
-
-
-The system will insert all lines from identical position in chapter 8 (yellow below):
-
-, so that if you later encounter the position while working through Chapter 13, you can simply follow the link to Chapter 8 and view all the continuations there.
-
-Press F3 or right-click on a move and select Find Identical Positions from the menu. If any identical positions are found, Chess Forge will open a window with the statistics (red below) and a list of those duplicates.
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/16192fbf-adf1-4cde-8e7b-0e51a5039ffb" Width=800 />
+<img src="https://github.com/user-attachments/assets/50df358f-b4ef-490d-8088-744bf3a6f8fb" Width=900 />
 
 &nbsp;
 
