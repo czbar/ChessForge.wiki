@@ -61,17 +61,17 @@ In Game view only, if any evaluated move in the main line significantly worsens 
 The thresholds for bad moves are set up in the `View `menu under `Bad Move Detection` option (red below):
 
 <img src="https://github.com/user-attachments/assets/b0bdebec-d804-4d92-9b26-d09f1d36af44" Width=200 />
-<img src="https://github.com/user-attachments/assets/3a1c3e44-b55a-42d9-b47a-1efb563d9ff1" Width=300 />
+<img src="https://github.com/user-attachments/assets/33b8a753-41d6-492a-bebd-78e09c49d45a" Width=300 />
 
 &nbsp;
 
 Populate the relevant options:
 
-**Blunder (red above):**
+**Blunder (green above):**
 * Evaluation Drop - the threshold for an evaluation drop. For example, if Black is to move and the evaluation changes from +2 to +5 after their move, that is a change of 300 centipwans. If the `Evaluation Drop` is set to 300, the system will flag the move as a blunder
 * No Detection Beyond - a blunder will not be identified if the position is already clearly won or lost, since even suboptimal moves can still lead to an easy win or unavoidable loss.
 
-**Mistake (green above):**
+**Mistake (blue above):**
 * Evaluation Drop - the threshold for an evaluation drop. For example, if Black is to move and the evaluation changes from +2 to +3.5 after their move, that is a change of 150 centipwans. If the `Evaluation Drop` is set to 150, the system will flag the move as a mistake
 * No Detection Beyond - a mistake will not be identified if the position is already clearly won or lost, since even suboptimal moves can still lead to an easy win or unavoidable loss.
 
