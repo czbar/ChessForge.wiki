@@ -12,25 +12,29 @@ If any identical positions are found, Chess Forge opens a window showing the sta
 
 In our example, a position was analysed with multiple continuations in Chapter 8, and in Chapter 13 (purple above) the play transposes into the same position. Instead of redoing the analysis, you can use the `Find Identical Positions` function to locate that position in Chapter 8 (green above) and then choose to:
 
-## Copy Main Line (orange above)
+<img src="https://github.com/user-attachments/assets/2bfc1ded-2764-4bea-bfa9-bc3bd37b559e" Width=200 />
 
-The system will insert main line from the identical position in Chapter 8 into Chapter 13 (orange below):
+&nbsp;
+
+## Copy Main Line
+
+This option (orange above) will insert main line from the identical position in Chapter 8 into Chapter 13 (orange below):
 
 <img src="https://github.com/user-attachments/assets/5a3ede27-b081-43de-9fed-a1d432e04d3e" Width=500 />
 
 &nbsp;
 
-## Copy Variation Tree (yellow above)
+## Copy Variation Tree
 
-The system will insert all lines from the identical position from in Chapter 8 into Chapter 13 (yellow below):
+This option (yellow above) will insert all lines from the identical position from in Chapter 8 into Chapter 13 (yellow below):
 
 <img src="https://github.com/user-attachments/assets/a06c34dd-3e6e-4751-859b-6fa4a7c4599a" Width=500 />
 
 &nbsp;
 
-## Open View (brown above)
+## Open View
 
-The system will open the identical position in Chapter 8 (brown below):
+This option (brown above) will open the identical position in Chapter 8 (brown below):
 
 <img src="https://github.com/user-attachments/assets/6188f46d-c9fe-41ef-803a-1a61156a40e5" Width=500 />
 
