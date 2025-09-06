@@ -6,11 +6,11 @@ It is often useful to determine if a given position has already occurred elsewhe
 
 If any identical positions are found, Chess Forge will open a window with the statistics (red below) and a list of those duplicates (pink below):
 
-<img src="https://github.com/user-attachments/assets/ee94698c-9c4e-4151-a989-a5b74590ac67" Width=500 />
+<img src="https://github.com/user-attachments/assets/e403c2c9-2920-4ed8-9ef8-e616ddeaacf4" Width=600 />
 
 &nbsp;
 
-In our example, a position was analysed with multiple continuations in Chapter 8, and in Chapter 13 (purple above) the play transposes into the very same position. Instead of redoing the analysis, you can use `Find Identical Positions` function to locate the identical position in Chapter 8 (purple above) and then choose to:
+In our example, a position was analysed with multiple continuations in Chapter 8, and in Chapter 13 (purple above) the play transposes into the very same position. Instead of redoing the analysis, you can use `Find Identical Positions` function to locate the identical position in Chapter 8 (green above) and then choose to:
 
 * **Copy the main continuation from that position in Chapter 8 to Chapter 13 (orange above)**
 
