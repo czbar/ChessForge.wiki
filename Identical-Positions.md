@@ -54,29 +54,28 @@ The system will annotate the move with a link to the identical position in Chapt
 
 &nbsp;
 
-## Option to Move or Copy Items to a Selected Chapter
+### Option to Move or Copy Items to a Selected Chapter
 
-When authoring a Workbook, the user may look for identical positions e.g., in order to group them in a single chapter. This can be done using `Select to Copy or Move` function (red below):
+When authoring a Workbook, the user may want to find identical positions for example to group them in a single chapter. This can be done using `Select to Copy or Move` function (red below):
 
-<img src="https://github.com/user-attachments/assets/36eeaad0-b74d-47c4-8d47-887e1c02b835" Width=800 />
-
-&nbsp;
-
-`Select Items to Copy or Move` dialog box opens where you can see which chapter the items with identical position are. Select specific games and exercises you want to use and decide if you want to copy them or move. In our example we will Copy (orange below) Game 4 and Exercise 4 (blue below) from Chapter 8 (green below):
-
-<img src="https://github.com/user-attachments/assets/80e9167c-a202-4174-b689-447c3ae396b1" Width=800 />
+<img src="https://github.com/user-attachments/assets/36eeaad0-b74d-47c4-8d47-887e1c02b835" Width=600 />
 
 &nbsp;
 
-In `Select Target Chapter` choose the chapter you want to copy or move items to. `Create New Chapter` option (green below) that will add a new chapter to the Workbook and place the selected items there is also available. In our example, we select to copy items into Chapter 13 (red below)
+The `Select Items to Copy or Move` dialog box opens, showing which chapters contain items with the identical position. Select the specific games and exercises you want to use and choose whether to copy or move them. In our example, we will `Copy` (orange below) Game 4 and Exercise 4 (blue below) from Chapter 8 (green below):
 
+<img src="https://github.com/user-attachments/assets/e7eec7e2-d532-4b51-b468-06b0fc863480" Width=600 />
 
-<img src="https://github.com/user-attachments/assets/5470df72-2c35-4be2-91a9-3d2966496a76" Width=800 />
+&nbsp;
+
+In `Select Target Chapter` choose the chapter where you want to copy or move the items. The `Create New Chapter` option (green below) will add a new chapter to the Workbook and place the selected items there. In our example, we select to copy the items into Chapter 13 (red below)
+
+<img src="https://github.com/user-attachments/assets/5470df72-2c35-4be2-91a9-3d2966496a76" Width=500 />
 
 &nbsp;
 
 The system added one game and one exercise (blue below) to Chapter 13 (red below):
 
-<img src="https://github.com/user-attachments/assets/a7621abc-952e-4a86-b4f7-8e304246912b" Width=800 />
+<img src="https://github.com/user-attachments/assets/a7621abc-952e-4a86-b4f7-8e304246912b" Width=500 />
 
 &nbsp;
