@@ -114,7 +114,7 @@ Populate the required options:
 
 * **Views to Apply to** - select whether you want to delete comments in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
 
-<img src="https://github.com/user-attachments/assets/a7e949ba-00e9-4066-be95-ff429641007b" Width=300 />
+<img src="https://github.com/user-attachments/assets/15a24d98-743a-4b8e-a986-cad62ca5e456" Width=300 />
 
 &nbsp;
 
