@@ -91,12 +91,12 @@ Populate the required options:
 
 * **Scope** - to delete evaluations in the study, game, or exercise you are currently working on, select Current View. To delete evaluations in the current chapter or in the entire workbook, select the corresponding option (blue below)
 
-* **Views to Apply to** - select whether you want to delete evaluations in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
+* **Views to Apply to** - select whether you want to delete evaluations in studies, games, or exercises (purple below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
 
-<img src="https://github.com/user-attachments/assets/097c1f84-b543-44a5-9247-a97e0bdff7e9" Width=300 />
+<img src="https://github.com/user-attachments/assets/54157dfe-e39e-4948-a562-91ef4a3aca7b" Width=300 />
 
 &nbsp;
 
-The system will delete all relevant evaluations in the selected `Scope` and `View`. In our example, both `Ev` columns were populated in the (green above) and now columns are empty (green below)
+The system will delete all relevant evaluations in the selected `Scope` and `View`. In our example, both `Ev` columns were populated (green above) and now the columns are empty (green below)
 
 <img src="https://github.com/user-attachments/assets/21bb89fd-1b7f-446e-9c3f-bb6b9d37fa83" Width=900 />
