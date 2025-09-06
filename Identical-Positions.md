@@ -16,7 +16,7 @@ In our example, a position was analysed with multiple continuations in Chapter 8
 
 &nbsp;
 
-## Copy Main Line
+### Copy Main Line
 
 This option (orange above) will insert main line from the identical position in Chapter 8 into Chapter 13 (orange below):
 
@@ -24,7 +24,7 @@ This option (orange above) will insert main line from the identical position in 
 
 &nbsp;
 
-## Copy Variation Tree
+### Copy Variation Tree
 
 This option (yellow above) will insert all lines from the identical position from in Chapter 8 into Chapter 13 (yellow below):
 
@@ -32,7 +32,7 @@ This option (yellow above) will insert all lines from the identical position fro
 
 &nbsp;
 
-## Open View
+### Open View
 
 This option (brown above) will open the identical position in Chapter 8 (brown below):
 
@@ -40,7 +40,7 @@ This option (brown above) will open the identical position in Chapter 8 (brown b
 
 &nbsp;
 
-## Insert Annotation with Chapter Reference
+### Insert Annotation with Chapter Reference
 
 Open the Annotation editor and populate it as below. For more information on using Annotations see [Chapter References](Annotation-Editor#Chapter-References):
 
@@ -56,29 +56,27 @@ The system will annotate the move with a link to the identical position in Chapt
 
 ## Option to Move or Copy Items to a Selected Chapter
 
-When authoring a Workbook, the user may look for identical positions e.g., in order to group them in a single chapter.  To that end, at the top of the dialog, right below the statistics, there are two action links `MOVE` and `COPY` items (green above). When the user clicks either of them, a new dialog will pop up, listing all the duplicate positions in a more concise way:
+When authoring a Workbook, the user may look for identical positions e.g., in order to group them in a single chapter. This can be done using `Select to Copy or Move` function (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/052a6940-38df-46ce-bc13-4bdaeab16326" Width=800 />
-
-&nbsp;
-
-Now the user can select any items they want, upon which the `Select Chapter` dialog will be shown, allowing the user to select the chapter into which the items should be moved or copied. The user can double click on a chapter or select it and click `OK` to initiate the `Copy/Move` action. Clicking `Create New Chapter` will add a new chapter to the Workbook and place (copy or move) the selected items there.
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/86d28403-634f-4c2c-99c0-252794c24b8e" Width=400 />
+<img src="https://github.com/user-attachments/assets/36eeaad0-b74d-47c4-8d47-887e1c02b835" Width=800 />
 
 &nbsp;
 
-## Actions Applicable to Individual Items
+`Select Items to Copy or Move` dialog box opens where you can see which chapter the items with identical position are. Select specific games and exercises you want to use and decide if you want to copy them or move. In our example we will Copy (orange below) Game 4 and Exercise 4 (blue below) from Chapter 8 (green below):
 
-There are 3 actions that the user can take on any item in the list (purple above):
+<img src="https://github.com/user-attachments/assets/80e9167c-a202-4174-b689-447c3ae396b1" Width=800 />
 
-**Copy and Paste Main Line:**
-The moves shown in italics will be copied and pasted at the node from which the dialog was invoked. 
+&nbsp;
 
-**Copy and Paste Variation Tree:**
-This will copy and paste not just the moves shown in italics but also all sub-variations that may be there. 
-Once copied, the moves can be pasted in any other view. For example, you may wish to streamline your Workbook by identifying related lines and placing them together in one place.
+In `Select Target Chapter` choose the chapter you want to copy or move items to. `Create New Chapter` option (green below) that will add a new chapter to the Workbook and place the selected items there is also available. In our example, we select to copy items into Chapter 13 (red below)
 
-**Open View:**
-Clicking this option will open the view from which the displayed line is coming.      
 
+<img src="https://github.com/user-attachments/assets/5470df72-2c35-4be2-91a9-3d2966496a76" Width=800 />
+
+&nbsp;
+
+The system added one game and one exercise (blue below) to Chapter 13 (red below):
+
+<img src="https://github.com/user-attachments/assets/a7621abc-952e-4a86-b4f7-8e304246912b" Width=800 />
+
+&nbsp;
