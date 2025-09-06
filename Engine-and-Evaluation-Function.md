@@ -79,30 +79,24 @@ Populate the relevant options:
 
 ### Deleting Evaluation
 
-To delete evaluations run `Delete Engine Evaluations` function (red below):
+To delete evaluations run `Clean Lines and Annotations` function (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8a9ae59d-a5ce-4cd8-beba-33c0bebd272c" Width=950 />
+<img src="https://github.com/user-attachments/assets/e06664da-d118-4d3c-a90e-6c800f014758" Width=900 />
 
 &nbsp;
 
 Populate the required options:
 
-**Current View** - if selected, the system will delete all evaluations in the current view. For example, if we run Delete Engine Evaluations while viewing Study Tree, the system will delete all evaluations in that study (green below)
+* **Items to Delete** - select the item you want to clean. Items relating to evaluations are `Engine Evaluation` and `Bad Move Detection`. In our example, we choose `Engine Evaluations` (green below).
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6c2e27f2-aee5-45a0-b99d-f465f37ef629" Width=400 />
+* **Scope** - to delete evaluations in the study, game, or exercise you are currently working on, select Current View. To delete evaluations in the current chapter or in the entire workbook, select the corresponding option (blue below)
 
-&nbsp;
+* **Views to Apply to** - select whether you want to delete evaluations in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
 
-**Current Chapter** - if selected, the system will delete all evaluations in the current chapter. User can decide if evaluations are to be deleted only in the chapter study, all chapter games or all chapter exercises (blue below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/77c82eff-3641-46ed-a451-dffe2b3daf72" Width=400 />
-
-**Entire Workbook** - if selected system will delete all evaluations in the workbook. User can decide if evaluations are to be deleted only in all studies, all games or, all exercises (purple below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/eac37f8e-0949-4f4f-8cc6-39750b1bc63b" Width=400 />
+<img src="https://github.com/user-attachments/assets/097c1f84-b543-44a5-9247-a97e0bdff7e9" Width=300 />
 
 &nbsp;
 
-System will delete all evaluations in the selected `Scope` and `Item Type`. In our example, we had the main variation evaluated in the Study (orange above), and now the evaluations are gone (orange below):
+The system will delete all relevant evaluations in the selected `Scope` and `View`. In our example, both `Ev` columns were populated in the (green above) and now columns are empty (green below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/a3910d5e-178d-484f-9639-95280f4ba463" Width=800 />
+<img src="https://github.com/user-attachments/assets/21bb89fd-1b7f-446e-9c3f-bb6b9d37fa83" Width=900 />
