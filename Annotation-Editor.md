@@ -1,4 +1,4 @@
-# Entering Comments
+# Entering Annotations
 
 You can annotate a move or position in the Study Tree, Game or Exercise by highlighting it and then double clicking it (red below) or using pen icon (blue below) which will open `Annotation Editor`. 
 
@@ -22,7 +22,7 @@ You can also use a Annotation shortcuts by highlighting a move (red below) and c
 
 &nbsp;
 
-## Free text comment
+## Free Text Comment
 
 You can enter a free-text comment either after or before a specific move. Most often comments are added after the move, summarizing what has happened so far and outlining the general plan (red below), for example: ‘White is fully developed and ready to push in the center.’ In some cases, though, it is clearer to place a note before the move to highlight a critical moment (blue below), for example: ‘Now comes the thematic break’, after which the move itself follows. (blue below)
 
@@ -98,7 +98,7 @@ If the editor is invoked while editing an exercise, you can enter a numeric valu
 
 &nbsp;
 
-# Deleting Comments
+# Deleting Annotations
 
 You can delete a specific comment by opening the Annotation Editor and removing it directly. Alternatively, you can run the Clear Lines and Comments function (red below), which gives you more flexibility by allowing multiple comments to be deleted at once.
 
