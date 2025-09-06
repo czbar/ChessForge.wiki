@@ -100,21 +100,21 @@ If the editor is invoked while editing an exercise, you can enter a numeric valu
 
 # Deleting Annotations
 
-You can delete a specific comment by opening the Annotation Editor and removing it directly. Alternatively, you can run the Clear Lines and Comments function (red below), which gives you more flexibility by allowing multiple comments to be deleted at once.
+You can delete a specific annotation by opening the Annotation Editor and removing it directly. Alternatively, you can run the Clear Lines and Comments function (red below), which gives you more flexibility by allowing multiple annotations to be deleted at once.
 
-<img src="https://github.com/user-attachments/assets/699031bc-3bb6-438b-a7e1-63a97fc762cc" Width=900 />
+<img src="https://github.com/user-attachments/assets/8dda8b4f-2d17-439f-beef-9739c82391fe" Width=900 />
 
 &nbsp;
 
 Populate the required options:
 
-**Items to Delete** - select Comments to delete comments (green below). Note that this function can also be used to delete other items, such as references or diagrams.
+**Items to Delete** - select type of annotation to delete. In our example we choose Comments (orange below), References (purple below), Diagrams (yellow below).
 
 **Scope** - to delete comments in the study, game, or exercise you are currently working on, select Current View. To delete comments in the current chapter or in the entire workbook, select the corresponding option (blue below)
 
 **Views to Apply to** - select whether you want to delete comments in studies, games, or exercises (red below). Note that when the scope is set to Current View, the available options under Views to Apply to will include only the view you are currently working on (e.g., only Study, only Game, or only Exercise)
 
-<img src="https://github.com/user-attachments/assets/553499d3-69c8-4063-b2fc-029e3fa8ae8d" Width=300 />
+<img src="https://github.com/user-attachments/assets/a7e949ba-00e9-4066-be95-ff429641007b" Width=300 />
 
 &nbsp;
 
