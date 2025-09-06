@@ -32,7 +32,7 @@ Note that a double click, instead of a right-click will immediately paste the to
 
 ## Evaluation
 
-In any position selected in the Study, Games or Exercise view (red below), you can choose from the Right Click Menu two functions:
+In any position selected in the Study, Games or Exercise view (red below), you can choose from the Right Click Menu two functions (green and blue below). Note that in the Exercise view, the evaluation will be hidden when the user enters any solving mode.
 
 <img src="https://github.com/user-attachments/assets/6c59738c-69e8-4e97-b8c1-d28f6c06893d" Width=800 />
 
@@ -76,10 +76,6 @@ Populate the relevant options:
 * Evaluation Drop - the threshold for an evaluation drop. If the Evaluation Drop is set to 100, any move with a drop of over 100 centipawns will be flagged as a mistake. For example, if Black is to move and the evaluation changes from +2 to +3.51 after their move, that is a change of 151 centipawns and consequently will be marked as a mistake
 
 * No Detection Beyond - the threshold of the evaluation level, beyond which mistakes are not flagged even if the `Evaluation Drop` is exceeded. For example, if the `Evaluation Drop` is set to 100 and the detection threshold to 250, a Black move that changes the position from -3.5 to -2.51 will not be marked as a mistake. This is because the evaluation dropped by 101 (beyond the `Evaluation Drop` of 100), but the position is still clearly better for Black since -2.51 is beyond the detection threshold of 250.
-
-In the Exercises view (green below) position evaluation is also available but only in the `Engine Lines` box (orange below) after turning the `Engine` on (red below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/08ee9aee-09b8-4af9-a809-27928285e843" Width=800 />
 
 ### Deleting Evaluation
 
