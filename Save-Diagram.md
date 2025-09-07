@@ -44,3 +44,17 @@ The diagram has been saved in the selected directory (green below)
 &nbsp;
 
 ### Save Diagrams as Pictures
+
+<img width="349" height="368" alt="image" src="https://github.com/user-attachments/assets/2143bcfa-837a-469a-8458-64b050a32aa7" />
+
+<img width="618" height="369" alt="image" src="https://github.com/user-attachments/assets/4b4e22be-f344-4af4-a83e-934a92c4e00e" />
+
+<img width="1141" height="659" alt="image" src="https://github.com/user-attachments/assets/5850d2a1-b22a-4ab2-9627-e3070f862ef0" />
+
+
+
+
+
+
+
+
