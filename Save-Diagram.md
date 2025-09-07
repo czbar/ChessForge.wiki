@@ -20,8 +20,6 @@ Note that the File Name will be used by Chess Forge as the base for naming pictu
 
 &nbsp;
 
-**Power Tip**: If you want to clear the `Don't ask again in this session` setting without restarting the program, hold the `SHIFT` key while clicking the `Save Diagram as Picture...` menu item.
-
 Use Save button (red above) to open a dialog where you can specify parameters of the diagram being saved as a picture:
 
 <img src="https://github.com/user-attachments/assets/9ef21c38-31f5-40da-a42a-8c7d021b21ae" Width=600 />
@@ -32,6 +30,8 @@ Use Save button (red above) to open a dialog where you can specify parameters of
 * **Chessboard colours** - select from 6 preset combinations (blue below)
 * **Border width** - set and the width of the black border surrounding the diagram (orange below)
 * **Don't ask again in this session** (yellow below) - if you are planning to export a number of diagrams with the same settings, you may use this flag to stop Chess Forge from asking for the configuration options until you restart the program.
+
+**Power Tip**: If you want to clear the `Don't ask again in this session` setting without restarting the program, hold the `SHIFT` key while clicking the `Save Diagram as Picture...` menu item.
 
 <img src="https://github.com/user-attachments/assets/43c86953-21dd-44e8-80e2-908f8fdc9a88" Width=300 />
 
