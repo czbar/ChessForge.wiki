@@ -45,17 +45,45 @@ The diagram has been saved in the selected directory (green below)
 
 ### Save Diagrams as Pictures
 
-This function is used to save multiple diagrams at a time. To use it, select `Save Diagrams as Pictures` from `Chapter` menu (green below):
+This function is used to save multiple diagrams at a time. To use it, select `Save Diagrams as Pictures` from the `Chapter` menu (red below):
 
-<img src="https://github.com/user-attachments/assets/2143bcfa-837a-469a-8458-64b050a32aa7" Width=300 />
+<img src="https://github.com/user-attachments/assets/2143bcfa-837a-469a-8458-64b050a32aa7" Width=150 />
+
+&nbsp;
+
+The dialog box opens, allowing you to select:
+* **Scope** - determines whether diagrams from the current view, chapter, or the entire workbook will be saved as pictures (green below)
+* **Items to Delete** - determines whether diagrams from Intro, Study, Games, or Exercises will be saved as pictures (blue below):
 
 <img src="https://github.com/user-attachments/assets/4b4e22be-f344-4af4-a83e-934a92c4e00e" Width=300 />
 
-<img src="https://github.com/user-attachments/assets/5850d2a1-b22a-4ab2-9627-e3070f862ef0" Width=300 />
+&nbsp;
 
+Continue to open `Save Diagram as Picture` dialog box, allowing you to select the directory where the picture will be saved (blue below) and specify the file name (green below).
 
+<img src="https://github.com/user-attachments/assets/5850d2a1-b22a-4ab2-9627-e3070f862ef0" Width=500 />
 
+&nbsp;
 
+Note that the name you specify will be used as the base for naming the remaining pictures. For example, if we name our file Diagram_1.png (green above),the remaining pictures will be saved as Diagram_2.png, Diagram_3.png, etc.
+
+Use the `Save` button (purple above) to open a dialog where you can specify the parameters for the diagrams being saved as a pictures:
+* **Diagram size** - determines how large the diagram will be (green below)
+* **Chessboard colours** - choose from 6 preset combinations (blue below)
+* **Border width** - sets the width of the black border surrounding the diagram (orange below)
+* **Don't ask again in this session** (yellow below) - if you plan to export multiple diagrams with the same settings, enable this option to prevent Chess Forge from prompting for configuration options until the program is restarted.
+
+**Power Tip**: To clear the `Don't ask again in this session` setting without restarting the program, hold the `SHIFT` key while selecting the `Save Diagram as Picture` menu item.
+
+<img src="https://github.com/user-attachments/assets/6f41eb1d-2fd9-467f-985c-800c7eed6827" Width=300 />
+
+&nbsp;
+
+The diagrams have been saved in the selected directory (green below)
+
+<img src="https://github.com/user-attachments/assets/6d8df9a2-80e3-4ae9-bf0b-fe8254ad5760" Width=550 />
+
+&nbsp;
 
 
 
