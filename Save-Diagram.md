@@ -20,24 +20,24 @@ Note that the File Name will be used by Chess Forge as the base for naming pictu
 
 &nbsp;
 
-Use Save button (red above) to open a dialog where you can specify parameters of the diagram being saved as a picture:
+Use the `Save` button (red above) to open a dialog where you can specify the parameters for the diagram being saved as a picture:
 
 <img src="https://github.com/user-attachments/assets/9ef21c38-31f5-40da-a42a-8c7d021b21ae" Width=600 />
 
 &nbsp;
 
-* **Diagram size** - will determine how big the diagram is (green below)
-* **Chessboard colours** - select from 6 preset combinations (blue below)
-* **Border width** - set and the width of the black border surrounding the diagram (orange below)
-* **Don't ask again in this session** (yellow below) - if you are planning to export a number of diagrams with the same settings, you may use this flag to stop Chess Forge from asking for the configuration options until you restart the program.
+* **Diagram size** - determines how large the diagram will be (green below)
+* **Chessboard colours** - choose from 6 preset combinations (blue below)
+* **Border width** - sets the width of the black border surrounding the diagram (orange below)
+* **Don't ask again in this session** (yellow below) - if you plan to export multiple diagrams with the same settings, enable this option to prevent Chess Forge from prompting for configuration options until the program is restarted.
 
-**Power Tip**: If you want to clear the `Don't ask again in this session` setting without restarting the program, hold the `SHIFT` key while clicking the `Save Diagram as Picture...` menu item.
+**Power Tip**: To clear the `Don't ask again in this session` setting without restarting the program, hold the `SHIFT` key while selecting the `Save Diagram as Picture` menu item.
 
 <img src="https://github.com/user-attachments/assets/43c86953-21dd-44e8-80e2-908f8fdc9a88" Width=300 />
 
 &nbsp;
 
-The diagram was saved in a nominated directory (green below)
+The diagram has been saved in the selected directory (green below)
 
 <img src="https://github.com/user-attachments/assets/8aee5c15-c585-4e2f-b005-1f5774d56604" Width=300 />
 
