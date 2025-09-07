@@ -2,7 +2,7 @@ Diagrams created in the Study, Games, or Exercise views can be saved as PNG imag
 
 ### Save Diagram as Picture
 
-This function is used to save one diagram at a time. To use it, right click on any diagram (red below) and select `Save Diagram as Picture...` (green below):
+This function is used to save one diagram at a time. To use it, right click on any diagram (red below) and select `Save Diagram as Picture` (green below):
 
 <img src="https://github.com/user-attachments/assets/c8b48032-55ea-4599-9924-705bec4ee706" Width=600 />
 
