@@ -21,11 +21,6 @@ Note that the File Name will be used by Chess Forge as the base for naming pictu
 &nbsp;
 
 Use the `Save` button (red above) to open a dialog where you can specify the parameters for the diagram being saved as a picture:
-
-<img src="https://github.com/user-attachments/assets/9ef21c38-31f5-40da-a42a-8c7d021b21ae" Width=600 />
-
-&nbsp;
-
 * **Diagram size** - determines how large the diagram will be (green below)
 * **Chessboard colours** - choose from 6 preset combinations (blue below)
 * **Border width** - sets the width of the black border surrounding the diagram (orange below)
