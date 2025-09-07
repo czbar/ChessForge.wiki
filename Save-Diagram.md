@@ -16,7 +16,7 @@ The `Save Diagram as Picture` dialog box will open, allowing you to select the d
 
 Note that the File Name will be used by Chess Forge as the base for naming pictures in the future. For example, if we name our file Diagram.png (green above), the next time the function is run, the system will suggest a name using the same base with _1 added (green below). This number will increment with each subsequent use. The user can overwrite the suggested name at any time.
 
-<img src="https://github.com/user-attachments/assets/9ef21c38-31f5-40da-a42a-8c7d021b21ae" Width=500 />
+<img src="https://github.com/user-attachments/assets/9ef21c38-31f5-40da-a42a-8c7d021b21ae" Width=600 />
 
 &nbsp;
 
@@ -39,6 +39,6 @@ Use the `Save` button (red above) to open a dialog where you can specify the par
 
 The diagram has been saved in the selected directory (green below)
 
-<img src="https://github.com/user-attachments/assets/8aee5c15-c585-4e2f-b005-1f5774d56604" Width=300 />
+<img src="https://github.com/user-attachments/assets/8aee5c15-c585-4e2f-b005-1f5774d56604" Width=450 />
 
 &nbsp;
