@@ -32,7 +32,7 @@ Use the `Save` button (red above) to open a dialog where you can specify the par
 
 &nbsp;
 
-Continue to save the diagram in the selected directory (green below)
+The diagram has been saved in the selected directory (green below):
 
 <img src="https://github.com/user-attachments/assets/8aee5c15-c585-4e2f-b005-1f5774d56604" Width=550 />
 
