@@ -33,13 +33,13 @@ Use the `Save` button (red above) to open a dialog where you can specify the par
 
 **Power Tip**: To clear the `Don't ask again in this session` setting without restarting the program, hold the `SHIFT` key while selecting the `Save Diagram as Picture` menu item.
 
-<img src="https://github.com/user-attachments/assets/43c86953-21dd-44e8-80e2-908f8fdc9a88" Width=250 />
+<img src="https://github.com/user-attachments/assets/43c86953-21dd-44e8-80e2-908f8fdc9a88" Width=300 />
 
 &nbsp;
 
 The diagram has been saved in the selected directory (green below)
 
-<img src="https://github.com/user-attachments/assets/8aee5c15-c585-4e2f-b005-1f5774d56604" Width=500 />
+<img src="https://github.com/user-attachments/assets/8aee5c15-c585-4e2f-b005-1f5774d56604" Width=550 />
 
 &nbsp;
 
