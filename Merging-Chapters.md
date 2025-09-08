@@ -1,7 +1,7 @@
 
 Use `Merge Chapters` function in the `Chapter Menu` (red below) to combine Study Trees, Games and Exercises from multiple chapters into a singel chapter:
 
-<img src="https://github.com/user-attachments/assets/057b23c9-6eec-4d43-913e-b2517e03f226" Width=300 />
+<img src="https://github.com/user-attachments/assets/057b23c9-6eec-4d43-913e-b2517e03f226" Width=200 />
 
 &nbsp;
 
