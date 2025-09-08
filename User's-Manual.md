@@ -23,9 +23,9 @@
 * [Save Diagrams to Image Files](Save-Diagram)
 ## Chapter
 * [Working with Chapters](Working-with-Chapters)
-* [Managing Chapter](Managing-Chapter)
 * [Merging Chapters](Merging-Chapters)
 * [Splitting Chapter](Splitting-Chapter)
+* [Managing Chapter](Managing-Chapter)
 * [Chapter Thumbnail](Chapter-Thumbnail)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
