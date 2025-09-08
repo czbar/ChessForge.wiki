@@ -15,6 +15,12 @@ The system deleted 2 selected chapters (green arrow below) and created a new one
 
 <img src="https://github.com/user-attachments/assets/41a0cee4-8868-4e60-9812-1d0312105e8f" Width=500 />
 
+&nbsp;
 
+You can also see the `Study` (red below) combining the 6... Bb4 variation (blue below) and the 8.... Bg4 variation (green below).
 
-Note that due to the special nature of the `Intro` view, it is not merged:
+<img src="https://github.com/user-attachments/assets/7b971cc6-99d8-455b-9c4c-d56a9a7e5ff4" Width=500 />
+
+&nbsp;
+
+Note that due to the special nature of the `Intro` view, it is not merged.
