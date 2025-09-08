@@ -12,6 +12,8 @@ In our example, we want to merge Chapters 6, 7 and 8. In `Select Chapters to Mer
 
 <img src="https://github.com/user-attachments/assets/48a4119f-9f46-4f90-adce-dbc0f642154b" Width=900 />
 
+<img src="https://github.com/user-attachments/assets/a3dbcc01-66f0-4647-abd8-5c7f69264d1d" Width=900 />
+
 &nbsp;
 
 The system deleted 3 selected chapters and created a new one at the end. The new chapter's title is copied form the first selected chapter (red below) but it can be adjusted as required. Study, games and exercises from all 3 chapters were merged into the new one. You can see 5 games in the new chapter (yellow below), whereas the old chapters had 2, 1 and 2 games respectively (yellow above). Note that due to the special nature of the `Intro` view, it is not merged:
