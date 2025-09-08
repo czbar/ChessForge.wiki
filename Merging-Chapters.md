@@ -11,9 +11,9 @@ In our example, we want to merge Chapters 5 and 6. In the `Select Chapters to Me
 
 &nbsp;
 
-The system deleted 2 selected chapters and created a new one at the end. The new chapter's title is copied form the first selected chapter (green below) however it can be adjusted as required. Study trees, games and exercises from both chapters were merged into the new one. You can see 5 games in the new chapter (blue below), whereas the old chapters had 3 and 2 games respectively (blue above).
+The system deleted 2 selected chapters (green arrow below) and created a new one at the end. The new chapter's title is copied form the first selected chapter (green below) however it can be adjusted as required. Study trees, games and exercises from both chapters were merged into the new one. You can see 5 games in the new chapter (blue below), whereas the old chapters had 3 and 2 games respectively (blue above).
 
-<img src="https://github.com/user-attachments/assets/41a0cee4-8868-4e60-9812-1d0312105e8f" Width=900 />
+<img src="https://github.com/user-attachments/assets/41a0cee4-8868-4e60-9812-1d0312105e8f" Width=500 />
 
 
 
