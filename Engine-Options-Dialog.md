@@ -1,4 +1,4 @@
-This dialog can be opened from `Main Menu` or by using the `Engine Options` button from the `Application Options`:
+This dialog can be opened from `View Menu` or by using the `Engine Options` button from the `Application Options`:
 
 <img src="https://github.com/user-attachments/assets/2838057c-1104-48f6-b900-66b43c9d0012" Width=200 />     
 
