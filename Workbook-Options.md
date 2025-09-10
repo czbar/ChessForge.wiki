@@ -1,6 +1,6 @@
-To tailor the workbook to your preferences, you can utilize the `Workbook Options` feature:
+To tailor the workbook to your preferences, you can utilize the `Workbook Options` feature from the `View` menu:
 
-<img src="https://github.com/user-attachments/assets/7a30bc59-d1e5-4c1a-92f4-34311f694f63" Width=200 />
+<img src="https://github.com/user-attachments/assets/8bc1fe06-fe27-4c98-b9c2-ed56bcc3117d" Width=200 />
 
 &nbsp;
 
