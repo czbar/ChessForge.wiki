@@ -6,25 +6,9 @@ The Tools menu offers various functions enabling users to create chapters or sel
 
 Enables users to select multiple chapters to merge by combining study trees, games and exercises from all of them. For more details see [Merging Chapters](Merging-Chapters).
 
-## Manage Chapters
-
-Enables user to sort the current chapter's games and create or recreate the chapter's Study Tree based on those games. For more details see [Managing Chapter](Managing-Chapter).
-
 ## Split Chapters
 
 Enables users to split the current chapter into multiple new chapters based on specific criteria such as Encyclopedia of Chess Openings code (ECO), Date, or Round Number. For more details see [Splitting Chapter](Splitting-Chapter).
-
-## Download Games from a Website
-
-Enables users to retrieve games meeting specific criteria from chess.com or lichess site (such as games of a particular player within a specified time range) and seamlessly import them into a designated chapter or create new chapters as needed. For more details see [Downloading Games of a player from Chess.com or Lichess](Importing-or-Downloading-Games#downloading-games-of-a-player-from-chesscom-or-lichess)
-
-## Evaluate Games in Workbook
-
-Allows user to evaluate all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/cf3c0d5d-8daa-416c-b0fe-e2514788b3e9" Width=750 />
-
-&nbsp;
 
 ## Copy Games/Exercises between Chapters
 
@@ -39,6 +23,28 @@ Allows user to copy all games or exercises in a chapter (red below), specific ga
 Allows user to move all games or exercises in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Moving Games between Chapters](Moving-Games-between-Chapters#moving-games-between-chapters) and [Moving Exercises between Chapters](Moving-Exercises-between-Chapters#moving-exercises-between-chapters):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/f97485ee-3890-4b16-9056-6c1c5c164fab" Width=650 />
+
+&nbsp;
+
+## Regenerate Study from 
+
+Automatically creates Study tree from the games. For more details see [Regenerate Study from Games](Regenerate-Study-from-Games)
+
+## Manage Chapters
+
+Enables user to sort the current chapter's games and create or recreate the chapter's Study Tree based on those games. For more details see [Managing Chapter](Managing-Chapter).
+
+
+
+## Download Games from a Website
+
+Enables users to retrieve games meeting specific criteria from chess.com or lichess site (such as games of a particular player within a specified time range) and seamlessly import them into a designated chapter or create new chapters as needed. For more details see [Downloading Games of a player from Chess.com or Lichess](Importing-or-Downloading-Games#downloading-games-of-a-player-from-chesscom-or-lichess)
+
+## Evaluate Games in Workbook
+
+Allows user to evaluate all games in a chapter (red below), specific games in a chapter (blue below) or skip the chapter altogether (green below). For more details see [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/cf3c0d5d-8daa-416c-b0fe-e2514788b3e9" Width=750 />
 
 &nbsp;
 
