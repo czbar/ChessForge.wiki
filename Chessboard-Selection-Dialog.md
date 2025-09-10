@@ -1,6 +1,6 @@
 It can be accessed from the `View Menu`:
 
-<img src="https://github.com/user-attachments/assets/45034bba-dab6-495e-871b-59e264fdb65c" Width=200 />
+<img src="https://github.com/user-attachments/assets/464fb542-bd81-4d79-b811-8bc2375632d4" Width=200 />
 
 &nbsp;
 
