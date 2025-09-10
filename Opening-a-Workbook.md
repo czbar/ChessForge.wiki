@@ -31,7 +31,7 @@ The games and exercises you select will be added to the Games and Exercises in a
 
 &nbsp;
 
-You can then use the `Regenerate Study from Games` context menu in the `Study` view (red below) to create a Study Tree from the games, see [Regenerate Study from Games](Managing-Chapter) for more details:
+You can then use the `Regenerate Study from Games` context menu in the `Study` view (red below) to create a Study Tree from the games, see [Regenerate Study from Games](Regenerate-Study-from-Games) for more details:
 
 <img src="https://github.com/user-attachments/assets/d8c3d2df-dd26-4499-8f6b-1f32d64e6c45" Width=600 />
 
