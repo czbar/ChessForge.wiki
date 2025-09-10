@@ -12,6 +12,10 @@ Verify that the Training Mode can be entered by any of these methods:
 3. Right clicking on a move and selecting `Start Training` from the context menu should start Training from the clicked move.
 4. Right clicking on a bookmark and selecting `Start Training` should start Training from the bookmark's position.
 
+# Start Training
+
+Verify that after entering the Training Mode the user can make their first move as expected. Test this when starting from the starting position, a position in the middle of the tree, at fork, immediately before, or at, a null move etc.
+
 # Handling of null moves
 
 Null moves are ignored in Training. The 'Coach' should never respond with a null move and no null moves should be offered as options to choose from at any point. 
