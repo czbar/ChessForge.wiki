@@ -23,9 +23,9 @@ The main chessboard can now be resized to make it smaller and to widen the windo
 
 The line selection after the user restarts training (via the context menu option `Go to Beginning`) is more intuitive and meets expectation of a typical user. 
 
-* **Ignoring null moves in Training**
+* **Ignoring null leaf moves in Training**
 
-Null moves from the source view are no longer shown as alternatives in Training.
+Null moves that have no "children" from the source view are no longer shown as alternatives in Training.
 
 * **Context Menus**
 
