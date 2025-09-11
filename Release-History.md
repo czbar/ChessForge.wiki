@@ -1,5 +1,5 @@
 ## Version 1.13.0
-To Be Released Soon (September 2025)
+September 2025
 
 ### New Features
 
