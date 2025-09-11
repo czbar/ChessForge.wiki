@@ -1,5 +1,6 @@
 ## Test Cases
 * [Core Functionality](Test-Cases)
+* [Internet Features](Internet-Features)
 * [Editing Game](Editing-Game-Tests)
 * [Editing Exercise](Editing-Exercise-Tests)
 * [Editing Intro](Editing-Intro-Tests)
