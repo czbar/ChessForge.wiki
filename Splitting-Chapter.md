@@ -1,23 +1,16 @@
-The `Split Chapter` function (red below) enables users to split the current chapter based on specific criteria (`ECO`, `Date`, `Round Number`). System can:
+Use Split Chapter function to divide the current chapter into new chapters using specific criteria such as ECO, Date, or Round Number (red below)
 
+<img src="https://github.com/user-attachments/assets/ff04aa11-7e4b-494a-bfda-416b3f4e8ef7" Width=300 />
 
-## Split the current chapter into multiple new chapters
+&nbsp;
 
-## Move games to existing chapters according to their ECO
+Populate the required options under Split by (green below) and Granularity (blue below). Note that 2 parameters are related and `Granularity` options change according to what option is selected under `Split by`
 
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/02813a6e-0628-4e73-94b5-171f36a89330" Width=300 />
-
-
-Populate the `Split By` (red below) and `Granularity` (green below) options as required:
-
-### Split by ECO
+### ECO
 
 Splits the chapter using the Encyclopedia of Chess Openings code (`ECO`). The `Granularity` section allows you to choose how exactly to divide the chapter:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/b78edb6b-8ce7-4611-8c6a-617dc7c87301" Width=350 />
-
-&nbsp;
 
 **A..E** - generates up to 5 chapters, consolidating all games marked as Axx (whether A00 or A99) into a single chapter.  Similarly, games with codes from B00 to B99 will be placed in another single chapter, following the same pattern for Cxx, Dxx, and Exx.
 
