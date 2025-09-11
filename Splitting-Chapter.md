@@ -10,7 +10,7 @@ Populate the required options under `Split by` and `Granularity`. Note that 2 pa
 
 Splits the chapter using the Encyclopedia of Chess Openings code (dark green below). The `Granularity` section (light green below) allows you to choose how detailed the split is:
 
-<img src="https://github.com/user-attachments/assets/2d7837fb-6d4e-4ebd-baec-1dd46d861b26" Width=250 />
+<img src="https://github.com/user-attachments/assets/2d7837fb-6d4e-4ebd-baec-1dd46d861b26" Width=300 />
 
 &nbsp;
 
@@ -38,7 +38,7 @@ Press OK. System created 9 new chapters (dark green below) where all the games w
 
 Splits the chapter using the date the game was played on (dark blue below). In the `Granularity` section (light blue below), you can choose whether newly created chapters will contain games from the same year, month or day:
 
-<img src="https://github.com/user-attachments/assets/f2f41fa0-eea6-42e8-90d6-dc1c7b21d6fb" Width=250 />
+<img src="https://github.com/user-attachments/assets/f2f41fa0-eea6-42e8-90d6-dc1c7b21d6fb" Width=300 />
 
 &nbsp;
 
@@ -46,6 +46,6 @@ Splits the chapter using the date the game was played on (dark blue below). In t
 
 Divides the chapter into chapters containing games and exercises from the same round.
 
-<img src="https://github.com/user-attachments/assets/643888a7-71f8-478d-b1ff-106a1b7f52b5" Width=250 />
+<img src="https://github.com/user-attachments/assets/643888a7-71f8-478d-b1ff-106a1b7f52b5" Width=300 />
  
 &nbsp;
