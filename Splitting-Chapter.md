@@ -28,7 +28,7 @@ In our example, we will split chapter containing 26 games of Morphy (green below
 
 &nbsp;
 
-Press OK. System created 9 new chapters (dark green below) where all the games were placed accordingly. For example, in chapter B4, five games were placed with ECOs B40 and B44 (light green below):
+Press OK (blue above). System created 9 new chapters (dark green below) where all the games were placed accordingly. For example, in chapter B4, five games were placed with ECOs B40 and B44 (light green below):
 
 <img src="https://github.com/user-attachments/assets/22c9fd86-e2b1-4e60-88ca-fd3793a05b1a" Width=900 />
 
