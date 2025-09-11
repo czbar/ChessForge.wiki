@@ -10,7 +10,7 @@ Populate the required options under `Split by` and `Granularity`. Note that 2 pa
 
 Splits the chapter using the Encyclopedia of Chess Openings code (dark green below). The `Granularity` section (light green below) allows you to choose how detailed the split is:
 
-<img src="https://github.com/user-attachments/assets/e83ea8ea-bcb7-4964-a530-02b397f401b8" Width=600 />
+<img src="https://github.com/user-attachments/assets/2d7837fb-6d4e-4ebd-baec-1dd46d861b26" Width=250 />
 
 &nbsp;
 
@@ -24,22 +24,21 @@ If there are any Exercises, since they do not have ECO's, they will be placed in
 
 In our example, we will split chapter containing 26 games of Morphy (green below) by ECO with Granularity A0..E9 (red below):
 
-<img src="https://github.com/user-attachments/assets/280b34d1-d881-4192-a8e2-6b5914273596" Width=600 />
+<img src="https://github.com/user-attachments/assets/280b34d1-d881-4192-a8e2-6b5914273596" Width=900 />
 
 &nbsp;
 
-Press OK. System created 9 new chapters (dark green below) where all the games were placed accordingly. For exmaple, in chapter B4, five games were placed with ECOs B40 and B44 (light green below):
+Press OK. System created 9 new chapters (dark green below) where all the games were placed accordingly. For example, in chapter B4, five games were placed with ECOs B40 and B44 (light green below):
 
-<img src="https://github.com/user-attachments/assets/22c9fd86-e2b1-4e60-88ca-fd3793a05b1a" Width=600 />
+<img src="https://github.com/user-attachments/assets/22c9fd86-e2b1-4e60-88ca-fd3793a05b1a" Width=900 />
 
 &nbsp;
-
 
 ### Date
 
 Splits the chapter using the date the game was played on (dark blue below). In the `Granularity` section (light blue below), you can choose whether newly created chapters will contain games from the same year, month or day:
 
-<img src="https://github.com/user-attachments/assets/091bb406-5813-4bfa-a636-941a8831c8cb" Width=350 />
+<img src="https://github.com/user-attachments/assets/f2f41fa0-eea6-42e8-90d6-dc1c7b21d6fb" Width=250 />
 
 &nbsp;
 
@@ -47,6 +46,6 @@ Splits the chapter using the date the game was played on (dark blue below). In t
 
 Divides the chapter into chapters containing games and exercises from the same round.
 
-<img src="https://github.com/user-attachments/assets/08e47736-ebd6-4746-a69d-04c87e4d864c" Width=350 />
+<img src="https://github.com/user-attachments/assets/643888a7-71f8-478d-b1ff-106a1b7f52b5" Width=250 />
  
 &nbsp;
