@@ -1,14 +1,14 @@
-Use Split Chapter function to divide the current chapter into new chapters using specific criteria (red below):
+Use the `Split Chapter` function to divide the current chapter into new chapters using specific criteria (red below):
 
 <img src="https://github.com/user-attachments/assets/ff04aa11-7e4b-494a-bfda-416b3f4e8ef7" Width=300 />
 
 &nbsp;
 
-Populate the required options under `Split by` and `Granularity`. Note that 2 parameters are related and `Granularity` options change according to what is selected under `Split by`
+Populate the required options under `Split by` and `Granularity`. Note that these two parameters are related, and the available `Granularity` options change depending on the selection under `Split by`
 
 ### ECO
 
-Splits the chapter using the Encyclopedia of Chess Openings code (dark green below). The `Granularity` section (light green below) allows you to choose how detailed the split is:
+Splits the chapter using the Encyclopedia of Chess Openings code (dark green below). The `Granularity` section (light green below) allows you to choose how detailed the split will be:
 
 <img src="https://github.com/user-attachments/assets/2d7837fb-6d4e-4ebd-baec-1dd46d861b26" Width=300 />
 
@@ -22,13 +22,13 @@ Splits the chapter using the Encyclopedia of Chess Openings code (dark green bel
 
 If there are any Exercises, since they do not have ECO's, they will be placed in a separate chapter.
 
-In our example, we will split chapter containing 26 games of Morphy (green below) by ECO with Granularity A0..E9 (red below):
+In our example, we split a chapter containing 26 games of Morphy (green below) by ECO, with Granularity set to A0..E9 (red below):
 
 <img src="https://github.com/user-attachments/assets/280b34d1-d881-4192-a8e2-6b5914273596" Width=900 />
 
 &nbsp;
 
-Press OK (blue above). System created 9 new chapters (dark green below) where all the games were placed accordingly. For example, in chapter B4, five games were placed with ECOs B40 and B44 (light green below):
+Press OK (blue above). System created 9 new chapters (dark green below), placing all games into the appropriate chapters according to their ECOs. For example, chapter B4 contains five games with ECOs B40 and B44 (light green below):
 
 <img src="https://github.com/user-attachments/assets/22c9fd86-e2b1-4e60-88ca-fd3793a05b1a" Width=900 />
 
