@@ -10,6 +10,10 @@ Populate the required options under `Split by` and `Granularity`. Note that 2 pa
 
 Splits the chapter using the Encyclopedia of Chess Openings code (dark green below). The `Granularity` section (light green below) allows you to choose how detailed the split is:
 
+<img src="https://github.com/user-attachments/assets/e83ea8ea-bcb7-4964-a530-02b397f401b8" Width=600 />
+
+&nbsp;
+
 **A..E** - generates up to 5 chapters, consolidating all games marked as Axx (whether A00 or A99) into a single chapter.  Similarly, games with codes from B00 to B99 will be placed in another single chapter, following the same pattern for Cxx, Dxx, and Exx.
 
 **A0..E9** - generates up to 50 chapters, consolidating all games marked as A0x (whether A01 and A09) into a single chapter. Similarly, games with codes from A10 to A19 will be placed in another single chapter, following the same pattern for A2x, A3x, ..., E8x, E9x.
@@ -18,9 +22,18 @@ Splits the chapter using the Encyclopedia of Chess Openings code (dark green bel
 
 If there are any Exercises, since they do not have ECO's, they will be placed in a separate chapter.
 
-<img src="https://github.com/user-attachments/assets/40da3f9b-163c-4271-b56c-e3d317404ce6" Width=350 />
+In our example, we will split chapter containing 26 games of Morphy (green below) by ECO with Granularity A0..E9 (red below):
+
+<img src="https://github.com/user-attachments/assets/280b34d1-d881-4192-a8e2-6b5914273596" Width=600 />
 
 &nbsp;
+
+Press OK. System created 9 new chapters (dark green below) where all the games were placed accordingly. For exmaple, in chapter B4, five games were placed with ECOs B40 and B44 (light green below):
+
+<img src="https://github.com/user-attachments/assets/22c9fd86-e2b1-4e60-88ca-fd3793a05b1a" Width=600 />
+
+&nbsp;
+
 
 ### Date
 
