@@ -25,6 +25,8 @@
 * [Working with Chapters](Working-with-Chapters)
 * [Merging Chapters](Merging-Chapters)
 * [Splitting Chapter](Splitting-Chapter)
+* [Copying Games between Chapters](Copying-Games-between-Chapters)
+* [Moving Games between Chapters](Moving-Games-between-Chapters)
 * [Managing Chapter](Managing-Chapter)
 * [Chapter Thumbnail](Chapter-Thumbnail)
 ## Intro
@@ -46,8 +48,6 @@
 * [Bad Move Detection](Bad-Move-Detection)
 * [Assigning ECOs](Assigning-ECOs)
 * [Find Games](Find-Games)
-* [Moving Games between Chapters](Moving-Games-between-Chapters)
-* [Copying Games between Chapters](Copying-Games-between-Chapters)
 * [Deleting Games](Deleting-Games)
 * [Game Thumbnail](Game-Thumbnail)
 ## Exercises
