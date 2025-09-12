@@ -19,7 +19,7 @@ In the `Select Target Chapter` dialog, select the destination chapter (blue belo
 
 The system copies the selected games from Chapter 6 (dark green below) and the exercises (dark blue below) into Chapter 5 (light green and light blue below). 
 
-<img src="https://github.com/user-attachments/assets/ae284cd1-3bb9-476d-bc06-fd7dcfdb4665" Width=450 />
+<img src="https://github.com/user-attachments/assets/ae284cd1-3bb9-476d-bc06-fd7dcfdb4665" Width=900 />
 
 &nbsp;
 
