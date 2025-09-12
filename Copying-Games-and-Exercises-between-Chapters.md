@@ -38,7 +38,7 @@ Identify a relevant position (green below) and run `Find Identical Positions` fu
 
 Chess Forge found all studies, games and exercises that have this particular position. Use `Select to Copy or Move` button (red below)
 
-<img src="https://github.com/user-attachments/assets/736e70d6-ee2b-469b-b30e-e2c5bbb73eda" Width=750 />
+<img src="https://github.com/user-attachments/assets/736e70d6-ee2b-469b-b30e-e2c5bbb73eda" Width=600 />
 
 &nbsp;
 
@@ -56,17 +56,17 @@ If you have many chapters with many items you can double click on the Chapter na
 * a tick in a grey square indicates that some items in the chapter are selected (orange below)
 * empty white square indicates that no items in the chapter are selected (yellow below):
 
-<img src="https://github.com/user-attachments/assets/541b040b-3e08-4363-ab74-824e39e01412" Width=300 />
+<img src="https://github.com/user-attachments/assets/541b040b-3e08-4363-ab74-824e39e01412" Width=400 />
 
 &nbsp;
 
 Once all the required games and exercises are selected press `Copy` button (red above). System opens the `Select Target Chapter` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (green below) and press OK (red below). In our example we will use `New Chapter` option:
 
-<img src="https://github.com/user-attachments/assets/0094c0cb-d76c-46a9-b01f-c907a3da5558" Width=300 />
+<img src="https://github.com/user-attachments/assets/0094c0cb-d76c-46a9-b01f-c907a3da5558" Width=400 />
 
 &nbsp;
 
 System created a new chapter (red below) and copied 6 games there (green below):
 
-<img src="https://github.com/user-attachments/assets/7e6ee025-0a7f-403b-8969-ec33cbcd1c3c" Width=500 />
+<img src="https://github.com/user-attachments/assets/7e6ee025-0a7f-403b-8969-ec33cbcd1c3c" Width=600 />
 
