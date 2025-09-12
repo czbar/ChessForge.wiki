@@ -1,5 +1,5 @@
 
-To copy games orexercises from the current chapter to another chapter run `Copy Games and Exercises Between Chapters` function (red below). In our example, we will copy all 2 games and 1 exercise from Chapter 6: Black Plays Bb4 to Chapter 5: Black Plays Bg4.
+To copy games orexercises from the current chapter to another chapter run `Copy Games and Exercises Between Chapters` function (red below). In our example, we will copy all 2 games and 1 exercise from Chapter 6: Black Plays ♝b4 to Chapter 5: Black plays ♝g4.
 
 <img src="https://github.com/user-attachments/assets/b0b7100e-6455-4482-bb04-31f4eddaa82c" Width=900 />
 
