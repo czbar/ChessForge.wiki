@@ -25,10 +25,8 @@
 * [Working with Chapters](Working-with-Chapters)
 * [Merging Chapters](Merging-Chapters)
 * [Splitting Chapter](Splitting-Chapter)
-* [Copying Games between Chapters](Copying-Games-between-Chapters)
-* [Moving Games between Chapters](Moving-Games-between-Chapters)
-* [Moving Exercises between Chapters](Moving-Exercises-between-Chapters)
-* [Copying Exercises between Chapters](Copying-Exercises-between-Chapters)
+* [Copying Games and Exercises between Chapters](Copying-Games-and-Exercises-between-Chapters)
+* [Moving Games and Exercises between Chapters](Moving-Games-between-Chapters)
 * [Managing Chapter](Managing-Chapter)
 * [Chapter Thumbnail](Chapter-Thumbnail)
 ## Intro
