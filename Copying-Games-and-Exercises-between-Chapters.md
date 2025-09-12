@@ -56,7 +56,7 @@ If you have many chapters with many items you can double click on the Chapter na
 * a tick in a grey square indicates that some items in the chapter are selected (orange below)
 * empty white square indicates that no items in the chapter are selected (yellow below):
 
-<img src="https://github.com/user-attachments/assets/541b040b-3e08-4363-ab74-824e39e01412" Width=400 />
+<img src="https://github.com/user-attachments/assets/541b040b-3e08-4363-ab74-824e39e01412" Width=500 />
 
 &nbsp;
 
