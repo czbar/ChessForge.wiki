@@ -26,7 +26,7 @@
 * [Merging Chapters](Merging-Chapters)
 * [Splitting Chapter](Splitting-Chapter)
 * [Copying Games and Exercises between Chapters](Copying-Games-and-Exercises-between-Chapters)
-* [Moving Games and Exercises between Chapters](Moving-Games-between-Chapters)
+* [Moving Games and Exercises between Chapters](Moving-Games-and-Exercises-between-Chapters)
 * [Managing Chapter](Managing-Chapter)
 * [Chapter Thumbnail](Chapter-Thumbnail)
 ## Intro
