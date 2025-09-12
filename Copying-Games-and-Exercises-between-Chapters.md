@@ -1,23 +1,23 @@
 
-To copy games orexercises from the current chapter to another chapter run `Copy Games and Exercises Between Chapters` function (red below). In our example, we will copy all 2 games and 1 exercise from Chapter 6: Black Plays ♝b4 to Chapter 5: Black plays ♝g4.
+To copy games or exercises from the current chapter to another, use the `Copy Games and Exercises Between Chapters` function (red below). In our example, we copy 2 games and 1 exercise from _Chapter 6: Black Plays ♝b4_ to `Chapter 5: Black plays ♝g4`.
 
 <img src="https://github.com/user-attachments/assets/b0b7100e-6455-4482-bb04-31f4eddaa82c" Width=900 />
 
 &nbsp;
 
-System opens `Select Items to Copy` dialog box that lists all games and exercises in the current chapter (green below). You can use `Show All Chapters` box to show games and exercises from all chapters (blue below). Place a checkmark against the games you want to copy (red below) and press OK (purple below):
+The system opens `Select Items to Copy` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to copy (red below) and press OK (purple below):
 
 <img src="https://github.com/user-attachments/assets/9c488cad-5b56-4a4a-a4bb-7626771d9b04" Width=700 />
 
 &nbsp;
 
-In the `Select Target Chapter` dialog choose the chapter to copy the games to (blue below) and press `OK`. Use `Create New Chapter` button (green below) to copy the games to a brand new chapter:
+In the `Select Target Chapter` dialog, select the destination chapter (blue below) and press `OK`. To place the games in a new chapter instead, click the `Create New Chapter` button (green below):
 
 <img src="https://github.com/user-attachments/assets/a2a0a1a3-1d7a-4916-93c1-2a82e2f7cc82" Width=450 />
 
 &nbsp;
 
-System copied the selected games from Chapter 6 (dark green below) and exercises (dark blue below) to Chapter 5 (light green and light blue below). 
+The system copies the selected games from Chapter 6 (dark green below) and the exercises (dark blue below) into Chapter 5 (light green and light blue below). 
 
 <img src="https://github.com/user-attachments/assets/ae284cd1-3bb9-476d-bc06-fd7dcfdb4665" Width=450 />
 
