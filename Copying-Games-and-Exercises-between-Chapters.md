@@ -1,10 +1,5 @@
-## Copying Games between Chapters
 
-There are 2 ways to copy games between the chapters. First will be used when you know the games you want to copy. Second will be used when you know the position and want the system to find all the games with it and copy to another chapter:
-
-## Copying Games between Chapters
-
-To copy all or some of the games/exercises from the current chapter (green below) to another chapter run `Copy Games and Exercises Between Chapters` function (red below):
+To copy games orexercises from the current chapter to another chapter run `Copy Games and Exercises Between Chapters` function (red below). In our example, we will copy all 2 games and 1 exercise from Chapter 6: Black Plays Bb4 to Chapter 5: Black Plays Bg4.
 
 <img src="https://github.com/user-attachments/assets/b0b7100e-6455-4482-bb04-31f4eddaa82c" Width=900 />
 
@@ -16,15 +11,15 @@ System opens `Select Items to Copy` dialog box that lists all games and exercise
 
 &nbsp;
 
-In the `Select Chapter` dialog choose the chapter to copy the games to (blue below) or use Create New Chapter (green below) to copy the games to a brand new chapter. In our example we will use an option to create a new chapter.
+In the `Select Target Chapter` dialog choose the chapter to copy the games to (blue below) and press `OK`. Use `Create New Chapter` button (green below) to copy the games to a brand new chapter:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3ce1703b-3dd6-4ada-8bb2-509b388d0a75" Width=450 />
+<img src="https://github.com/user-attachments/assets/a2a0a1a3-1d7a-4916-93c1-2a82e2f7cc82" Width=450 />
 
 &nbsp;
 
-System copied the selected games (red below) to the new Chapter 2 (green below). 
+System copied the selected games from Chapter 6 (dark green below) and exercises (dark blue below) to Chapter 5 (light green and light blue below). 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6499c540-8b7f-4304-8aa4-a2288ac97888" Width=450 />
+<img src="https://github.com/user-attachments/assets/ae284cd1-3bb9-476d-bc06-fd7dcfdb4665" Width=450 />
 
 &nbsp;
 
