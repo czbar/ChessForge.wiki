@@ -60,7 +60,7 @@ to open `Select Items to Copy or Move` dialog box. Use check boxes to select the
 * chapter check box (purple below) will select/deselect all games/exercises found in a specific chapter
 * item check box (green below) will select/deselect a specific game/exercise
 
-<img src="https://github.com/user-attachments/assets/6c7f67ad-77bb-47db-a28a-eb952c1366fe" Width=700 />
+<img src="https://github.com/user-attachments/assets/1160afb2-302a-4991-acc8-f53691ea1f34" Width=700 />
 
 &nbsp;
 
