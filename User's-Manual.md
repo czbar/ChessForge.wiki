@@ -27,6 +27,8 @@
 * [Splitting Chapter](Splitting-Chapter)
 * [Copying Games between Chapters](Copying-Games-between-Chapters)
 * [Moving Games between Chapters](Moving-Games-between-Chapters)
+* [Moving Exercises between Chapters](Moving-Exercises-between-Chapters)
+* [Copying Exercises between Chapters](Copying-Exercises-between-Chapters)
 * [Managing Chapter](Managing-Chapter)
 * [Chapter Thumbnail](Chapter-Thumbnail)
 ## Intro
@@ -59,8 +61,6 @@
 * [Solving an Exercise](Solving-an-Exercise)
 * [Importing Exercises](Importing-Exercises)
 * [Assigning ECOs](Assigning-ECOs)
-* [Moving Exercises between Chapters](Moving-Exercises-between-Chapters)
-* [Copying Exercises between Chapters](Copying-Exercises-between-Chapters)
 * [Deleting Exercises](Deleting-Exercises)
 * [Exercise Thumbnail](Exercise-Thumbnail)
 ## Bookmarks
