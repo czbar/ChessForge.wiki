@@ -4,15 +4,15 @@ There are 2 ways to copy games between the chapters. First will be used when you
 
 ## Copying Games between Chapters
 
-From the `Main Menu` run `Copy Games and Exercises Between Chapters` (red below):
+To copy all or some of the games/exercises from the current chapter (green below) to another chapter run `Copy Games and Exercises Between Chapters` function (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7c9b9e2e-2a6e-4faa-8963-6d511f691b9a" Width=900 />
+<img src="https://github.com/user-attachments/assets/b0b7100e-6455-4482-bb04-31f4eddaa82c" Width=900 />
 
 &nbsp;
 
-System will display the list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the games you want to copy (green below) and press OK (red below):
+System opens `Select Items to Copy` dialog box that lists all games and exercises in the current chapter (green below). You can use `Show All Chapters` box to show games and exercises from all chapters (blue below). Place a checkmark against the games you want to copy (red below) and press OK (purple below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/f287ee34-5331-4ceb-8235-02f70def2122" Width=700 />
+<img src="https://github.com/user-attachments/assets/9c488cad-5b56-4a4a-a4bb-7626771d9b04" Width=700 />
 
 &nbsp;
 
