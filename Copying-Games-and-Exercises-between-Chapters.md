@@ -62,7 +62,7 @@ If you have many chapters with many items you can double click on the Chapter na
 
 Once all the required games and exercises are selected press `Copy` button (red above). System opens the `Select Target Chapter` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (green below) and press OK (red below). In our example we will use `New Chapter` option:
 
-<img src="https://github.com/user-attachments/assets/0094c0cb-d76c-46a9-b01f-c907a3da5558" Width=400 />
+<img src="https://github.com/user-attachments/assets/0094c0cb-d76c-46a9-b01f-c907a3da5558" Width=500 />
 
 &nbsp;
 
