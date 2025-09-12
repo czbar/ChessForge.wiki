@@ -1,3 +1,8 @@
+There are 2 ways to copy games or exercises between chapters:
+* Copy Games and Exercises between Chapters function
+* Copy Games and Exercises with Identical Positions
+
+## Copy Games and Exercises between Chapters
 
 To copy games or exercises from the current chapter to another, use the `Copy Games and Exercises Between Chapters` function (red below). In our example, we copy 2 games and 1 exercise from _Chapter 6: Black Plays ♝b4_ to `Chapter 5: Black plays ♝g4`.
 
@@ -23,46 +28,45 @@ The system copies the selected games from Chapter 6 (dark green below) and the e
 
 &nbsp;
 
-## Identical Positions
+## Copy Games and Exercises with Identical Positions
 
-In Study, Game or Exercise view identify a position present in all the games you want to copy to another chapter. In our example, we have a workbook with just one chapter with 827 games of Fisher. We want to create a new chapter and copy all the games where the Sicilian Defence was played. We found one game in this opening and highlight the move 1... c5 which determines our opening (green below). Using the right click menu we select `Find Identical Position` option (alternatively the shortcut F3 can be used):
+Identify a relevant position (green below) and run `Find Identical Positions` function from `Edit` menu (red below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/9d164486-5143-469d-9bed-088f17a5c080" Width=900 />
-
-&nbsp;
-
-Chess Forge found 258 games (green below). Use Copy option (red below) to copy the games to another chapter:
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/98ddd80a-fd18-400b-a255-9ea36af9646b" Width=750 />
+<img src="https://github.com/user-attachments/assets/69eb1995-825e-4bfe-9dc7-c283aaf4806d" Width=900 />
 
 &nbsp;
 
-`Select Items to Copy` dialog will open. Use check boxes to select all the games you need:
-* global check box (red below) will select/deselect all found games/exercises
-* chapter check box (blue below) will select/deselect all games/exercises found in a specific chapter
+Chess Forge found all studies, games and exercises that have this particular position. Use `Select to Copy or Move` button (red below)
+
+<img src="https://github.com/user-attachments/assets/736e70d6-ee2b-469b-b30e-e2c5bbb73eda" Width=750 />
+
+&nbsp;
+
+to open `Select Items to Copy or Move` dialog box. Use check boxes to select the items you need:
+* global check box (blue below) will select/deselect all found games/exercises
+* chapter check box (purple below) will select/deselect all games/exercises found in a specific chapter
 * item check box (green below) will select/deselect a specific game/exercise
-If you have many chapters with many items you can double click on the Chapter name (purple below) to collapse/expand the items in that chapter:  
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/c7b80fc3-9761-43c9-af9b-882831f84be1" Width=700 />
-
-&nbsp;
-
-If the chapter is collapsed the chapter tick box indicates how the games in this chapter are selected:
-* a tick in a grey square indicates that some items in the chapter are selected (red below)
-* a tick in a white square indicates that all items in the chapter are selected (blue below)
-* empty white square indicates that no items in the chapter are selected
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/491ea37d-c286-4339-b165-85ca6f2ddc16" Width=950 />
+<img src="https://github.com/user-attachments/assets/6c7f67ad-77bb-47db-a28a-eb952c1366fe" Width=700 />
 
 &nbsp;
 
-Once all the required games are selected press OK (yellow above). System will open the `Select Chapters` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (red below). In our example we will use New Chapter option:
+If you have many chapters with many items you can double click on the Chapter name (orange above) to collapse/expand the items in that chapter. If the chapter is collapsed the chapter tick box indicates how the items in this chapter are selected:
+* a tick in a white square indicates that all items in the chapter are selected (purple below)
+* a tick in a grey square indicates that some items in the chapter are selected (orange below)
+* empty white square indicates that no items in the chapter are selected (yellow below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6a342159-1d6a-4179-8a37-03f270c999f5" Width=300 />
+<img src="https://github.com/user-attachments/assets/541b040b-3e08-4363-ab74-824e39e01412" Width=300 />
 
 &nbsp;
 
-System created a new chapter (red below) and copied 258 games there (green below):
+Once all the required games and exercises are selected press `Copy` button (red above). System opens the `Select Target Chapter` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (green below) and press OK (red below). In our example we will use `New Chapter` option:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6a761ab0-87f5-4f6f-8955-f870e727cd25" Width=500 />
+<img src="https://github.com/user-attachments/assets/0094c0cb-d76c-46a9-b01f-c907a3da5558" Width=300 />
+
+&nbsp;
+
+System created a new chapter (red below) and copied 6 games there (green below):
+
+<img src="https://github.com/user-attachments/assets/7e6ee025-0a7f-403b-8969-ec33cbcd1c3c" Width=500 />
 
