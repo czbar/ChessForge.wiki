@@ -79,7 +79,7 @@ Once all the required games and exercises are selected press `Move` button (red 
 
 &nbsp;
 
-System created a new chapter (red below) and copied 6 games there (green below):
+System created a new chapter (red below) and moved 6 games there (green below):
 
 <img src="https://github.com/user-attachments/assets/7e6ee025-0a7f-403b-8969-ec33cbcd1c3c" Width=600 />
 
