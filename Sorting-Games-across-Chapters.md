@@ -2,7 +2,7 @@ You can sort games across chapters. To sort games in a specific chapter, open an
 
 In our example, Chapter 1 contains 10 games (blue below) and Chapter 2 contains 5 games (purple below). We will sort all games in Chapter 1 by ECO codes (yellow below). Make sure Chapter 1 is active, the black arrow will indicate it (green below). Then run the `Sort Games` function from the Chapter menu (red below):
 
-<img src="https://github.com/user-attachments/assets/28b28a19-2529-43fd-8957-a9fb5ac40ece" Width=900 />
+<img src="https://github.com/user-attachments/assets/41ed216b-82f6-4d2e-8872-0e9f7996721a" Width=900 />
 
 &nbsp;
 
@@ -21,7 +21,12 @@ In the `Sort Games` dialog, select:
 
 &nbsp;
 
-and press the `OK` button (red above).
+and press the `OK` button (red above). System sorts all games in Chapter 1 by ECO codes 
+
+<img src="https://github.com/user-attachments/assets/d638a4fb-3e1d-46ac-bf0a-1a25ffbc7831" Width=600 />
+
+&nbsp;
+
 
 
 
