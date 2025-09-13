@@ -7,3 +7,16 @@ In our example, Chapter 1 contains 10 games (blue below) and Chapter 2 contains 
 &nbsp;
 
 
+In the `Assign ECOs` dialog, select:
+* `Scope`, which determines across which chapters the function will be applied
+* `Item Type`, which determines which types of items are affected (Intro, Study, Games, Exercises).
+
+Both are interrelated, and the system may grey out some combinations. For example, if Scope is Current Chapter, all item types are available for selection. If Scope is Current View and the function is run after opening a specific Exercise, all item types are greyed out, with Exercise checked and the other three types unchecked.
+
+In our example, We select the `Scope` as _Current Chapter_ and `Item Type` as _Games_ (green below) and press the `OK` button (red below):
+
+<img src="https://github.com/user-attachments/assets/a7c24dea-f8dc-46c3-b8e2-5e882b511413" Width=400 />
+
+&nbsp;
+
+
