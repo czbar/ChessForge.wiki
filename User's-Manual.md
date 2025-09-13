@@ -48,7 +48,6 @@
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook)
 * [Bad Move Detection](Bad-Move-Detection)
-* [Assigning ECOs](Assigning-ECOs)
 * [Find Games](Find-Games)
 * [Deleting Games](Deleting-Games)
 * [Game Thumbnail](Game-Thumbnail)
@@ -60,7 +59,6 @@
 * [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)
 * [Solving an Exercise](Solving-an-Exercise)
 * [Importing Exercises](Importing-Exercises)
-* [Assigning ECOs](Assigning-ECOs)
 * [Deleting Exercises](Deleting-Exercises)
 * [Exercise Thumbnail](Exercise-Thumbnail)
 ## Bookmarks
