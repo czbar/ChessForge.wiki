@@ -53,7 +53,7 @@ In the `Select Target Chapter` dialog, select the destination chapter (blue belo
 
 The system moves the selected games and exercises from Chapter 6 (green arrow below) into Chapter 5 (green below). 
 
-<img src="https://github.com/user-attachments/assets/03f86691-bb9c-4107-9abe-5a3cb5054128" Width=900 />
+<img src="https://github.com/user-attachments/assets/ca9e3e2e-c584-40b4-9dd5-33f5b66d185c" Width=900 />
 
 &nbsp;
 
