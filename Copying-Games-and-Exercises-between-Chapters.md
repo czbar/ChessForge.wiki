@@ -1,6 +1,6 @@
 There are 2 ways to copy games or exercises between chapters:
-* Copy Games and Exercises between Chapters function
-* Copy Games and Exercises with Identical Positions
+* `Copy Games and Exercises between Chapters` function
+* `Select to Copy or Move` in Identical Positions
 
 ## Copy Games and Exercises between Chapters
 
