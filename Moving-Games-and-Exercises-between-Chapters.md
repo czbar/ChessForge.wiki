@@ -13,7 +13,7 @@ In our example, Game 4 from Chapter 2 (blue arrow below) should be moved to Chap
 
 &nbsp;
 
-Open the game, right-click to open the context menu, select `Game` and then choose `Move Game to Chapter` (red below):
+Open the game and right-click to bring up the context menu. Select `Game` and then `Move Game to Chapter` (red below):
 
 <img src="https://github.com/user-attachments/assets/53fcbcf9-1d26-4df7-9322-42cc00fdc412" Width=900 />
 
