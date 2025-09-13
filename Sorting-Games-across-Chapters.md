@@ -7,15 +7,19 @@ In our example, Chapter 1 contains 10 games (blue below) and Chapter 2 contains 
 &nbsp;
 
 In the `Sort Games` dialog, select:
-* `Sort By` - as ECO (dark green below). Other available options are Date, Round, White Name and Black Name (light green below)
-* `Direction` - Ascending (dark blue below). Other available option is Descending (lilght blue below)
+
+<img src="https://github.com/user-attachments/assets/2b1151ec-266f-43e4-a231-7d3d5159f94d" Width=350 />
+
+&nbsp;
+
+* `Sort By` - as ECO (dark green above). Other available options are Date, Round, White Name and Black Name (light green below)
+* `Direction` - Ascending (dark blue above). Other available option is Descending (light blue below)
+* `Apply to All Capters` - by default games will be sorted in current chapter but a tick in this box will sort games in all chapters (purple above)
 
 <img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=150 />
 <img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=150 />
 
 &nbsp;
 
-<img src="https://github.com/user-attachments/assets/2b1151ec-266f-43e4-a231-7d3d5159f94d" Width=350 />
 
-&nbsp;
 
