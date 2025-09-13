@@ -4,9 +4,9 @@ There are 2 ways to copy games or exercises between chapters:
 
 ## Copy Games and Exercises between Chapters
 
-To copy games or exercises from the current chapter to another, use the `Copy Games and Exercises Between Chapters` function (red below). In our example, we copy 2 games and 1 exercise from _Chapter 6: Black Plays ♝b4_ (green below) to `Chapter 5: Black plays ♝g4` (green arrow below):
+To copy games or exercises from the current chapter to another, use the `Copy Games and Exercises Between Chapters` function (red below). In our example, we copy 2 games and 1 exercise from _Chapter 6: Black Plays ♝b4_ (green below) to _Chapter 5: Black plays ♝g4_ (green arrow below):
 
-<img src="https://github.com/user-attachments/assets/d59ddf93-ce49-4150-a58c-255d549f23b3" Width=900 />
+<img src="https://github.com/user-attachments/assets/61a2202c-8d71-4f7e-8be5-13462eaec19e" Width=900 />
 
 &nbsp;
 
