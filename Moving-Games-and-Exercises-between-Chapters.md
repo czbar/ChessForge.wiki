@@ -9,7 +9,7 @@ There are two parallel functions available: from the `Game` view you can move a 
 
 In our example, Game 4 from Chapter 2 (blue arrow below) should be moved to Chapter 3 (green arrow below):
 
-<img src=https://github.com/user-attachments/assets/e80acbf0-05ed-42a2-ac66-74d0eae8710b" Width=900 />
+<img src="https://github.com/user-attachments/assets/e80acbf0-05ed-42a2-ac66-74d0eae8710b" Width=900 />
 
 &nbsp;
 
