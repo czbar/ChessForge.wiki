@@ -1,14 +1,37 @@
-## Moving a single game to another chapter
+There are 3 ways to move games or exercises between chapters:
+* Move Game to Chapter and Move Exercise to Chapter
 
-In the Game view open the specific game and select `Move Game to Chapter` from the right click menu
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8cd3e69f-98ce-4474-9f53-ba4054c141de" Width=900 />
+
+## Moving a single game or single exercise to another chapter
+
+There are two parallel functions that can be run from the relevant view: one for moving a single game (from the `Game` view) and one for moving a single exercise (from the `Exercise` view).
+
+In our example, Game 4 from Chapter 2 (green below) should be In Chapter 3:
+
+<img src="https://github.com/user-attachments/assets/687ad41f-3a45-421f-bc16-17b9cac61ccc" Width=900 />
 
 &nbsp;
 
-`Select Chapter` dialog box will open. Choose the required chapter (blue below) or use `Create New Chapter` option (red below):
+Open that specific game and use right-click context menu to select Game/Exercise and then 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/680350c7-604c-47a3-9f38-73a346ac23bf" Width=300 />
+In the Game view open the specific game and select `Move Game to Chapter` from the right click menu
+
+<img src="https://github.com/user-attachments/assets/53fcbcf9-1d26-4df7-9322-42cc00fdc412" Width=900 />
+
+&nbsp;
+
+`Select Target Chapter` dialog box will open. Choose the required chapter or use `Create New Chapter` option. In our example, we select Chapter 3 (blue below). Press OK (red below):
+
+<img src="https://github.com/user-attachments/assets/5580b66e-dac7-4b8b-9c19-1489bbabb7d9" Width=300 />
+
+&nbsp;
+
+Our game was moved from Chapter 2 to Chapter 3 (green arrows below):
+
+<img src="https://github.com/user-attachments/assets/b3f587de-1051-4f47-b7be-c0969afc7a92" Width=300 />
+
+&nbsp;
 
 
 ## Moving multiple games to another chapter
