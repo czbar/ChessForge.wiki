@@ -1,5 +1,5 @@
 There are 3 ways to move games or exercises between chapters:
-* `Move Game to Chapter` / `Move Exercise to Chapter` functions
+* `Move Game To Chapter` / `Move Exercise To Chapter` functions
 * `Move Games and Exercises between Chapters` function
 * `Select to Copy or Move` from Identical Positions
 
