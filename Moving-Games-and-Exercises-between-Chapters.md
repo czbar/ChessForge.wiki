@@ -39,21 +39,21 @@ To move games or exercises from the current chapter to another, use the `Move Ga
 
 &nbsp;
 
-The system opens `Select Items to Copy` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to move (red below) and press OK (purple below):
+The system opens `Select Items to Copy` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to move (red below) and press the `Move` button (purple below):
 
 <img src="https://github.com/user-attachments/assets/f416128b-9a87-43c2-8b95-d69883c91a21" Width=700 />
 
 &nbsp;
 
-In the `Select Target Chapter` dialog, select the destination chapter (blue below) and press `OK`. To place the games in a new chapter instead, click the `Create New Chapter` button (green below):
+In the `Select Target Chapter` dialog, select the destination chapter (blue below) and press `OK` (red below). To place the games in a new chapter instead, click the `Create New Chapter` button (green below):
 
 <img src="https://github.com/user-attachments/assets/846bcb49-d48f-4120-b762-e6ddfc941945" Width=450 />
 
 &nbsp;
 
-The system moves the selected games and exercises from Chapter 6 (green arrows below) into Chapter 5 (green below). 
+The system moves the selected games and exercises from Chapter 6 (green arrow below) into Chapter 5 (green below). 
 
-<img src="https://github.com/user-attachments/assets/643ab551-adb6-4864-bab5-3e9ceddcbc0c" Width=600 />
+<img src="https://github.com/user-attachments/assets/03f86691-bb9c-4107-9abe-5a3cb5054128" Width=600 />
 
 &nbsp;
 
