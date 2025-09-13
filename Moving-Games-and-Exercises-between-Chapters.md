@@ -13,7 +13,7 @@ In our example, Game 4 from Chapter 2 (green below) should be moved to Chapter 3
 
 &nbsp;
 
-Open the game and right-click to bring up the context menu. Select `Game` and then `Move Game To Chapter` (red below):
+Open the game and right-click to bring up the context menu. Select `Game` and then `Move Game to Chapter` (red below):
 
 <img src="https://github.com/user-attachments/assets/53fcbcf9-1d26-4df7-9322-42cc00fdc412" Width=900 />
 
@@ -39,7 +39,7 @@ To move games or exercises from the current chapter to another, use the `Move Ga
 
 &nbsp;
 
-The system opens `Select Items to Copy` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to move (red below) and press the `Move` button (purple below):
+The system opens `Select Items to Move` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to move (red below) and press the `Move` button (purple below):
 
 <img src="https://github.com/user-attachments/assets/f416128b-9a87-43c2-8b95-d69883c91a21" Width=700 />
 
