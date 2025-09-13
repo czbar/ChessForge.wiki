@@ -10,21 +10,21 @@ To copy games or exercises from the current chapter to another, use the `Copy Ga
 
 &nbsp;
 
-The system opens `Select Items to Copy` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to copy (red below) and press OK (purple below):
+The system opens `Select Items to Copy` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to copy (red below) and press `Copy` button (purple below):
 
 <img src="https://github.com/user-attachments/assets/9c488cad-5b56-4a4a-a4bb-7626771d9b04" Width=700 />
 
 &nbsp;
 
-In the `Select Target Chapter` dialog, select the destination chapter (blue below) and press `OK`. To place the games in a new chapter instead, click the `Create New Chapter` button (green below):
+In the `Select Target Chapter` dialog, select the destination chapter (blue below) and press `OK` (red below). To place the games in a new chapter instead, click the `Create New Chapter` button (green below):
 
 <img src="https://github.com/user-attachments/assets/846bcb49-d48f-4120-b762-e6ddfc941945" Width=450 />
 
 &nbsp;
 
-The system copies the selected games from Chapter 6 (dark green below) and the exercises (dark blue below) into Chapter 5 (light green and light blue below). 
+The system copies the selected games and exercise from Chapter 6 (green below) into Chapter 5 (green arrows below). 
 
-<img src="https://github.com/user-attachments/assets/ae284cd1-3bb9-476d-bc06-fd7dcfdb4665" Width=600 />
+<img src="https://github.com/user-attachments/assets/612ffee9-9756-4922-806e-a741bc5a4032" Width=600 />
 
 &nbsp;
 
