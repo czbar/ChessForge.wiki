@@ -25,9 +25,9 @@ Open the game, right-click to open the context menu, select `Game` and then choo
 
 &nbsp;
 
-Our game was moved from Chapter 2 to Chapter 3 (green arrows below):
+Our game was moved from Chapter 2 (blue arrow below) to Chapter 3 (green arrow below):
 
-<img src="https://github.com/user-attachments/assets/b3f587de-1051-4f47-b7be-c0969afc7a92" Width=300 />
+<img src="https://github.com/user-attachments/assets/4453bf74-c77d-420e-a9da-c0d7372b9201" Width=300 />
 
 &nbsp;
 
