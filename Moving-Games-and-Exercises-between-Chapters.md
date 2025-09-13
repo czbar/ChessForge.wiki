@@ -33,31 +33,27 @@ Our game was moved from Chapter 2 (blue arrow below) to Chapter 3 (green arrow b
 
 ## Move Games and Exercises between Chapters
 
-There are 2 ways to move games between the chapters. First will be used when you know the games you want to move. Second will be used when you know the position and want the system to find all the games with it and move to another chapter:
+To move games or exercises from the current chapter to another, use the `Move Games and Exercises Between Chapters` function (red below). In our example, we move 2 games and 1 exercise from _Chapter 6: Black Plays ♝b4_ to `Chapter 5: Black plays ♝g4`.
 
-### Moving Games between Chapters
-
-From the `Main Menu` run `Move Games and Exercises Between Chapters` (red below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e86f4024-9dfb-4092-a6bc-677e26563846" Width=900 />
+<img src="https://github.com/user-attachments/assets/b0b7100e-6455-4482-bb04-31f4eddaa82c" Width=900 />
 
 &nbsp;
 
-System will display the list of all games and exercises in the current chapter. You can use Show All Chapters box to show games and exercises from all chapters (blue below). Place a checkmark against the games you want to move (green below) and press OK (red below):
+The system opens `Select Items to Copy` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to copy (red below) and press OK (purple below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8ced3e43-1733-4693-aeae-be0e05824e9b" Width=700 />
-
-&nbsp;
-
-In the `Select Chapter` dialog choose the chapter to move the games to (blue below) or use Create New Chapter (green below) to move the games to a brand new chapter. In our example we will use an option to create a new chapter.
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3ce1703b-3dd6-4ada-8bb2-509b388d0a75" Width=450 />
+<img src="https://github.com/user-attachments/assets/9c488cad-5b56-4a4a-a4bb-7626771d9b04" Width=700 />
 
 &nbsp;
 
-System moved the selected games (red below) to the new Chapter 2 (green below). 
+In the `Select Target Chapter` dialog, select the destination chapter (blue below) and press `OK`. To place the games in a new chapter instead, click the `Create New Chapter` button (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6499c540-8b7f-4304-8aa4-a2288ac97888" Width=450 />
+<img src="https://github.com/user-attachments/assets/a2a0a1a3-1d7a-4916-93c1-2a82e2f7cc82" Width=450 />
+
+&nbsp;
+
+The system copies the selected games from Chapter 6 (dark green below) and the exercises (dark blue below) into Chapter 5 (light green and light blue below). 
+
+<img src="https://github.com/user-attachments/assets/ae284cd1-3bb9-476d-bc06-fd7dcfdb4665" Width=600 />
 
 &nbsp;
 
