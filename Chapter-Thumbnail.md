@@ -4,7 +4,7 @@ To visually represent the key position of a chapter's Study use the Chapter Thum
 
 &nbsp;
 
-This will generate a chapter thumbnail and mark the move with a small asterix `â§ˆ` (red below):
+This will generate a chapter thumbnail and mark the move with a small asterix `*` (red below):
 
 <img src="https://github.com/user-attachments/assets/88b41f40-04fc-4241-8c5d-3177b9632ab2" Width=500 />
 
@@ -12,4 +12,4 @@ This will generate a chapter thumbnail and mark the move with a small asterix `â
 
 Now, in the `Chapters` view you can hover over chapter's name, intro or study lines (red below) and the thumbnail will pop up (green below):
 
-<img src="https://github.com/user-attachments/assets/12cd0996-58ef-465c-8568-0be79b8c0ee9" Width=500 />
+<img src="https://github.com/user-attachments/assets/12cd0996-58ef-465c-8568-0be79b8c0ee9" Width=300 />
