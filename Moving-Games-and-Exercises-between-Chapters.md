@@ -7,7 +7,7 @@ There are 3 ways to move games or exercises between chapters:
 
 There are two parallel functions available: from the `Game` view you can move a single game, and from the `Exercise` view you can move a single exercise.
 
-In our example, Game 4 from Chapter 2 (blue arrow below) should be moved to Chapter 3 (green arrow below):
+In our example, Game 4 from Chapter 2 (green below) should be moved to Chapter 3 (green arrow below):
 
 <img src="https://github.com/user-attachments/assets/93d756f6-f4fb-44f3-8e5f-71dc0416c9fa" Width=900 />
 
@@ -25,9 +25,9 @@ Open the game and right-click to bring up the context menu. Select `Game` and th
 
 &nbsp;
 
-Our game was moved from Chapter 2 (blue arrow below) to Chapter 3 (green arrow below):
+Our game was moved from Chapter 2 to Chapter 3 (green arrows below):
 
-<img src="https://github.com/user-attachments/assets/4453bf74-c77d-420e-a9da-c0d7372b9201" Width=900 />
+<img src="https://github.com/user-attachments/assets/bfaa514b-3c31-4dfb-8b6f-12bf0b84e15b" Width=900 />
 
 &nbsp;
 
