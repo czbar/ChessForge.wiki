@@ -12,4 +12,4 @@ This will generate a chapter thumbnail and mark the move with a small asterix `*
 
 Now, in the `Chapters` view you can hover over chapter's name, intro or study lines (red below) and the thumbnail will pop up (green below):
 
-<img src="https://github.com/user-attachments/assets/12cd0996-58ef-465c-8568-0be79b8c0ee9" Width=300 />
+<img src="https://github.com/user-attachments/assets/12cd0996-58ef-465c-8568-0be79b8c0ee9" Width=400 />
