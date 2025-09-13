@@ -4,12 +4,12 @@ To visually represent the key position of a chapter's Study use the Chapter Thum
 
 &nbsp;
 
-locate the required position and use `Ctrl` + `T` keys. Alternatively, you can utilize `Mark as Thumbnail` option in the right-click menu. This will generate a chapter thumbnail and mark the move with a small icon `⧈` (red below):
+This will generate a chapter thumbnail and mark the move with a small asterix `⧈` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/0064395e-5f97-4130-ac3f-e447e1153390" Width=800 />
+<img src="https://github.com/user-attachments/assets/88b41f40-04fc-4241-8c5d-3177b9632ab2" Width=500 />
 
 &nbsp;
 
-Now, in the `Chapters` view you can hover over chapter's name, intro or study lines (red below) and the thumbnail will pop up:
+Now, in the `Chapters` view you can hover over chapter's name, intro or study lines (red below) and the thumbnail will pop up (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7f5bcaf6-6367-4518-8181-2b71ca327519" Width=900 />
+<img src="https://github.com/user-attachments/assets/12cd0996-58ef-465c-8568-0be79b8c0ee9" Width=500 />
