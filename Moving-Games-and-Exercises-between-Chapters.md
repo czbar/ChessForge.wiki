@@ -19,7 +19,7 @@ Open the game and right-click to bring up the context menu. Select `Game` and th
 
 &nbsp;
 
-`Select Target Chapter` dialog box opens. Choose the required chapter or use `Create New Chapter` to move the game to a brand new chapter. In our example, we select Chapter 3 (blue below) and press OK (red below):
+`Select Target Chapter` dialog box opens. Choose the required chapter or use `Create New Chapter` button to move the game to a brand new chapter. In our example, we select Chapter 3 (blue below) and press OK (red below):
 
 <img src="https://github.com/user-attachments/assets/5580b66e-dac7-4b8b-9c19-1489bbabb7d9" Width=500 />
 
