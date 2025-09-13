@@ -33,7 +33,7 @@ Our game was moved from Chapter 2 to Chapter 3 (green arrows below):
 
 ## Move Games and Exercises between Chapters
 
-To move games or exercises from the current chapter to another, use the `Move Games and Exercises Between Chapters` function (red below). In our example, we move 2 games and 1 exercise from _Chapter 6: Black Plays ♝b4_ (green below) to `Chapter 5: Black plays ♝g4` (green arrow below).
+To move games or exercises from the current chapter to another, use the `Move Games and Exercises Between Chapters` function (red below). In our example, we move 2 games and 1 exercise from _Chapter 6: Black Plays ♝b4_ (green below) to Chapter 5: Black plays ♝g4 (green arrow below).
 
 <img src="https://github.com/user-attachments/assets/442dbde8-c044-4a83-b37f-2d9882836a05" Width=900 />
 
