@@ -35,25 +35,25 @@ Our game was moved from Chapter 2 (blue arrow below) to Chapter 3 (green arrow b
 
 To move games or exercises from the current chapter to another, use the `Move Games and Exercises Between Chapters` function (red below). In our example, we move 2 games and 1 exercise from _Chapter 6: Black Plays ♝b4_ to `Chapter 5: Black plays ♝g4`.
 
-<img src="https://github.com/user-attachments/assets/b0b7100e-6455-4482-bb04-31f4eddaa82c" Width=900 />
+<img src="https://github.com/user-attachments/assets/16d00582-e40e-4146-b299-0aeca0a0b72a" Width=900 />
 
 &nbsp;
 
-The system opens `Select Items to Copy` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to copy (red below) and press OK (purple below):
+The system opens `Select Items to Copy` dialog box, listing all games and exercises in the current chapter (green below). You can check the `Show All Chapters` box to display items from every chapter (blue below). Mark the games and exercises you want to move (red below) and press OK (purple below):
 
-<img src="https://github.com/user-attachments/assets/9c488cad-5b56-4a4a-a4bb-7626771d9b04" Width=700 />
+<img src="https://github.com/user-attachments/assets/f416128b-9a87-43c2-8b95-d69883c91a21" Width=700 />
 
 &nbsp;
 
 In the `Select Target Chapter` dialog, select the destination chapter (blue below) and press `OK`. To place the games in a new chapter instead, click the `Create New Chapter` button (green below):
 
-<img src="https://github.com/user-attachments/assets/a2a0a1a3-1d7a-4916-93c1-2a82e2f7cc82" Width=450 />
+<img src="https://github.com/user-attachments/assets/846bcb49-d48f-4120-b762-e6ddfc941945" Width=450 />
 
 &nbsp;
 
-The system copies the selected games from Chapter 6 (dark green below) and the exercises (dark blue below) into Chapter 5 (light green and light blue below). 
+The system moves the selected games and exercises from Chapter 6 (green arrows below) into Chapter 5 (green below). 
 
-<img src="https://github.com/user-attachments/assets/ae284cd1-3bb9-476d-bc06-fd7dcfdb4665" Width=600 />
+<img src="https://github.com/user-attachments/assets/643ab551-adb6-4864-bab5-3e9ceddcbc0c" Width=600 />
 
 &nbsp;
 
