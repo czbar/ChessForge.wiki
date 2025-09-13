@@ -1,6 +1,6 @@
 You can sort games across chapters. To sort games in a specific chapter, open any view in that chapter. Sort games in all chapters can be done from any place in the workbook.
 
-In our example, Chapter 1 contains 10 games (blue below) and Chapter 2 contains 5 games (purple below). We will sort all games in Chapter 1 by ECO codes (yellow below). Make sure Chapter 1 is active, the black arrow will indicate it (green below). Then run the `Sort Games` function from the Chapter menu (red below):
+In our example, _Chapter 1_ contains 10 games (blue below) and _Chapter 2_ contains 5 games (purple below). We will sort all games in Chapter 1 by ECO codes (yellow below). Make sure Chapter 1 is active, the black arrow will indicate it (green below). Then run the `Sort Games` function from the Chapter menu (red below):
 
 <img src="https://github.com/user-attachments/assets/41ed216b-82f6-4d2e-8872-0e9f7996721a" Width=900 />
 
@@ -21,7 +21,7 @@ In the `Sort Games` dialog, select:
 
 &nbsp;
 
-and press the `OK` button (red above). System sorts all games in Chapter 1 by ECO codes 
+and press the `OK` button (red above). The system sorts all games in _Chapter 1_ by ECO codes (red below):
 
 <img src="https://github.com/user-attachments/assets/d638a4fb-3e1d-46ac-bf0a-1a25ffbc7831" Width=600 />
 
