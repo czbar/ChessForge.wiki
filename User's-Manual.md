@@ -27,6 +27,7 @@
 * [Splitting Chapter](Splitting-Chapter)
 * [Copying Games and Exercises between Chapters](Copying-Games-and-Exercises-between-Chapters)
 * [Moving Games and Exercises between Chapters](Moving-Games-and-Exercises-between-Chapters)
+* [Assigning ECOs to Chapter Items](Assigning-ECOs-to-Chapter-Items)
 * [Managing Chapter](Managing-Chapter)
 * [Chapter Thumbnail](Chapter-Thumbnail)
 ## Intro
