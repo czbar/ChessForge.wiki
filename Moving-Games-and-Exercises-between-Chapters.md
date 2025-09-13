@@ -1,21 +1,19 @@
 There are 3 ways to move games or exercises between chapters:
 * `Move Game to Chapter` / `Move Exercise to Chapter` functions
 * `Move Games and Exercises between Chapters` function
-* `Select to Copy or Move` in Identical Positions
+* `Select to Copy or Move` from Identical Positions
 
 ## Move Game to Chapter / Move Exercise to Chapter
 
 There are two parallel functions available: from the `Game` view you can move a single game, and from the `Exercise` view you can move a single exercise.
 
-In our example, Game 4 from Chapter 2 (green below) should be In Chapter 3:
+In our example, Game 4 from Chapter 2 (blue arrow below) should be moved to Chapter 3 (green arrow below):
 
-<img src="https://github.com/user-attachments/assets/687ad41f-3a45-421f-bc16-17b9cac61ccc" Width=900 />
+<img src="https://github.com/user-attachments/assets/349cd558-bf70-480b-903c-58be14b4cb41" Width=900 />
 
 &nbsp;
 
-Open that specific game and use right-click context menu to select `Game` and then 
-
-In the Game view open the specific game and select `Move Game to Chapter` from the right click menu
+Open that specific game and use right-click context menu to select `Game` and then `Move Game to Chapter` (red below):
 
 <img src="https://github.com/user-attachments/assets/53fcbcf9-1d26-4df7-9322-42cc00fdc412" Width=900 />
 
@@ -33,8 +31,7 @@ Our game was moved from Chapter 2 to Chapter 3 (green arrows below):
 
 &nbsp;
 
-
-## Moving Games and Exercises between Chapters
+## Move Games and Exercises between Chapters
 
 There are 2 ways to move games between the chapters. First will be used when you know the games you want to move. Second will be used when you know the position and want the system to find all the games with it and move to another chapter:
 
@@ -64,7 +61,7 @@ System moved the selected games (red below) to the new Chapter 2 (green below).
 
 &nbsp;
 
-## Move Games and Exercises with Identical Positions
+## Move Games and Exercises from Identical Positions
 
 Identify a relevant position (green below) and run `Find Identical Positions` function from `Edit` menu (red below)
 
