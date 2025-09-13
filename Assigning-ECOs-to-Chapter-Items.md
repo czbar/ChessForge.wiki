@@ -22,6 +22,6 @@ In our example, We select the `Scope` as _Current Chapter_ and `Item Type` as _G
 
 The system assigned ECO codes (red below) to all games in Chapter 1 (blue below), while games in Chapter 2 remain without ECOs (purple below):
 
-<img src="https://github.com/user-attachments/assets/a2213f8d-aafa-4f54-8eca-25ececae8d09" Width=400 />
+<img src="https://github.com/user-attachments/assets/a2213f8d-aafa-4f54-8eca-25ececae8d09" Width=600 />
 
 &nbsp;
