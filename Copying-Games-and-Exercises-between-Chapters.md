@@ -18,7 +18,7 @@ The system opens `Select Items to Copy` dialog box, listing all games and exerci
 
 In the `Select Target Chapter` dialog, select the destination chapter (blue below) and press `OK`. To place the games in a new chapter instead, click the `Create New Chapter` button (green below):
 
-<img src="https://github.com/user-attachments/assets/a2a0a1a3-1d7a-4916-93c1-2a82e2f7cc82" Width=450 />
+<img src="https://github.com/user-attachments/assets/846bcb49-d48f-4120-b762-e6ddfc941945" Width=450 />
 
 &nbsp;
 
