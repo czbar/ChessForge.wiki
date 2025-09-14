@@ -21,6 +21,6 @@ Now, in the `Chapters` view you can hover over chapter's name, intro or study li
 
 ## Auto Assigned Game Thumbnails Across Chapters
 
-Each game added to the chapter will have transient thumbnail as per the setting in Application Options. For more details see [Auto Thumbnails section](Application-Options-Dialog#Auto-Thumbnails-for-Games)
+Each game added to the chapter will have transient thumbnail as per the setting in Application Options. For more details see [Auto Thumbnails for Games section](Application-Options-Dialog#Auto-Thumbnails-for-Games)
 
 
