@@ -54,3 +54,25 @@ The system inserts the move (red below). By default, the system also adds the mo
 System deletes the move number (red below):
 
 <img src="https://github.com/user-attachments/assets/af9d68ea-5555-4e80-9da9-674d586db237" Width=900 />
+
+### Use figurines
+
+Chess figurines can be use in the `Intro` chapter text or in the `Edit Move` dialog with the following shortcuts:
+
+`Left Alt` + `K` for the White King
+`Left Alt` + `Q` for the White Queen
+`Left Alt` + `R` for the White Rook
+`Left Alt` + `B` for the White Bishop
+`Left Alt` + `K` for the White Knight
+`Shift` + `Left Alt` + `K` for the Black King
+`Shift` + `Left Alt` + `Q` for the Black Queen
+`Shift` + `Left Alt` + `R` for the Black Rook
+`Shift` + `Left Alt` + `B` for the Black Bishop
+`Shift` + `Left Alt` + `K` for the Black Knight
+
+In our example, double-click the _Nf3_ move (red below) to open `Edit Move` dialog box. In `Text for Display` delete the letter `N` (purple below), then use the shortcut `Left Alt` + `K` for the White Knight figurine (green below), and press the `OK` button (yellow below):
+
+<img src="https://github.com/user-attachments/assets/4c0c99ff-8baf-4124-a6d4-31bcd0fffd6b" Width=900 />
+
+
+
