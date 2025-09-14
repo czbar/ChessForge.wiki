@@ -22,8 +22,8 @@ With over 800 games it is difficult to check, however we can use functionality o
 * Pirc Defence was played in 5 games but none is within B07 range of games in Scandinavian Defence chapter (light purple below). Remaining games have ECO B09 which is outside that range.
 
 <img src="https://github.com/user-attachments/assets/774f8a96-7d37-4c21-b6b5-8d622ec42301" Width=500 />
-<img src="https://github.com/user-attachments/assets/312c5e4d-cfaf-42af-9878-5e686067d2d6" Width=450 />
-<img src="https://github.com/user-attachments/assets/0876195b-2657-4616-82f5-af32203cba80" Width=450 />
+<img src="https://github.com/user-attachments/assets/312c5e4d-cfaf-42af-9878-5e686067d2d6" Width=440 />
+<img src="https://github.com/user-attachments/assets/0876195b-2657-4616-82f5-af32203cba80" Width=440 />
 
 &nbsp;
 
