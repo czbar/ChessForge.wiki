@@ -91,11 +91,12 @@ If you have many chapters with many items you can double click on the Chapter na
 
 Once all the required games and exercises are selected press `Move` button (red above). System opens the `Select Target Chapter` dialog box. Select any existing chapter from the list (blue below) or use the `Create New Chapter` button (green below) and press OK (red below). In our example we will use `New Chapter` option:
 
-<img src="https://github.com/user-attachments/assets/0094c0cb-d76c-46a9-b01f-c907a3da5558" Width=500 />
+<img src="https://github.com/user-attachments/assets/0094c0cb-d76c-46a9-b01f-c907a3da5558" Width=450 />
 
 &nbsp;
 
-System created a new chapter (red below) and moved 6 games there (green below):
+The system creates a new chapter (red below) and displays a dialog summarising the items moved (green below). You can stay in the current view or go to the Chapter view (blue below), where you can see that 6 games were moved (green below):
 
+<img src="https://github.com/user-attachments/assets/729fdfcf-cb68-415d-91c9-94ff15a53125" Width=275 />
 <img src="https://github.com/user-attachments/assets/7e6ee025-0a7f-403b-8969-ec33cbcd1c3c" Width=600 />
 
