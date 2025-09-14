@@ -41,7 +41,7 @@ System inserts the diagram (red below) and displays the position on the main boa
 
 Place the cursor where you want the move to be inserted (green below) and then make the move on the main board (red below). Ensure that the correct main board is displayed. Typically, system displays the chess starting position or the last position set in the Chapter Intro. If this is not what you need, you can manipulate the main board by making required moves. This will insert those moves into the Chapter Intro, which you then can delete while having the desired main board position:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/bac9ebb5-bc6d-4bec-813a-eea1d09d6bed" Width=900 />
+<img src="https://github.com/user-attachments/assets/37be9b88-bb9b-4a64-b3cd-efb30135162e" Width=900 />
 
 &nbsp;
 
