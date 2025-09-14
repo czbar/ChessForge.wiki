@@ -68,7 +68,7 @@ Once all the required games and exercises are selected press `Copy` button (red 
 
 The system creates a new chapter (red below) and displays a dialog summarising the items copied (green below). You can stay in the current view or go to the Chapter view (blue below), where you can see that 6 games were copied (green below):
 
-<img src="https://github.com/user-attachments/assets/d554211e-242d-47dd-931b-f0d49419357b" Width=300 />
+<img src="https://github.com/user-attachments/assets/d554211e-242d-47dd-931b-f0d49419357b" Width=275 />
 
 <img src="https://github.com/user-attachments/assets/7e6ee025-0a7f-403b-8969-ec33cbcd1c3c" Width=600 />
 
