@@ -62,6 +62,24 @@ For example, after 1.e4 we have two variations: 1...c5 2.Nf3 and 1...d5 2.exd5. 
 `Ctrl` + `X` - in the Games, Study and Exercises views cuts the highlighted moves to the clipboard
 
 
+***
+
+There are also 10 keyboards shortcuts that work only in the `Intro` chapter for inserting chess figurines:
+
+* `Left Alt` + `K` for the White King
+* `Left Alt` + `Q` for the White Queen
+* `Left Alt` + `R` for the White Rook
+* `Left Alt` + `B` for the White Bishop
+* `Left Alt` + `K` for the White Knight
+* `Shift` + `Left Alt` + `K` for the Black King
+* `Shift` + `Left Alt` + `Q` for the Black Queen
+* `Shift` + `Left Alt` + `R` for the Black Rook
+* `Shift` + `Left Alt` + `B` for the Black Bishop
+* `Shift` + `Left Alt` + `K` for the Black Knight
+
+
+***
+
 There are also 6 keyboard shortcuts that can be used to nominate the specific color while drawing circles and arrows on the board with a mouse drag. For more details see [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles):
 * `LEFT SHIFT` for yellow
 * `LEFT CTRL` for red
