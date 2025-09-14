@@ -31,7 +31,6 @@
 * [Assigning Chapter Thumbnail and Auto Assigning Game Thumbnails Across Chapters](Assigning-Chapter-Thumbnail-and-Auto-Assigning-Game-Thumbnails-Across-Chapters)
 * [Sorting Games across Chapters](Sorting-Games-across-Chapters)
 * [Regenerating Study from Games](Regenerating-Study-from-Games)
-* [Managing Chapter](Managing-Chapter)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
