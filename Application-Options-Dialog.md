@@ -45,11 +45,15 @@ See [Engine Options](Engine-Options-Dialog)
 
 ## Auto Thumbnails for Games
 
-These settings apply only to games where the user has not manually set a thumbnail using the `Chapter > Set Game Thumbnail` function. When the user hovers over a specific game in the games list, the system automatically shows a thumbnail of the position determined by the parameters below:
+These settings apply only to games where the user has not manually set a thumbnail using the `Chapter > Set Game Thumbnail` function. When the user hovers over a specific game in the games list (red below), the system automatically shows a thumbnail of the position (green below) determined by the parameters below:
 
 **After Move No.** – Specifies after which move the position is shown in the automatically generated thumbnail.
 
 **Made by White** – Specifies whether the automatic thumbnail shows the position after a White or Black move.
+
+<img src="https://github.com/user-attachments/assets/9151d90f-0671-4fbd-958c-85f7f841473e" Width=300 />
+
+&nbsp;
 
 ## Move Replay
 
