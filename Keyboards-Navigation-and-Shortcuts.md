@@ -64,7 +64,7 @@ For example, after 1.e4 we have two variations: 1...c5 2.Nf3 and 1...d5 2.exd5. 
 
 ***
 
-There are also 10 keyboards shortcuts that work only in the `Intro` chapter for inserting chess figurines:
+There are also 10 keyboards shortcuts that work only in the `Intro` chapter for inserting chess figurines. For more details see [Using Figurines section](Intro-Editor#Using-Figurines):
 
 * `Left Alt` + `K` for the White King
 * `Left Alt` + `Q` for the White Queen
