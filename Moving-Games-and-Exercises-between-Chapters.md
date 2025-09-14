@@ -95,7 +95,7 @@ Once all the required games and exercises are selected press `Move` button (red 
 
 &nbsp;
 
-The system creates a new chapter (red below) and displays a dialog summarising the items moved (green below). You can stay in the current view or go to the Chapter view (blue below), where you can see that 6 games were moved (green below):
+The system creates a new chapter (red below) and displays a dialog summarising the items moved (purple below). You can stay in the current view or go to the Chapter view (blue below), where you can see that 6 games were moved (green below):
 
 <img src="https://github.com/user-attachments/assets/729fdfcf-cb68-415d-91c9-94ff15a53125" Width=275 />
 <img src="https://github.com/user-attachments/assets/7e6ee025-0a7f-403b-8969-ec33cbcd1c3c" Width=600 />
