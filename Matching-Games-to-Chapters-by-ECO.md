@@ -39,7 +39,7 @@ With over 800 games it is difficult to check, however we can use functionality o
 
 Use the checkboxes to select the games you want to move and press the `OK` button (red above). The system moved 3 games to the _Italian Game_ chapter and 3 games to the _Scandinavian Defense_ Chapter (green below), while no games were moved to the _Pirc Defense_ chapter.
 
-<img src="https://github.com/user-attachments/assets/061621cb-5717-48ea-aba9-3c02c1e919db" Width=600 />
+<img src="https://github.com/user-attachments/assets/061621cb-5717-48ea-aba9-3c02c1e919db" Width=800 />
 
 &nbsp;
 
