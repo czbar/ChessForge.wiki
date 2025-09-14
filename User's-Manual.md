@@ -28,9 +28,9 @@
 * [Copying Games and Exercises between Chapters](Copying-Games-and-Exercises-between-Chapters)
 * [Moving Games and Exercises between Chapters](Moving-Games-and-Exercises-between-Chapters)
 * [Assigning ECOs to Chapter Items](Assigning-ECOs-to-Chapter-Items)
+* [Assigning Chapter Thumbnail and Auto Assigning Game Thumbnails Across Chapters](Assigning-Chapter-Thumbnail-and-Auto-Assigning-Game-Thumbnails-Across-Chapters)
 * [Sorting Games across Chapters](Sorting-Games-across-Chapters)
 * [Managing Chapter](Managing-Chapter)
-* [Chapter Thumbnail and Auto Assigned Game Thumbnails Across Chapters](Chapter-Thumbnail-and-Auto-Assigned-Game-Thumbnails-Across-Chapters)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
