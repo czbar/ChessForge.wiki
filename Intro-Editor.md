@@ -8,9 +8,9 @@ In the Chapter Intro you can:
 
 ### Write simple text
 
-Start typing on your keyboard and the text will appear in the chapter `Intro` (red below):
+Start typing on your keyboard and the text will appear in the chapter `Intro` (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/146df476-7cdd-4506-969e-5cf52630b321" Width=900 />
+<img src="https://github.com/user-attachments/assets/b4b35876-0242-4149-96b0-9ac33923760c" Width=900 />
 
 &nbsp;
 
