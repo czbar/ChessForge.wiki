@@ -70,7 +70,7 @@ Chess figurines can be use in the `Intro` chapter text or in the `Edit Move` dia
 * `Shift` + `Left Alt` + `B` for the Black Bishop
 * `Shift` + `Left Alt` + `K` for the Black Knight
 
-In our example, double-click the _Nf3_ move (red below) to open `Edit Move` dialog box. In `Text for Display` delete the letter `N` (purple below), then use the shortcut `Left Alt` + `K` for the White Knight figurine (green below), and press the `OK` button (yellow below):
+In our example, double-click the _Nf3_ move (red below) to open `Edit Move` dialog. In `Text for Display` delete the letter `N` (purple below), then use the shortcut `Left Alt` + `K` for the White Knight figurine (green below), and press the `OK` button (yellow below):
 
 <img src="https://github.com/user-attachments/assets/4c0c99ff-8baf-4124-a6d4-31bcd0fffd6b" Width=900 />
 
