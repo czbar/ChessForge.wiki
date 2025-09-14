@@ -53,4 +53,4 @@ The system inserts the move (red below). By default, the system also adds the mo
 
 System deletes the move number (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/fc8f5bc1-7e72-4b5e-8568-95859969a253" Width=900 />
+<img src="https://github.com/user-attachments/assets/af9d68ea-5555-4e80-9da9-674d586db237" Width=900 />
