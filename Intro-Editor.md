@@ -74,5 +74,8 @@ In our example, double-click the _Nf3_ move (red below) to open `Edit Move` dial
 
 <img src="https://github.com/user-attachments/assets/4c0c99ff-8baf-4124-a6d4-31bcd0fffd6b" Width=900 />
 
+&nbsp;
 
+The figurine is now displayed in the Intro chapter (green below):
 
+<img src="https://github.com/user-attachments/assets/953c6486-1b39-4503-9e33-4f471c11f843" Width=900 />
