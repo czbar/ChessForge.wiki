@@ -23,7 +23,7 @@ Now, in the `Chapters` view you can hover over chapter's name, intro or study li
 
 ## Auto Assigned Game Thumbnails Across Chapters
 
-Each newly added game shows a temporary thumbnail when you hover over it in the `Chapter` view, based on the setting in `Application Options`. For more details, see [Auto Thumbnails for Games section](Application-Options-Dialog#Auto-Thumbnails-for-Games). You can also automatically assign permanent thumbnails to games across chapters using the `Set Game Thumbnails` function. This is useful, for example, if a variation in one chapter has a key position after move 5 while a variation in a different chapter has a key position after move 8, allowing you to set different thumbnails for each
+Each newly added game shows a temporary thumbnail when you hover over it in the `Chapter` view, based on the setting in `Application Options`. For more details, see [Auto Thumbnails for Games section](Application-Options-Dialog#Auto-Thumbnails-for-Games). You can also automatically assign permanent thumbnails to games across chapters using the `Set Game Thumbnails` function. This is useful, for example, if a variation in one chapter has a key position after move 5 while a variation in a different chapter has a key position after move 8, allowing you to auto-assign different thumbnails for each
 
 In our example we will auto assign thumbnails to all games in Chapter 2 (blue below). Make sure that Chapter 2 is active (green below) and run `Set Game Thumbnails` function from the `Chapter` menu (red below):
 
