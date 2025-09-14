@@ -31,9 +31,9 @@ In the `Position Setup` dialog box:
 
 &nbsp;
 
-System inserts the diagram and displays the position on the main board (red below):
+System inserts the diagram (red below) and displays the position on the main board (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/d3c5f18f-7a4a-40a3-990f-1ddd9c53924e" Width=900 />
+<img src="https://github.com/user-attachments/assets/e89b03b0-0e27-4bb4-ae13-3b1623772abd" Width=900 />
 
 &nbsp;
 
