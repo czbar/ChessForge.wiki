@@ -7,7 +7,7 @@ In our example, the workbook contains three chapters dedicated to specific openi
 
 Over 800 games were imported into the Chapter All Games (orange below). The list is collapsed due to its length, but the ⊞ sign (yellow below) indicates that games are present. Ensure that the _All Games_ chapter is active (brown below) and run the Match Games to Chapters by ECO function."
 
-<img src="https://github.com/user-attachments/assets/8c41cbf9-e72d-4809-96be-04dae7eb9cc7" Width=350 />
+<img src="https://github.com/user-attachments/assets/8c41cbf9-e72d-4809-96be-04dae7eb9cc7" Width=900 />
 
 &nbsp;
 
