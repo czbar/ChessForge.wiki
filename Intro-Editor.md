@@ -4,9 +4,9 @@ The `Intro Editor` allows you to create introductions to the specific chapter. N
 
 &nbsp;
 
-In the Chapter Intro you can:
+The Chapter Intro allows:
 
-### Write simple text
+### Writing simple text
 
 Start typing on your keyboard and the text will appear in the chapter `Intro` (green below):
 
@@ -14,7 +14,7 @@ Start typing on your keyboard and the text will appear in the chapter `Intro` (g
 
 &nbsp;
 
-### Insert a diagram
+### Inserting a diagram
 
 Place a cursor where you want the diagram to be inserted (green below) and using right-click context menu run `Insert Diagram` function (red below):
 
@@ -37,7 +37,7 @@ System inserts the diagram (red below) and displays the position on the main boa
 
 &nbsp;
 
-### Insert sequence of moves
+### Inserting sequence of moves
 
 Place the cursor where you want the move to be inserted (green below) and then make the move on the main board (red below). Ensure that the correct main board is displayed. Typically, system displays the chess starting position or the last position set in the Chapter Intro. If this is not what you need, you can manipulate the main board by making required moves. This will insert those moves into the Chapter Intro, which you then can delete while having the desired main board position:
 
@@ -55,7 +55,7 @@ System deletes the move number (red below):
 
 <img src="https://github.com/user-attachments/assets/af9d68ea-5555-4e80-9da9-674d586db237" Width=900 />
 
-### Use figurines
+### Using figurines
 
 Chess figurines can be use in the `Intro` chapter text or in the `Edit Move` dialog with the following shortcuts:
 
