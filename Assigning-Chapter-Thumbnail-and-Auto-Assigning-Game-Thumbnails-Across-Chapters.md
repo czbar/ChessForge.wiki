@@ -31,7 +31,7 @@ In our example we will auto assign thumbnails to all games in Chapter 2 (blue be
 
 &nbsp;
 
-In the dialog box populate the required parameters and press `OK` button (red below):
+In the dialog box populate the required parameters and press the `OK` button (red below):
 * Create at Move (green below) - specifies whether the thumbnail is created after White’s or Black’s move
 * White or Black (purple below) - decides if the thumbnail is created after White or after Black move
 * Overwrite Existing (yellow below) - if some games already have manually assigned thumbnails, you can choose to overwrite them or leave them unchanged
