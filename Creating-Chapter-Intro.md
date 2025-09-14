@@ -1,8 +1,8 @@
 Chapter Intro enables you to create introductions where you can input main ideas, incorporate move sequences, and add relevant chess position thumbnails to highlight essential concepts specific to the chapter.
 
-To create a chapter `Intro`, in the `Chapters` view (green below), navigate to the relevant chapter and use the `Create Intro for this Chapter` link (red below)
+To create a chapter `Intro`, in the `Chapters` view (red below), navigate to the relevant chapter and use the `Create Intro for this Chapter` link (green below)
 
-<img src="https://github.com/user-attachments/assets/26185542-af3b-4886-83bd-418080b6c30f" Width=800 />
+<img src="https://github.com/user-attachments/assets/47d2a4a8-525e-45d6-9f43-10da87af7101" Width=800 />
 
 &nbsp;
 
