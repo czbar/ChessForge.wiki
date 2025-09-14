@@ -28,7 +28,7 @@
 * [Copying Games and Exercises between Chapters](Copying-Games-and-Exercises-between-Chapters)
 * [Moving Games and Exercises between Chapters](Moving-Games-and-Exercises-between-Chapters)
 * [Assigning ECOs to Chapter Items](Assigning-ECOs-to-Chapter-Items)
-* [Assigning Chapter Thumbnail and Auto Assigning Game Thumbnails Across Chapters](Assigning-Chapter-Thumbnail-and-Auto-Assigning-Game-Thumbnails-Across-Chapters)
+* [Assigning Chapter Thumbnail and Auto Assigning Game Thumbnails across Chapters](Assigning-Chapter-Thumbnail-and-Auto-Assigning-Game-Thumbnails-across-Chapters)
 * [Sorting Games across Chapters](Sorting-Games-across-Chapters)
 * [Regenerating Study from Games](Regenerating-Study-from-Games)
 ## Intro
