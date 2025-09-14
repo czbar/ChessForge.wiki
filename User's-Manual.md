@@ -22,7 +22,6 @@
 * [Identical Positions](Identical-Positions)
 * [Save Diagrams to Image Files](Save-Diagram)
 ## Chapter
-* [Working with Chapters](Working-with-Chapters)
 * [Merging Chapters](Merging-Chapters)
 * [Splitting Chapter](Splitting-Chapter)
 * [Matching Games to Chapters by ECO](Matching-Games-to-Chapters-by-ECO)
