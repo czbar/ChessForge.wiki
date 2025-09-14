@@ -19,8 +19,33 @@ Now, in the `Chapters` view you can hover over chapter's name, intro or study li
 
 <img src="https://github.com/user-attachments/assets/12cd0996-58ef-465c-8568-0be79b8c0ee9" Width=350 />
 
+&nbsp;
+
 ## Auto Assigned Game Thumbnails Across Chapters
 
-Each game added to the chapter will have transient thumbnail as per the setting in Application Options. For more details see [Auto Thumbnails for Games section](Application-Options-Dialog#Auto-Thumbnails-for-Games)
+Each newly added game shows a temporary thumbnail when you hover over it in the `Chapter` view, based on the setting in `Application Options`. For more details, see [Auto Thumbnails for Games section](Application-Options-Dialog#Auto-Thumbnails-for-Games).You can automatically assign permanent thumbnails to games across chapters using the `Set Game Thumbnails` function.
 
+In our example we will auto assign thumbnails to all games in Chapter 2 (blue below). Make sure that Chapter 2 is active (green below) and run `Set Game Thumbnails` function from the `Chapter` menu (red below):
+
+<img src="https://github.com/user-attachments/assets/eefe1991-88b8-4653-8a4c-8c8a7b030a26" Width=350 />
+
+&nbsp;
+
+In the dialog box populate the required parameters and press `OK` button (red below):
+* Create at Move (green below) - specifies whether the thumbnail is created after White’s or Black’s move
+* White or Black (purple below) - decides if the thumbnail is created after White or after Black move
+* Overwrite Existing (yellow below) - if some games already have manually assigned thumbnails, you can choose to overwrite them or leave them unchanged
+* Apply to All Chapters (blue below) - determines whether thumbnails are auto-assigned to all games in the current chapter or across all chapters
+
+<img src="https://github.com/user-attachments/assets/2059aa69-a317-455b-af42-5a2cdbdc3e9b" Width=350 />
+
+&nbsp;
+
+The system assigned permanent thumbnails for all games after White’s 10th move in Chapter 2. You can see the temporary thumbnail for Game 1 of Chapter 2 (red below), created after the 3rd move (dark green below) according to the Application Options setting before running the function, and the permanent thumbnail for the same game (orange below) after the 10th move (light green below) once the function has been applied.  
+
+<img src="https://github.com/user-attachments/assets/75a6d281-4b73-4394-b9af-e026f918fc66" Width=350 />
+
+<img src="https://github.com/user-attachments/assets/eca0cf74-c115-4866-b5d6-7a74061ab1ef" Width=350 />
+
+&nbsp;
 
