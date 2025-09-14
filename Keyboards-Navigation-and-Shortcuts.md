@@ -70,12 +70,12 @@ There are also 10 keyboards shortcuts that work only in the `Intro` chapter for 
 * `Left Alt` + `Q` for the White Queen
 * `Left Alt` + `R` for the White Rook
 * `Left Alt` + `B` for the White Bishop
-* `Left Alt` + `K` for the White Knight
+* `Left Alt` + `N` for the White Knight
 * `Shift` + `Left Alt` + `K` for the Black King
 * `Shift` + `Left Alt` + `Q` for the Black Queen
 * `Shift` + `Left Alt` + `R` for the Black Rook
 * `Shift` + `Left Alt` + `B` for the Black Bishop
-* `Shift` + `Left Alt` + `K` for the Black Knight
+* `Shift` + `Left Alt` + `N` for the Black Knight
 
 
 ***
