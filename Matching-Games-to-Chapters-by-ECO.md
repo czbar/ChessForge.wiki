@@ -11,4 +11,24 @@ Over 800 games were imported into the Chapter All Games (orange below). The list
 
 &nbsp;
 
+System opens `Move Games to the Suggested Chapters` dialog box listing the games matched to the existing chapters. In our example, system matched:
+* 3 games to Italian Game chapter (blue below)
+* 3 games to Scandinavian Defence chapter (green below)
+* no games were matched to Pirc Defense Chapter
+
+With over 800 games it is difficult to check, however we can use functionality of Identical Position to see the list of all games with a specific position. Below we can see that in All Games Chapter:
+* Italian Game was played in 6 games but only 3 have ECO code C52 (dark blue below) which is within C51-C54 range of games in Italian Game chapter (light blue below). Remaining games have ECOs C57 or C59 which is outside that range
+* Scandinavian Defence was played in 5 games but only 3 have ECO code B01 (dark green below) which is within B01 range of games in Scandinavian Defence chapter (light green below). Remaining games have ECOs B13 or B14 which is outside that range
+* Pirc Defence was played in 5 games but none is within B07 range of games in Scandinavian Defence chapter (light purple below). Remaining games have ECO B09 which is outside that range.
+
+<img src="https://github.com/user-attachments/assets/774f8a96-7d37-4c21-b6b5-8d622ec42301" Width=200 />
+<img src="https://github.com/user-attachments/assets/fb2b55fe-acb7-4ad0-94a0-74fd88020df0" Width=200 />
+<img src="https://github.com/user-attachments/assets/4fe27522-0e98-43de-9fdb-02508497453e" Width=200 />
+
+&nbsp;
+
+Use checkmark boxes to select games you want to move and press the OK button 
+
+
+
 
