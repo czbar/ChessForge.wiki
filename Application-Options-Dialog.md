@@ -43,7 +43,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Sound on** - determines whether to play move sounds
 
-## Auto-Thumbnails for Games
+## Auto Thumbnails for Games
 
 These settings apply only to games where the user has not manually set a thumbnail using the `Chapter > Set Game Thumbnail` function. When the user hovers over a specific game in the games list, the system automatically shows a thumbnail of the position determined by the parameters below:
 
