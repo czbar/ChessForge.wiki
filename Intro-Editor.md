@@ -25,9 +25,9 @@ Place a cursor where you want the diagram to be inserted (green below) and using
 In the `Position Setup` dialog box:
 * select a piece and drag it to the square it is to be placed on (red below). If the required position is in the opening stage, it maybe faster to use the `Starting Position `button (blue below) and play the few moves to get the desired position. Note that the dialog box is similar to the one used in exercise creation, however there is no option to specify possible castling or en passant. This would be redundant here as no check on the legality of the move is being done.
 * use the toggle button to select which side is to move (green below)
-* press OK
+* press OK (purple below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/4dcd0608-6393-4177-a906-4db641be0f69" Width=500 />
+<img src="https://github.com/user-attachments/assets/3c2a7e21-6ac5-4696-b393-8eb3069d38e7" Width=500 />
 
 &nbsp;
 
