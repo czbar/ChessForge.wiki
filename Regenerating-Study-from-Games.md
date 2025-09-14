@@ -2,7 +2,7 @@ You can automatically generate a `Study` for a `Chapter` from its games using th
 
 In our example, Chapter 1 has no Study Tree (green below). Right-click to bring up the context menu and select `Regenerate Study from Games` (red below):
 
-<img src="https://github.com/user-attachments/assets/89d5ddd8-4e9e-48ac-9f48-a6270981a763" Width=300 />
+<img src="https://github.com/user-attachments/assets/89d5ddd8-4e9e-48ac-9f48-a6270981a763" Width=900 />
 
 &nbsp;
 
