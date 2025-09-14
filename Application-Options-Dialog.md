@@ -37,7 +37,7 @@ See [Engine Options](Engine-Options-Dialog)
 
 **Show Material Imbalance** - determines whether the top border of the main chessboard displays pieces captured by each side (White on the left, Black on the right) that have not been matched by the opponent. For example, if both sides captured one pawn each, nothing will be shown. But if White captured a knight and Black captured a bishop, the left side will display the knight and the right side the bishop (red below):
 
-<img src="https://github.com/user-attachments/assets/f2c7df2b-a194-4cca-b4a8-05afd21d4248" Width=400 />
+<img src="https://github.com/user-attachments/assets/f2c7df2b-a194-4cca-b4a8-05afd21d4248" Width=350 />
 
 &nbsp;
 
@@ -51,7 +51,7 @@ These settings apply only to games where the user has not manually set a thumbna
 
 **Made by White** – Specifies whether the automatic thumbnail shows the position after a White or Black move.
 
-<img src="https://github.com/user-attachments/assets/9151d90f-0671-4fbd-958c-85f7f841473e" Width=350 />
+<img src="https://github.com/user-attachments/assets/9151d90f-0671-4fbd-958c-85f7f841473e" Width=400 />
 
 ## Move Replay
 
