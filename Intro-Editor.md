@@ -10,15 +10,15 @@ In the Chapter Intro you can:
 
 Start typing on your keyboard and the text will appear in the chapter `Intro` (green below):
 
-<img src="https://github.com/user-attachments/assets/b4b35876-0242-4149-96b0-9ac33923760c" Width=900 />
+<img src="https://github.com/user-attachments/assets/048f3d4e-0078-4b75-a79c-403297d038cf" Width=900 />
 
 &nbsp;
 
 ### Insert a diagram
 
-Place a cursor where you want the diagram to be inserted (green below) and using right click menu run `Insert Diagram` (red below):
+Place a cursor where you want the diagram to be inserted (green below) and using right-click context menu run `Insert Diagram` function (red below):
 
-<img src="https://github.com/user-attachments/assets/f9b45496-a7e1-4b0a-a944-9622ee85bb06" Width=900 />
+<img src="https://github.com/user-attachments/assets/1e379780-edc5-4c59-bdfd-f5f687448622" Width=900 />
 
 &nbsp;
 
