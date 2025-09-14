@@ -14,11 +14,11 @@ Start typing on your keyboard and the text will appear in the chapter `Intro` (g
 
 &nbsp;
 
-### Insert a thumbnail
+### Insert a diagram
 
-Place a cursor where you want the thumbnail to be inserted and using right click menu run `Insert Diagram` (red below):
+Place a cursor where you want the diagram to be inserted (green below) and using right click menu run `Insert Diagram` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/c4277192-7ead-4016-85c0-f0d8d6bd4294" Width=900 />
+<img src="https://github.com/user-attachments/assets/f9b45496-a7e1-4b0a-a944-9622ee85bb06" Width=900 />
 
 &nbsp;
 
