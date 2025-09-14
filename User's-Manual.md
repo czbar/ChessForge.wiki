@@ -25,6 +25,7 @@
 * [Working with Chapters](Working-with-Chapters)
 * [Merging Chapters](Merging-Chapters)
 * [Splitting Chapter](Splitting-Chapter)
+* [Matching Games to Chapters by ECO](Matching-Games-to-Chapters-by-ECO)
 * [Copying Games and Exercises between Chapters](Copying-Games-and-Exercises-between-Chapters)
 * [Moving Games and Exercises between Chapters](Moving-Games-and-Exercises-between-Chapters)
 * [Assigning ECOs to Chapter Items](Assigning-ECOs-to-Chapter-Items)
