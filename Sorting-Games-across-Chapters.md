@@ -13,6 +13,8 @@ In the `Sort Games` dialog, select:
 &nbsp;
 
 **Sort By** - ECO (dark green above). Other available options are Date, Round, White Name and Black Name (light green below).
+**Direction** - Ascending (dark blue above). Other available option is Descending (light blue below)
+
 <img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=100 />
 <img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=100 />
 &nbsp;
