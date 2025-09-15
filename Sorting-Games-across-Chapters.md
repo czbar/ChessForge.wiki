@@ -35,13 +35,11 @@ Determines whether the sorting is in ascending or descending order (light blue b
 
 By default, games are sorted in the current chapter but selecting this option will sort games in all chapters (purple above)
 
+&nbsp;
 
 Once you confirm by pressing the `OK` button (red above), the system sorts all games in _Chapter 1_ by ECO codes (red below):
 
 <img src="https://github.com/user-attachments/assets/d638a4fb-3e1d-46ac-bf0a-1a25ffbc7831" Width=600 />
-
-&nbsp;
-
 
 
 
