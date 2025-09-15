@@ -22,7 +22,13 @@ Opens if the selected file is a Chess Forge Workbook. All chapters in the file a
 
 New chapter was imported (green below) with the Study (blue below) and 5 games (purple below):
 
-<img src="https://github.com/user-attachments/assets/d2f07a79-961e-4734-bb12-6fe378a95b2f" Width=1000 />
+<img src="https://github.com/user-attachments/assets/503116e3-3467-44b0-be30-f1afcb1567f9" Width=600 />
+
+&nbsp;
+
+Click on the `Study` tree (blue above) to open Study window (blue below):
+
+<img src="https://github.com/user-attachments/assets/afcfa9c3-6db6-40bd-89ac-0c754e385343" Width=600 />
 
 ### Import from PGN dialog
 
