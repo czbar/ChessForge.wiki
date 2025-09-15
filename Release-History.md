@@ -37,7 +37,7 @@ Comments from the Exercise will now be shown when the user makes their move in t
 
 * **Hyperlinks in Preamble**
 
-A URL entered in a preamble is now detected and converted into a hyperlink (same way as it has been already in the comments).
+A URL entered in the preamble is now detected and converted into a hyperlink (same way as it has been already in the comments).
 
 ## Version 1.12.4
 June 2025
