@@ -29,8 +29,6 @@ Determines whether the sorting is in ascending or descending order (light blue b
 
 <img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=100 />
 
-&nbsp;
-
 ### Apply to All Chapters
 
 By default, games are sorted in the current chapter but selecting this option will sort games in all chapters (purple above)
