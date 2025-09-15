@@ -26,6 +26,7 @@ Note that the `Round` option can be used either as a simple number or as a decim
 ### Direction
 
 Determines whether the sorting is in ascending or descending order (light blue below). In our case we select Ascending (dark blue above).
+
 <img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=100 />
 
 &nbsp;
