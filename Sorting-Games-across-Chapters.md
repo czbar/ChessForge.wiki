@@ -30,7 +30,7 @@ Note that the `Round` option can be used either as a simple number or as a decim
 
 Determines whether the sorting is in ascending or descending order (light blue below). In our case we select Ascending (dark blue above).
 
-Apply to All Chapters
+### Apply to All Chapters
 
 By default, games are sorted in the current chapter but selecting this option will sort games in all chapters (purple above)
 
