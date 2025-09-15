@@ -1,12 +1,12 @@
-You can create a `Study` Tree by importing external PGN file into a New Chapter in Chess Forge. To do this, go to the `Chapters` list (green below) and use the right-click context menu to select `Import Chapter` (red below):
+You can create a `Study` tree by importing external PGN file into a New Chapter in Chess Forge. To do this, go to the `Chapters` list (green below) and use the right-click context menu to select `Import Chapter` (red below):
 
 <img src="https://github.com/user-attachments/assets/4d7e1912-79e5-4bbd-b78b-2d7f1f1b8d7a" Width=800 />
 
 &nbsp;
 
-In the dialog box, select the PGN file with games from which you want to build your study (green below) and open it (red below):
+In the dialog box, select the PGN file you want to import (green below) and open it (red below):
 
-<img src="https://github.com/user-attachments/assets/ed44bd95-2f67-4ef7-a6bc-0072f1724ad0" Width=650 />
+<img src="https://github.com/user-attachments/assets/ed44bd95-2f67-4ef7-a6bc-0072f1724ad0" Width=600 />
 
 &nbsp;
 
@@ -20,9 +20,9 @@ Opens if the selected file is a Chess Forge Workbook. All chapters in the file a
 
 &nbsp;
 
-New chapter was imported (green below) with the Study (blue below) and 5 games (purple below):
+New chapter was imported (green below) with the study (blue below) and 5 games (purple below):
 
-<img src="https://github.com/user-attachments/assets/503116e3-3467-44b0-be30-f1afcb1567f9" Width=500 />
+<img src="https://github.com/user-attachments/assets/503116e3-3467-44b0-be30-f1afcb1567f9" Width=600 />
 
 &nbsp;
 
@@ -40,8 +40,8 @@ Opens if the selected file is not a Chess Forge Workbook. All Games and Exercise
 
 New Chapter was created (green below) from all selected games (blue below):
 
-<img src="https://github.com/user-attachments/assets/275bf57b-59e0-4078-87c3-e854369e58c3" Width=950 />
+<img src="https://github.com/user-attachments/assets/275bf57b-59e0-4078-87c3-e854369e58c3" Width=600 />
 
 &nbsp;
 
-If needed, you can automatically generate the Study tree from the imported games. For more details see [Regenerating Study from Games section]
+If needed, you can automatically generate the Study tree from the imported games. For more details see [Regenerating Study from Games section](Regenerating-Study-from-Games).
