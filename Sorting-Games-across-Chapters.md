@@ -10,8 +10,6 @@ In the `Sort Games` dialog, populate the required options:
 
 <img src="https://github.com/user-attachments/assets/2b1151ec-266f-43e4-a231-7d3d5159f94d" Width=350 />
 
-&nbsp;
-
 ### Sort By
 
 Determines the criteria used to sort the games (light green below). In our case we select ECO (dark green above):
