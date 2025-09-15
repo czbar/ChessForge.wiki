@@ -40,7 +40,7 @@ Opens if the selected file is not a Chess Forge Workbook. All Games and Exercise
 
 New Chapter was created (green below) from all selected games (blue below):
 
-<img src="https://github.com/user-attachments/assets/275bf57b-59e0-4078-87c3-e854369e58c3" Width=600 />
+<img src="https://github.com/user-attachments/assets/275bf57b-59e0-4078-87c3-e854369e58c3" Width=500 />
 
 &nbsp;
 
