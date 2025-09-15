@@ -6,18 +6,23 @@ You can create a `Study` Tree by importing external PGN file into a New Chapter 
 
 In the dialog box, select the PGN file with games from which you want to build your study (green below) and open it (red below):
 
-<img src="https://github.com/user-attachments/assets/6d7b8691-0fa4-4b1b-902c-a0790c80e5d4" Width=650 />
+<img src="https://github.com/user-attachments/assets/ed44bd95-2f67-4ef7-a6bc-0072f1724ad0" Width=650 />
 
 &nbsp;
 
+Depending on what type of PGN file is selected, the system opens one of the following dialogs:
 
-Chess Forge opens a dialog listing:
+### Chapters dialog
 
-* **If the selected file is a Chess Forge Workbook** - all chapters found in the file. Select chapters that you would like to import into your workbook using tick boxes on the left hand side of the window (red below):
+Opens if the selected file is a Chess Forge Workbook. All chapters found in the file are listed and you can select those you want to import into your workbook using tick boxes on the left hand side of the window (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/63865225-aae2-461b-b281-d222c4985f98" Width=600 />
 
 &nbsp;
+
+
+
+### Import from PGN dialog
 
 * **If the selected file is not a Chess Forge Workbook** - all Games and Exercises found in the file. Select the items that you would like to import into the new workbook using tick boxes on the left hand side of the window (red below). Decide if you want to create a Chapter with Study Tree only, Games only or both (green below). When ready, press OK (blue below):
 
