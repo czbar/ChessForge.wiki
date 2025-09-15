@@ -12,19 +12,21 @@ In the `Sort Games` dialog, select:
 
 &nbsp;
 
-**Sort By** - ECO (dark green above). Other available options are Date, Round, White Name and Black Name (light green below). The Round option can be used either as a simple number or as a decimal to represent multiple details. For example:
+**Sort By** - ECO (dark green above). Other available options are Date, Round, White Name and Black Name (light green below).
+<img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=100 />
+<img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=100 />
+
+&nbsp;
+
+Note that the `Round` option can be used either as a simple number or as a decimal to represent multiple details. For example:
 * Round 1, 2, … 6 – to indicate a specific round in a tournament with several rounds
 * Round 3.7 – to indicate a specific round and the board on which the game in that round was played (Round 3, Board 7)
 * Round 5.2 – to indicate a specific chapter and the game within that chapter (Chapter 5, Game 2)
 **Direction** - Ascending (dark blue above). The other available option is Descending (light blue below)
 **Apply to All Chapters** - by default, games are sorted in the current chapter but selecting this option will sort games in all chapters (purple above)
 
-<img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=100 />
-<img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=100 />
 
-&nbsp;
-
-and press the `OK` button (red above). The system sorts all games in _Chapter 1_ by ECO codes (red below):
+Once you confirm by pressing the `OK` button (red above), the system sorts all games in _Chapter 1_ by ECO codes (red below):
 
 <img src="https://github.com/user-attachments/assets/d638a4fb-3e1d-46ac-bf0a-1a25ffbc7831" Width=600 />
 
