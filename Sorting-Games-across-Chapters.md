@@ -18,7 +18,6 @@ Determines the criteria used to sort the games (light green below). In our case 
 <img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=100 />
 
 &nbsp;
-
 Note that the `Round` option can be used either as a simple number or as a decimal to represent multiple details. For example:
 * Round 1, 2, … 6 – to indicate a specific round in a tournament with several rounds
 * Round 3.7 – to indicate a specific round and the board on which the game in that round was played (Round 3, Board 7)
@@ -30,7 +29,6 @@ Determines whether the sorting is in ascending or descending order (light blue b
 <img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=100 />
 
 &nbsp;
-
 
 ### Apply to All Chapters
 
