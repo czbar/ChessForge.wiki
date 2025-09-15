@@ -17,6 +17,7 @@ In the `Sort Games` dialog, select:
 
 <img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=100 />
 <img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=100 />
+
 &nbsp;
 
 Note that the `Round` option can be used either as a simple number or as a decimal to represent multiple details. For example:
