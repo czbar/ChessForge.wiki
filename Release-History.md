@@ -9,7 +9,7 @@ In addition to the ability to insert diagrams immediately after a given move, th
 
 <img width="459" height="251" alt="image" src="https://github.com/user-attachments/assets/4f01fd37-ac52-4998-8ac8-9ff5b4eaa45c" />
 
-As an example, in the screenshot below we want to insert a diagram with the position after 25...Bh5?! However, if we use the option to insert the diagram after this move, we would have it shown before the move 25...Bxd4! which is not ideal.
+As an example, in the screenshot above we want to insert a diagram with the position after 25...Bh5?! However, if we use the option to insert the diagram after this move, we would have it shown before the move 25...Bxd4! which is not ideal.
 
 With this new option the user can insert a diagram **before** 26.Nc2!! showing the position after 25...Bh5?! which is exactly what we want.
 
