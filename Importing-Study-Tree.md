@@ -16,11 +16,7 @@ Depending on what type of PGN file is selected, the system opens one of the foll
 
 Opens if the selected file is a Chess Forge Workbook. All chapters in the file are listed, and you can select the ones to import into your workbook using the checkboxes on the left side of the window (red below). In our example, we select the chapter _King's Gambit Declined_ (green below):
 
-<img src="https://github.com/user-attachments/assets/d9eeff5e-4a9b-4766-86ef-dee9de0ab018" Width=600 />
-
-&nbsp;
-
-
+<img src="https://github.com/user-attachments/assets/ef714ba8-00de-4596-a553-4407a78b24ce" Width=600 />
 
 ### Import from PGN dialog
 
