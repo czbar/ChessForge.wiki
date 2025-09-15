@@ -22,7 +22,7 @@ Opens if the selected file is a Chess Forge Workbook. All chapters in the file a
 
 New chapter was imported (green below) with the Study (blue below) and 5 games (purple below):
 
-<img src="https://github.com/user-attachments/assets/503116e3-3467-44b0-be30-f1afcb1567f9" Width=600 />
+<img src="https://github.com/user-attachments/assets/503116e3-3467-44b0-be30-f1afcb1567f9" Width=500 />
 
 &nbsp;
 
@@ -38,19 +38,10 @@ Opens if the selected file is not a Chess Forge Workbook. All Games and Exercise
 
 &nbsp;
 
-New Chapter was created from all selected games (red below):
+New Chapter was created (green below) from all selected games (blue below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215457165-a81f492f-371b-4ab9-b1f5-6b7dd2e9c87d.png" Width=950 />
-
-&nbsp;
-
-Decide if you want to create a Chapter with Study Tree only, Games only or both (green below). When ready, press OK (blue below):
-
-
-Click on Study Tree (green above) to open Study window (green below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/df61d5fe-6fcc-434b-955f-fe8c058c06c2" Width=950 />
+<img src="https://github.com/user-attachments/assets/275bf57b-59e0-4078-87c3-e854369e58c3" Width=950 />
 
 &nbsp;
 
-If needed, you can edit the Study Tree (see [Working with Moves and Lines](Working-with-Moves-and-Lines))
+If needed, you can automatically generate the Study tree from the imported games. For more details see [Regenerating Study from Games section]
