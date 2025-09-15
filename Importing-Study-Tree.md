@@ -4,9 +4,9 @@ You can create a `Study` Tree by importing external PGN file into a New Chapter 
 
 &nbsp;
 
-In the dialog box, select the PGN file with games from which you want to build your study and open it (red below):
+In the dialog box, select the PGN file with games from which you want to build your study (green below) and open it (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215454786-04487978-4767-4b5c-bf62-a33552a0e057.png" Width=650 />
+<img src="https://github.com/user-attachments/assets/6d7b8691-0fa4-4b1b-902c-a0790c80e5d4" Width=650 />
 
 &nbsp;
 
