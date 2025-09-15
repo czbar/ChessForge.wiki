@@ -13,7 +13,7 @@ In the `Sort Games` dialog, populate the required options:
 ### Sort By
 
 Determines the criteria used to sort the games (light green below). In our case we select ECO (dark green above):
-<img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=150 />
+<img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=125 />
 
 &nbsp;
 Note that the `Round` option can be used either as a simple number or as a decimal to represent multiple details. For example:
@@ -25,7 +25,7 @@ Note that the `Round` option can be used either as a simple number or as a decim
 
 Determines whether the sorting is in ascending or descending order (light blue below). In our case we select Ascending (dark blue above).
 
-<img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=150 />
+<img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=125 />
 
 ### Apply to All Chapters
 
