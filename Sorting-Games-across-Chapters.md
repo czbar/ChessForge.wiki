@@ -24,6 +24,7 @@ Note that the `Round` option can be used either as a simple number or as a decim
 * Round 1, 2, … 6 – to indicate a specific round in a tournament with several rounds
 * Round 3.7 – to indicate a specific round and the board on which the game in that round was played (Round 3, Board 7)
 * Round 5.2 – to indicate a specific chapter and the game within that chapter (Chapter 5, Game 2)
+
 **Direction** - Ascending (dark blue above). The other available option is Descending (light blue below)
 **Apply to All Chapters** - by default, games are sorted in the current chapter but selecting this option will sort games in all chapters (purple above)
 
