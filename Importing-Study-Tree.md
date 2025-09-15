@@ -18,6 +18,16 @@ Opens if the selected file is a Chess Forge Workbook. All chapters in the file a
 
 <img src="https://github.com/user-attachments/assets/ef714ba8-00de-4596-a553-4407a78b24ce" Width=600 />
 
+&nbsp;
+
+New chapter was imported (green below) with teh Study (blue below) and 5 games (purple below):
+
+<img src="https://github.com/user-attachments/assets/4d7c2f22-2137-4563-afbb-f8943e1d266c" Width=600 />
+<img src="https://github.com/user-attachments/assets/cd4bc850-3a22-40ff-8403-bc11fc6378b1" Width=600 />
+
+&nbsp;
+
+
 ### Import from PGN dialog
 
 Opens if the selected file is not a Chess Forge Workbook. All Games and Exercises found in the file are listed and you can select those you want to import into your workbook using tick boxes on the left hand side of the window (red below). Decide if you want to create a Chapter with Study Tree only, Games only or both (green below). When ready, press OK (blue below):
