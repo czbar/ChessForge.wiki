@@ -25,7 +25,7 @@ The line selection after the user restarts training (via the context menu option
 
 * **Ignoring null leaf moves in Training**
 
-Null moves that have no "children" from the source view are no longer shown as alternatives in Training.
+Null moves that have no "children" in the source view are no longer shown as alternatives in Training.
 
 * **Context Menus**
 
