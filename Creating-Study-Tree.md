@@ -1,6 +1,6 @@
 When you create a new Chapter, the `Study` tree is automatically created. Click on the `Study` line (red below) to show the Study page. Alternatively, click the `Study` Tab (green below):
 
-<img src="https://https://github.com/user-attachments/assets/5a4de2a5-df0d-4a05-baae-ff209db0980b" Width=650 />
+<img src="https://github.com/user-attachments/assets/51fc170e-9345-4055-b628-44f004cdc7ef" Width=650 />
 
 &nbsp;
 
