@@ -37,18 +37,18 @@ You can use right click menu to expand or collapse indexed variation by hovering
 
 &nbsp;
 
-**Collapse** - collapses variation A2 only (green above and below):
+* **Collapse** - collapses variation A2 only (green above and below):
 
 <img src="https://github.com/user-attachments/assets/40c1db67-a9eb-4a56-ac15-18833a473a84" Width=400 />
 
 &nbsp;
 
-**Collapse All** - collapses all variations (blue above and below):
+* **Collapse All** - collapses all variations (blue above and below):
 
 <img src="https://github.com/user-attachments/assets/8dfcb7d3-bced-42fd-8f49-beaae407955d" Width=400 />
 
 &nbsp;
 
-**Collapse All Else** - collapses all variations except A2 (purple above and below):
+* **Collapse All Else** - collapses all variations except A2 (purple above and below):
 
 <img src="https://github.com/user-attachments/assets/5645a234-677d-41aa-9919-f4f87f52715b" Width=400 />
