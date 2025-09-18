@@ -26,13 +26,13 @@ In our example, after 11.Be3 there is a main line of 11... Bd7 (dark green below
 
 The system deleted the selected move and all moves following it. In our example above, the only alternative line is 11...Qa5 (light green below) and 11... b5 was deleted (red arrow below)
 
-<img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=1000 />
+<img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=500 />
 
 ### Promoting Line
 
 If you want to make a specific alternative move a main line, navigate to the move and, using the right-click menu, select `Promote Line` option (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/27d9c56a-fc86-4ebf-9380-54a1ad9a77c1" Width=500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/27d9c56a-fc86-4ebf-9380-54a1ad9a77c1" Width=1000 />
 
 &nbsp;
 
