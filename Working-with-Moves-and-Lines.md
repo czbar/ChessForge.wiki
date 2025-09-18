@@ -14,11 +14,11 @@ The system added an alternative branch for 3...d6 (green below). Note that if th
 
 &nbsp;
 
-
-
 ### Deleting Moves
 
-To delete a move, highlight it and using right-click menu select `Delete the Selected Move and All Moves that Follow` option (red below)
+To delete a move, highlight it and use right-click option `Delete the Selected Move and All Moves that Follow`.
+
+In our example, after 13.Ng5 (green below) there is a variation 13... Bb7 we want to delete. Right-click on 13...Bb7 to open the context menu and choose `Delete the Selected Move and All Moves that Follow`(red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/42a24af1-cdc8-4b7f-8a11-0955d5bb43c6" Width=1000 />
 
