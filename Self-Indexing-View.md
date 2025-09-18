@@ -31,6 +31,24 @@ To expand a collapsed indexed variation, simply click on an index tag (red below
 
 &nbsp;
 
-You can also expand or collapse all indexed variation, as well as collapse all variations except the active one. Simply hover over any index number (red below) and select the desired option from the right click menu (green below):
+You can use right click menu to expand or collapse indexed variation by hovering over any index number, in our example A2 (red below) and selecting the desired option:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/38c39778-e72a-4199-88a6-495900a1aef4" Width=650 />
+<img src="https://github.com/user-attachments/assets/eea657ed-25e7-4387-a73d-9e4bd1d6808cttps://github.com/user-attachments/assets/ac436f5c-5257-489c-af7a-97018924b9d6" Width=550 />
+
+&nbsp;
+
+Collapse - collapses variation A2 only (green above and below):
+
+<img src="https://github.com/user-attachments/assets/40c1db67-a9eb-4a56-ac15-18833a473a84" Width=400 />
+
+&nbsp;
+
+Collapse All - collapses all variations (blue above and below):
+
+<img src="https://github.com/user-attachments/assets/8dfcb7d3-bced-42fd-8f49-beaae407955d" />Width=400 />
+
+&nbsp;
+
+Collapse All Else - collapses all variations except A2 (purple above and below):
+
+<img src="https://github.com/user-attachments/assets/5645a234-677d-41aa-9919-f4f87f52715b" Width=400 />
