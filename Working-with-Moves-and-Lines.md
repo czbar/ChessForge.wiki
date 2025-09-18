@@ -76,16 +76,26 @@ The system rearranges the lines in the requested order (green below):
 
 ### Moving Line to another Chapter
 
-If want to move a specific line into a new Chapter, navigate to the relevant move and, using the right-click menu, select `Create New Chapter from Line` (red below):
+If you want to move a specific line into a new Chapter, navigate to the relevant move and use the `Create New Chapter from Line` function.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/a978e44e-8ecd-4f6e-98c9-0b6669062f5f" Width=1000 />
+In our example, there are 3 lines: 1.g3, 1.b3 and 1.b4. We want to move the line starting with 1.b4 (green below) into a new Chapter called _Polish Opening_. Select the move 1.b4 and using the right-click menu choose `Create New Chapter from Line` (red below):
+
+<img src="https://github.com/user-attachments/assets/46fb4532-44a8-448a-85b5-fa550aa7d730" Width=1000 />
+
 &nbsp;
 
-In the `Create New Chapter from Line` dialog box, fill in the Chapter Title (red below) and select the required option to delete/keep the line in the original chapter and to open the new chapter (green below):
+In the `Create New Chapter from Line` dialog box, enter the Chapter Title (green below). Then select whether to delete or keep the line in the original chapter (blue below), and whether to open the newly created chapter (purple below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/c71e07e9-c0ed-4490-8e94-66175e98d5d4" Width=1000 />
+<img src="https://github.com/user-attachments/assets/3420fe9b-a1e8-4a28-a52f-01b8459c990d" Width=1000 />
 &nbsp;
 
-In our example above, system created a new Chapter (red below) and deleted 1.e4 line from the original Chapter.
+The system creates a new Chapter (dark green below) with the _1.b4_ line moved to the new chapter study (light green below) and removed from the original chapter (red arrow below):
 
-![image](https://github.com/czbar/ChessForge/assets/110824781/cb7593c0-54d6-4b81-b2b8-b99e8abb105c)
+<img src="https://github.com/user-attachments/assets/cfb3aa8c-a3bf-4f99-91fb-ed01f322edcf" Width=300 />
+<img src="https://github.com/user-attachments/assets/2608ab04-b678-4971-80d4-04caeb5bab00" Width=300 />
+<img src="https://github.com/user-attachments/assets/29d88093-7058-465f-935d-d761124997e7" Width=300 />
+
+&nbsp;
+
+
+
