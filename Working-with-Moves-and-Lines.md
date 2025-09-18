@@ -30,15 +30,19 @@ The system deleted the selected move and all moves following it. In our example 
 
 ### Promoting Line
 
-If you want to make a specific alternative move a main line, navigate to the move and, using the right-click menu, select `Promote Line` option (red below):
+If you want to make a specific alternative move the main line, navigate to that move, and using the right-click menu, select the `Promote Line` option. 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/27d9c56a-fc86-4ebf-9380-54a1ad9a77c1" Width=1000 />
+In our example, we want the alternative line 2...d5 to become the main line. Right-click on 2...d5 to open the context menu and choose `Promote Line` (red below):
+
+<img src="https://github.com/user-attachments/assets/53f16533-e601-467b-a3c1-ef61cf6d9981" Width=1000 />
 
 &nbsp;
 
-In the above example, the system converted sub-variation 3...Bc5 to the main line (red below) and demoted sub-variation 3...d6 to the alternative line (green below):
+The system converted sub-variation 2...d5 to the main line (red below) and demoted 2...d6 to the alternative line (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e981afe9-2e5c-402d-8af1-124c30c6325e" Width=1000 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/e981afe9-2e5c-402d-8af1-124c30c6325e
+<img width="1896" height="1090" alt="image" src="https://github.com/user-attachments/assets/2936ca8c-e7d1-4d77-9a74-daaeca354d88" />
+ Width=1000 />
 
 &nbsp;
 
