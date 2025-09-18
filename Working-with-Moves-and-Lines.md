@@ -62,15 +62,16 @@ We want to set the order of the lines as 11...0-0 (the main line), 11...Qa5, 11.
 
 The system opens the `Reorder Lines` dialog box. Select the line you want to move (green below) and use the `˄` and `˅` buttons (red below) to arrange the lines in the desired order (blue below). When ready press the OK button (purple below): 
 
-<img src="https://github.com/user-attachments/assets/e6dba7b3-1067-4afe-97d3-6906383dec36" Width=350 />
+<img src="https://github.com/user-attachments/assets/e6dba7b3-1067-4afe-97d3-6906383dec36" Width=250 />
 
-<img src="https://github.com/user-attachments/assets/ab102336-3095-4e2c-911a-0a841e338f06" Width=350 />
+<img src="https://github.com/user-attachments/assets/ab102336-3095-4e2c-911a-0a841e338f06" Width=275 />
 
 &nbsp;
 
-In the above example, we selected the 3rd alternative 7... Be5 (red above) and pressed the `˄` button to move it, so it becomes the 2nd alternative - Line B (red below):
+The system rearranges the lines in the requested order (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/6e54d4f6-aa0d-4430-abe1-c108d08574e4" Width=600 />
+<img src="https://github.com/user-attachments/assets/7315b55a-53be-4b87-8e95-bd47e2d5e2de" Width=600 />
+
 &nbsp;
 
 ### Moving Line to another Chapter
