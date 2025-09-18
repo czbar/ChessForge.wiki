@@ -70,7 +70,7 @@ The system opens the `Reorder Lines` dialog box. Select the line you want to mov
 
 The system rearranges the lines in the requested order (green below):
 
-<img src="https://github.com/user-attachments/assets/7315b55a-53be-4b87-8e95-bd47e2d5e2de" Width=600 />
+<img src="https://github.com/user-attachments/assets/7315b55a-53be-4b87-8e95-bd47e2d5e2de" Width=1000 />
 
 &nbsp;
 
