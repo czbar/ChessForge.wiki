@@ -93,7 +93,7 @@ The system creates a new Chapter (dark green below) with the _1.b4_ line moved t
 
 <img src="https://github.com/user-attachments/assets/cfb3aa8c-a3bf-4f99-91fb-ed01f322edcf" Width=200 />
 <img src="https://github.com/user-attachments/assets/2608ab04-b678-4971-80d4-04caeb5bab00" Width=250 />
-<img src="https://github.com/user-attachments/assets/29d88093-7058-465f-935d-d761124997e7" Width=300 />
+<img src="https://github.com/user-attachments/assets/29d88093-7058-465f-935d-d761124997e7" Width=400 />
 
 &nbsp;
 
