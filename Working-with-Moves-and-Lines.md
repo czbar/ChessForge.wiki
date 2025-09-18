@@ -2,7 +2,7 @@
 
 To add alternative moves to the Study Tree, find the move that leads to the required position on the main board and play the alternative move. The system will add it to the Study Tree.
 
-In our example, after 3.c3 we have branches for Black: 3...Ng6, 3...d3 and 3...d5. We want to add alternative variation 3...d6. Click on 3.c3 (red below) and then play 3...d6 on the main board (green arrow below).
+In our example, after 3.c3 we have branches for Black: 3...Nf6, 3...d3 and 3...d5 (blue below). We want to add alternative variation 3...d6. Click on 3.c3 (red below) and then play 3...d6 on the main board (green arrow below).
 
 <img src="https://github.com/user-attachments/assets/339c0b07-2bfc-4a40-9e2a-592dcdb70872" Width=1000 />
 
@@ -10,7 +10,7 @@ In our example, after 3.c3 we have branches for Black: 3...Ng6, 3...d3 and 3...d
 
 The system added an alternative branch for 3...d6 (green below). Note that if there are alternatives, Chess Forge displays them in a table called Edytrix (purple above). In our example, the new alternative move is automatically visible in Edytrix (purple below):
 
-<img src="https://github.com/user-attachments/assets/ef691c07-e01b-40a2-9fb7-65a59a0432c0" Width=1000 />
+<img src="https://github.com/user-attachments/assets/ef691c07-e01b-40a2-9fb7-65a59a0432c0" Width=500 />
 
 &nbsp;
 
