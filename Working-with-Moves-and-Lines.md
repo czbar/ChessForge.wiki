@@ -62,7 +62,7 @@ We want to set the order of the lines as 11...0-0 (the main line), 11...Qa5, 11.
 
 The system opens the `Reorder Lines` dialog box. Select the line you want to move (green below) and use the `˄` and `˅` buttons (red below) to arrange the lines in the desired order (blue below). When ready press the OK button (purple below): 
 
-<img src="https://github.com/user-attachments/assets/e6dba7b3-1067-4afe-97d3-6906383dec36" Width=265 />
+<img src="https://github.com/user-attachments/assets/b7a49fb0-cf37-4ee7-8e83-0ef15e59eb42" Width=265 />
 
 <img src="https://github.com/user-attachments/assets/ab102336-3095-4e2c-911a-0a841e338f06" Width=275 />
 
