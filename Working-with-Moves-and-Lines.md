@@ -40,9 +40,7 @@ In our example, we want the alternative line 2...d5 to become the main line. Rig
 
 The system converted sub-variation 2...d5 to the main line (red below) and demoted 2...d6 to the alternative line (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e981afe9-2e5c-402d-8af1-124c30c6325e
-<img width="1896" height="1090" alt="image" src="https://github.com/user-attachments/assets/2936ca8c-e7d1-4d77-9a74-daaeca354d88" />
- Width=1000 />
+<img src="https://github.com/user-attachments/assets/aebf5945-db03-486b-8487-f653d1d4e29f" Width=1000 />
 
 &nbsp;
 
