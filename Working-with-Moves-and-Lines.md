@@ -24,9 +24,9 @@ In our example, after 11.Be3 there is a main line of 11... Bd7 (dark green below
 
 &nbsp;
 
-System deletes the selected move and all moves following it. In our example above, the sub-variation 13...Bb7 was deleted (red below)
+The system deleted the selected move and all moves following it. In our example above, the only alternative line is 11...Qa5 (light green below) and 11... b5 was deleted (red arrow below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7ac147d3-8e0a-40fd-a905-6fd1a5cbe640" Width=1000 />
+<img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=1000 />
 
 ### Promoting Line
 
