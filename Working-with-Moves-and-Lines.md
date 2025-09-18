@@ -10,7 +10,7 @@ In our example, after 3.c3 we have branches for Black: 3...Nf6, 3...d3 and 3...d
 
 The system added an alternative branch for 3...d6 (green below). Note that if there are alternatives, Chess Forge displays them in a table called Edytrix (purple above). In our example, the new alternative move is automatically visible in Edytrix (purple below):
 
-<img src="https://github.com/user-attachments/assets/ef691c07-e01b-40a2-9fb7-65a59a0432c0" Width=500 />
+<img src="https://github.com/user-attachments/assets/ef691c07-e01b-40a2-9fb7-65a59a0432c0" Width=550 />
 
 &nbsp;
 
@@ -26,7 +26,7 @@ In our example, after 11.Be3 there is a main line of 11... Bd7 (dark green below
 
 The system deleted the selected move and all moves following it. In our example above, the only alternative line is 11...Qa5 (light green below) and 11... b5 was deleted (red arrow below)
 
-<img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=500 />
+<img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=550 />
 
 ### Promoting Line
 
@@ -46,7 +46,13 @@ The system converted sub-variation 2...d5 to the main line (red below) and demot
 
 ### Reordering Lines
 
-If you want to change an order of multiple lines (e.g. move the 5th alternative to the 3rd one and move the 2nd alternative to the 4th one), navigate to the move where the lines are branching out and, the using-right click menu, select `Reorder Lines` option (red below):
+If you want to rearrange multiple lines (e.g. move the 5th alternative to the 3rd one and move the 2nd alternative to the 4th one, etc.), navigate to the move where the lines are branching out and use `Reorder Lines` function.
+
+In our example, after 11.Be3 (red below) we have 4 variations: 11...Bd7 (the main line), 11...Qa5, 11...b5, and 11...0-0 (green below):
+
+<img src="https://github.com/user-attachments/assets/974618a4-5233-42c5-aad0-d5dfbfd27f25" Width=500 />
+
+
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/484029d1-991f-4ea7-a863-8c3835759c6f" Width=1000 />
 &nbsp;
