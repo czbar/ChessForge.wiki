@@ -26,7 +26,7 @@ In our example, after 11.Be3 there is a main line of 11... Bd7 (dark green below
 
 The system deletes the selected move and all moves following it. In our example, the only remaining alternative line is 11...Qa5 (light green below) and 11... b5 was deleted (red arrow below)
 
-<img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=550 />
+<img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=500 />
 
 ### Promoting Line
 
@@ -86,7 +86,7 @@ In our example, there are 3 lines: 1.g3, 1.b3 and 1.b4. We want to move the line
 
 In the `Create New Chapter from Line` dialog box, enter the Chapter Title (green below). Then select whether to delete or keep the line in the original chapter (blue below), and whether to open the newly created chapter (purple below):
 
-<img src="https://github.com/user-attachments/assets/3420fe9b-a1e8-4a28-a52f-01b8459c990d" Width=1000 />
+<img src="https://github.com/user-attachments/assets/3420fe9b-a1e8-4a28-a52f-01b8459c990d" Width=300 />
 &nbsp;
 
 The system creates a new Chapter (dark green below) with the _1.b4_ line moved to the new chapter study (light green below) and removed from the original chapter (red arrow below):
