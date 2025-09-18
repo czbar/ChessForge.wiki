@@ -1,8 +1,20 @@
 ### Alternative Moves
 
-To add alternative moves to the Study Tree, navigate to a specific position on the chess board (red below) and play through all sub-variations so the system can write them down (green below). If there are more than 2 alternatives, Chess Forge will display a table for easy reference (blue below).
+To add alternative moves to the Study Tree, find the move that leads to the required position on the main board and play the alternative move. The system will add it to the Study Tree.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/60f42183-d41f-43d4-a3a0-8b906cee2706" Width=1000 />
+In our example, after 3.c3 we have branches for Black: 3...Ng6, 3...d3 and 3...d5. We want to add alternative variation 3...d6. Click on 3.c3 (red below) and then play 3...d6 on the main board (green arrow below).
+
+<img src="https://github.com/user-attachments/assets/339c0b07-2bfc-4a40-9e2a-592dcdb70872" Width=1000 />
+
+&nbsp;
+
+The system added an alternative branch for 3...d6 (green below). Note that if there are alternatives, Chess Forge displays them in a table called Edytrix (purple above). In our example, the new alternative move is automatically visible in Edytrix (purple below):
+
+<img src="https://github.com/user-attachments/assets/ef691c07-e01b-40a2-9fb7-65a59a0432c0" Width=1000 />
+
+&nbsp;
+
+
 
 ### Deleting Moves
 
