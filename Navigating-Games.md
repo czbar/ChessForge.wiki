@@ -4,7 +4,7 @@ To see the list of games in a specific chapter go to `Chapters` view (green belo
 
 &nbsp;
 
-The list of all games in the chapter (or all chapters) appears (green below). You can hover a mouse over a specific game to see the game's thumbnail (red below), for more information on chapters thumbnail see [Auto Assigning Game Thumbnails](Assigning-Chapter-Thumbnail-and-Auto-Assigning-Game-Thumbnails-across-Chapters#Auto-Assigned-Game-Thumbnails-Across-Chapters) and [Auto Thumbnails for Games section in Application Options](Application-Options-Dialog#Auto-Thumbnails-for-Games)
+The list of all games in the chapter (or all chapters) is displayed (green below). You can hover a mouse over a specific game to see the game's thumbnail (red below). For more information on game thumbnails see [Auto Assigning Game Thumbnails](Assigning-Chapter-Thumbnail-and-Auto-Assigning-Game-Thumbnails-across-Chapters#Auto-Assigned-Game-Thumbnails-Across-Chapters) and [Auto Thumbnails for Games section in Application Options](Application-Options-Dialog#Auto-Thumbnails-for-Games)
 
 <img src="https://github.com/user-attachments/assets/02b75717-5d8b-41ce-9b06-c9e78a0891cc" Width=900 />
 
