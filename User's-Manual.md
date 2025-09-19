@@ -5,7 +5,7 @@
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
 * [Application Options](Application-Options-Dialog)
 * [Engine Options](Engine-Options-Dialog)
-* [Connecting Chess Forge to Another Engine](Connecting-Chess-Forge-to-Another-Engine)
+* [Connecting Chess Forge to Chess Engine](Connecting-Chess-Forge-to-Another-Engine)
 * [Chessboard Colors](Chessboard-Selection-Dialog)
 ## Workbooks
 * [Workbook Structure: Chapters, Intro, Study Tree, Games, Exercises](Workbook-Structure;-Chapters,-Intro,-Study-Tree,-Games,-Exercises)
