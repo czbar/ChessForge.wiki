@@ -18,7 +18,7 @@
 * [Annotation Editor: Comments, NAGs, Game/Exercise/Chapter References](Annotation-Editor)
 * [Scoresheet](Scoresheet)
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
-* [Engine, Pasting Engine Lines into View and Evaluation Function](Engine-and-Evaluation-Function)
+* [Engine and Evaluation: Activating Engine, Pasting Engine Lines; Evaluating Line, Position and Bad Move Detection](Engine-and-Evaluation-Function)
 * [Identical Positions](Identical-Positions)
 * [Save Diagrams to Image Files](Save-Diagram)
 ## Chapter
