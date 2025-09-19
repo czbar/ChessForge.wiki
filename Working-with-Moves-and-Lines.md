@@ -1,6 +1,6 @@
 ### Adding Moves
 
-To add a move to the Study Tree, find the move that reaches the required position on the main board and play the move. The system will add it to the Study Tree. The system adds it to the Study Tree, and if another move already exists at that point, the new move becomes an alternative variation.
+To add a move to the Study Tree, find the move that reaches the required position on the main board and play the move. The system adds it to the Study Tree, and if another move already exists at that point, the new move becomes an alternative variation.
 
 In our example, after 3.c3 we have branches for: 3...Nf6, 3...d3 and 3...d5 (blue below). We want to add alternative variation 3...d6. Select 3.c3 (red below) and then play 3...d6 on the main board (green arrow below).
 
