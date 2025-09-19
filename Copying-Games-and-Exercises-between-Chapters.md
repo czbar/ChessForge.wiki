@@ -28,7 +28,7 @@ The system copies the selected games and exercise from Chapter 6 (green below) i
 
 &nbsp;
 
-## Select to Copy or Move from Identical Positions
+## Copy Games and Exercises from Identical Positions
 
 Identify a relevant position (green below) and run `Find Identical Positions` function from `Edit` menu (red below)
 
