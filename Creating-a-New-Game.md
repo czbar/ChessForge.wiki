@@ -4,9 +4,9 @@ Select the `Games` tab (green below) and choose `Create New Game` from the right
 
 &nbsp;
 
-System will open Game Header box. Populate it as required. See [Game Header Editor](Game-Header-Editor)
+System will open Game Header box. Populate it as required and press OK (red below). For more details see [Game Header Editor](Game-Header-Editor)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/1ddfef3e-2f77-458b-b9c2-e1883368211c" Width=600 />
+<img src="https://github.com/user-attachments/assets/38041a56-b0ef-48c6-be1f-74e5cb51ac10" Width=600 />
 
 &nbsp;
 
