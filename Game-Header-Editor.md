@@ -12,25 +12,21 @@ The `Game Header` editor allows you to enter basic information about a game. You
 
 &nbsp;
 
-Once the `Game Header` editor is opened populate the required information:
+Once the `Game Header` is opened, populate the required information:
 
-* **White and Black** - store information on players' names (dark green below)
-* **Elo** - stores players' ratings (light green below) 
-* **Event** - stores details of the tournament the game was played in
-* **Round** - store the round in which the game was played. Note that this option can also be used as a decimal to represent multiple details for sorting purposes. For example:
-    * Round 3.7 – a specific round and the board the game was played on (Round 3, Board 7)
+* **White and Black** - players' names (dark green below)
+* **Elo** - players' ratings (light green below) 
+* **ECO** - Encyclopedia of Chess Openings Code for the opening played in the game (purple below). 
+* **Event** - name of the tournament in which the game was played (dark blue below)
+* **Round** - the round in which the game was played. This field can also include decimals to represent multiple details for sorting purposes. For example:
+    * Round 3.7 – a specific round and the board on which the game was played (Round 3, Board 7)
     * Round 5.2 – a specific chapter and the game within that chapter (Chapter 5, Game 2)
+* **Annotator** - name of the person who analysed and annotated the game (orange below)
+* **Result** - radio buttons to record the result of the game (red below). If the result is unknown select the `*` option
+* **Preamble** - a brief note highlighting key information about the game, such as its historical significance or a tactical motif it illustrates. For example: _Game of the XIX century_ or _Siberian Trap_.
+* **Date** - date when the game was played (brown below). You can enter it either by using the `Date Picker` control (light brown below) or by typing it directly into the `PGN` box (grey below) in the format `yyyy.mm.yy`. The check boxes allow you to clear the month and/or day fields if you only want to specify the year.
 
-
-`ECO` box can store a classification code of the chess opening played in the game. 
-
-You can enter the `Date` value using the Date Picker control or via the Text Box that handles the date in the PGN style format `yyyy.mm.dd`. The check boxes allow you to clear the month and/or day fields if you only want to specify the year.
-
-Radio buttons allow you to record `Result` of the game or exercise
-
-The `Preamble` text box allows you to enter text that will be shown as the description of the Game.
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/c6ed8d98-61de-44e7-85d8-c7770046158a" Width=800 />
+<img src="https://github.com/user-attachments/assets/86561cdb-3b0c-4334-8fd5-203ced328acf" Width=600 />
 
 
 
