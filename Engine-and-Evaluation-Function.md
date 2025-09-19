@@ -41,15 +41,15 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 &nbsp;
 
-### Evaluating Position
+### Evaluate Position
 
-`Evaluation Position` (green above) will populate the `Ev` column of the Scoresheet for the current move (green below):
+`Evaluate Position` (green above) will populate the `Ev` column of the Scoresheet for the current move (green below):
 
 <img src="https://github.com/user-attachments/assets/8be51ffe-b40f-4884-8206-d74367ac0cbd" Width=250 />
 
-### Evaluating Line
+### Evaluate Line
 
-`Evaluation Line` (blue above) will populate the `Ev` column for all moves starting from the current one (blue below):
+`Evaluate Line` (blue above) will populate the `Ev` column for all moves starting from the current one (blue below):
 
 <img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=250 />
 
