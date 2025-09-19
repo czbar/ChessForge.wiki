@@ -10,6 +10,6 @@ System will open Game Header box. Populate it as required and press OK (red belo
 
 &nbsp;
 
-The Game has been created. Using the chess board enter the game moves (red below). If needed, you can use Annotation Editor, for more details see [Annotation Editor](Annotation-Editor). You can also enter alternative lines if required (green below), for more details see [Adding Moves section](Working-with-Moves-and-Lines#Adding-Moves))
+The Game has been created. Using the chess board enter the game moves (red below). If needed, you can use Annotation Editor, for more details see [Annotation Editor](Annotation-Editor). You can also enter alternative lines if required (green below), for more details see [Adding Moves section](Working-with-Moves-and-Lines#Adding-Moves).
 
 <img src="https://github.com/user-attachments/assets/23dc66ef-cc73-4918-8dab-9788653b4f9e" Width=1000 />
