@@ -32,7 +32,7 @@ You can enter a free-text comment either after or before a specific move. Most o
 
 **Games and Exercises Main Line Comments**
 
-Comments entered into the main line of a game or exercise will be inserted by Chess Forge either continuously or on a new line, with optional extra spacing available in the latter case, depending on the setting selected in Application Options under Games and Exercises section (red below). For more details see [Games and Exercises section](Application-Options-Dialog#Games-and-Exercises)
+Comments entered into the main line of a game or exercise will be inserted by Chess Forge either continuously or on a new line, with optional extra spacing available in the latter case, depending on the setting selected in Application Options under Games and Exercises section (red below). For more details see [Games and Exercises section of Application Options](Application-Options-Dialog#Games-and-Exercises)
 
 <img src="https://github.com/user-attachments/assets/50125bbf-dba9-4bf7-9ea5-07a73a910a6a" Width=400 />
 
