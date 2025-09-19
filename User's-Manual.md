@@ -20,7 +20,7 @@
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Engine and Evaluation: Pasting Engine Lines; Bad Move Detection, Deleting Evaluation](Engine-and-Evaluation-Function)
 * [Identical Positions](Identical-Positions)
-* [Saving Diagrams as Picture](Saving-Diagram-as-Picture)
+* [Saving Diagrams as Pictures](Saving-Diagrams-as-Pictures)
 ## Chapter
 * [Merging Chapters](Merging-Chapters)
 * [Splitting Chapter](Splitting-Chapter)
