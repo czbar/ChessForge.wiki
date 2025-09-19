@@ -1,12 +1,12 @@
 To see the list of games in a specific chapter go to `Chapters` view (green below) and click on `Games` (red below). Alternatively you can bring up the right click menu and select `Expand All` (blue below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/ea80b4ed-79be-40bd-ab87-a4f2ad0cb823" Width=900 />
+<img src="https://github.com/user-attachments/assets/2a3561b0-5595-47c1-8a58-f8b958b3a0a2" Width=900 />
 
 &nbsp;
 
-The list of all games in the chapter (or all chapters) appears (green below). You can hover a mouse over a specific game to see its final position (red below):
+The list of all games in the chapter (or all chapters) appears (green below). You can hover a mouse over a specific game to see the game's thumbnail (red below), for more information on chapters thumbnail see [Auto Assigning Game Thumbnails](Assigning-Chapter-Thumbnail-and-Auto-Assigning-Game-Thumbnails-across-Chapters#Auto-Assigned-Game-Thumbnails-Across-Chapters) and [Auto Thumbnails for Games section in Application Options](Application-Options-Dialog#Auto-Thumbnails-for-Games)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/919d6075-70ec-400d-9ec3-f6ae5af0331d" Width=900 />
+<img src="https://github.com/user-attachments/assets/9ffd4d88-998d-47f9-872d-23fa4a731563" Width=900 />
 
 &nbsp;
 
