@@ -1,4 +1,4 @@
-## Engine
+# Engine
 
 The distribution package of Chess Forge by default installs the Stockfish engine. If desired, the user can [connect Chess Forge to another engine](Connecting-Chess-Forge-to-Chess-Engine).
 
