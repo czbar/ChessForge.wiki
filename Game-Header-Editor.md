@@ -26,7 +26,7 @@ Once the `Game Header` is opened, populate the required information:
 * **Preamble** - a brief note highlighting key information about the game, such as its historical significance or a tactical motif it illustrates. For example: _Game of the XIX century_ or _Siberian Trap_.
 * **Date** - date when the game was played (brown below). You can enter it either by using the `Date Picker` control (light brown below) or by typing it directly into the `PGN` box (grey below) in the format `yyyy.mm.yy`. The check boxes allow you to clear the month and/or day fields if you only want to specify the year.
 
-<img src="https://github.com/user-attachments/assets/86561cdb-3b0c-4334-8fd5-203ced328acf" Width=600 />
+<img src="https://github.com/user-attachments/assets/f4cab619-fc4d-4a46-845f-fea17e713d51" Width=600 />
 
 
 
