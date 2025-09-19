@@ -1,11 +1,12 @@
-You can open it by:
-* running Create New Game function from right click menu on the Games line in Chapters View:
+The `Game Header` editor allows you to enter basic information about a game. You can open it in 2 ways:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/35d05881-7a4e-4472-b2cb-cdb3761d918e" Width=450 />
+* for a new game - use `Create New Game` from the right-click context menu of the Games section in the Chapters View (red below):
+
+<img src="https://github.com/user-attachments/assets/e0eb8bfe-ee21-424d-89f9-1b7eb6b01f8c" Width=1000 />
 
 &nbsp;
 
-* double clicking in the game header area (red below) in Game window:
+* for an existing game - double-click the game header area (red below) in the `Game` view:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/14bbf2b8-06c7-48f9-9597-e6d9bf6fa61c" Width=500 />
 
