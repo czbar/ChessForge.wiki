@@ -5,6 +5,7 @@ The distribution package of Chess Forge by default installs the Stockfish engine
 In the Study, Games and Exercises views, you can turn on the engine analysis by clicking the `Engine` On/Off toggle (red below). 
 
 <img src="https://github.com/user-attachments/assets/bf789560-afba-4514-a108-6956da141e4b" Width=800 />
+
 &nbsp;
 
 The engine returns a number of top lines for the side on the move (green above) as specified in `Engine Options` dialog (green below). It also displays the `Evaluation Bar` (dark blue above), a visual representation of the position's evaluation. In the corner of the side with an advantage, the numeric representation of the evaluation rounded to one decimal place is also shown (light blue above). In our example, Black is on the move and the best continuation results in -0.48 (slight advantage for Black) so the system displays 0.5 on the top of the evaluation bar (representing Black's side).
