@@ -33,7 +33,7 @@ The lines will be pasted (added as variation) to the view (green below). Each li
 
 Note that a double click, instead of a right-click will immediately paste the top engine line, skipping the line selection dialog.
 
-## Evaluation
+# Evaluation
 
 In any position selected in the Study, Games or Exercise view (red below), you can choose from the Right Click Menu two functions (green and blue below). Note that in the Exercise view, the evaluation will be hidden when the user enters any solving mode.
 
