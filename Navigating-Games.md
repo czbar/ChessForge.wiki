@@ -10,7 +10,7 @@ The list of all games in the chapter (or all chapters) is displayed (green below
 
 &nbsp;
 
-Double click on the game you want to work with (red above) to open it in the `Games` view (red below). Use `Game Navigation Arrows` to move between games of the current chapter (green below) or `Chapter Navigation Arrows` to move to the games in another chapter (blue below):
+Double-click the game you want to work with (red above) to open it in the `Games` view (red below). Use the `Game Navigation Arrows` to move between games within the current chapter (green below) or the `Chapter Navigation Arrows` to navigate to games in other chapters (blue below):
 
 <img src="https://github.com/user-attachments/assets/0c97fe04-17ca-40a4-9aa5-afc2c0408eff" Width=900 />
 
