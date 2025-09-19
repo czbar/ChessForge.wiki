@@ -1,4 +1,4 @@
-### Adding Moves Moves
+### Adding Moves
 
 To add a move to the Study Tree, find the move that reaches the required position on the main board and play the move. The system will add it to the Study Tree.
 
