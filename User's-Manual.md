@@ -39,7 +39,6 @@
 * [Importing Study Tree](Importing-Study-Tree)
 * [Working with Moves and Lines: Deleting Moves; Promoting, Reordering and Moving Lines](Working-with-Moves-and-Lines)
 * [Self Indexing View](Self-Indexing-View)
-* [Referencing Game, Exercise or Chapter](Referencing-Game,-Exercise-or-Chapter)
 ## Games
 * [Games View](Games-View)
 * [Creating a New Game](Creating-a-New-Game)
@@ -51,7 +50,6 @@
 * [Find Games](Find-Games)
 * [Deleting Games](Deleting-Games)
 * [Game Thumbnail](Game-Thumbnail)
-* [Referencing Game, Exercise or Chapter](Referencing-Game,-Exercise-or-Chapter)
 ## Exercises
 * [Exercises View](Exercises-View)
 * [Creating a New Exercise](Creating-a-New-Exercise)
