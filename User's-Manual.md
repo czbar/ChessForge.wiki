@@ -8,7 +8,7 @@
 * [Connecting Chess Forge to Chess Engine](Connecting-Chess-Forge-to-Chess-Engine)
 * [Chessboard Colors](Chessboard-Selection-Dialog)
 ## Workbooks
-* [Workbook Structure: Chapters, Intro, Study Tree, Model Games, Exercises, Bookmarks](Workbook-Structure)
+* [Workbook Structure: Chapters with Intro, Study Tree, Model Games, Exercises, Bookmarks](Workbook-Structure)
 * [Workbook Options](Workbook-Options)
 * [Opening a Workbook](Opening-a-Workbook)
 * [Online Libraries](Online-Libraries)
