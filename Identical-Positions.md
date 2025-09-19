@@ -54,28 +54,6 @@ The system will annotate the move with a link to the identical position in Chapt
 
 &nbsp;
 
-### Option to Move or Copy Items to a Selected Chapter
+### Option to Copy or Move Items to a Selected Chapter
 
-When authoring a Workbook, the user may want to find identical positions for example to group them in a single chapter. This can be done using `Select to Copy or Move` function (red below):
-
-<img src="https://github.com/user-attachments/assets/36eeaad0-b74d-47c4-8d47-887e1c02b835" Width=600 />
-
-&nbsp;
-
-The `Select Items to Copy or Move` dialog box opens, showing which chapters contain items with the identical position. Select the specific games and exercises you want to use and choose whether to copy or move them. In our example, we will `Copy` (orange below) Game 4 and Exercise 4 (blue below) from Chapter 8 (green below):
-
-<img src="https://github.com/user-attachments/assets/e7eec7e2-d532-4b51-b468-06b0fc863480" Width=600 />
-
-&nbsp;
-
-In `Select Target Chapter` choose the chapter where you want to copy or move the items. The `Create New Chapter` option (green below) will add a new chapter to the Workbook and place the selected items there. In our example, we select to copy the items into Chapter 13 (red below)
-
-<img src="https://github.com/user-attachments/assets/5470df72-2c35-4be2-91a9-3d2966496a76" Width=500 />
-
-&nbsp;
-
-The system added one game and one exercise (blue below) to Chapter 13 (red below):
-
-<img src="https://github.com/user-attachments/assets/a7621abc-952e-4a86-b4f7-8e304246912b" Width=500 />
-
-&nbsp;
+From the Identical Positions list, you can copy or move selected games or exercises to an existing chapter or to a new chapter. For more details see [Copying Items from Identical Positions](Copying-Games-and-Exercises-between-Chapters#Select-to-Copy-or-Move-from-Identical-Positions) and [Moving Items from Identical Positions](Moving-Games-and-Exercises-between-Chapters#Select-to-Copy-or-Move-from-Identical-Positions)
