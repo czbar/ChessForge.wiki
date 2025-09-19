@@ -1,22 +1,25 @@
 The `Game Header` editor allows you to enter basic information about a game. You can open it in 2 ways:
 
-* for a new game - use `Create New Game` from the right-click context menu of the Games section in the Chapters View (red below):
+* **for a new game** - use `Create New Game` from the right-click context menu of the Games section in the Chapters View (red below):
 
 <img src="https://github.com/user-attachments/assets/e0eb8bfe-ee21-424d-89f9-1b7eb6b01f8c" Width=1000 />
 
 &nbsp;
 
-* for an existing game - double-click the game header area (red below) in the `Game` view:
+* **for an existing game** - double-click the game header area (red below) in the `Games` view (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/14bbf2b8-06c7-48f9-9597-e6d9bf6fa61c" Width=500 />
+<img src="https://github.com/user-attachments/assets/529c7cab-66c5-4feb-8587-476d8f4c0b6f" Width=1000 />
 
 &nbsp;
 
-The Game Header Editor allows you to edit the Model Game's header.
+Once the `Game Header` editor is opened populate the required information:
 
-The `White` and `Black` boxes store information on players' names while Elo boxes hold their ratings. 
+* `White` and `Black` - store information on players' names (dark green below)
+* `Elo` - stores players' ratings (light green below) 
+* `Event` - stores details of the tournament the game was played in
+* `Round` - store the round in which the game was played. Note that this option can also be used as a decimal to represent multiple details for sorting purposes. For example: > Round 3.7 – a specific round and the board the game was played on (Round 3, Board 7)
+> Round 5.2 – a specific chapter and the game within that chapter (Chapter 5, Game 2)
 
-`Event` and `Round` store details of the tournament and the round in which the game was played.
 
 `ECO` box can store a classification code of the chess opening played in the game. 
 
