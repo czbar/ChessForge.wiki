@@ -1,6 +1,6 @@
-Select the `Games` tab (green below) and then `Create New Game` from the right click menu. Alternatively, right click the Games heading in the Chapters tab and select Create New Game from the context menu there (red below). 
+Select the `Games` tab (green below) and choose `Create New Game` from the right click context menu. Alternatively, select the `Games` heading of the desired `Chapter` in the `Chapters` view and choose `Create New Game` from the right-click context menu (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/272eb497-d857-4587-a3ce-5b2ce7eeb999" Width=1000 />
+<img src="https://github.com/user-attachments/assets/25500ab9-5127-4843-985a-84dab2e33437" Width=1000 />
 
 &nbsp;
 
