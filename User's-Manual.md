@@ -12,7 +12,7 @@
 * [Workbook Options](Workbook-Options)
 * [Opening a Workbook](Opening-a-Workbook)
 * [Online Libraries](Online-Libraries)
-* [How to Create a Private Online Library](How-to-Create-a-Private-Online-Library)
+* [Creating a Private Online Library](Creating-a-Private-Online-Library)
 ## Main Views
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor: Comments, NAGs, Game/Exercise/Chapter References](Annotation-Editor)
