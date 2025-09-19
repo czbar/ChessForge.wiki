@@ -51,6 +51,7 @@
 * [Find Games](Find-Games)
 * [Deleting Games](Deleting-Games)
 * [Game Thumbnail](Game-Thumbnail)
+* [Referencing Game, Exercise or Chapter](Referencing-Game,-Exercise-or-Chapter)
 ## Exercises
 * [Exercises View](Exercises-View)
 * [Creating a New Exercise](Creating-a-New-Exercise)
