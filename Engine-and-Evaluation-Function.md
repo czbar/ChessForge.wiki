@@ -2,6 +2,8 @@
 
 The distribution package of Chess Forge by default installs the Stockfish engine. If desired, the user can [connect Chess Forge to another engine](Connecting-Chess-Forge-to-Chess-Engine).
 
+### Activating the Engine
+
 In the Study, Games and Exercises views, you can turn on the engine analysis by clicking the `Engine` On/Off toggle (red below). 
 
 <img src="https://github.com/user-attachments/assets/bf789560-afba-4514-a108-6956da141e4b" Width=800 />
@@ -39,19 +41,19 @@ In any position selected in the Study, Games or Exercise view (red below), you c
 
 &nbsp;
 
-### Evaluate Position
+### Evaluating Position
 
 `Evaluation Position` (green above) will populate the `Ev` column of the Scoresheet for the current move (green below):
 
 <img src="https://github.com/user-attachments/assets/8be51ffe-b40f-4884-8206-d74367ac0cbd" Width=250 />
 
-### Evaluate Line
+### Evaluating Line
 
 `Evaluation Line` (blue above) will populate the `Ev` column for all moves starting from the current one (blue below):
 
 <img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=250 />
 
-### Bad Move Detection
+### Detecting Bad Moves
 
 In Game view only, if any evaluated move in the main line significantly worsens the position for the side to move, the system will flag it as a mistake `?` or blunder using `??` (red below), and indicate the best move in that position (green below):
 
