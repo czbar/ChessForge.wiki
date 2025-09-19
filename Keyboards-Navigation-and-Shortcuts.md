@@ -53,7 +53,7 @@ For example, after 1.e4 we have two variations: 1...c5 2.Nf3 and 1...d5 2.exd5. 
 
 `Ctrl` + `S` - saves the current Workbook
 
-`Ctrl` + `T` - creates a thumbnail for the current chapter, game or exercise. For more details see [Chapter Thumbnail](Chapter-Thumbnail), [Game Thumbnail](Game-Thumbnail), [Exercise Thumbnail](Exercise-Thumbnail)
+`Ctrl` + `T` - creates a thumbnail for the current chapter, game or exercise. For more details see [Chapter Thumbnail](Assigning-Chapter-Thumbnail-and-Auto-Assigning-Game-Thumbnails-across-Chapters), [Game Thumbnail](Game-Thumbnail), [Exercise Thumbnail](Exercise-Thumbnail)
 
 `Ctrl` + `U` - in Chapters view, moves the chapter, game or exercise up the list
 
