@@ -14,12 +14,12 @@ The `Game Header` editor allows you to enter basic information about a game. You
 
 Once the `Game Header` editor is opened populate the required information:
 
-* `White` and `Black` - store information on players' names (dark green below)
-* `Elo` - stores players' ratings (light green below) 
-* `Event` - stores details of the tournament the game was played in
-* `Round` - store the round in which the game was played. Note that this option can also be used as a decimal to represent multiple details for sorting purposes. For example:
-      * Round 3.7 – a specific round and the board the game was played on (Round 3, Board 7)
-      * Round 5.2 – a specific chapter and the game within that chapter (Chapter 5, Game 2)
+* **White and Black** - store information on players' names (dark green below)
+* **Elo** - stores players' ratings (light green below) 
+* **Event** - stores details of the tournament the game was played in
+* **Round** - store the round in which the game was played. Note that this option can also be used as a decimal to represent multiple details for sorting purposes. For example:
+    * Round 3.7 – a specific round and the board the game was played on (Round 3, Board 7)
+    * Round 5.2 – a specific chapter and the game within that chapter (Chapter 5, Game 2)
 
 
 `ECO` box can store a classification code of the chess opening played in the game. 
