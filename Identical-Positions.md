@@ -56,4 +56,4 @@ The system will annotate the move with a link to the identical position in Chapt
 
 ### Option to Copy or Move Items to a Selected Chapter
 
-From the Identical Positions list, you can copy or move selected games or exercises to an existing chapter or to a new chapter. For more details see [Copying Items from Identical Positions](Copying-Games-and-Exercises-between-Chapters#Select-to-Copy-or-Move-from-Identical-Positions) and [Moving Items from Identical Positions](Moving-Games-and-Exercises-between-Chapters#Select-to-Copy-or-Move-from-Identical-Positions)
+From the Identical Positions list, you can copy or move selected games or exercises to an existing chapter or to a new chapter. For more details see [Copying Items from Identical Positions](Copying-Games-and-Exercises-between-Chapters#Copy-Games-and-Exercises-from-Identical-Positions) and [Moving Items from Identical Positions](Moving-Games-and-Exercises-between-Chapters#Move-Games-and-Exercises-from-Identical-Positions)
