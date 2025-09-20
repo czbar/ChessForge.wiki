@@ -45,13 +45,13 @@ To use this option, ensure that `Explorers` are enabled (red below), which makes
 
 Click the game you want to download (green above) to open the `Game Preview` dialog. The program will start replaying the selected game (yellow below). By default, the replay speed is Medium, however you can adjust it if desired (green below). You can pause the replay and navigate through the game at your own pace using the arrows below the chessboard (blue below). You can use the `Top Games` list (purple below) to select any of the 15 games provided by Lichess. Once the desired game is selected, click the `Import into Chapter` button (red below) to import it into your Chess Forge workbook. You can then either view the downloaded game in the `Game` view or return to the `Study` from which you opened the Game Preview window (orange below):
 
-<img src="https://github.com/user-attachments/assets/01d4c0d6-7fac-40da-aaf4-4bd7d3df4e6b" Width=500 />
+<img src="https://github.com/user-attachments/assets/01d4c0d6-7fac-40da-aaf4-4bd7d3df4e6b" Width=600 />
 
 &nbsp;
 
 The game is downloaded into the chapter from which you opened the Game Preview window (green below) and a reference to that game is added to the Study at the move from which you opened the Game Preview window (red below):
 
-<img src="https://github.com/user-attachments/assets/77e485d0-bdd0-4bca-8e2b-38c3cb12aa50" Width=500 />
+<img src="https://github.com/user-attachments/assets/77e485d0-bdd0-4bca-8e2b-38c3cb12aa50" Width=450 />
 <img src="https://github.com/user-attachments/assets/a8916ddf-6f7a-4662-941b-6c2b48743268" Width=500 />
 
 &nbsp;
