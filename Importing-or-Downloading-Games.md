@@ -35,17 +35,19 @@ All selected games are imported (red below):
 
 <img src="https://github.com/user-attachments/assets/c3c7dee5-a4fa-4c75-b927-48682d8c4658" Width=500 />
 
-## Importing Games from Lichess Top Games list:
+## Downloading Games from the Lichess Top Master Games List
 
-To use this option, make sure that the `Explorers` are on (red below) so that the `Top Games` box is visible (orange below):
+To use this option, ensure that `Explorers` are enabled (red below), which makes the `Top Games` box visible (orange below):
 
 <img src="https://github.com/user-attachments/assets/e3c5162a-ed4b-435c-83ec-5561c6d913d8" Width=1000 />
 
 &nbsp;
 
-Click on any of the listed games (green above) to open the `Game Preview` dialog. The program will start the replay of the selected (yellow below). By default, the Replay Speed is Medium, however you can change this if desired (green below). You can also stop a replay and go through the game at your own pace using the arrows below the chessboard (blue below). You can use the Top Games list (purple below) to select any of the 15 games provided by Lichess. Once the desired game is selected use `Import into Chapter` button (red below) to import the game into your Chess Forge workbook:
+Click the game you want to download (green above) to open the `Game Preview` dialog. The program will start replaying the selected game (yellow below). By default, the replay speed is Medium, however you can adjust it if desired (green below). You can pause the replay and navigate through the game at your own pace using the arrows below the chessboard (blue below). You can use the `Top Games` list (purple below) to select any of the 15 games provided by Lichess. Once the desired game is selected, click the `Import into Chapter` button (red below) to import it into your Chess Forge workbook. You can then either go to the imported Game view or return to the Study from which you opened the Game Preview window (orange below):
 
-![image](https://user-images.githubusercontent.com/110824781/215374493-ddb55e76-d646-4550-851e-4dc8396a01e9.png)
+<img src="https://github.com/user-attachments/assets/01d4c0d6-7fac-40da-aaf4-4bd7d3df4e6b" Width=1000 />
+
+&nbsp;
 
 # Downloading Games of a player from Chess.com or Lichess:
 
