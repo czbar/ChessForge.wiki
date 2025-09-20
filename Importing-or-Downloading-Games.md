@@ -49,7 +49,15 @@ Click the game you want to download (green above) to open the `Game Preview` dia
 
 &nbsp;
 
-# Downloading Games of a player from Chess.com or Lichess:
+The game is imported into the chapter from which you opened the Game Preview window (green below) and a reference to that game is added to the Study at the move from which you opened the Game Preview window (red below):
+
+<img src="https://github.com/user-attachments/assets/77e485d0-bdd0-4bca-8e2b-38c3cb12aa50" Width=1000 />
+<img src="https://github.com/user-attachments/assets/a8916ddf-6f7a-4662-941b-6c2b48743268" Width=1000 />
+
+&nbsp;
+
+
+## Downloading Games of a player from Chess.com or Lichess:
 
 From the Tools menu, select `Download Games from Web Site`
 
