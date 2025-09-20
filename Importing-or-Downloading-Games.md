@@ -51,7 +51,7 @@ Click the game you want to download (green above) to open the `Game Preview` dia
 
 The game is downloaded into the chapter from which you opened the Game Preview window (green below) and a reference to that game is added to the Study at the move from which you opened the Game Preview window (red below):
 
-<img src="https://github.com/user-attachments/assets/77e485d0-bdd0-4bca-8e2b-38c3cb12aa50" Width=400 />
+<img src="https://github.com/user-attachments/assets/77e485d0-bdd0-4bca-8e2b-38c3cb12aa50" Width=425 />
 <img src="https://github.com/user-attachments/assets/a8916ddf-6f7a-4662-941b-6c2b48743268" Width=450 />
 
 &nbsp;
