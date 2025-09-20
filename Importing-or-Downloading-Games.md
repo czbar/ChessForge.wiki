@@ -70,20 +70,20 @@ Specify the filter options and click the `Download` button (purple below):
 
 &nbsp;
 
-* Site - drop-down list to select the platform: lichess.org or chess.com (green above)
-* User - the user name of the player on the selected platform (red above)
-* Max Games - the maximum number of games Chess Forge will return, maybe fewer if fewer games meet the criteria (blue above)
-* Most Recent Games - if checked, the system downloads the most recent games (yellow above), regardless on the dates they were played
-* Date Range - editable only if `Most Recent Games` is not checked; specifies the date range of the games to download (dark purple above)
-* Dates in UTC - if checked, the `Start Date` and `End Date` are treated as Coordinated Universal Time (UTC) dates rather than your local time (light purple above)
+* **Site** - drop-down list to select the platform: _lichess.org_ or _chess.com_ (green above)
+* **User** - the user name of the player on the selected platform (red above)
+* **Max Games** - the maximum number of games Chess Forge will return, maybe fewer if fewer games meet the criteria (blue above)
+* **Most Recent Games** - if checked, the system downloads the most recent games (yellow above), regardless on the dates they were played
+* **Date Range** - editable only if `Most Recent Games` is not checked; specifies the date range of the games to download (dark purple above)
+* **Dates in UTC** - if checked, the `Start Date` and `End Date` are treated as Coordinated Universal Time (UTC) dates rather than your local time (light purple above)
 
-In the `Downloaded Games` window press OK or manually deselect games you do not need (green below):
+In the `Downloaded Games` window, deselect any games you do not want to download (green below) and press `OK` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e69652bb-6383-4e7c-8eb3-d7b589ebccc4" Width=600 />
+<img src="https://github.com/user-attachments/assets/5925788f-69c1-4dba-9a81-3ea5be277591" Width=600 />
 
 &nbsp;
 
-Select options in the `Save Downloaded Games` dialog and press OK:
+In the `Save Downloaded Games` dialog choose how you want to save your games:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/10dbf5af-2717-40a7-a133-910b32fc90e0" Width=400 />
 
