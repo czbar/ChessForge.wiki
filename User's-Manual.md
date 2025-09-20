@@ -46,7 +46,6 @@
 * [Navigating Games](Navigating-Games)
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook)
-* [Bad Move Detection](Bad-Move-Detection)
 * [Find Games](Find-Games)
 * [Deleting Games](Deleting-Games)
 * [Game Thumbnail](Game-Thumbnail)
