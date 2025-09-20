@@ -60,21 +60,22 @@ The game is downloaded into the chapter from which you opened the Game Preview w
 
 From the Tools menu (green below), select `Download Games from Web Site` (red below):
 
-<img src="https://github.com/user-attachments/assets/8dda661e-5071-416c-a779-63e6c227117c" Width=350 />
+<img src="https://github.com/user-attachments/assets/8dda661e-5071-416c-a779-63e6c227117c" Width=300 />
 
 &nbsp;
 
 Specify the filter options and click the `Download` button (purple below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/4b930a29-38ac-4c80-b8af-57d9e5e7a24b" Width=450 />
+<img src="https://github.com/user-attachments/assets/b62579b6-f6a9-4044-a2ff-8e665e494c69" Width=450 />
 
 &nbsp;
 
-The filter options are as follows:
-* Site - from the drop down list select chess.com or lichess.org (green above)
-* User - type in the user name (red above)
-* Max Games - Chess Forge will return the number of games specified here or fewer depends how many meet the criteria (blue above)
-* Date Range / Most Recent Games - you can download the most recent games (yellow above) or games within the specified date range (orange above)
+* Site - drop-down list to select the platform: lichess.org or chess.com (green above)
+* User - the user name of the player on the selected platform (red above)
+* Max Games - the maximum number of games Chess Forge will return, maybe fewer if fewer games meet the criteria (blue above)
+* Most Recent Games - if checked, the system downloads the most recent games (yellow above), regardless on the dates they were played
+* Date Range - editable only if `Most Recent Games` is not checked; specifies the date range of the games to download (dark purple above)
+* Dates in UTC - if checked, the `Start Date` and `End Date` are treated as Coordinated Universal Time (UTC) dates rather than your local time (light purple above)
 
 In the `Downloaded Games` window press OK or manually deselect games you do not need (green below):
 
