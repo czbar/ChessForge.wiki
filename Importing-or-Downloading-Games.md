@@ -25,9 +25,9 @@ Select the games to import using the checkboxes on the left side of the window (
 
 &nbsp;
 
-Select the Chapter to import the selected games into (blue below), choose Create New Chapter (green below). then click `OK` (red below). By default, the system suggests the current chapter from which the `Import from PGN` function was run, but this can be modified if required here.
+Select the Chapter to import the selected games into (blue below) or choose Create New Chapter (green below), then click `OK` (red below). By default, the system suggests the current chapter from which the `Import from PGN` function was run, but this can be modified if required here.
 
-<img src="https://github.com/user-attachments/assets/dd88dea2-cf03-495f-ab0c-a3bab9424a77" Width=350 />
+<img src="https://github.com/user-attachments/assets/dd88dea2-cf03-495f-ab0c-a3bab9424a77" Width=400 />
 
 &nbsp;
 
