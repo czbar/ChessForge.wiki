@@ -1,16 +1,15 @@
-You can import Games from an external PGN file or from the online Lichess Top Master Games list:
+You can add games to Chess Forge from external sources by:
+* importing games from an external PGN file
+* downloading games from the Lichess Top Master Games list
+* downloading games of a player from Chess.com or Lichess:
 
-# Importing Games from an external PGN file
 
-Go to `Chapters` list (green below), bring up the right click menu on Games of the relevant Chapter (blue below) and select `Import Games` (red below):
+## Importing Games from an External PGN File
 
-<img src="https://user-images.githubusercontent.com/110824781/215410567-38712e23-4b19-4321-9a38-a7ac883e3033.png" Width=900 />
+Go to `Chapters` list (dark green below), select the `Games` line of the relevant chapter (red below), and from the right-click context menu choose `Import Games from PGN` (dark blue below). Alternatively, open the `Games` view (light green below), and using the right-click context menu (orange below) chose `Game` and then `Import Games from PGN` (light blue below):
 
-&nbsp;
-
-You can also access this menu (red below) by going into the Games tab (green below) of the relevant chapter:
-
-<img src="https://user-images.githubusercontent.com/110824781/215411008-ef4417d2-5f1c-4dfb-9ae2-7717207f31de.png" Width=550 />
+<img src="https://github.com/user-attachments/assets/2ea77280-4d09-4b3b-b5c6-8070ac66e9ee" Width=440 />
+<img src="https://github.com/user-attachments/assets/16de28c9-9b9d-41ac-8e8d-e9cc794a9795" Width=460 />
 
 &nbsp;
    
