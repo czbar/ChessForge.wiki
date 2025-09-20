@@ -8,8 +8,8 @@ You can add games to Chess Forge from external sources by:
 
 Go to `Chapters` list (dark green below), select the `Games` line of the relevant chapter (red below), and from the right-click context menu choose `Import Games from PGN` (dark blue below). Alternatively, open the `Games` view (light green below), and using the right-click context menu (orange below) chose `Game` and then `Import Games from PGN` (light blue below):
 
-<img src="https://github.com/user-attachments/assets/2ea77280-4d09-4b3b-b5c6-8070ac66e9ee" Width=440 />
-<img src="https://github.com/user-attachments/assets/16de28c9-9b9d-41ac-8e8d-e9cc794a9795" Width=460 />
+<img src="https://github.com/user-attachments/assets/2ea77280-4d09-4b3b-b5c6-8070ac66e9ee" Width=400 />
+<img src="https://github.com/user-attachments/assets/16de28c9-9b9d-41ac-8e8d-e9cc794a9795" Width=475 />
 
 &nbsp;
    
