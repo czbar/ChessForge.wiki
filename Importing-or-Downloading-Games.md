@@ -1,7 +1,7 @@
 You can add games to Chess Forge from external sources by:
 * importing games from an external PGN file
 * downloading games from the Lichess Top Master Games list
-* downloading games of a player from Chess.com or Lichess:
+* downloading games of a player from Lichess or Chess.com:
 
 
 ## Importing Games from an External PGN File
@@ -56,12 +56,11 @@ The game is downloaded into the chapter from which you opened the Game Preview w
 
 &nbsp;
 
+## Downloading Games of a player from Lichess or Chess.com:
 
-## Downloading Games of a player from Chess.com or Lichess:
+From the Tools menu (green below), select `Download Games from Web Site` (red below):
 
-From the Tools menu, select `Download Games from Web Site`
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/024a4d7e-d46c-4355-a5cd-e95c9fac2e59" Width=350 />
+<img src="https://github.com/user-attachments/assets/8dda661e-5071-416c-a779-63e6c227117c" Width=350 />
 
 &nbsp;
 
