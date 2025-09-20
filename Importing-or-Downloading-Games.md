@@ -35,12 +35,11 @@ All selected games are imported (red below):
 
 <img src="https://github.com/user-attachments/assets/c3c7dee5-a4fa-4c75-b927-48682d8c4658" Width=500 />
 
+## Importing Games from Lichess Top Games list:
 
-# Importing Games from Lichess Top Games list:
+To use this option, make sure that the `Explorers` are on (red below) so that the `Top Games` box is visible (orange below):
 
-To use this option, make sure that the `Explorers` are on (red below) so that the `Top Games` box is visible (red below):
-
-![image](https://user-images.githubusercontent.com/110824781/215373773-c53c6579-8ae8-42a3-bf8e-b6aaba8b36d5.png)
+<img src="https://github.com/user-attachments/assets/e3c5162a-ed4b-435c-83ec-5561c6d913d8" Width=500 />
 
 &nbsp;
 
