@@ -39,7 +39,7 @@ All selected games are imported (red below):
 
 To use this option, make sure that the `Explorers` are on (red below) so that the `Top Games` box is visible (orange below):
 
-<img src="https://github.com/user-attachments/assets/e3c5162a-ed4b-435c-83ec-5561c6d913d8" Width=500 />
+<img src="https://github.com/user-attachments/assets/e3c5162a-ed4b-435c-83ec-5561c6d913d8" Width=1000 />
 
 &nbsp;
 
