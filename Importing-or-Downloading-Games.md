@@ -6,28 +6,35 @@ You can add games to Chess Forge from external sources by:
 
 ## Importing Games from an External PGN File
 
-Go to `Chapters` list (dark green below), select the `Games` line of the relevant chapter (red below), and from the right-click context menu choose `Import Games from PGN` (dark blue below). Alternatively, open the `Games` view (light green below), and using the right-click context menu (orange below) chose `Game` and then `Import Games from PGN` (light blue below):
+Go to `Chapters` list (dark green below), select the `Games` line of the relevant chapter (red below), and from the right-click context menu choose `Import Games from PGN` (dark blue below). Alternatively, open the `Games` view (light green below), right-click anywhere in the view (orange below), and select `Game > Import Games from PGN` (light blue below):
 
 <img src="https://github.com/user-attachments/assets/2ea77280-4d09-4b3b-b5c6-8070ac66e9ee" Width=325 />
    <img src="https://github.com/user-attachments/assets/16de28c9-9b9d-41ac-8e8d-e9cc794a9795" Width=475 />
 
 &nbsp;
    
-In the dialog, select the PGN file with your games and open it (red below):
+In the dialog, select the PGN file containing your games (green below) and click `Open` (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215411711-7b42947d-d159-4095-801a-7271d51b4f2e.png" Width=650 />
+<img src="https://github.com/user-attachments/assets/49df9cc2-44ae-4634-bbf8-75c731e185b5" Width=650 />
 
 &nbsp;
    
-Select games you want to import using the check boxes on the left-hand side of the window and press `OK` (red below):
+Select the games to import using the checkboxes on the left side of the window (green below), then click `OK` (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215412637-56a44c0f-c898-4ede-affd-930aa86a668b.png" Width=750 />
+<img src="https://github.com/user-attachments/assets/72dd451a-4152-4f77-8103-7c2b1b9b5f12" Width=750 />
+
+&nbsp;
+
+Select the Chapter to import the selected games into (blue below), choose Create New Chapter (green below). then click `OK` (red below). By default, the system suggests the current chapter from which the `Import from PGN` function was run, but this can be modified if required here.
+
+<img src="https://github.com/user-attachments/assets/dd88dea2-cf03-495f-ab0c-a3bab9424a77" Width=350 />
 
 &nbsp;
 
 All selected games are imported (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215413353-dcfd315e-d29f-410c-a632-63a082c57dc0.png" Width=950 />
+<img src="https://github.com/user-attachments/assets/c3c7dee5-a4fa-4c75-b927-48682d8c4658" Width=500 />
+
 
 # Importing Games from Lichess Top Games list:
 
