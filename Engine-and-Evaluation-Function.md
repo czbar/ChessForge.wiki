@@ -79,7 +79,7 @@ Select the games you want to evaluate using the tick boxes on the left-hand side
 
 &nbsp;
 
-System will display a progress bar:
+System displays a progress bar:
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/8bff233c-88cc-458c-a0aa-d4f0db600ecb" Width=300 />
 
