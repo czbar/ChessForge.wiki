@@ -16,13 +16,13 @@ Specify the required criteria:
 
 &nbsp;
 
-Chess Forge opens the list of found games. In our example system found 6 games in 1 chapter (green below). If you want to work on those games further use `Select to Copy or Move` button (red below):
+Chess Forge opens the list of found games. In our example, the system found 6 games in 1 chapter (green below). If you want to work on those games further use `Select to Copy or Move` button (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/3ad6b591-924a-4a8d-9640-d75a86268a83" Width=750 />
 
 &nbsp;
 
-In the `Select Items to Copy or Move` box you can further limit the listed games by deselecting boxes on the left. In our example we exclude games where Alekhine's Defence (B04) was played (red below):
+In the `Select Items to Copy or Move` box you can further limit the listed games by deselecting the boxes on the left. In our example, we exclude games in which Alekhine's Defence (B04) was played (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/93d22eaa-152e-4f99-9f77-3694148d3605" Width=700 />
 
