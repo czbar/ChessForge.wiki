@@ -45,7 +45,6 @@
 * [Game Header Editor](Game-Header-Editor)
 * [Navigating Games](Navigating-Games)
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
-* [Evaluating Games in a Workbook](Evaluating-Games-in-a-Workbook)
 * [Find Games](Find-Games)
 * [Deleting Games](Deleting-Games)
 * [Game Thumbnail](Game-Thumbnail)
