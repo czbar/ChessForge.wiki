@@ -35,23 +35,43 @@ Note that a double click, instead of a right-click will immediately paste the to
 
 # Evaluation
 
-In any position selected in the Study, Games or Exercise view (red below), you can choose from the Right Click Menu two functions (green and blue below). Note that in the Exercise view, the evaluation will be hidden when the user enters any solving mode.
+In the Study, Games or Exercise view (red below), you can use Evaluation function to populate Ev columns in the corresponding Scoresheet. The function can be applied to a specific Position, an entire Line, or multiple Games and it can also detect and flag bad moves.
+
+choose from the Right Click Menu two functions (green and blue below). Note that in the Exercise view, the evaluation will be hidden when the user enters any solving mode.
 
 <img src="https://github.com/user-attachments/assets/e65f8ce2-fcd2-4372-a1cd-b322795d1971" Width=800 />
 
 &nbsp;
 
+## Running Evaluation
+
 ### Evaluate Position
 
-`Evaluate Position` (green above) will populate the `Ev` column of the Scoresheet for the current move (green below):
+This function evaluates the current position. Select the desired position (red below), open the right-click context menu to choose `Evaluate Position` (green below):
+
+<img src="https://github.com/user-attachments/assets/591c5c44-385d-4c60-bf2e-1381c3a2e46b" Width=1000 />
+
+&nbsp;
+
+The system populates the `Ev` column in the Scoresheet for the current move (green below):
 
 <img src="https://github.com/user-attachments/assets/8be51ffe-b40f-4884-8206-d74367ac0cbd" Width=250 />
 
 ### Evaluate Line
 
-`Evaluate Line` (blue above) will populate the `Ev` column for all moves starting from the current one (blue below):
+This function evaluates the entire line starting from the current position. Select the desired position (red below), open the right-click context menu to choose `Evaluate Line` (blue below):
+
+<img src="https://github.com/user-attachments/assets/30d513cc-72e9-42cc-a56c-798cf6d75318" Width=1000 />
+
+System populates the `Ev` column for all moves starting from the current one (blue below):
 
 <img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=250 />
+
+### Evaluate Games
+
+This function evaluates the main line of selected games. To run it go to the `Chapter` menu (red below) and select the `Evaluate Games` function (green below):
+
+<img src="https://github.com/user-attachments/assets/2da2d892-1a82-4afe-9ba2-bdeaef27c3ff" Width=1000 />
 
 ### Bad Move Detection
 
