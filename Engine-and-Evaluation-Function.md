@@ -117,7 +117,7 @@ Populate the relevant options:
 
 * No Detection Beyond - the threshold of the evaluation level, beyond which mistakes are not flagged even if the `Evaluation Drop` is exceeded. For example, if the `Evaluation Drop` is set to 100 and the detection threshold to 250, a Black move that changes the position from -3.5 to -2.51 will not be marked as a mistake. This is because the evaluation dropped by 101 (beyond the `Evaluation Drop` of 100), but the position is still clearly better for Black since -2.51 is beyond the detection threshold of 250.
 
-### Deleting Evaluation
+## Deleting Evaluation
 
 To delete evaluations run `Clean Lines and Annotations` function (red below):
 
