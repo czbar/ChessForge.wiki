@@ -1,6 +1,6 @@
 To find games meeting specific criteria, use the `Find Games` function (green below) in the Edit menu (red below):
 
-<img src="https://github.com/user-attachments/assets/a66fa046-fc3f-4f43-8922-38127060f1f5" Width=250 />
+<img src="https://github.com/user-attachments/assets/07c3c224-f681-46c5-b45a-9b1d5aebb6a2" Width=250 />
 
 &nbsp;
 
