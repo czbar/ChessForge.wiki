@@ -36,13 +36,13 @@ In the `Select Target Chapter` dialog choose the chapter to copy or move the gam
 
 &nbsp;
 
-Chapter 2 with 5 games was created (green below). Chapter 1 that had 827 games has only 822 of them (red below):
+Chapter 2 containing 5 games has been created (green below). Chapter 1 which originally had 827 games, now contains 822 games (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/852fa546-e34a-419b-b65c-fb059f324385" Width=650 />
 
 &nbsp;
 
-You can edit the Chapter Header to give it more meaningful name (green below):
+You can edit the Chapter Header to assign a more meaningful name (green below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/1eaa6d1a-ce4c-4cc1-9312-90d2423deb32" Width=650 />
 
