@@ -37,12 +37,6 @@ Note that a double click, instead of a right-click will immediately paste the to
 
 In the Study, Games or Exercise view (red below), you can use Evaluation function to populate Ev columns in the corresponding Scoresheet. The function can be applied to a specific Position, an entire Line, or multiple Games and it can also detect and flag bad moves.
 
-choose from the Right Click Menu two functions (green and blue below). Note that in the Exercise view, the evaluation will be hidden when the user enters any solving mode.
-
-<img src="https://github.com/user-attachments/assets/e65f8ce2-fcd2-4372-a1cd-b322795d1971" Width=800 />
-
-&nbsp;
-
 ## Running Evaluation
 
 ### Evaluate Position
@@ -55,7 +49,7 @@ This function evaluates the current position. Select the desired position (red b
 
 The system populates the `Ev` column in the Scoresheet for the current move (green below):
 
-<img src="https://github.com/user-attachments/assets/8be51ffe-b40f-4884-8206-d74367ac0cbd" Width=250 />
+<img src="https://github.com/user-attachments/assets/8be51ffe-b40f-4884-8206-d74367ac0cbd" Width=200 />
 
 ### Evaluate Line
 
