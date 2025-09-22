@@ -61,13 +61,15 @@ This function evaluates the entire line starting from the current position. Sele
 
 System populates the `Ev` column for all moves starting from the current one (blue below):
 
-<img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=250 />
+<img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=200 />
 
 ### Evaluate Games
 
 This function evaluates the main line of the selected games. To run it, open the `Chapter` menu (red below) and select the `Evaluate Games` function (green below):
 
 <img src="https://github.com/user-attachments/assets/2da2d892-1a82-4afe-9ba2-bdeaef27c3ff" Width=1000 />
+
+&nbsp;
 
 Select the games you want to evaluate using the tick boxes on the left-hand side. You can use the Workbook tick box to evaluate all games in a workbook (blue below), the Chapter tick box to evaluate all games in a chapter (green below), or an individual game tick box to evaluate a specific game (red below). In the example below, Game 1 and Game 3 of the first chapter are selected for evaluation (red below):
 
