@@ -59,9 +59,11 @@ This function evaluates the entire line starting from the current position. Sele
 
 &nbsp;
 
-System populates the `Ev` column for all moves starting from the current one (blue below):
+The system populates the `Ev` column for all moves starting from the current one (blue below):
 
 <img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=200 />
+
+&nbsp;
 
 ### Evaluate Games
 
@@ -83,7 +85,7 @@ System will display a progress bar:
 
 &nbsp;
 
-The Scoresheet before the function was run (blue below) and after (green below) was updated and the `Ev `columns for Game 1 and 3 are populated (red below):
+The Scoresheet before the function was run (blue below) and after (green below) with updated the `Ev `columns for Game 1 and 3 (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/ae9348ec-9696-4a78-ac3f-462595679ded" Width=900 />
 
