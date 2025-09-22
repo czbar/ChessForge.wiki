@@ -1,6 +1,6 @@
-You can use `Find Games` function (red below) to find games meeting specific criteria:
+To find games meeting specific criteria, use the `Find Games` function (green below) in the Edit menu (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/864a5e97-33dd-42b1-900a-be33318cfba0" Width=250 />
+<img src="https://github.com/user-attachments/assets/a66fa046-fc3f-4f43-8922-38127060f1f5" Width=250 />
 
 &nbsp;
 
