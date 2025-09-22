@@ -63,15 +63,34 @@ This function evaluates the entire line starting from the current position. Sele
 
 <img src="https://github.com/user-attachments/assets/30d513cc-72e9-42cc-a56c-798cf6d75318" Width=1000 />
 
+&nbsp;
+
 System populates the `Ev` column for all moves starting from the current one (blue below):
 
 <img src="https://github.com/user-attachments/assets/4294f8a7-18d4-4596-b694-dc67b97f3ac3" Width=250 />
 
 ### Evaluate Games
 
-This function evaluates the main line of selected games. To run it go to the `Chapter` menu (red below) and select the `Evaluate Games` function (green below):
+This function evaluates the main line of the selected games. To run it, open the `Chapter` menu (red below) and select the `Evaluate Games` function (green below):
 
 <img src="https://github.com/user-attachments/assets/2da2d892-1a82-4afe-9ba2-bdeaef27c3ff" Width=1000 />
+
+Select the games you want to evaluate using the tick boxes on the left-hand side. You can use the Workbook tick box to evaluate all games in a workbook (blue below), the Chapter tick box to evaluate all games in a chapter (green below), or an individual game tick box to evaluate a specific game (red below). In the example below, Game 1 and Game 3 of the first chapter are selected for evaluation (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/41268b45-f1a7-4196-a6e6-1efc5f54363f" Width=700 />
+
+&nbsp;
+
+System will display a progress bar:
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/8bff233c-88cc-458c-a0aa-d4f0db600ecb" Width=300 />
+
+&nbsp;
+
+The Scoresheet before the function was run (blue below) and after (green below) was updated and the `Ev `columns for Game 1 and 3 are populated (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/ae9348ec-9696-4a78-ac3f-462595679ded" Width=900 />
+
 
 ### Bad Move Detection
 
