@@ -1,8 +1,8 @@
 ## Deleting a single game
 
-In the Game view select `Delete This Game` from the right click menu (red below):
+In the Game view, use the right-click context menu, select `Game` and then choose `Delete This Game` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/8f4cf4ab-c1e2-4344-a9e4-5d3d99761e75" Width=900 />
+<img src="https://github.com/user-attachments/assets/37c79646-bf59-4b0d-9e71-d162e35a2617" Width=1000 />
 
 &nbsp;
 
