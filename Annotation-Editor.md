@@ -8,20 +8,6 @@ You can annotate a move or position in the Study Tree, Game or Exercise by highl
 
 A move annotation comprises:
 
-## Numeric Annotation Glyphs (NAGs)
-
-NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group (green below):
-
-<img src="https://github.com/user-attachments/assets/b21be492-db82-43f0-b144-5c4c7197bbe9" Width=500 />
-
-&nbsp;
-
-You can also use a Annotation shortcuts by highlighting a move (red below) and clicking a specific NAG (green below):
-
-<img src="https://github.com/user-attachments/assets/4848c043-dba3-45c0-9b25-4e4dc5e42921" Width=900 />
-
-&nbsp;
-
 ## Free Text Comment
 
 You can enter a free-text comment either after or before a specific move. Most often comments are added after the move, summarizing what has happened so far and outlining the general plan (red below), for example: ‘White is fully developed and ready to push in the center.’ In some cases, though, it is clearer to place a note before the move to highlight a critical moment (blue below), for example: ‘Now comes the thematic break’, after which the move itself follows. (blue below)
@@ -35,6 +21,20 @@ You can enter a free-text comment either after or before a specific move. Most o
 Comments entered into the main line of a game or exercise will be inserted by Chess Forge either continuously or on a new line, with optional extra spacing available in the latter case, depending on the setting selected in Application Options under Games and Exercises section (red below). For more details see [Games and Exercises section of Application Options](Application-Options-Dialog#Games-and-Exercises)
 
 <img src="https://github.com/user-attachments/assets/50125bbf-dba9-4bf7-9ea5-07a73a910a6a" Width=400 />
+
+&nbsp;
+
+## Numeric Annotation Glyphs (NAGs)
+
+NAGs are divided in 2 types, the move evaluation that uses `!` and `?` characters and the position evaluation that uses symbols traditionally used in chess books. You can select up to one symbol from each group (green below):
+
+<img src="https://github.com/user-attachments/assets/b21be492-db82-43f0-b144-5c4c7197bbe9" Width=500 />
+
+&nbsp;
+
+You can also use a Annotation shortcuts by highlighting a move (red below) and clicking a specific NAG (green below):
+
+<img src="https://github.com/user-attachments/assets/4848c043-dba3-45c0-9b25-4e4dc5e42921" Width=900 />
 
 &nbsp;
 
