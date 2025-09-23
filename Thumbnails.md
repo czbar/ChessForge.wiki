@@ -1,6 +1,6 @@
 A thumbnail is a small preview image of a key position that can be assigned to a Study (and this also serves as the thumbnail for the Chapter and Intro), a Game, or an Exercise. Thumbnails are displayed when you hover over items in the `Chapters` list, helping you quickly recognize their content.
 
-## Chapter, Study and Intro Thumbnail
+### Chapter, Study and Intro Thumbnail
 
 The same visual key position is used for a Chapter, Study and Intro. To set this up, open the `Study`, go to the desired position (green below), and select `Mark as Thumbnail` from the right-click context menu (red below):
 
@@ -8,7 +8,7 @@ The same visual key position is used for a Chapter, Study and Intro. To set this
 
 &nbsp;
 
-This will generate a Study Thumbnail (also used as the Chapter and Intro thumbnail) and mark the move with a small asterisk `*` (red below):
+This generates a Study Thumbnail (also used as the Chapter and Intro thumbnail) and marks the move with a small asterisk `*` (red below):
 
 <img src="https://github.com/user-attachments/assets/88b41f40-04fc-4241-8c5d-3177b9632ab2" Width=500 />
 
@@ -20,9 +20,31 @@ Now, in the `Chapters` view you can hover over chapter's name, intro or study li
 
 &nbsp;
 
-## Auto Assigned Game Thumbnails Across Chapters
+### Game Thumbnail
 
-Each newly added game shows a temporary thumbnail when you hover over it in the `Chapter` view, based on the setting in `Application Options`. For more details, see [Auto Thumbnails for Games section in Application Options](Application-Options-Dialog#Auto-Thumbnails-for-Games). You can also automatically assign permanent thumbnails to games across chapters using the `Set Game Thumbnails` function. This is useful, for example, if a variation in one chapter has a key position after move 5 while a variation in a different chapter has a key position after move 8, allowing you to auto-assign different thumbnails for each
+Each newly added game shows a temporary thumbnail in the `Chapters` view when you hover over it, based on the setting in `Application Options`. For more details, see [Auto Thumbnails for Games section in Application Options](Application-Options-Dialog#Auto-Thumbnails-for-Games).
+
+You can also assign permanent thumbnails to games by:
+* assigning a thumbnail to a single game
+* assigning thumbnails to multiple games
+
+## Assigning a Thumbnail to a single Game
+
+You can create a custom game thumbnail by navigating to the desired position in the game (red below) and selecting `Mark as Thumbnail` from the right-click context menu (green below):
+
+<img src="https://github.com/user-attachments/assets/9979484e-c16a-4474-8ae4-b300e9102f61" Width=1000 />
+
+&nbsp;
+
+This generates the Game Thumbnail (green below) and marks the move with a small asterisk `*` (red below):
+
+<img src="https://github.com/user-attachments/assets/cfc76438-08b6-49ae-b768-d966623ff793" Width=450 />
+<img src="https://github.com/user-attachments/assets/a380c9e4-d18d-4b3e-b9a8-18e9e632d951" Width=450 />
+&nbsp;
+
+## Assigning Thumbnails to multiple Games
+
+You can also automatically assign permanent thumbnails to games across chapters using the `Set Game Thumbnails` function. This is useful, for example, if a variation in one chapter has a key position after the 5th move while a variation in a different chapter has a key position after the 8th move, allowing you to auto-assign different thumbnails for each
 
 In our example we will auto assign thumbnails to all games in Chapter 2 (blue below). Make sure that Chapter 2 is active (green below) and run `Set Game Thumbnails` function from the `Chapter` menu (red below):
 
