@@ -16,7 +16,7 @@ This generates a Study Thumbnail (also used as the Chapter and Intro thumbnail) 
 
 Now, in the `Chapters` view you can hover over chapter's name, intro or study lines (red below) and the thumbnail will pop up (green below):
 
-<img src="https://github.com/user-attachments/assets/12cd0996-58ef-465c-8568-0be79b8c0ee9" Width=300 />
+<img src="https://github.com/user-attachments/assets/12cd0996-58ef-465c-8568-0be79b8c0ee9" Width=275 />
 
 &nbsp;
 
@@ -38,7 +38,7 @@ You can create a custom game thumbnail by navigating to the desired position in 
 
 This generates the Game Thumbnail (green below) and marks the move with a small asterisk `*` (red below):
 
-<img src="https://github.com/user-attachments/assets/cfc76438-08b6-49ae-b768-d966623ff793" Width=450 />
+<img src="https://github.com/user-attachments/assets/cfc76438-08b6-49ae-b768-d966623ff793" Width=400 />
 <img src="https://github.com/user-attachments/assets/8625462a-b9d5-4435-ab35-0a3831cdcb24" Width=450 />
 &nbsp;
 
