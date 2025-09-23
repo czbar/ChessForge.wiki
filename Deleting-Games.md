@@ -2,7 +2,7 @@
 
 In the Game view, use the right-click context menu, select `Game` and then choose `Delete This Game` (red below):
 
-<img src="https://github.com/user-attachments/assets/37c79646-bf59-4b0d-9e71-d162e35a2617" Width=1000 />
+<img src="https://github.com/user-attachments/assets/f27d9c87-a8f8-43a8-b2a9-0a55458010ef" Width=1000 />
 
 &nbsp;
 
@@ -12,9 +12,9 @@ When prompted for confirmation, select `Yes` (red below):
 
 &nbsp;
 
-Game 2 was deleted from CHapter 3 (red below):
+Game 2 was deleted from Chapter 3 (red below):
 
-<img src="https://github.com/user-attachments/assets/cd8ab399-6b9e-4280-94d2-27f0cd313542" Width=300 />
+<img src="https://github.com/user-attachments/assets/cd8ab399-6b9e-4280-94d2-27f0cd313542" Width=500 />
 
 ## Deleting multiple games
 
