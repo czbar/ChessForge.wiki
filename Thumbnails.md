@@ -74,16 +74,17 @@ The system assigned permanent thumbnails for all games after White’s 10th move
 
 For an exercise (red below), the starting position (blue below) becomes its default thumbnail (green below).
 
-<img src="https://github.com/user-attachments/assets/f5a9516f-432a-4663-957d-39a41cf50450" Width=350 />     
-
 <img src="https://github.com/user-attachments/assets/5f99403c-86c9-4445-8485-1d2933ccf4de" Width=400 />
 
+<img src="https://github.com/user-attachments/assets/f5a9516f-432a-4663-957d-39a41cf50450" Width=350 />     
+
 &nbsp;
 
-You can create a custom exercise thumbnail by navigating to the desired position in the exercise (red below) and selecting `Mark as Thumbnail` from the right-click context menu (green below):
+You can create a custom thumbnail by navigating to the desired position in the exercise (red below) and selecting `Mark as Thumbnail` from the right-click context menu (green below):
 
-<img src="" Width=400 />
+<img src="https://github.com/user-attachments/assets/b0e15b63-7d7f-4ef6-be9b-6867ae69c226" Width=400 />
+
+&nbsp;
+
 
 <img src="" Width=350 />
-
-&nbsp;
