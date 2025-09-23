@@ -6,11 +6,15 @@ In the Game view, use the right-click context menu, select `Game` and then choos
 
 &nbsp;
 
-When the system asks for confirmation press OK (red below):
+When prompted for confirmation, select `Yes` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/07f6d923-5f0f-41e5-87a5-3c7cdf1f181b" Width=300 />
+<img src="https://github.com/user-attachments/assets/083398c3-e6db-4db4-b8ec-029f41a38091" Width=300 />
 
 &nbsp;
+
+Game 2 was deleted from CHapter 3 (red below):
+
+<img src="https://github.com/user-attachments/assets/cd8ab399-6b9e-4280-94d2-27f0cd313542" Width=300 />
 
 ## Deleting multiple games
 
