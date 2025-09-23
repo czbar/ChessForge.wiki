@@ -18,18 +18,18 @@ Game 2 was deleted from Chapter 3 (red below):
 
 ## Deleting multiple games
 
-From the `Main Menu` run `Delete Games` (red below):
+From the `Tools Menu` run `Delete Games` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/789bcb3c-c26a-4aaf-8523-332297d4b175" Width=900 />
-
-&nbsp;
-
-System will display the list of all games in the current chapter. You can use Show All Chapters box to show games from all chapters (blue below). Place a checkmark against the games you want to delete (green below) and press OK (red below):
-
-<img src="https://github.com/czbar/ChessForge/assets/110824781/467b4214-ab6d-45d7-9f14-6705cb2cf786" Width=700 />
+<img src="https://github.com/user-attachments/assets/7640d4e0-fa35-4e8c-b37e-8a342995e2fc" Width=1000 />
 
 &nbsp;
 
-The selected games were deleted. You can see that Chapter 2 has no games now (red below):
+System displays the list of all games in the current chapter. Use Show All Chapters box to show games from all chapters (blue below). Place a checkmark against the games you want to delete (green below) and press `Delete` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/43d9dcf2-3025-44de-8182-4a8f40b4e1f1" Width=350 />
+<img src="https://github.com/user-attachments/assets/95e53fba-8964-4a41-bc28-8219805869e8" Width=700 />
+
+&nbsp;
+
+The selected games are deleted. You can see that Chapter 2 has no games now (red below):
+
+<img src="https://github.com/czbar/ChessForge/assets/110824781/43d9dcf2-3025-44de-8182-4a8f40b4e1f1" Width=300 />
