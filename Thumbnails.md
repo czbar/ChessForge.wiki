@@ -36,7 +36,7 @@ You can create a custom game thumbnail by navigating to the desired position in 
 
 &nbsp;
 
-This generates the Game Thumbnail (green below) and marks the move with a small asterisk `*` (red below):
+This generates the Game (blue below) Thumbnail (green below) and marks the move with a small asterisk `*` (red below):
 
 <img src="https://github.com/user-attachments/assets/cfc76438-08b6-49ae-b768-d966623ff793" Width=400 />
 <img src="https://github.com/user-attachments/assets/8625462a-b9d5-4435-ab35-0a3831cdcb24" Width=450 />
@@ -82,9 +82,12 @@ For an exercise (red below), the starting position (blue below) becomes its defa
 
 You can create a custom thumbnail by navigating to the desired position in the exercise (red below) and selecting `Mark as Thumbnail` from the right-click context menu (green below):
 
-<img src="https://github.com/user-attachments/assets/b0e15b63-7d7f-4ef6-be9b-6867ae69c226" Width=400 />
+<img src="https://github.com/user-attachments/assets/b0e15b63-7d7f-4ef6-be9b-6867ae69c226" Width=1000 />
 
 &nbsp;
 
+This generates the Exercise (blue below) Thumbnail (green below) and marks the move with a small asterisk `*` (red below):
 
-<img src="" Width=350 />
+<img src="https://github.com/user-attachments/assets/de6750a7-5028-44f0-a302-6f952f5abfa9" Width=400 />
+<img src="" Width=450 />
+&nbsp;
