@@ -72,11 +72,11 @@ The system assigned permanent thumbnails for all games after White’s 10th move
 
 ## Exercise Thumbnail
 
-The default thumbnail (green below) for the exercise (blue below) represents the starting position of that exercise (purple below).
+The default thumbnail (green below) for the exercise (red below) represents the starting position of that exercise (blue below).
 
-<img src="https://github.com/user-attachments/assets/82e47793-285f-4f5a-ad91-fbb8602a1934" Width=400 />
+<img src="https://github.com/user-attachments/assets/f5a9516f-432a-4663-957d-39a41cf50450" Width=400 />
 
-<img src="https://github.com/user-attachments/assets/d492ae64-9daa-4fca-b602-09fcd3e6ef68" Width=350 />
+<img src="https://github.com/user-attachments/assets/5f99403c-86c9-4445-8485-1d2933ccf4de" Width=400 />
 
 &nbsp;
 
