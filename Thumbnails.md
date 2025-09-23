@@ -89,5 +89,5 @@ You can create a custom thumbnail by navigating to the desired position in the e
 This generates the Exercise (blue below) Thumbnail (green below) and marks the move with a small asterisk `*` (red below):
 
 <img src="https://github.com/user-attachments/assets/de6750a7-5028-44f0-a302-6f952f5abfa9" Width=400 />
-<img src="" Width=450 />
+<img src="https://github.com/user-attachments/assets/9ad44402-465c-4fc3-be0a-c0b074812f27" Width=450 />
 &nbsp;
