@@ -76,10 +76,14 @@ The default thumbnail (green below) for the exercise (blue below) represents the
 
 <img src="https://github.com/user-attachments/assets/82e47793-285f-4f5a-ad91-fbb8602a1934" Width=400 />
 
-<img src="" Width=350 />
+<img src="https://github.com/user-attachments/assets/d492ae64-9daa-4fca-b602-09fcd3e6ef68" Width=350 />
 
 &nbsp;
 
 You can create a custom exercise thumbnail by navigating to the desired position in the exercise (red below) and selecting `Mark as Thumbnail` from the right-click context menu (green below):
 
+<img src="" Width=400 />
 
+<img src="" Width=350 />
+
+&nbsp;
