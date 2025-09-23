@@ -45,7 +45,7 @@
 * [Game Header Editor](Game-Header-Editor)
 * [Navigating Games](Navigating-Games)
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
-* [Find Games](Find-Games)
+* [Finding Games](Finding-Games)
 * [Deleting Games](Deleting-Games)
 ## Exercises
 * [Exercises View](Exercises-View)
