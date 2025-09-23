@@ -1,6 +1,6 @@
 A thumbnail is a small preview image of a key position that can be assigned to a Study (and this also serves as the thumbnail for the Chapter and Intro), a Game, or an Exercise. Thumbnails are displayed when you hover over items in the `Chapters` list, helping you quickly recognize their content.
 
-### Chapter, Study and Intro Thumbnail
+## Chapter, Study and Intro Thumbnail
 
 The same visual key position is used for a Chapter, Study and Intro. To set this up, open the `Study`, go to the desired position (green below), and select `Mark as Thumbnail` from the right-click context menu (red below):
 
@@ -20,7 +20,7 @@ Now, in the `Chapters` view you can hover over chapter's name, intro or study li
 
 &nbsp;
 
-### Game Thumbnail
+## Game Thumbnail
 
 Each newly added game shows a temporary thumbnail in the `Chapters` view when you hover over it, based on the setting in `Application Options`. For more details, see [Auto Thumbnails for Games section in Application Options](Application-Options-Dialog#Auto-Thumbnails-for-Games).
 
@@ -28,7 +28,7 @@ You can also assign permanent thumbnails to games by:
 * assigning a thumbnail to a single game
 * assigning thumbnails to multiple games
 
-## Assigning a Thumbnail to a single Game
+### Assigning a Thumbnail to a single Game
 
 You can create a custom game thumbnail by navigating to the desired position in the game (red below) and selecting `Mark as Thumbnail` from the right-click context menu (green below):
 
@@ -42,7 +42,7 @@ This generates the Game Thumbnail (green below) and marks the move with a small 
 <img src="https://github.com/user-attachments/assets/a380c9e4-d18d-4b3e-b9a8-18e9e632d951" Width=450 />
 &nbsp;
 
-## Assigning Thumbnails to multiple Games
+### Assigning Thumbnails to multiple Games
 
 You can also automatically assign permanent thumbnails to games across chapters using the `Set Game Thumbnails` function. This is useful, for example, if a variation in one chapter has a key position after the 5th move while a variation in a different chapter has a key position after the 8th move, allowing you to auto-assign different thumbnails for each
 
