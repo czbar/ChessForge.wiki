@@ -20,6 +20,7 @@
 * [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
 * [Engine and Evaluation: Pasting Engine Lines; Bad Move Detection, Deleting Evaluation](Engine-and-Evaluation-Function)
 * [Identical Positions](Identical-Positions)
+* [Thumbnails](Thumbnails)
 * [Saving Diagrams as Pictures](Saving-Diagrams-as-Pictures)
 ## Chapter
 * [Merging Chapters](Merging-Chapters)
@@ -28,7 +29,6 @@
 * [Copying Games and Exercises between Chapters](Copying-Games-and-Exercises-between-Chapters)
 * [Moving Games and Exercises between Chapters](Moving-Games-and-Exercises-between-Chapters)
 * [Assigning ECOs to Chapter Items](Assigning-ECOs-to-Chapter-Items)
-* [Thumbnails in Chapters List](Thumbnails)
 * [Sorting Games across Chapters](Sorting-Games-across-Chapters)
 * [Regenerating Study from Games](Regenerating-Study-from-Games)
 ## Intro
@@ -47,7 +47,6 @@
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Find Games](Find-Games)
 * [Deleting Games](Deleting-Games)
-* [Game Thumbnail](Game-Thumbnail)
 ## Exercises
 * [Exercises View](Exercises-View)
 * [Creating a New Exercise](Creating-a-New-Exercise)
@@ -57,7 +56,6 @@
 * [Solving an Exercise](Solving-an-Exercise)
 * [Importing Exercises](Importing-Exercises)
 * [Deleting Exercises](Deleting-Exercises)
-* [Exercise Thumbnail](Exercise-Thumbnail)
 ## Bookmarks
 * [Creating Bookmarks](Creating-Bookmarks)
 * [Deleting Bookmarks](Deleting-Bookmarks)
