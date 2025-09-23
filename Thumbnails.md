@@ -39,7 +39,7 @@ You can create a custom game thumbnail by navigating to the desired position in 
 This generates the Game (blue below) Thumbnail (green below) and marks the move with a small asterisk `*` (red below):
 
 <img src="https://github.com/user-attachments/assets/cfc76438-08b6-49ae-b768-d966623ff793" Width=400 />
-<img src="https://github.com/user-attachments/assets/8625462a-b9d5-4435-ab35-0a3831cdcb24" Width=450 />
+<img src="https://github.com/user-attachments/assets/1e1603fc-1054-44c0-b270-191db3dc1c4c" Width=450 />
 &nbsp;
 
 ### Assigning Thumbnails to multiple Games
