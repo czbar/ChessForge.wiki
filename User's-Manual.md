@@ -15,9 +15,9 @@
 * [Creating a Private Online Library](Creating-a-Private-Online-Library)
 ## Main Views
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
-* [Annotation Editor: Comments, NAGs, Game/Exercise/Chapter References](Annotation-Editor)
+* [Annotation Editor: Comments, NAGs, References and Quiz Points](Annotation-Editor)
 * [Scoresheet](Scoresheet)
-* [Opening Explorer and Tablebase](Opening-Explorer-and-Tablebase)
+* [Explorer and Tablebase](Explorer-and-Tablebase)
 * [Engine and Evaluation: Pasting Engine Lines; Bad Move Detection, Deleting Evaluation](Engine-and-Evaluation-Function)
 * [Identical Positions](Identical-Positions)
 * [Thumbnails](Thumbnails)
