@@ -5,4 +5,4 @@
 * Annotating moves - see [Annotation Editor](https://github.com/czbar/ChessForge/wiki/Annotation-Editor)
 * Using scoresheet - see [Scoresheet](https://github.com/czbar/ChessForge/wiki/Scoresheet)
 * Using Explorers - see [Opening Explorer and Tablebase](https://github.com/czbar/ChessForge/wiki/Opening-Explorer-and-Tablebase)
-* Using Engine and Evaluation function - see [Engine and Evaluation Function](https://github.com/czbar/ChessForge/wiki/Engine-and-Evaluation-Function)
+* Using Engine and Evaluation function - see [Engine and Evaluation](https://github.com/czbar/ChessForge/wiki/Engine-and-Evaluation)
