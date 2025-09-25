@@ -14,6 +14,7 @@
 * [Online Libraries](Online-Libraries)
 * [Creating a Private Online Library](Creating-a-Private-Online-Library)
 ## Main Views
+* [Working with Moves and Lines: Adding and Deleting Moves; Promoting, Reordering and Moving Lines](Working-with-Moves-and-Lines)
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor: Comments, NAGs, References and Quiz Points](Annotation-Editor)
 * [Scoresheet](Scoresheet)
@@ -37,7 +38,6 @@
 ## Study Tree
 * [Creating Study Tree](Creating-Study-Tree)
 * [Importing Study Tree](Importing-Study-Tree)
-* [Working with Moves and Lines: Adding and Deleting Moves; Promoting, Reordering and Moving Lines](Working-with-Moves-and-Lines)
 * [Self Indexing View](Self-Indexing-View)
 ## Games
 * [Games View](Games-View)
