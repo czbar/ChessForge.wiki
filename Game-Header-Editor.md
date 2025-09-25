@@ -1,6 +1,6 @@
 The `Game Header` editor allows you to enter basic information about a game. You can open it in 2 ways:
 
-* **for a new game** - use `Create New Game` from the right-click context menu of the Games section in the Chapters View (red below):
+* **for a new game** - use `Create New Game` (green below) from the right-click context menu of the Games section in the Chapters View (red below):
 
 <img src="https://github.com/user-attachments/assets/e0eb8bfe-ee21-424d-89f9-1b7eb6b01f8c" Width=1000 />
 
