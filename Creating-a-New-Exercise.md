@@ -21,9 +21,9 @@ In the `Position Setup` dialog box:
 
 The program performs basic validation and may return an error if the position you trying to setup is illegal, for example if there is no White king or if Black has two kings.
 
-System will open Exercise Header box. Populate it as required. See [Exercise Header Editor](Exercise-Header-Editor)
+The system open the `Exercise Header` dialog. Complete the fields as required. See [Exercise Header Editor](Exercise-Header-Editor)
 
-<img src="https://user-images.githubusercontent.com/110824781/202833293-17789d7f-65e5-4310-b101-eeffdc6469c3.png" Width=500 />
+<img src="https://github.com/user-attachments/assets/5fe450bc-3d8d-4bee-a0b1-356b04ce7f4e" Width=500 />
 
 &nbsp;
 
