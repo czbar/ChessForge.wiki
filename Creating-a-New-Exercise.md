@@ -44,6 +44,10 @@ To create an Exercise automatically, navigate to the `Study` or a `Game` and loc
 
 &nbsp;
 
-System creates an exercise with the solution (red below) copied from the moves following selected position in the Study or Game. You can edit the solution if needed, for example to add Quiz Points to specific solution moves:
+The system creates an exercise with the solution (red below) copied from the moves following the selected position in the Study or Game:
 
-<img src="https://user-images.githubusercontent.com/110824781/215370741-3c7d583b-48b0-4f24-8396-a415c5ce198e.png" Width=1000 />
+<img src="https://github.com/user-attachments/assets/f7117cec-7efe-4edf-8c2a-e040e338228c" Width=1000 />
+
+&nbsp;
+
+You can edit the solution if needed, for example to add Quiz Points to specific moves. For more details see (Entering-Solution-for-the-Exercise)[Entering-Solution-for-the-Exercise].
