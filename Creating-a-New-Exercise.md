@@ -29,7 +29,7 @@ The system open the `Exercise Header` dialog. Complete the fields as required. S
 
 The exercise has been created:
 
-<img src="https://user-images.githubusercontent.com/110824781/202833346-6d4f65a0-2c9f-4d6d-af0c-d089c12234e5.png" Width=600 />
+<img src="https://github.com/user-attachments/assets/46b70bed-fe0c-480c-81bc-f9cd4421ef87" Width=600 />
 
 &nbsp;
 
@@ -38,12 +38,12 @@ See [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise) for
 
 # Creating Exercise Automatically
 
-To create an Exercise automatically, go to the Study Tree or a Game and find the position you want to create an Exercise from. Then using the right click menu select Create Exercise From Here option (red below):
+To create an Exercise automatically, navigate to the `Study` or a `Game` and locate the move (red below) that leads to the desired position (blue below). Then, use the right-click context menu (red below) and select `Create Exercise From Here` (green below):
 
-<img src="https://user-images.githubusercontent.com/110824781/215370243-d695ca12-ca16-4c3e-b6bf-1afd0365c3e8.png" Width=1000 />
+<img src="https://github.com/user-attachments/assets/a2bb1600-c23d-4070-96ff-20c2a8cf5f7b" Width=1000 />
 
 &nbsp;
 
-System will create an exercise with the solution (red below) copied from the moves following selected position in the Study or Game. You can edit the solution if needed, for example to add Quiz Points to specific solution moves:
+System creates an exercise with the solution (red below) copied from the moves following selected position in the Study or Game. You can edit the solution if needed, for example to add Quiz Points to specific solution moves:
 
 <img src="https://user-images.githubusercontent.com/110824781/215370741-3c7d583b-48b0-4f24-8396-a415c5ce198e.png" Width=1000 />
