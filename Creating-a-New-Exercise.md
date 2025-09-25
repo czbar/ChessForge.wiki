@@ -50,4 +50,4 @@ The system creates an exercise with the solution (red below) copied from the mov
 
 &nbsp;
 
-You can edit the solution if needed, for example to add Quiz Points to specific moves. For more details see (Entering Solution for the Exercise)[Entering-Solution-for-the-Exercise].
+You can edit the solution if needed, for example to add Quiz Points to specific moves. For more details see [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise).
