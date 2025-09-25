@@ -3,5 +3,5 @@
 * Drawing arrows and circles on the chessboard - see [Drawing arrows and circles on the chessboard](https://github.com/czbar/ChessForge/wiki/Drawing-Arrows-and-Circles)
 * Annotating moves - see [Annotation Editor](https://github.com/czbar/ChessForge/wiki/Annotation-Editor)
 * Using Scoresheet - see [Scoresheet](https://github.com/czbar/ChessForge/wiki/Scoresheet)
-* Using Explorers - see [Opening Explorer and Tablebase](https://github.com/czbar/ChessForge/wiki/Opening-Explorer-and-Tablebase)
+* Using Explorers - see [Opening Explorer and Tablebase](https://github.com/czbar/ChessForge/wiki/Explorer-and-Tablebase)
 * Using Engine and Evaluation function - see [Engine and Evaluation Function](https://github.com/czbar/ChessForge/wiki/Engine-and-Evaluation)
