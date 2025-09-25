@@ -16,9 +16,9 @@ Optionally, you can assign `Quiz Points` for each move of the solution by double
 
 &nbsp;
 
-When system is in Show/Edit Solution mode (blue below), you can see all Quiz Points assigned to particular moves (red below):
+When the system is in `Show/Edit Solution` mode (blue below), indicated by the availability of the `Hide Solution` option beneath the exercise board, you can see all `Quiz Points` assigned to specific moves (red below).
 
-<img src="https://user-images.githubusercontent.com/110824781/202833856-4d0f0e68-a15c-431d-bb0a-f72d61b0ec6e.png" Width=750 />
+<img src="https://github.com/user-attachments/assets/0e7c315b-4049-478c-8e06-f2bfa538937f" Width=900 />
 
 &nbsp;
 
