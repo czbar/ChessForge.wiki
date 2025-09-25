@@ -31,7 +31,7 @@
 * [Moving Games and Exercises between Chapters](Moving-Games-and-Exercises-between-Chapters)
 * [Assigning ECOs to Chapter Items](Assigning-ECOs-to-Chapter-Items)
 * [Sorting Games across Chapters](Sorting-Games-across-Chapters)
-* [Regenerating Study from Games](Regenerating-Study-from-Games)
+* [Regenerating Chapter Study from Games](Regenerating-Study-from-Games)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
