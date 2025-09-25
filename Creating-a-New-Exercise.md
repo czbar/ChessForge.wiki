@@ -9,16 +9,17 @@ Select the `Exercises` tab (green below) and choose`Create New Exercise` from th
 &nbsp;
 
 In the `Position Setup` dialog box:
-* select a piece and drag it to the square it is to be placed on (red below)
-* use the check boxes to specify castling rights (green below)
-* use the drop down list to select the en passant square (blue below). System will list all potentially legal en passant squares.
-* use the toggle button to select which side is to move (purple below)
+* Select a piece and drag it to the deisred square (red below)
+* Use the checkboxes to specify castling rights (green below)
+* Use the drop-down list to select the en passant square (blue below). The system will list all potentially legal en passant squares.
+* Use the toggle button to choose which side is to move (purple below)
+* When finished, click `OK` (yellow below).
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/f61c3cc6-72a5-4aba-a271-126074b1eb37" Width=600 />
+<img src="https://github.com/user-attachments/assets/bb1dec35-7bff-4069-a1b0-2d87fb3df416" Width=600 />
 
 &nbsp;
 
-When ready press OK. The program will perform basic checks and may return an error if the position you trying to setup is illegal, e.g. there is no White king or Black has 2 kings.
+The program performs basic validation and may return an error if the position you trying to setup is illegal, for example if there is no White king or if Black has two kings.
 
 System will open Exercise Header box. Populate it as required. See [Exercise Header Editor](Exercise-Header-Editor)
 
