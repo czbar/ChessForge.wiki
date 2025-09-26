@@ -5,7 +5,7 @@
 
 ### Windows and Browser Warnings
 
-Your Windows system and your browser will likely warn you that you are running an application from an "unknown source".
+Although the application is digitally signed your Windows system and/or your browser will still likely issue some warnings.
 
 For example, it you are using the Edge browser you may see this warning first
  
