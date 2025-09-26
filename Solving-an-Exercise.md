@@ -31,18 +31,18 @@ Once you have guessed all the moves in the main line of the solution, the progra
 
 ## Enter your analysis and submit mode
 
-Select this mode (red below) if you want to enter full solution with moves for both sides:
+Select this mode (red below) to enter the full solution, including moves for both sides:
 
-<img src="https://user-images.githubusercontent.com/110824781/202834949-56481fec-5e9c-43aa-82ab-9e094aa9a4bc.png" Width=500 />
-
-&nbsp;
-
-Follow the system instructions (red below) and guess moves by making them on the main board. If Quiz Points were setup (see [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)) for the Exercise, the system will notify you how many points are available (blue below). At any point of time you can use Submit or Exit buttons to finish the Exercise (green below):
-
-<img src="https://user-images.githubusercontent.com/110824781/202835219-cc00d842-aec0-4a76-8ba5-8866e63a5657.png" Width=775 />
+<img src="https://github.com/user-attachments/assets/ba430249-ca0e-418b-948d-1662374f51e0" Width=500 />
 
 &nbsp;
 
-When you submit your analysis the system will notify you how many points you scored and which moves were part of the solution (tick) and which were not (cross):
+Follow the system instructions (red below) and guess moves by making them on the main board. If Quiz Points have been set up for the exercise (see [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)) for the Exercise, the system will display how many points are available (blue below). You can finish the exercise at any time by clicking the `Submit` or `Exit` buttons (green below):
 
-<img src="https://user-images.githubusercontent.com/110824781/202835416-9747eb4a-7c23-49ed-8466-c38d5a8f9bb6.png" Width=775 />
+<img src="https://github.com/user-attachments/assets/82620d1d-4c2f-47ac-8c39-c6a5966f7c1f" Width=900 />
+
+&nbsp;
+
+When you submit your analysis, the system will display your score (blue below) and indicate which moves were part of the solution (green below) and which were not (red below):
+
+<img src="https://github.com/user-attachments/assets/efddff60-0add-4c90-8840-e4ff1f8f87e7" Width=900 />
