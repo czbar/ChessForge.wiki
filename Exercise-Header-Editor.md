@@ -25,7 +25,7 @@ Once the `Exercise Header` is opened, populate the required information:
 * **Result** - radio buttons to record the result of the exercise (red below).
 * **Preamble** - a brief note highlighting key information about the exercise or an instruction. For example: _White to move and checkmate in two moves_.
 * **Date** - date when the game from which exercise is taken was played (brown below). You can enter it either by using the `Date Picker` control (light brown below) or by typing it directly into the `PGN` box (grey below) in the format `yyyy.mm.yy`. The check boxes allow you to clear the month and/or day fields if you only want to specify the year.
-* **Number of the first move** - use this option to align the exercise with the move numbering of the original game instead of starting from 1.
+* **Number of the first move** - use this option to align the exercise with the move numbering of the original game instead of starting from 1 (pink below).
 
 <img src="https://github.com/user-attachments/assets/540a4060-654e-4f4d-9d9c-c27dbafe3037" Width=600 />
 
