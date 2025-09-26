@@ -4,7 +4,7 @@ To see the list of exercises in a specific chapter go to `Chapters` view (green 
 
 &nbsp;
 
-The list of all exercises in the chapter (or all chapters) is displayed (green below). You can hover a mouse over a specific exercise to see the exercise's thumbnail (red below). For more information on game thumbnails see [Thumbnails](Thumbnails).
+The list of all exercises in the chapter (or all chapters) is displayed (green below). You can hover a mouse over a specific exercise to see the exercise's thumbnail (red below). For more information on exercise thumbnails see [Thumbnails](Thumbnails#Exercise-Thumbnail).
 
 <img src="https://github.com/user-attachments/assets/e0836182-0aa2-45a8-b74c-bc8a9fadb3ba" Width=900 />
 
