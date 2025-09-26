@@ -85,7 +85,7 @@ In the `Downloaded Games` window, deselect any games you do not want to download
 
 In the `Save Downloaded Games` dialog choose how you want to save your games:
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/10dbf5af-2717-40a7-a133-910b32fc90e0" Width=400 />
+<img src="https://github.com/user-attachments/assets/300009ce-bf73-4e9f-ac96-0469579e39f1" Width=400 />
 
 &nbsp;
 
