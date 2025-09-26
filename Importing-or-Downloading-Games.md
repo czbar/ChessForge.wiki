@@ -89,8 +89,8 @@ In the `Save Downloaded Games` dialog choose how you want to save your games:
 
 &nbsp;
 
-* Save to a New Workbook - check this if you want to create a new workbook and save the games there. Otherwise the games will be added in the currently open Workbook (green above)
+* Save to a New Workbook - select this option to create a new workbook and save the games there. If unchecked, the games will be added to the currently open workbook (green above).
 * Select one of the radio buttons:
-     * `Create Repertoire Chapters` will divide downloaded games into those played with White and those played with Black by the player named in the first download dialog. Two new chapters will be created, one for the White games and one for the Black games. In addition to saving games, in either chapter, a Study Tree will be populated with the games combined into a single variation tree up to the move specified in the `Trim Study Tree after Move` box (red above).  This is particularly useful when analyzing the opening repertoire of a player.
-     * `Save Games to a new Chapter` will create a new chapter and save the downloaded games there.
-     * `Append Games to the current Chapter` will save the downloaded games into the currently selected chapter.
+     * `Create Repertoire Chapters` - divides downloaded games into those played with White and those played with Black by the player. Two new chapters will be created: one for the White games and one for the Black games. In addition to saving the games, each chapter includes a Study Tree populated with the combined games and displays the moves as a branching tree, up to the move specified in the `Trim Study Tree after Move` box (red above).  This is particularly useful for analyzing a player's opening repertoire.
+     * `Save Games to a new Chapter` - creates a new chapter and saves the downloaded games there.
+     * `Append Games to the current Chapter` - adds the downloaded games to the current chapter.
