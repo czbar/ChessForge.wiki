@@ -1,16 +1,32 @@
-The Exercise Header Editor allows you to edit the Model Exercise's header.
+The `Exercise Header` editor allows you to enter basic information about an exercise. You can open it in 2 ways:
 
-The `White`, `Black` and `Event` properties take any strings while `Round` must be an integer number.
+* **for a new exercise** - use `Create New Exercise` (green below) from the right-click context menu of the Exercises section in the Chapters View (red below):
 
-You can enter the `Date` value using the Date Picker control or via the Text Box that handles the date in the PGN style format `yyyy.mm.dd`.  
+<img src="https://github.com/user-attachments/assets/63e07b38-cae2-4fc3-a315-8818acaec024" Width=1000 />
 
-The check boxes allow you to clear the month and/or day fields if you only want to specify the year.
+&nbsp;
 
-Radio buttons allow you to record result of the game or exercise
+* **for an existing exercise** - double-click the exercise header area (red below) in the `Exercises` view (green below):
 
-The `Preamble` text box allows you to enter text that will be shown as the description of the Exercise.
+<img src="https://github.com/user-attachments/assets/e96fdd15-a83c-44d1-86eb-fca3e4640033" Width=1000 />
 
-<img src="https://user-images.githubusercontent.com/110824781/215366014-f340f021-d21f-4c6c-976f-e1bb1e2f45db.png" Width=800 />
+&nbsp;
+
+Once the `Exercise Header` is opened, populate the required information:
+
+* **White and Black** - players' names (dark green below)
+* **Elo** - players' ratings (light green below) 
+* **ECO** - Encyclopedia of Chess Openings Code for the opening played in the game from which exercise is taken (purple below). 
+* **Event** - name of the tournament in which the game from which exercise is taken was played (dark blue below)
+* **Round** - the round in which the game from which exercise is taken was played. This field can also include decimals to represent multiple details for sorting purposes. For example:
+    * Round 3.7 – a specific round and the board on which the game from which exercise is taken was played (Round 3, Board 7)
+    * Round 5.2 – a specific chapter and the exercise within that chapter (Chapter 5, Exercise 2)
+* **Annotator** - name of the person who analysed and annotated the exercise (orange below)
+* **Result** - radio buttons to record the result of the exercise (red below).
+* **Preamble** - a brief note highlighting key information about the exercise or an instruction. For example: _White to move and checkmate in two moves_.
+* **Date** - date when the game was played (brown below). You can enter it either by using the `Date Picker` control (light brown below) or by typing it directly into the `PGN` box (grey below) in the format `yyyy.mm.yy`. The check boxes allow you to clear the month and/or day fields if you only want to specify the year.
+
+<img src="https://github.com/user-attachments/assets/f4cab619-fc4d-4a46-845f-fea17e713d51" Width=600 />
 
 
 
