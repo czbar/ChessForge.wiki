@@ -85,11 +85,11 @@ In the `Downloaded Games` window, deselect any games you do not want to download
 
 In the `Save Downloaded Games` dialog choose how you want to save your games:
 
-<img src="https://github.com/user-attachments/assets/300009ce-bf73-4e9f-ac96-0469579e39f1" Width=400 />
+<img src="https://github.com/user-attachments/assets/300009ce-bf73-4e9f-ac96-0469579e39f1" Width=350 />
 
 &nbsp;
 
-* Save to a New Workbook - select this option to create a new workbook and save the games there. If unchecked, the games will be added to the currently open workbook (green above).
+* `Save to a New Workbook` - select this option to create a new workbook and save the games there. If unchecked, the games will be added to the currently open workbook (green above).
 * Select one of the radio buttons:
      * `Create Repertoire Chapters` - divides downloaded games into those played with White and those played with Black by the player. Two new chapters will be created: one for the White games and one for the Black games. In addition to saving the games, each chapter includes a Study Tree populated with the combined games and displays the moves as a branching tree, up to the move specified in the `Trim Study Tree after Move` box (red above).  This is particularly useful for analyzing a player's opening repertoire.
      * `Save Games to a new Chapter` - creates a new chapter and saves the downloaded games there.
