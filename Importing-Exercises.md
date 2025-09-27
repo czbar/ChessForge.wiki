@@ -23,20 +23,15 @@ Select the Chapter to import the selected exercises into or choose Create New Ch
 
 &nbsp;
 
-In our example, we selected Chapter 2 (blue above). All selected exercises are imported (green below):
+In our example, we selected Chapter 2 (blue above). All three selected exercises are imported (green below):
 
 <img src="https://github.com/user-attachments/assets/6d917465-6274-47be-862c-961a0be23593" Width=350 />
 
 &nbsp;
 
-Note that if solutions are included in the exercises file they will also be imported. In our 2 sample exercises:
+Note that if solutions are included in the exercises file, they will also be imported. In our example:
+* Exercise 1 (dark blue below): in Show Solution mode (indicated by the availability of the Hide Solution option, dark green below), the solution is visible (red below).
+* Exercise 2 (light blue below): in Show Solution mode (again indicated by the availability of the Hide Solution option, light green below), no solution is available (orange below).
 
-* Checkmate in 1 had a solution and it can be viewed in Show Solution Mode (green below) in Chess Forge (red below)
-
-<img src="https://user-images.githubusercontent.com/110824781/204287508-19b2d4d5-ef60-44a9-bcf5-341f53dfbd8e.png" Width=650 />
-
-&nbsp;
-
-* Checkmate in 2 did not have a solution (red below):
-
-<img src="https://user-images.githubusercontent.com/110824781/204287878-69e7deec-d30c-40a0-aeab-08aec3dab056.png" Width=650 />
+<img src="https://github.com/user-attachments/assets/9a01c0fa-1776-4154-9a40-c276dcdbceac" Width=450 />
+   <img src="https://github.com/user-attachments/assets/ecd68b45-8f86-4b16-a27a-5cde56480d1c" Width=450 />
