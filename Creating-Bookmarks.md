@@ -4,6 +4,6 @@ To create a bookmark, go the desired position in a Study, Game, or Exercise (red
 
 &nbsp;
 
-The Bookmarks section (red below) displays the newly created bookmark (green below):
+The `Bookmarks` section (red below) displays the newly created bookmark (green below):
 
 <img src="https://github.com/user-attachments/assets/35fb3a15-da38-47e0-8832-6891b1e54737" Width=800 />
