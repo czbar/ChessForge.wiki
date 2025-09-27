@@ -2,7 +2,7 @@ When you have multiple bookmarks you can filter them to find the one you need:
 
 **`Chapter` filter**
 
-To filter for a specific chapter, open the drop-down list in the `Chapter` box (red below) and select the desired chapter (green below):
+To filter for a specific chapter, open the drop-down list in the `Chapter` box (red below) and select the desired chapter. In our example, Chapter 2 is selected (green below):
 
 <img src="https://github.com/user-attachments/assets/e3c08031-891b-4e5e-9997-9b777686b03a" Width=600 />
 
@@ -16,7 +16,7 @@ Chess Forge displays bookmarks from the selected chapter only (red below). The f
 
 **`Content` filter**
 
-To filter for a specific type of content (e.g., Exercises only), open the drop-down list in the `Content` box (red below) and select the desired content. In our example, we select Exercises (green below):
+To filter for a specific type of content (e.g., Exercises only), open the drop-down list in the `Content` box (red below) and select the desired option. In our example, Exercises are selected (green below):
 
 <img src="https://github.com/user-attachments/assets/bc0819dd-5fc5-43f2-8228-ae2cff660620" Width=600 />
 
