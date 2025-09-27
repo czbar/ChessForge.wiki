@@ -31,7 +31,7 @@ Select the Chapter to import the selected games into (blue below) or choose Crea
 
 &nbsp;
 
-All selected games are imported (red below):
+In our example, we selected Chapter 2 (blue above). All selected games are imported (red below):
 
 <img src="https://github.com/user-attachments/assets/c3c7dee5-a4fa-4c75-b927-48682d8c4658" Width=500 />
 
