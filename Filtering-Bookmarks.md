@@ -4,7 +4,7 @@ When you have multiple bookmarks you can filter them to find the one you need:
 
 When Chess Forge is open, bookmarks for all chapters are shown. To filter for a specific chapter, open the drop-down list in the `Chapter` box (red below) and select the desired chapter (green below):
 
-<img src="https://github.com/user-attachments/assets/e3c08031-891b-4e5e-9997-9b777686b03a" Width=600 />
+<img src="https://github.com/user-attachments/assets/e3c08031-891b-4e5e-9997-9b777686b03a" Width=650 />
 
 &nbsp;
 
