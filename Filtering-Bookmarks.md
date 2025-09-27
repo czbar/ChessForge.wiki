@@ -2,15 +2,15 @@ When you have multiple bookmarks you can filter them to find the one you need:
 
 **`Chapter` filter**
 
-When Chess Forge is open the bookmarks for all chapters are shown. To filter for a specific chapter drill down on the arrow in `Chapters` box (green below) and select the relevant chapter (red below):
+When Chess Forge is open, bookmarks for all chapters are shown. To filter for a specific chapter, open the drop-down list in the `Chapter` box (red below) and select the desired chapter (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/cea7d08d-9164-44ae-91ed-7b03107d2310" Width=900 />
+<img src="https://github.com/user-attachments/assets/e3c08031-891b-4e5e-9997-9b777686b03a" Width=900 />
 
 &nbsp;
 
-Chess Forge will display Bookmarks from the selected chapter only (red below). The filter is valid for the whole session or till the user changes it. Once the program is closed the filter is reset.
+Chess Forge displays bookmarks from the selected chapter only (red below). The filter remains active for the entire session or until it is changed by the user. When the program is closed, the filter is cleared.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/da99fe27-0a00-4838-9873-2a5a0e8d3151" Width=900 />
+<img src="https://github.com/user-attachments/assets/c855dec2-67f7-4a36-b00d-9f13c45c4726" Width=900 />
 
 &nbsp;
 
