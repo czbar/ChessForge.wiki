@@ -1,8 +1,8 @@
 ### Deleting a specific bookmark
 
-Select the required bookmark (green below) and in the Right Click Menu use `Delete This Bookmark` option (red below):
+Select the desired bookmark (red below) and choose `Delete This Bookmark` from the right-click context menu (green below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/3f49d3e4-cd77-4d22-890a-0e9ae5b42a93" Width=900 />
+<img src="https://github.com/user-attachments/assets/bd973cb9-7ff5-4aee-927a-0db8c0041292" Width=900 />
 
 &nbsp;
 
