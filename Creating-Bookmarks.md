@@ -1,7 +1,5 @@
 To create a bookmark, go the desired position in a Study, Game, or Exercise (red below) and select `Bookmark This Position` (green below) from the right-click context menu:
 
-“To create a bookmark, go to the desired position in a Study, Game, or Exercise (red below) and select Bookmark This Position from the Right Click Menu (green below):”
-
 <img src="https://github.com/user-attachments/assets/ab8c05da-8009-45cb-84b0-8a7996cdc320" Width=800 />
 
 &nbsp;
