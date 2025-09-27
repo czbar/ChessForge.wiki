@@ -18,13 +18,13 @@ Game 2 was deleted from Chapter 3 (red below):
 
 ## Deleting multiple games
 
-From the `Tools Menu` run `Delete Games` (red below):
+From the `Tools` menu run `Delete Games` (red below):
 
 <img src="https://github.com/user-attachments/assets/7640d4e0-fa35-4e8c-b37e-8a342995e2fc" Width=1000 />
 
 &nbsp;
 
-System displays the list of all games in the current chapter. Use Show All Chapters box to show games from all chapters (blue below). Place a checkmark against the games you want to delete (green below) and press `Delete` (red below):
+System displays the list of all games in the current chapter. Use Show `All Chapters` box to show games from all chapters (blue below). Place a checkmark against the games you want to delete (green below) and press `Delete` (red below):
 
 <img src="https://github.com/user-attachments/assets/95e53fba-8964-4a41-bc28-8219805869e8" Width=700 />
 
