@@ -5,9 +5,11 @@ You can add exercises to Chess Forge from external sources by importing them fro
 
 &nbsp;
    
-In the dialog box select the pgn file with your exercises and open it (red below):
+In the dialog, select the PGN file containing your exercises (green below) and click Open (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/204285848-67e6156b-8e09-45ee-ad00-d7d810f68d04.png" Width=650 />
+<img src="
+<img width="1126" height="649" alt="image" src="https://github.com/user-attachments/assets/fb9c91e5-0b47-4f8a-969d-42d41f030310" />
+" Width=650 />
 
 &nbsp;
 
