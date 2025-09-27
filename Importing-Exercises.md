@@ -1,6 +1,6 @@
 You can add exercises to Chess Forge from external sources by importing them from an external PGN file. To do this go to Chapters list (dark green below), select the Exercises line of the relevant chapter (red below), and from the right-click context menu choose Import Games from PGN (dark blue below). Alternatively, open the Exercises view (light green below), right-click anywhere in the view (orange below), and select Game > Import Games from PGN (light blue below):
 
-<img src="https://github.com/user-attachments/assets/40104770-60f9-4c4b-bb9c-ff200c4debfa" Width=350 />
+<img src="https://github.com/user-attachments/assets/40104770-60f9-4c4b-bb9c-ff200c4debfa" Width=355 />
    <img src="https://github.com/user-attachments/assets/87a2eaca-68df-40a7-a80d-3cf8bb7487fa" Width=475 />
 
 &nbsp;
