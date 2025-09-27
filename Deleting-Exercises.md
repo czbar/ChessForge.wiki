@@ -1,14 +1,14 @@
 ## Deleting a single exercise
 
-In the Exercise view select `Delete This Exercise` from the right click menu (red below):
+In the Exercise view, use the right-click context menu, select `Exercise` and then choose `Delete This Exercise` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/d9326400-38db-4c31-9888-86061e5495f1" Width=900 />
+<img src="https://github.com/user-attachments/assets/8677225e-e91b-47a2-842b-139ca0d72db8" Width=900 />
 
 &nbsp;
 
 When the system asks for confirmation press OK (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/ebcdb0ff-ef2d-4224-8fa3-dc8828a04e7b" Width=300 />
+<img src="https://github.com/user-attachments/assets/119fd917-0eb7-4961-81e5-1bda99adabe1" Width=300 />
 
 &nbsp;
 
