@@ -25,7 +25,7 @@ Select the Chapter to import the selected exercises into or choose Create New Ch
 
 In our example, we selected Chapter 2 (blue above). All selected exercises are imported (green below):
 
-<img src="https://github.com/user-attachments/assets/6d917465-6274-47be-862c-961a0be23593" Width=500 />
+<img src="https://github.com/user-attachments/assets/6d917465-6274-47be-862c-961a0be23593" Width=350 />
 
 &nbsp;
 
