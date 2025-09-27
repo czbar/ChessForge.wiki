@@ -1,4 +1,4 @@
-You can add exercises to Chess Forge from external sources by importing them from an external PGN file. To do this go to `Chapters` list (dark green below), select the Exercises line of the relevant chapter (red below), and from the right-click context menu choose `Import Games from PGN` (dark blue below). Alternatively, open the Exercises view (light green below), right-click anywhere in the view (orange below), and select `Game` > `Import Games from PGN` (light blue below):
+You can add exercises to Chess Forge from external sources by importing them from an external PGN file. To do this go to `Chapters` list (dark green below), select the Exercises line of the relevant chapter (red below), and from the right-click context menu choose `Import Games from PGN` (dark blue below). Alternatively, open the Exercises view (light green below), right-click anywhere in the view (orange below), and select `Game` > `Import Exercises from PGN` (light blue below):
 
 <img src="https://github.com/user-attachments/assets/79deb947-b55c-4225-90fc-8ad146d21e7a" Width=351 />
    <img src="https://github.com/user-attachments/assets/87a2eaca-68df-40a7-a80d-3cf8bb7487fa" Width=475 />
@@ -17,9 +17,15 @@ Select the exercises to import using the checkboxes on the left side of the wind
 
 &nbsp;
 
-All selected exercises are imported (red below):
+Select the Chapter to import the selected exercises into or choose Create New Chapter (green below), then click `OK` (red below). By default, the system suggests the current chapter from which the `Import Exercises from PGN` function was run (blue below), but this can be modified if required here.
 
-<img src="https://user-images.githubusercontent.com/110824781/204286995-7f6c23e9-a5c1-4070-b993-730eb07b50b5.png" Width=500 />
+<img src="https://github.com/user-attachments/assets/29ecc976-de97-427e-8f7c-dfb3843fb6da" Width=400 />
+
+&nbsp;
+
+In our example, we selected Chapter 2 (blue above). All selected exercises are imported (green below):
+
+<img src="https://github.com/user-attachments/assets/6d917465-6274-47be-862c-961a0be23593" Width=500 />
 
 &nbsp;
 
