@@ -8,6 +8,6 @@ Select the desired bookmark (red below) and choose `Delete This Bookmark` from t
 
 ### Deleting all bookmarks
 
-Using the Right Click Menu select `Delete All Bookmarks` option (red below):
+From the right-click context menu, select the `Delete All Bookmarks` option (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/c97c23a8-8e83-4c9c-be1e-bf1f257c5e3f" Width=900 />
+<img src="https://github.com/user-attachments/assets/aa80b4e5-a51b-402a-867c-c5cffdd86fbd" Width=900 />
