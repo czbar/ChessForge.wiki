@@ -33,5 +33,5 @@ Note that if solutions are included in the exercises file, they will also be imp
 * Exercise 1 (dark blue below): in Show Solution mode (indicated by the availability of the Hide Solution option, dark green below), the solution is visible (red below).
 * Exercise 2 (light blue below): in Show Solution mode (again indicated by the availability of the Hide Solution option, light green below), no solution is available (orange below).
 
-<img src="https://github.com/user-attachments/assets/9a01c0fa-1776-4154-9a40-c276dcdbceac" Width=450 />
-   <img src="https://github.com/user-attachments/assets/ecd68b45-8f86-4b16-a27a-5cde56480d1c" Width=450 />
+<img src="https://github.com/user-attachments/assets/9a01c0fa-1776-4154-9a40-c276dcdbceac" Width=440 />
+   <img src="https://github.com/user-attachments/assets/ecd68b45-8f86-4b16-a27a-5cde56480d1c" Width=440 />
