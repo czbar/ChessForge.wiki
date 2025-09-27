@@ -8,6 +8,6 @@ Select the desired bookmark (red below) and choose `Delete This Bookmark` from t
 
 ### Deleting all bookmarks
 
-In the `Bookmarks` view, select `Delete All Bookmarks` from the right-click context menu (red below):
+In the `Bookmarks` view (red below), select `Delete All Bookmarks` from the right-click context menu (green below):
 
-<img src="https://github.com/user-attachments/assets/aa80b4e5-a51b-402a-867c-c5cffdd86fbd" Width=900 />
+<img src="https://github.com/user-attachments/assets/abba7b06-b41f-4585-9da9-995b0d419c9f" Width=900 />
