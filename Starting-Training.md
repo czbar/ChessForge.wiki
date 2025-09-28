@@ -8,7 +8,7 @@ In the Study, Games or Exercises view (green below), select the move leading to 
 
 ### Starting training from Bookmark:
 
-Select the desired bookmark, open the right-click context menu, and choose `Start Training from This Bookmark` (red below):
+In the Bookmarks view (green below), select the desired bookmark (red below), open the right-click context menu, and choose `Start Training from This Bookmark` (blue below):
 
 <img src="https://github.com/user-attachments/assets/9456ada3-8d15-46eb-bcd1-319665a4836c" Width=600 />
 
