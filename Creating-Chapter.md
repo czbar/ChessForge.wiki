@@ -16,8 +16,22 @@ The system creates new chapter (green below):
 
 ### Create New Chapter from Line Function
 
-In the `Study` view (blue below), select the move that starts the line you want to copy (red below), open the right-click context menu, and select `Create New Chapter from Line` (green below):
+In the `Study` view (blue below), select the move that starts the line you want to copy, open the right-click context menu, and select `Create New Chapter from Line` (green below). In our example, we want to move Line 1... c5 from Chapter 1 (red below) to a new Chapter 2:
 
 <img src="https://github.com/user-attachments/assets/9e9ed33b-204b-4a6c-9f72-a5fe637756d5" Width=1000 />
+
+&nbsp;
+
+The system opens a dialog box and suggests a name for the new chapter, which the user can overwrite if desired (red below). You can also choose whether to delete the line from the original chapter (green below) and decide if the system should switch to the new chapter or remain in the current chapter (blue below).
+
+<img src="https://github.com/user-attachments/assets/8af3efcf-2a4d-4769-9b09-fbb39c3786fe" Width=300 />
+
+&nbsp;
+
+Once you press the OK button (purple above), the new `Chapter` is created (red below), the line is moved to its `Study` (green below), and deleted from the original chapter as per the option we selected in our example (blue below):
+
+<img src="https://github.com/user-attachments/assets/5c5bf09f-287a-450a-8377-4a15cf8088a4" Width=250 />
+   <img src="https://github.com/user-attachments/assets/8a05b971-563f-4569-bd1d-e1f076fac98d" Width=250 />
+   <img src="" Width=250 />
 
 &nbsp;
