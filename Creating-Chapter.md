@@ -1,4 +1,4 @@
-You can create a new Chapter in Chess Forge in 3 ways:
+You can create a new Chapter in Chess Forge in 4 ways:
 
 ### Create New Chapter Function
 
@@ -33,5 +33,21 @@ Once you press the OK button (purple above), the new `Chapter` is created (red b
 <img src="https://github.com/user-attachments/assets/5c5bf09f-287a-450a-8377-4a15cf8088a4" Width=300 />
    <img src="https://github.com/user-attachments/assets/8a05b971-563f-4569-bd1d-e1f076fac98d" Width=275 />
    <img src="https://github.com/user-attachments/assets/9a8d17fe-255f-464b-9964-6580fef79c9c" Width=275 />
+
+&nbsp;
+
+### Select Target Chapter Dialog
+
+The `Select Target Chapter` dialog is used in multiple functions, for example `Copy Games and Exercises Between Chapters`. In this dialog, the items you are working on can be moved to a brand new chapter using the `Create New Chapter` button (red below):
+
+<img src="https://github.com/user-attachments/assets/bf118255-1192-4715-9cdd-29a57db1229c" Width=275 />
+
+&nbsp;
+
+### Save Downloaded Games Dialog
+
+When you download games from an external source to Chess Forge, the dialog box provides you two options for creating new chapter (red below): one creates a single new chapter and downloads all the games there, while the other creates two new chapters, saving all games played by the selected player as White in one chapter and all games played as Black in the other.
+
+<img src="https://github.com/user-attachments/assets/868888fe-338c-4682-8870-fb9e0011d2c5" Width=275 />
 
 &nbsp;
