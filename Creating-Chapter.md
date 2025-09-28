@@ -31,7 +31,7 @@ The system opens a dialog box and suggests a name for the new chapter, which the
 Once you press the OK button (purple above), the new `Chapter` is created (red below), the line is moved to its `Study` (green below), and deleted from the original chapter as per the option we selected in our example (blue below):
 
 <img src="https://github.com/user-attachments/assets/5c5bf09f-287a-450a-8377-4a15cf8088a4" Width=300 />
-   <img src="https://github.com/user-attachments/assets/8a05b971-563f-4569-bd1d-e1f076fac98d" Width=300 />
-   <img src="https://github.com/user-attachments/assets/9a8d17fe-255f-464b-9964-6580fef79c9c" Width=300 />
+   <img src="https://github.com/user-attachments/assets/8a05b971-563f-4569-bd1d-e1f076fac98d" Width=275 />
+   <img src="https://github.com/user-attachments/assets/9a8d17fe-255f-464b-9964-6580fef79c9c" Width=275 />
 
 &nbsp;
