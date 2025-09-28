@@ -20,7 +20,7 @@ When the move you make:
 
 If the move you play is not in the Workbook, the system creates a `Takeback` link (pink below) that lets you quickly undo that move. This link disappears as soon as you continue playing. You can still achieve the same result, although not as quickly, by clicking on your previous move (dark brown below) and waiting for Chess Forge to reply (light brown below):
 
-<img src="https://github.com/user-attachments/assets/62cda4f9-3751-4958-8c74-75e1404e73d7" Width=1000 />
+<img src="https://github.com/user-attachments/assets/8afccb72-d302-4047-b4d5-533f1675092b" Width=500 />
 
 &nbsp;
 
