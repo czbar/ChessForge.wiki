@@ -18,6 +18,12 @@ When the move you make:
 
 &nbsp;
 
+If the move you play is not in the Workbook, the system creates this link (pink below) that lets you quickly undo that move. This link disappears as soon as you continue playing. You can still achieve the same result, although not as quickly, by clicking on your previous move (dark brown below) and waiting for Chess Forge to reply (light brown below):
+
+<img src="https://github.com/user-attachments/assets/62cda4f9-3751-4958-8c74-75e1404e73d7" Width=1000 />
+
+&nbsp;
+
 You can hover over any move (e.g. the move you missed to play, an alternative move or the move you played against the engine) (red below) to see the thumbnail board with a position after that move (green below)
 
 <img src="https://github.com/user-attachments/assets/393ff9cc-d36d-42c0-8fed-b9aded32125e" Width=1000 />
