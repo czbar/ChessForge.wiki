@@ -24,10 +24,10 @@ You can hover over any move (e.g. the move you missed to play, an alternative mo
 
 &nbsp;
 
-You can also click on any move and the system will restart the training as you played that move. In our example clicking on the alternative 5.f4 (red above) moves the training to the position as you have played that move (red below).
+You can also click on any move, and the system restarts the training from that move. In our example, clicking the alternative 5.f4 (red above) moves the training to the position reached after playing that move (red below).
 
 <img src="https://github.com/user-attachments/assets/0eb4e82c-d95e-4643-ba6b-ded1fbbc1b37" Width=700 />
 
 &nbsp;
 
-To finish the Training session use Exit Training button (purple above). If required you can save the training moves (See [Saving Training](Saving-Training)).
+To finish the Training session use Exit Training button (blue above). If required, you can save the training moves (See [Saving Training](Saving-Training)).
