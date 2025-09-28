@@ -25,6 +25,7 @@
 * [Thumbnails](Thumbnails)
 * [Saving Diagrams as Pictures](Saving-Diagrams-as-Pictures)
 ## Chapter
+* [Creating Chapter](Creating-Chapter)
 * [Merging Chapters](Merging-Chapters)
 * [Splitting Chapter](Splitting-Chapter)
 * [Matching Games to Chapters by ECO](Matching-Games-to-Chapters-by-ECO)
