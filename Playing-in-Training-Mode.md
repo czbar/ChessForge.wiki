@@ -10,9 +10,9 @@ When the system opens the Training session (see [Starting Training](Starting-Tra
 
 When the move you make:
 
-* is in the Workbook, Game, Exercise - system will notify you including the move comments (dark green below) and mention any existing alternatives (light green below). It will select a response only from the variations recorded in the Workbook, Games or Exercise (dark blue below) and list all alternative moves if multiple variations exists (light blue below)
+* is in the Workbook, Game, Exercise - the system notifies you, including any move comments (dark green below), and indicates any existing alternatives (light green below). It selects a response only from the variations recorded in the Workbook, Games or Exercise (dark blue below) and lists all alternative moves if multiple variations exist (light blue below)
 
-* is not in the Workbook, Game, Exercise - system will notify you (red below) and turn on the Stockfish Engine to play against you (orange below). It will also notify you what move or moves were in the Workbook, Game or Exercise (yellow below):
+* is not in the Workbook, Game, Exercise - system notifies you (red below) and activates the Stockfish Engine to play against you (orange below). It also indicates which move or moves are in the Workbook, Game or Exercise (yellow below):
 
 <img src="https://github.com/user-attachments/assets/6b8233f0-a95f-4239-a409-9336bf5e4cf1" Width=1000 />
 
