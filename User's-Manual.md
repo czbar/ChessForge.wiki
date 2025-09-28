@@ -13,7 +13,6 @@
 * [Opening a Workbook](Opening-a-Workbook)
 * [Online Libraries](Online-Libraries)
 * [Creating a Private Online Library](Creating-a-Private-Online-Library)
-* [Workbook Statistics](Workbook-Statistics)
 
 ## Main Views
 * [Working with Moves and Lines: Adding and Deleting Moves; Promoting, Reordering and Moving Lines](Working-with-Moves-and-Lines)
@@ -34,7 +33,7 @@
 * [Assigning ECOs to Chapter Items](Assigning-ECOs-to-Chapter-Items)
 * [Sorting Games across Chapters](Sorting-Games-across-Chapters)
 * [Regenerating Chapter Study from Games](Regenerating-Study-from-Games)
-* [Chapter Statistics](Chapter-Statistics)
+* [Chapter and Workbook Statistics](Statistics)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
