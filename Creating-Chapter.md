@@ -4,13 +4,13 @@ You can create a new Chapter in Chess Forge in 3 ways:
 
 In the `Chapters` view (red below), open the right-click context menu and select `Create New Chapter` (green below):
 
-<img src="https://github.com/user-attachments/assets/2633c9d3-2ea1-4439-a3a3-ecd473cb7725" Width=400 />
+<img src="https://github.com/user-attachments/assets/2633c9d3-2ea1-4439-a3a3-ecd473cb7725" Width=350 />
 
 &nbsp;
 
 The system creates new chapter (green below):
 
-<img src="https://github.com/user-attachments/assets/645e8262-42d4-4033-baf0-bcde7ae3d700" Width=300 />
+<img src="https://github.com/user-attachments/assets/645e8262-42d4-4033-baf0-bcde7ae3d700" Width=250 />
 
 &nbsp;
 
@@ -24,14 +24,14 @@ In the `Study` view (blue below), select the move that starts the line you want 
 
 The system opens a dialog box and suggests a name for the new chapter, which the user can overwrite if desired (red below). You can also choose whether to delete the line from the original chapter (green below) and decide if the system should switch to the new chapter or remain in the current chapter (blue below).
 
-<img src="https://github.com/user-attachments/assets/8af3efcf-2a4d-4769-9b09-fbb39c3786fe" Width=300 />
+<img src="https://github.com/user-attachments/assets/8af3efcf-2a4d-4769-9b09-fbb39c3786fe" Width=350 />
 
 &nbsp;
 
 Once you press the OK button (purple above), the new `Chapter` is created (red below), the line is moved to its `Study` (green below), and deleted from the original chapter as per the option we selected in our example (blue below):
 
 <img src="https://github.com/user-attachments/assets/5c5bf09f-287a-450a-8377-4a15cf8088a4" Width=250 />
-   <img src="https://github.com/user-attachments/assets/8a05b971-563f-4569-bd1d-e1f076fac98d" Width=250 />
-   <img src="" Width=250 />
+   <img src="https://github.com/user-attachments/assets/8a05b971-563f-4569-bd1d-e1f076fac98d" Width=300 />
+   <img src="https://github.com/user-attachments/assets/9a8d17fe-255f-464b-9964-6580fef79c9c" Width=300 />
 
 &nbsp;
