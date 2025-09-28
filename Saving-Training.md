@@ -7,7 +7,7 @@ In our training session, instead of the Workbook’s 5.c4 (green below), we play
 
 &nbsp;
 
-In our example, we select Merge Session Line to Source. As we run the Training from the `Study`, the system adds our moves to the Study Tree. The variation 5.f4 is added to the Workbook (red below) next to the existing 5.c4 (green below):
+In our example, we select Merge Session Line to Source. As we run the Training from the `Study`, the system adds our moves to the Study Tree. The variation 5.f4 is added to the Workbook (red below) next to the existing variation 5.c4 (green below):
 
 <img src="https://github.com/user-attachments/assets/41245faa-8ab0-433f-9079-68f73ffde2a5" Width=400 />
    <img src="https://github.com/user-attachments/assets/dd62ebe9-6f3b-4fcc-aa36-0a7e3d0973a5" Width=400 />
