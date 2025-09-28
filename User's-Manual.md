@@ -13,6 +13,8 @@
 * [Opening a Workbook](Opening-a-Workbook)
 * [Online Libraries](Online-Libraries)
 * [Creating a Private Online Library](Creating-a-Private-Online-Library)
+* [Workbook Statistics](Workbook-Statistics)
+
 ## Main Views
 * [Working with Moves and Lines: Adding and Deleting Moves; Promoting, Reordering and Moving Lines](Working-with-Moves-and-Lines)
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
@@ -32,6 +34,7 @@
 * [Assigning ECOs to Chapter Items](Assigning-ECOs-to-Chapter-Items)
 * [Sorting Games across Chapters](Sorting-Games-across-Chapters)
 * [Regenerating Chapter Study from Games](Regenerating-Study-from-Games)
+* [Chapter Statistics](Chapter-Statistics)
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
