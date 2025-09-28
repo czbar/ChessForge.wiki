@@ -1,9 +1,10 @@
-When the system opens Training session (see [Starting Training](Starting-Training)) you can see:
+When the system opens the Training session (see [Starting Training](Starting-Training)) you can see:
 * what moves lead to the current position (green below)
 * What side you and computer are playing (blue below)
+* basic navigation instructions (purple below)
 * instruction to make move on the board (red below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/0e73ae72-80d4-46d2-84c4-97b7435c165a" Width=1000 />
+<img src="https://github.com/user-attachments/assets/ed98c5a2-0966-455a-b8aa-8349ac2b01f1" Width=1000 />
 
 &nbsp;
 
