@@ -1,6 +1,6 @@
 ### Starting training from Study, Game or Exercise:
 
-In the Study, Games or Exercises view (green below), select the move leading to the desired position (red below), open the right click context menu, and choose `Start Training from Here` (blue below):
+In the Study, Games or Exercises view (green below), select the move leading to the desired position (red below), open the right-click context menu, and choose `Start Training from Here` (blue below):
 
 <img src="https://github.com/user-attachments/assets/ca60eae6-a5e9-4042-957c-e5a60405a9ea" Width=280 />
 <img src="https://github.com/user-attachments/assets/b37c8cb4-c2f7-431f-889c-4138e47a81d2" Width=280 />
@@ -8,9 +8,9 @@ In the Study, Games or Exercises view (green below), select the move leading to 
 
 ### Starting training from Bookmark:
 
-You can start training from the starting position of a specific bookmark. Simply, find the bookmark and use Right Click Menu to select `Start Training from This Bookmark` (red below):
+Select the desired bookmark, open the right-click context menu, and choose `Start Training from This Bookmark` (red below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/09a410d0-1fc8-4121-bc0f-e63c01cc57a7" Width=900 />
+<img src="https://github.com/user-attachments/assets/9456ada3-8d15-46eb-bcd1-319665a4836c" Width=600 />
 
 &nbsp;
 
