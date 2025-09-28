@@ -5,13 +5,6 @@ In the Study, Games or Exercises view (green below), select the move leading to 
 <img src="https://github.com/user-attachments/assets/ca60eae6-a5e9-4042-957c-e5a60405a9ea" Width=280 />
 <img src="https://github.com/user-attachments/assets/b37c8cb4-c2f7-431f-889c-4138e47a81d2" Width=280 />
 <img src="https://github.com/user-attachments/assets/26c51ebb-7001-419f-bcb6-9b45d5d45dfe" Width=310 />
-&nbsp;
-
-<img src="https://user-images.githubusercontent.com/110824781/216214476-2a2603dc-e359-484b-9f8c-2a51d8a45e14.png" Width=700 />
-&nbsp;
-
-<img src="https://user-images.githubusercontent.com/110824781/216214778-b4c1b404-1b69-4e03-8287-385c9b8ae862.png" Width=00 />
-&nbsp;
 
 ### Starting training from Bookmark:
 
