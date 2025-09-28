@@ -14,13 +14,13 @@ When the move you make:
 
 * is not in the Workbook, Game, Exercise - system will notify you (red below) and turn on the Stockfish Engine to play against you (orange below). It will also notify you what move or moves were in the Workbook, Game or Exercise (yellow below):
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/163c7de4-e256-42e9-9384-a7f8114302b2" Width=1000 />
+<img src="https://github.com/user-attachments/assets/6b8233f0-a95f-4239-a409-9336bf5e4cf1" Width=1000 />
 
 &nbsp;
 
 You can hover over any move (e.g. the move you missed to play, an alternative move or the move you played against the engine) (red below) to see the thumbnail board with a position after that move (green below)
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/9b543f4e-5940-4444-8d51-61adbacf9148" Width=1000 />
+<img src="https://github.com/user-attachments/assets/393ff9cc-d36d-42c0-8fed-b9aded32125e" Width=1000 />
 
 &nbsp;
 
