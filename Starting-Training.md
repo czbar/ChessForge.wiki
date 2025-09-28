@@ -1,8 +1,10 @@
 ### Starting training from Study, Game or Exercise:
 
-You can start training as any side from any position in the Study Tree, Game or Exercise. Simply, find the move leading to the position you want to train from and use Right Click Menu to select `Start Training from Here` (red below):
+You can start training as either side from any position in the Study Tree, Game, Exercise, or Bookmark. Simply, select the move that leads to the desired position, open the right click context menu and choose `Start Training from Here` (red below):
 
-<img src="https://user-images.githubusercontent.com/110824781/216203078-bf332f76-4607-4471-8c48-ad44e9d48de7.png" Width=700 />
+<img src="https://github.com/user-attachments/assets/ca60eae6-a5e9-4042-957c-e5a60405a9ea" Width=300 />
+<img src="https://github.com/user-attachments/assets/b37c8cb4-c2f7-431f-889c-4138e47a81d2" Width=300 />
+<img src="https://github.com/user-attachments/assets/26c51ebb-7001-419f-bcb6-9b45d5d45dfe" Width=300 />
 &nbsp;
 
 <img src="https://user-images.githubusercontent.com/110824781/216214476-2a2603dc-e359-484b-9f8c-2a51d8a45e14.png" Width=700 />
