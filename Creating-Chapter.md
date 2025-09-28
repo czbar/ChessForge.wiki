@@ -1,6 +1,6 @@
 You can create a new Chapter in Chess Forge in 3 ways:
 
-### Create New Chapter Function in Chapters View
+### Create New Chapter Function
 
 In the `Chapters` view (red below), open the right-click context menu and select `Create New Chapter` (green below):
 
@@ -14,7 +14,7 @@ The system creates new chapter (green below):
 
 &nbsp;
 
-### Create New Chapter from Line Function in Study View
+### Create New Chapter from Line Function
 
 In the `Study` view (blue below), select the move that starts the line you want to copy (red below), open the right-click context menu, and select `Create New Chapter from Line` (green below):
 
