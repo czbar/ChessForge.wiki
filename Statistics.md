@@ -1,12 +1,6 @@
-Chess Forge provides three types of statistics:
-* Chapter statistics – show details for a specific chapter
-* Player statistics – summarize performance for an individual player
+You can run Statistics for a Workbook or for a specific Chapter from the `Chapters` view (red below) by opening the right-click context menu and selecting `Workbook Stats`or 'Chapter Stats' (green below):
 
-### Workbook Statistics
-
-Provides basic Information on the Workbook. To open it, in the `Chapters` view (red below), open the right-click context menu and select `Workbook Stats`(green below):
-
-<img src="https://github.com/user-attachments/assets/7dfdf6bf-1a59-48ff-9a53-c2161751133a" Width=200 />
+<img src="https://github.com/user-attachments/assets/46f80e07-d6b5-45b1-be4d-fbca1419b459" Width=500 />
 
 The Statistics dialog has two parts:
 * Workbook section - shows the number of chapters, total number of games and exercises, and summary of the game results per color
