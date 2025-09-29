@@ -37,6 +37,8 @@ System inserts the diagram (red below) and displays the position on the main boa
 
 &nbsp;
 
+Note that in line with the concept of the Intro view, the diagram here is very flexible. Itt does not check the legality of position, and no dynamic attributes such as castling or en passant need to be set up. This flexibility allows you, for example, to create a diagram that outlines ideas and moves for one side only.
+
 ### Inserting sequence of moves
 
 Place the cursor where you want the move to be inserted (green below) and then make the move on the main board (red below). Ensure that the correct main board is displayed. Typically, system displays the chess starting position or the last position set in the Chapter Intro. If this is not what you need, you can manipulate the main board by making required moves. This will insert those moves into the Chapter Intro, which you then can delete while having the desired main board position:
