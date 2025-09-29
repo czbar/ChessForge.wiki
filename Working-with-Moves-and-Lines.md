@@ -32,6 +32,13 @@ The system deletes the selected move and all moves following it. In our example,
 
 In some cases, regardless of what move the opposing side plays, your plan remains the same. Instead of creating multiple variations for each possible opponent move, you can insert a null move and then continue with your specific plan.
 
+To use this functionality, open the relevant view, locate the relevant position, and use the right-click context menu to select `Insert Null Move`. In our example, the exercise solution ends after 6.f5 (red below) with a draw (blue below), even though White has 2 rooks and bishop less.
+
+Select that move (red below) and, from the context menu, choose `Duplicate Move as Variation` (green below):
+
+<img src="https://github.com/user-attachments/assets/8f4268b8-d4d6-471a-bfb4-febd0a91410f" Width=500 />
+
+&nbsp;
 
 ### Duplicate Move as Variation
 
