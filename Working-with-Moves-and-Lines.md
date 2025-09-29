@@ -54,13 +54,19 @@ You can now continue the duplicated variation (green below) to reach a clearly d
 
 In some cases, regardless of what move the opposing side plays, your plan remains the same. Instead of creating multiple variations for each possible opponent move, you can insert a null move and then continue with your specific plan.
 
-To use this functionality, open the relevant view, locate the relevant position, and use the right-click context menu to select `Insert Null Move`. In our example, the exercise solution ends after 6.f5 (red below) with a draw (blue below), even though White has 2 rooks and bishop less. We can add a few additional moves to the solution to illustrate White’s plan regardless of the moves played by Black. Select the last move of the exercise (red below), from the context menu, choose `Insert Null Move` (green below):
+To use this functionality, open the relevant view, locate the position, and use the right-click context menu to select `Insert Null Move`. In our example, the exercise solution ends after 6.f5 (red below) with a draw (blue below), even though White has two rooks and a bishop less. We can add a few additional moves to illustrate White’s plan regardless of Black's moves. Select the last move of the exercise (red below), and from the context menu, choose `Insert Null Move` (green below):
 
 <img src="https://github.com/user-attachments/assets/8f4268b8-d4d6-471a-bfb4-febd0a91410f" Width=1000 />
 
 &nbsp;
 
-The system inserts a null move, represented by three dashes `---` (red below). White can simply repeat two moves, for example 7.Ke2, 8.Kd2, 9.Ke2, and so on, and regardless of Black’s moves, nothing decisive can occur in the position. To illustrate this, we insert White’s 7.Ke2, followed by a null move for Black, and then White’s 8.Kd2 (green below):
+The system inserts a null move, represented by three dashes `---` (red below)
+
+<img src="https://github.com/user-attachments/assets/507d5838-1943-476c-8c87-0ec82534444a" Width=1000 />
+
+&nbsp;
+
+We now illustrate that White can simply repeat two moves, and regardless of Black’s replies, nothing decisive can occur in the position. We insert White’s repeated moves Ke2 and Kd2 (green below), each followed by a null move for Black (red below). Finally, we insert an evaluation NAG for an equal position `=` (blue below):
 
 <img src="https://github.com/user-attachments/assets/e53de517-b462-403a-954b-99d30c0ee7c7" Width=500 />
 
