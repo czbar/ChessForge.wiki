@@ -62,13 +62,13 @@ To use this functionality, open the relevant view, locate the position, and use 
 
 The system inserts a null move, represented by three dashes `---` (red below)
 
-<img src="https://github.com/user-attachments/assets/507d5838-1943-476c-8c87-0ec82534444a" Width=1000 />
+<img src="https://github.com/user-attachments/assets/507d5838-1943-476c-8c87-0ec82534444a" Width=500 />
 
 &nbsp;
 
 We now illustrate that White can simply repeat two moves, and regardless of Black’s replies, nothing decisive can occur in the position. We insert White’s repeated moves Ke2 and Kd2 (green below), each followed by a null move for Black (red below). Finally, we insert an evaluation NAG for an equal position `=` (blue below):
 
-<img src="https://github.com/user-attachments/assets/e53de517-b462-403a-954b-99d30c0ee7c7" Width=500 />
+<img src="https://github.com/user-attachments/assets/46920ddd-147b-4de5-a417-556717e5bdb1" Width=500 />
 
 ### Promoting Line
 
