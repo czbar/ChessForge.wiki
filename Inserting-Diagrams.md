@@ -6,6 +6,6 @@ You can insert a diagram at any place in your Study, Game, or Exercise as a visu
 
 System inserts the diagram (green below) directly after the designated move (red below)
 
-<img src="https://github.com/user-attachments/assets/1d2465b8-3f27-4013-a3da-12db0fc5efd6" Width=400 />
+<img src="https://github.com/user-attachments/assets/1d2465b8-3f27-4013-a3da-12db0fc5efd6" Width=500 />
 
 &nbsp;
