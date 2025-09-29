@@ -15,7 +15,7 @@
 * [Creating a Private Online Library](Creating-a-Private-Online-Library)
 
 ## Main Views
-* [Working with Moves and Lines: Adding and Deleting Moves; Promoting, Reordering and Moving Lines](Working-with-Moves-and-Lines)
+* [Working with Moves and Lines: Adding, Deleting, Duplicating Moves; Inserting Null Moves; Promoting, Reordering and Moving Lines](Working-with-Moves-and-Lines)
 * [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles)
 * [Annotation Editor: Comments, NAGs, References and Quiz Points](Annotation-Editor)
 * [Scoresheet](Scoresheet)
