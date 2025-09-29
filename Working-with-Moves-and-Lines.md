@@ -48,6 +48,10 @@ The system creates an alternative variation (dark green below) starting with the
 
 &nbsp;
 
+You can now continue the duplicated variation (green below) to reach a clearly drawn position, making the draw more obvious than in the position where the players originally agreed to it:
+
+<img src="https://github.com/user-attachments/assets/f276963f-d0a1-4509-a9e9-0e16e9decd8a" Width=500 />
+
 ### Promoting Line
 
 If you want to make a specific alternative move the main line, select that move, and use the right-click menu to choose the `Promote Line` option. 
