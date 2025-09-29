@@ -28,6 +28,20 @@ The system deletes the selected move and all moves following it. In our example,
 
 <img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=500 />
 
+### Insert Null Move
+
+### Duplicate Move as Variation
+
+While variation branches are usually created for different moves, there may be situations where you want to create a subvariation for an already existing move, for example:
+* when a game ended on a specific move because one side resigned, and you want to add the winning moves that were never played,
+* when you use the Select Engine Lines to Paste function and the move already exists in your lines, and the following moves differ, so you want to paste the engine line as an alternative variation with a note that it comes from the engine.
+
+To use this functionality, open the relevant view, locate the move from which you want to duplicate variation, and use the right-click context menu to select `Duplicate Move as Variation`. In our example, the game ended with a draw after 42nd move. Select that move (red below) and, from the context menu, choose `Duplicate Move as Variation` (green below):
+
+<img src="https://github.com/user-attachments/assets/a0471d28-7248-42f4-806b-ad68182038f6" Width=500 />
+
+&nbsp;
+
 ### Promoting Line
 
 If you want to make a specific alternative move the main line, select that move, and use the right-click menu to choose the `Promote Line` option. 
