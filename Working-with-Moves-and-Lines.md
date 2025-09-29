@@ -30,6 +30,9 @@ The system deletes the selected move and all moves following it. In our example,
 
 ### Insert Null Move
 
+In some cases, regardless of what move the opposing side plays, your plan remains the same. Instead of creating multiple variations for each possible opponent move, you can insert a null move and then continue with your specific plan.
+
+
 ### Duplicate Move as Variation
 
 While variation branches are usually created for different moves, there may be situations where you want to create a subvariation for an already existing move, for example:
