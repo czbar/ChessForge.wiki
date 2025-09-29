@@ -56,7 +56,7 @@ In some cases, regardless of what move the opposing side plays, your plan remain
 
 To use this functionality, open the relevant view, locate the relevant position, and use the right-click context menu to select `Insert Null Move`. In our example, the exercise solution ends after 6.f5 (red below) with a draw (blue below), even though White has 2 rooks and bishop less. We can add a few additional moves to the solution to illustrate White’s plan regardless of the moves played by Black. Select the last move of the exercise (red below), from the context menu, choose `Insert Null Move` (green below):
 
-<img src="https://github.com/user-attachments/assets/8f4268b8-d4d6-471a-bfb4-febd0a91410f" Width=500 />
+<img src="https://github.com/user-attachments/assets/8f4268b8-d4d6-471a-bfb4-febd0a91410f" Width=1000 />
 
 &nbsp;
 
