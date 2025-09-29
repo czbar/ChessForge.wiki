@@ -37,7 +37,7 @@ System inserts the diagram (red below) and displays the position on the main boa
 
 &nbsp;
 
-Note that in line with the concept of the Intro view, the diagram here is very flexible. Itt does not check the legality of position, and no dynamic attributes such as castling or en passant need to be set up. This flexibility allows you, for example, to create a diagram that outlines ideas and moves for one side only.
+Note that in line with the concept of the Intro view, the diagram here is very flexible. It does not check the legality of position, and no dynamic attributes such as castling or en passant need to be set up. This flexibility allows you, for example, to create a diagram that outlines ideas and moves for one side only.
 
 ### Inserting sequence of moves
 
