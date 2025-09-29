@@ -20,7 +20,7 @@
 * [Annotation Editor: Comments, NAGs, References and Quiz Points](Annotation-Editor)
 * [Scoresheet](Scoresheet)
 * [Explorer and Tablebase](Explorer-and-Tablebase)
-* [Engine and Evaluation: Pasting Engine Lines, Bad Move Detection, Deleting Evaluation](Engine-and-Evaluation)
+* [Engine and Evaluation: Pasting Engine Lines, Bad Move Detection, Do Not Update Position Evaluation, Deleting Evaluation](Engine-and-Evaluation)
 * [Identical Positions](Identical-Positions)
 * [Thumbnails](Thumbnails)
 * [Inserting Diagrams](Inserting-Diagrams)
