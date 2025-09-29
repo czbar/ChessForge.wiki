@@ -28,18 +28,6 @@ The system deletes the selected move and all moves following it. In our example,
 
 <img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=500 />
 
-### Insert Null Move
-
-In some cases, regardless of what move the opposing side plays, your plan remains the same. Instead of creating multiple variations for each possible opponent move, you can insert a null move and then continue with your specific plan.
-
-To use this functionality, open the relevant view, locate the relevant position, and use the right-click context menu to select `Insert Null Move`. In our example, the exercise solution ends after 6.f5 (red below) with a draw (blue below), even though White has 2 rooks and bishop less.
-
-Select that move (red below) and, from the context menu, choose `Duplicate Move as Variation` (green below):
-
-<img src="https://github.com/user-attachments/assets/8f4268b8-d4d6-471a-bfb4-febd0a91410f" Width=500 />
-
-&nbsp;
-
 ### Duplicate Move as Variation
 
 While variation branches are usually created for different moves, there may be situations where you want to create a subvariation for an already existing move, for example:
@@ -61,6 +49,20 @@ The system creates an alternative variation (dark green below) starting with the
 You can now continue the duplicated variation (green below) to reach a clearly drawn position, making the draw more obvious than in the position where the players originally agreed to it:
 
 <img src="https://github.com/user-attachments/assets/f276963f-d0a1-4509-a9e9-0e16e9decd8a" Width=500 />
+
+### Insert Null Move
+
+In some cases, regardless of what move the opposing side plays, your plan remains the same. Instead of creating multiple variations for each possible opponent move, you can insert a null move and then continue with your specific plan.
+
+To use this functionality, open the relevant view, locate the relevant position, and use the right-click context menu to select `Insert Null Move`. In our example, the exercise solution ends after 6.f5 (red below) with a draw (blue below), even though White has 2 rooks and bishop less. We can add a few additional moves to the solution to illustrate White’s plan regardless of the moves played by Black. Select the last move of the exercise (red below), from the context menu, choose `Insert Null Move` (green below):
+
+<img src="https://github.com/user-attachments/assets/8f4268b8-d4d6-471a-bfb4-febd0a91410f" Width=500 />
+
+&nbsp;
+
+The system inserts a null move, represented by three dashes `---` (red below). White can simply repeat two moves, for example 7.Ke2, 8.Kd2, 9.Ke2, and so on, and regardless of Black’s moves, nothing decisive can occur in the position. To illustrate this, we insert White’s 7.Ke2, followed by a null move for Black, and then White’s 8.Kd2 (green below):
+
+<img src="https://github.com/user-attachments/assets/e53de517-b462-403a-954b-99d30c0ee7c7" Width=500 />
 
 ### Promoting Line
 
