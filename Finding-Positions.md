@@ -104,6 +104,6 @@ In the `Set up Position to Search for` dialog perform the following steps:
 
 The system found two positions meeting our criteria: one in Chapter 6 Study and another in Chapter 10 Game (red below). The last bold move indicates when the position occurs: after Black move 14...0-0 in the study (dark green below) and after Black move 14...0-0 in the game. You can hover over the moves to see a thumbnail of each position (light green below). In the thumbnail, you can see the pawn structure (purple below), castled kings (brown below), and the empty kingside rook square (pink below).
  
-<img src="https://github.com/user-attachments/assets/418ba133-5187-4222-860c-879cabb3bcc9" Width=400 />
+<img src="https://github.com/user-attachments/assets/cedfbfc7-67d6-4f5e-9f2f-9c5cd04445f3" Width=700 />
 
 &nbsp;
