@@ -1,1 +1,1 @@
-Please see - https://github.com/czbar/ChessForge/wiki/Engine-and-Evaluation-Function#paste-engine-lines-dialog
+Please see - https://github.com/czbar/ChessForge/wiki/Engine-and-Evaluation#paste-engine-lines-dialog
