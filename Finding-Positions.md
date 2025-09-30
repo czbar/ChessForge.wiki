@@ -81,6 +81,25 @@ In the dialog, set up the required position using the available parameters and p
 * `Partial Match` tickbox - when unticked, the system searches for identical position. When ticked, it searches for any position containing the specified pieces on the specified square while allowing any pieces on other squares (blue below)
 * FEN - if you have a specific position FEN, you can paste it here and the corresponding position will be automatically set up on the board (pink below)
 
-<img src="https://github.com/user-attachments/assets/7426b8c4-9745-4ebe-bf12-fb921de4e249" Width=700 />
+<img src="https://github.com/user-attachments/assets/7426b8c4-9745-4ebe-bf12-fb921de4e249" Width=400 />
 
 &nbsp;
+
+In our example, we will search the Caro-Kann Workbook for a position with the following characteristics:
+* A closed center, with Black challenging it with the push c5
+* Both sides have completed castling
+* White’s rook, following kingside castling, is developed on one of the central files
+
+In the `Set up Position to Search for` dialog perform the following steps:
+* Press the `Clear Board` button, as only limited number of pieces will be placed on the search board (light green below)
+* Drag White pawns to e5 and d4, and Black pawns e6 and d5 to set up closed centre (red below). Then drag the Black pawn to c5 to represent the c5 push
+* Drag the White king to g1 and the Black king to g8 to indicate castling (orange below)
+* Drag the empty circle to f1 to indicate that the White rook has moved after kingside castling (purple below)
+* Tick the `Partial Match` checkbox (blue below)
+* Press the `OK` button
+
+<img src="https://github.com/user-attachments/assets/abe0e543-705e-4bb0-a031-d6a23eca892d" Width=400 />
+
+&nbsp;
+
+
