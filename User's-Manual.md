@@ -65,7 +65,7 @@
 * [Creating Bookmarks](Creating-Bookmarks)
 * [Deleting Bookmarks](Deleting-Bookmarks)
 * [Filtering Bookmarks](Filtering-Bookmarks)
-* [Navigating Bookmarks](Navigating-Bookmarks)
+* [Working with Bookmarks](Working-with-Bookmarks)
 ## Training
 * [Starting Training](Starting-Training)
 * [Playing in Training Mode](Playing-in-Training-Mode)
