@@ -38,9 +38,11 @@ You can also use a Annotation shortcuts by highlighting a move (red below) and c
 
 &nbsp;
 
-## Games and Exercise References
+## References
 
 ### Inserting References
+
+**Games and Exercise References**
 
 You can insert a reference to a Game/Exercise in the `Study Tree`, `Games` and `Exercises` views. click anywhere in the `Game and Exercise References` section (green below).
 
@@ -66,7 +68,7 @@ References to both games have been inserted in the Study (red below). You can cl
 
 &nbsp;
 
-## Chapter References
+**Chapter References**
 
 This can be useful when ideas relevant to your position in one chapter are already described in a different chapter. In such a case, in the `Annotations` dialog box for your position, click anywhere in the Chapter References section (blue below):
 
@@ -91,6 +93,25 @@ The reference to Chapter 3 has been inserted in the `Study` (red below). You can
 <img src="https://github.com/user-attachments/assets/a3d9dae9-e1c7-4f88-93c1-86a4a41604a4" Width=900 />
 
 &nbsp;
+
+### Adjusting References
+
+Typically, a reference in a Study, Game, or Exercise should be placed at the furthest position where the current view still matches the referenced source. If this is not the case, for example if some lines were added after the reference was inserted, you can adjust the reference position to rectify it.
+
+In our example, move 9.h3 (dark green below) is referenced to a game _Greet - Thilakarathne_ (light green below). Open the right-click context menu and select `Adjust This Reference's Position` (red below).
+
+If a move has multiple references, you can adjust all of them using `Adjust Move's References' Position` (dark blue below). If adjust all references in the current view, use `Adjust All References' Positions` (light blue below):
+
+<img src="https://github.com/user-attachments/assets/e66fb7a2-1472-4aee-8799-5c1cd15f7526" Width=1000 />
+
+&nbsp;
+
+The system moved our reference from the move 9.h3 (light green above) to the move 13.Qg3 (light green below)
+
+<img src="https://github.com/user-attachments/assets/b89169fc-6e1e-42ee-94e0-cf378fe4061f" Width=1000 />
+
+&nbsp;
+
 
 ### Removing References
 
