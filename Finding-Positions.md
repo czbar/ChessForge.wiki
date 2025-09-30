@@ -1,4 +1,10 @@
-It is often useful to determine if a given position has already occurred elsewhere in the Workbook. If it has, Chess Forge can show you exactly where, so you don’t need to duplicate your work. Simply, select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below).
+It is often useful to check whether a given position already exists in the Workbook. Chess Forge provides two search options:
+* Exact Match Position
+* Partial Match Position
+
+## Identical Positions
+
+Select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below).
 
 <img src="https://github.com/user-attachments/assets/5a7419f7-3879-4f35-9798-58592e59d3ab" Width=800 />
 
@@ -57,3 +63,12 @@ The system will annotate the move with a link to the identical position in Chapt
 ### Option to Copy or Move Items to a Selected Chapter
 
 From the Identical Positions list, you can copy or move selected games or exercises to an existing chapter or to a new chapter. For more details see [Copying Items from Identical Positions](Copying-Games-and-Exercises-between-Chapters#Copy-Games-and-Exercises-from-Identical-Positions) and [Moving Items from Identical Positions](Moving-Games-and-Exercises-between-Chapters#Move-Games-and-Exercises-from-Identical-Positions)
+
+## Partial Match Positions
+
+Select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below).
+
+<img src="https://github.com/user-attachments/assets/5a7419f7-3879-4f35-9798-58592e59d3ab" Width=800 />
+
+&nbsp;
+
