@@ -1,0 +1,1 @@
+Please see - https://github.com/czbar/ChessForge/wiki/Annotation-Editor#deleting-annotations
