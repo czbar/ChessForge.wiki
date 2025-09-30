@@ -72,3 +72,15 @@ This function can be accessed either from the Edit menu by selecting Find Positi
 
 &nbsp;
 
+In the dialog, set up the required position using the available parameters and press the `Search` button (yellow below). If the function was run from a specific position in the Study, Game, or Exercise, that position will already be displayed. You can adjust it as needed using the following tools:
+* Chess pieces outside the board - drag them onto the board to place them on the required (red below)
+* Chess pieces on the board - drag them off if they should not occupy their current square (red below)
+* Empty circle - drag it onto a square to indicate that that that square must be empty (purple below)
+* `Starting Position` button - sets the board to the beginning chess position (dark green below) which maybe useful if the board position differs significantly from the position you want to search for
+* `Clear Board` button - sets the board as empty (light green below) which maybe useful if the board position differs significantly from the position you want to search for
+* `Partial Match` tickbox - when unticked, the system searches for identical position. When ticked, it searches for any position containing the specified pieces on the specified square while allowing any pieces on other squares (blue below)
+* FEN - if you have a specific position FEN, you can paste it here and the corresponding position will be automatically set up on the board (pink below)
+
+<img src="https://github.com/user-attachments/assets/7426b8c4-9745-4ebe-bf12-fb921de4e249" Width=700 />
+
+&nbsp;
