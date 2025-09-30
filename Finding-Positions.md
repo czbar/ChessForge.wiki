@@ -68,7 +68,7 @@ From the Identical Positions list, you can copy or move selected games or exerci
 
 This function can be accessed either from the Edit menu by selecting Find Positions (red below), or from the Study, Games, or Exercises view (dark green below) by selecting the desired position (blue below) and choosing Find Positions from the right-click context menu (light green below):”
 
-<img src="https://github.com/user-attachments/assets/ed2a05cf-c8cb-4215-aa8d-71994b8b8491" Width=800 />
+<img src="https://github.com/user-attachments/assets/ed2a05cf-c8cb-4215-aa8d-71994b8b8491" Width=1000 />
 
 &nbsp;
 
