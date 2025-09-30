@@ -4,7 +4,7 @@ It is often useful to check whether a given position already exists in the Workb
 
 ## Identical Positions
 
-Select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below).
+Select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below). You can also manually set up the position using `Find Positions` function described in the [Partial Match Position section](Finding-Positions#Partial-Match-Position) section below.
 
 <img src="https://github.com/user-attachments/assets/5a7419f7-3879-4f35-9798-58592e59d3ab" Width=800 />
 
@@ -104,6 +104,6 @@ In the `Set up Position to Search for` dialog perform the following steps:
 
 The system found two positions meeting our criteria: one in Chapter 6 Study and another in Chapter 10 Game (red below). The last bold move indicates when the position occurs: after Black move 14...0-0 in the study (dark green below) and after Black move 14...0-0 in the game. You can hover over the moves to see a thumbnail of each position (light green below). In the thumbnail, you can see the pawn structure (purple below), castled kings (brown below), and the empty kingside rook square (pink below).
  
-<img src="https://github.com/user-attachments/assets/cedfbfc7-67d6-4f5e-9f2f-9c5cd04445f3" Width=600 />
+<img src="https://github.com/user-attachments/assets/d94d4605-11ce-4ae3-bdb8-36544cf80eb6" Width=650 />
 
 &nbsp;
