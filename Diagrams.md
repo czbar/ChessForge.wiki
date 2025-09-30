@@ -14,9 +14,9 @@ System inserts the diagram (green below) directly after the designated move (red
 
 ### Flipping Diagrams
 
-If you want to change sides of the inserted diagram use `Flip Diagram` function from the right-click context menu. In our example, the inserted diagram is Whtie oriented, meaning White is at the bottom (yellow below). To change this, from the context menu we select `Flip Diagram` (green below):
+If you want to change the orientation of the inserted diagram, use `Flip Diagram` function from the right-click context menu. In our example, the inserted diagram is White-oriented (yellow below). To change this, select `Flip Diagram` from the context menu (green below):
 
-<img src="https://github.com/user-attachments/assets/2f4913b1-4ce6-4a62-a662-b6795d1bd626" Width=500 />
+<img src="https://github.com/user-attachments/assets/2f4913b1-4ce6-4a62-a662-b6795d1bd626" Width=600 />
 
 &nbsp;
 
