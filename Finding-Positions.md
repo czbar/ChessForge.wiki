@@ -4,7 +4,7 @@ It is often useful to check whether a given position already exists in the Workb
 
 ## Identical Positions
 
-Select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below). You can also manually set up the position using `Find Positions` function described in the [Partial Match Position section](Finding-Positions#Partial-Match-Positions) section below.
+Select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below). You can also manually set up the position using `Find Positions` function described in the [Partial Match Positions section](Finding-Positions#Partial-Match-Positions) section below.
 
 <img src="https://github.com/user-attachments/assets/5a7419f7-3879-4f35-9798-58592e59d3ab" Width=800 />
 
