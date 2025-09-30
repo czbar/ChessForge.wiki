@@ -40,6 +40,8 @@ You can also use a Annotation shortcuts by highlighting a move (red below) and c
 
 ## Games and Exercise References
 
+### Inserting References
+
 You can insert a reference to a Game/Exercise in the `Study Tree`, `Games` and `Exercises` views. click anywhere in the `Game and Exercise References` section (green below).
 
 <img src="https://github.com/user-attachments/assets/0255f3cd-26d1-4bc8-b32e-ba23abf75197" Width=500 />
@@ -89,6 +91,22 @@ The reference to Chapter 3 has been inserted in the `Study` (red below). You can
 <img src="https://github.com/user-attachments/assets/a3d9dae9-e1c7-4f88-93c1-86a4a41604a4" Width=900 />
 
 &nbsp;
+
+### Removing References
+
+To remove an existing reference, open the right-click context menu (red below) and select `Remove Reference` (green below):
+
+<img src="https://github.com/user-attachments/assets/e3ed9e33-54c3-4802-98e5-b94815bbcdc4" Width=500 />
+
+&nbsp;
+
+The system removes the reference of _Battaglini - Marzolo_ from our example (red above) as shown (red below):
+
+<img src="https://github.com/user-attachments/assets/aea64270-12b8-4665-883c-18e0542d4d26" Width=500 />
+
+&nbsp;
+
+
 
 ## Quiz Points
 
