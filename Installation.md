@@ -17,7 +17,7 @@ where you need to click on the triple-dot symbol and select `Keep` from the list
 Here it may warn you again
 
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/7c8495ca-28b5-4902-854d-1ecece69ffac" Width=300 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/7c8495ca-28b5-4902-854d-1ecece69ffac.png" Width=300 />
 
 &nbsp;
 
