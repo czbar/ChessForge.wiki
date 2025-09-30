@@ -24,10 +24,6 @@ System change the diagram to Black oriented (yellow below):
 
 <img src="https://github.com/user-attachments/assets/96d6491c-fdf5-46ed-adcb-911f9a3b3119" Width=500 />
 
-&nbsp;
-
-
-
 ### Swapping Diagrams and Comments
 
 If a diagram is inserted for a move with a comment, you can choose whether the comment appears before or after the diagram. Use the `Swap Diagram and Comment` option from the right-click context menu. In our example, the diagram is inserted directly after the 9.h3?? (blue below). From the context menu (red below) we select `Swap Diagram and Comment` (green below):
@@ -39,6 +35,14 @@ If a diagram is inserted for a move with a comment, you can choose whether the c
 The system moves the comment from below the diagram (blue arrow below) to appear before the diagram (blue below):
 
 <img src="https://github.com/user-attachments/assets/bec6babe-538f-4257-b89b-5338abec9a5e" Width=500 />
+
+&nbsp;
+
+## Deleting Diagrams
+
+To remove a diagram, open the right-click context menu (red below) and select Remove Diagram (green below):
+
+<img src="https://github.com/user-attachments/assets/4aaf6b1d-c6d3-44c9-9ce8-e3e4bc0b1eb9" Width=500 />
 
 &nbsp;
 
