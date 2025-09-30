@@ -110,7 +110,7 @@ The system moved the reference from move 9.h3 (green above) to move 13.Qg3 (gree
 
 &nbsp;
 
-If a move has multiple references, you can adjust all of them using `Adjust Move's References' Position` (dark blue below). If adjust all references in the current view, use `Adjust All References' Positions` (light blue below):
+If a move has multiple references, you can adjust all of them using `Adjust Move's References' Position` (dark blue above). To adjust all references in the current view, use `Adjust All References' Positions` (light blue above):
 
 ### Removing References
 
