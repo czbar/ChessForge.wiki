@@ -12,6 +12,14 @@ System inserts the diagram (green below) directly after the designated move (red
 
 &nbsp;
 
+### Flipping Diagrams
+
+If you want to change sides of the inserted diagram use `Flip Diagram` function from the right-click context menu. In our example, the inserted diagram is Whtie oriented, meaning White is at the bottom (yellow below). To change this, from the context menu we select `Flip Diagram` (green below):
+
+<img src="https://github.com/user-attachments/assets/2f4913b1-4ce6-4a62-a662-b6795d1bd626" Width=500 />
+
+&nbsp;
+
 ### Swapping Diagrams and Comments
 
 If a diagram is inserted for a move with a comment, you can choose whether the comment appears before or after the diagram. Use the `Swap Diagram and Comment` option from the right-click context menu. In our example, the diagram is inserted directly after the 9.h3?? (blue below). From the context menu (red below) we select `Swap Diagram and Comment` (green below):
