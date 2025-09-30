@@ -23,8 +23,7 @@
 * [Engine and Evaluation: Pasting Engine Lines, Bad Move Detection, Do Not Update Position Evaluation, Deleting Evaluation](Engine-and-Evaluation)
 * [Finding Positions](Finding-Positions)
 * [Thumbnails](Thumbnails)
-* [Inserting Diagrams](Inserting-Diagrams)
-* [Saving Diagrams as Pictures](Saving-Diagrams-as-Pictures)
+* [Diagrams](Diagrams)
 ## Chapter
 * [Creating Chapter](Creating-Chapter)
 * [Merging Chapters](Merging-Chapters)
