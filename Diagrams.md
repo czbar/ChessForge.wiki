@@ -10,6 +10,17 @@ System inserts the diagram (green below) directly after the designated move (red
 
 <img src="https://github.com/user-attachments/assets/1d2465b8-3f27-4013-a3da-12db0fc5efd6" Width=500 />
 
+&nbsp;
+
+### Swapping Diagrams and Comments
+
+If a diagram is inserted for a move with a comment, you can choose whether the comment appears before or after the diagram. Use the `Swap Diagram and Comment` option from the right-click context menu. In our example, the diagram is inserted directly after the 9.h3?? (blue below). From the context menu (red below) we select `Swap Diagram and Comment` (green below):
+
+<img src="https://github.com/user-attachments/assets/4118b26c-3c9d-4d53-ac81-ae55f31a2f95" Width=500 />
+
+&nbsp;
+
+
 ## Saving Diagrams as Pictures
 
 Diagrams created in the Study, Games, or Exercise views can be saved as PNG image files for use outside of Chess Forge. You can do this using one of the following functions:
