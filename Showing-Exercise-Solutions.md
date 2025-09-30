@@ -18,7 +18,7 @@ In the dialog box, tick the `Show by Default` checkbox (red below). To apply thi
 
 In the `Exercise` view (green below), open the right-click context menu and select `Show All Solutions in Chapter` (red below):
 
-<img src="https://github.com/user-attachments/assets/cd3cbe7e-19a1-4d89-841e-c4e01b86aa26" Width=600 />
+<img src="https://github.com/user-attachments/assets/cd3cbe7e-19a1-4d89-841e-c4e01b86aa26" Width=700 />
 
 &nbsp;
 
