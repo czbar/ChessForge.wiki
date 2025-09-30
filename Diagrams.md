@@ -20,6 +20,11 @@ If a diagram is inserted for a move with a comment, you can choose whether the c
 
 &nbsp;
 
+The system moves the comment from below the diagram (blue arrow below) to appear before the diagram (blue below):
+
+<img src="https://github.com/user-attachments/assets/bec6babe-538f-4257-b89b-5338abec9a5e" Width=500 />
+
+&nbsp;
 
 ## Saving Diagrams as Pictures
 
