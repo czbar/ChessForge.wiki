@@ -57,6 +57,7 @@
 * [Exercise Header Editor](Exercise-Header-Editor)
 * [Navigating Exercises](Navigating-Exercises)
 * [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)
+* [Showing Exercise Solutions](Showing-Exercise-Solutions)
 * [Solving an Exercise](Solving-an-Exercise)
 * [Importing Exercises](Importing-Exercises)
 * [Deleting Exercises](Deleting-Exercises)
