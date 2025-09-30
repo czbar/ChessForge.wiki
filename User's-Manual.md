@@ -22,7 +22,7 @@
 * [Explorer and Tablebase](Explorer-and-Tablebase)
 * [Engine and Evaluation: Pasting Engine Lines, Bad Move Detection, Do Not Update Position Evaluation, Deleting Evaluation](Engine-and-Evaluation)
 * [Identical Positions](Identical-Positions)
-* [Find Positions](Find-Identical-Positions)
+* [Find Positions](Find-Positions)
 * [Thumbnails](Thumbnails)
 * [Inserting Diagrams](Inserting-Diagrams)
 * [Saving Diagrams as Pictures](Saving-Diagrams-as-Pictures)
