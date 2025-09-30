@@ -4,13 +4,13 @@ By default, the solutions to exercises are hidden which is a reasonable setting 
 
 In the `Chapter` menu (green below), select `Show Exercise Solutions` (red below):
 
-<img src="https://github.com/user-attachments/assets/6b7340d9-663a-4236-9f55-01e5b58c37c3" Width=250 />
+<img src="https://github.com/user-attachments/assets/6b7340d9-663a-4236-9f55-01e5b58c37c3" Width=300 />
 
 &nbsp;
 
 In the dialog box, tick the `Show by Default` checkbox (red below). To apply this setting to all chapters, select the `Apply to All Chapters` checkbox (blue below), otherwise it will only apply to the current chapter. When ready, press the `OK` button (green below):
 
-<img src="https://github.com/user-attachments/assets/ce538a64-1ae7-485c-a2f1-9a2084f190fb" Width=300 />
+<img src="https://github.com/user-attachments/assets/ce538a64-1ae7-485c-a2f1-9a2084f190fb" Width=350 />
 
 &nbsp;
 
