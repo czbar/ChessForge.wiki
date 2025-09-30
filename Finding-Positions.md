@@ -66,9 +66,9 @@ From the Identical Positions list, you can copy or move selected games or exerci
 
 ## Partial Match Positions
 
-Select the position (red below) and press `F3` or right-click on a move and select `Find Identical Positions` from the menu (green below).
+This function can be accessed either from the Edit menu by selecting Find Positions (red below), or from the Study, Games, or Exercises view (dark green below) by selecting the desired position (blue below) and choosing Find Positions from the right-click context menu (light green below):”
 
-<img src="https://github.com/user-attachments/assets/5a7419f7-3879-4f35-9798-58592e59d3ab" Width=800 />
+<img src="https://github.com/user-attachments/assets/ed2a05cf-c8cb-4215-aa8d-71994b8b8491" Width=800 />
 
 &nbsp;
 
