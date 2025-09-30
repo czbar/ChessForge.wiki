@@ -1,7 +1,7 @@
 
 To open a bookmarked position, go to the `Bookmarks` view (blue below) and double click the relevant bookmark. Alternatively, open the right-click context menu (red below) and select `Go to Position` (green below). In our example, we use Bookmark from Game 2 of Chapter 6 (red below) to go to the bookmarked position (green below):
 
-<img src="https://github.com/user-attachments/assets/f6a3e38d-8051-4645-b90a-d8512a27483a" Width=200 />
+<img src="https://github.com/user-attachments/assets/f6a3e38d-8051-4645-b90a-d8512a27483a" Width=500 />
 
 &nbsp;
 
