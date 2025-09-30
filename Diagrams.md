@@ -20,6 +20,14 @@ If you want to change sides of the inserted diagram use `Flip Diagram` function 
 
 &nbsp;
 
+System change the diagram to Black oriented (yellow below):
+
+<img src="https://github.com/user-attachments/assets/96d6491c-fdf5-46ed-adcb-911f9a3b3119" Width=500 />
+
+&nbsp;
+
+
+
 ### Swapping Diagrams and Comments
 
 If a diagram is inserted for a move with a comment, you can choose whether the comment appears before or after the diagram. Use the `Swap Diagram and Comment` option from the right-click context menu. In our example, the diagram is inserted directly after the 9.h3?? (blue below). From the context menu (red below) we select `Swap Diagram and Comment` (green below):
