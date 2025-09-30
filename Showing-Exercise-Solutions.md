@@ -4,7 +4,7 @@ By default, the solutions to exercises are hidden which is a reasonable setting 
 
 In the `Chapter` menu (green below), select `Show Exercise Solutions` (red below):
 
-<img src="https://github.com/user-attachments/assets/6b7340d9-663a-4236-9f55-01e5b58c37c3" Width=500 />
+<img src="https://github.com/user-attachments/assets/6b7340d9-663a-4236-9f55-01e5b58c37c3" Width=250 />
 
 &nbsp;
 
