@@ -10,7 +10,7 @@ In the `Chapter` menu (green below), select `Show Exercise Solutions` (red below
 
 In the dialog box, tick the `Show by Default` checkbox (red below). To apply this setting to all chapters, select the `Apply to All Chapters` checkbox (blue below), otherwise it will only apply to the current chapter. When ready, press the `OK` button (green below):
 
-<img src="https://github.com/user-attachments/assets/ce538a64-1ae7-485c-a2f1-9a2084f190fb" Width=1000 />
+<img src="https://github.com/user-attachments/assets/ce538a64-1ae7-485c-a2f1-9a2084f190fb" Width=350 />
 
 &nbsp;
 
@@ -18,7 +18,7 @@ In the dialog box, tick the `Show by Default` checkbox (red below). To apply thi
 
 In the `Exercise` view (green below), open the right-click context menu and select `Show All Solutions in Chapter` (red below):
 
-<img src="https://github.com/user-attachments/assets/cd3cbe7e-19a1-4d89-841e-c4e01b86aa26" Width=350 />
+<img src="https://github.com/user-attachments/assets/cd3cbe7e-19a1-4d89-841e-c4e01b86aa26" Width=1000 />
 
 &nbsp;
 
