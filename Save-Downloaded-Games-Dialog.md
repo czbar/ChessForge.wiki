@@ -1,0 +1,1 @@
+Please see - https://github.com/czbar/ChessForge/wiki/Importing-or-Downloading-Games#downloading-games-of-a-player-from-chesscom-or-lichess
