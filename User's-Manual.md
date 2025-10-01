@@ -72,4 +72,4 @@
 * [Starting Training](Starting-Training)
 * [Playing in Training Mode](Playing-in-Training-Mode)
 * [Saving Training](Saving-Training)
-* [Playing Against Engine](Playing Against Engine)
+* [Playing Against Engine](Playing-Against-Engine)
