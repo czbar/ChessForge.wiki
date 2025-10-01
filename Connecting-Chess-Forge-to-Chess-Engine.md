@@ -4,7 +4,7 @@ By default, the Chess Forge distribution package installs the Stockfish engine. 
 
 In our example, Leela Engine files are saved in **C:\Leela**
 
-<img src="https://github.com/user-attachments/assets/9357f69d-eac1-46a5-bd53-8f1e50596d49" Width = 500 />
+<img src="https://github.com/user-attachments/assets/9357f69d-eac1-46a5-bd53-8f1e50596d49" Width=500 />
 
 &nbsp;
 
@@ -20,16 +20,16 @@ It can be done using `View > Analysis Engine` menu or the ellipsis button in `En
 
 **3. Point to the engine executable file and click `Open` button (red below)**
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width = 500 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/e30a0d05-378a-415a-add5-7e278e960dad)" Width=500 />
 
 &nbsp;
 
 In the `Help->About` dialog:
 
-<img src="https://github.com/user-attachments/assets/ba4e1659-5eca-4d91-b475-cf1d389829ac" Width = 300 />
+<img src="https://github.com/user-attachments/assets/ba4e1659-5eca-4d91-b475-cf1d389829ac" Width=300 />
 
 &nbsp;
 
 you can check which engine Chess Forge is running. See the screenshots of the `About` dialog box taken before (blue below) and after (red below) our engine change.
 
-<img src="https://github.com/czbar/ChessForge/assets/110824781/801ff827-6670-40a0-abd2-9f2586dbc593)" Width = 600 />
+<img src="https://github.com/czbar/ChessForge/assets/110824781/801ff827-6670-40a0-abd2-9f2586dbc593)" Width=600 />

@@ -7,7 +7,7 @@ September 2025
 
 In addition to the ability to insert diagrams immediately after a given move, the user can now insert a diagram **before** move.
 
-<img width="459" height="251" alt="image" src="https://github.com/user-attachments/assets/4f01fd37-ac52-4998-8ac8-9ff5b4eaa45c" />
+<img src="https://github.com/user-attachments/assets/4f01fd37-ac52-4998-8ac8-9ff5b4eaa45c" Width=459 />
 
 As an example, in the screenshot above we want to insert a diagram with the position after 25...Bh5?! However, if we use the option to insert the diagram after this move, we would have it shown before the move 25...Bxd4! which is not ideal.
 
@@ -17,7 +17,7 @@ With this new option the user can insert a diagram **before** 26.Nc2!! showing t
 
 The main chessboard can now be resized to make it smaller and to widen the window with the study/game/exercise text.
 
-<img width="382" height="269" alt="image" src="https://github.com/user-attachments/assets/8a838b6c-abe6-4a61-9767-d59ce8c58250" />
+<img src="https://github.com/user-attachments/assets/8a838b6c-abe6-4a61-9767-d59ce8c58250" Width=382 />
 
 * **Improved logic for iterating training lines**
 
