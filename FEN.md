@@ -17,7 +17,7 @@ System copied the FEN of our position into the clipboard:
 
 ## Pasting FEN
 
-In some function in Chess Forge you need to set up a position and having FEN handy speeds the process up:
+In certain Chess Forge functions, setting up a position is required, and having a FEN string ready allows you to do this more quickly:
 
 ### Position Setup Dialog
 
@@ -38,4 +38,15 @@ Once the Exercise Header is completed, the new exercise is created with the past
 <img src="https://github.com/user-attachments/assets/12bdb9e6-a8d3-4634-9871-2fb6d0c5a6c8" Width=900 />
 
 &nbsp;
+
+
+### Setup Position to Search For Dialog
+
+When you run the `Find Positions` function, the system opens `Setup Position to Search for` dialog. Instead of manually setting up the position by dragging the desired pieces (blue below) onto the chess board, you can paste a FEN string into the FEN box (red below). After pressing the `OK` button, the system uses the position in the search, (blue below), similarly to how it is applied in the `Position Setup` dialog above.
+
+<img src="" Width=400 />
+
+&nbsp;
+
+
 
