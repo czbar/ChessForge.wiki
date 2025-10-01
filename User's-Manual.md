@@ -22,8 +22,10 @@
 * [Explorer and Tablebase](Explorer-and-Tablebase)
 * [Engine and Evaluation: Pasting Engine Lines, Bad Move Detection, Do Not Update Position Evaluation, Deleting Evaluation](Engine-and-Evaluation)
 * [Finding Positions](Finding-Positions)
-* [Thumbnails](Thumbnails)
+* [FEN](FEN)
 * [Diagrams](Diagrams)
+* [Thumbnails](Thumbnails)
+
 ## Chapter
 * [Creating Chapter](Creating-Chapter)
 * [Merging Chapters](Merging-Chapters)
