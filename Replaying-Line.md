@@ -4,6 +4,6 @@ In a Study, Game, or Exercise, the current line is highlighted in yellow (yellow
 
 &nbsp;
 
-The system replies the current line at the speed setup in Application Options 
+The system replays the current line at the speed defined in the `Application Options` (red below): 
 
 <img src="https://github.com/user-attachments/assets/8ee3d564-f0e2-4949-a252-fb135c906f9f" Width=400 />
