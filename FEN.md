@@ -30,11 +30,12 @@ When you run the `Create New Exercise` function, the system opens `Position Setu
 In our example, we copied to the clipboard the position of a Siberian Trap in the Smith-Morra Gambit. We run the `Create New Exercise` function and paste the FEN into the Position Setup dialog (red below). The system displays the position on the board (green below). When finished, we press `OK` (blue below): 
 
 <img src="https://github.com/user-attachments/assets/11340bdd-930b-466a-8386-b18ba1308e7a" Width=600 />
+
 &nbsp;
 
 Once the Exercise Header is completed, the new exercise is created with the pasted position (red below):
 
-<img src="https://github.com/user-attachments/assets/12bdb9e6-a8d3-4634-9871-2fb6d0c5a6c8" Width=600 />
+<img src="https://github.com/user-attachments/assets/12bdb9e6-a8d3-4634-9871-2fb6d0c5a6c8" Width=900 />
 
 &nbsp;
 
