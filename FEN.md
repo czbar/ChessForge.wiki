@@ -42,9 +42,9 @@ Once the Exercise Header is completed, the new exercise is created with the past
 
 ### Setup Position to Search For Dialog
 
-When you run the `Find Positions` function, the system opens `Setup Position to Search for` dialog. Instead of manually setting up the position by dragging the desired pieces (blue below) onto the chess board, you can paste a FEN string into the FEN box (red below). After pressing the `OK` button, the system uses the position in the search, (blue below), similarly to how it is applied in the `Position Setup` dialog above.
+When you run the `Find Positions` function, the system opens `Setup Position to Search for` dialog. Instead of manually setting up the position by dragging the desired pieces (blue below) onto the chess board, you can paste a FEN string into the FEN box (red below). After pressing the `OK` button, the system uses the position for the search (blue below). , similarly to how it is applied in the `Position Setup` dialog above.
 
-<img src="" Width=400 />
+<img src="https://github.com/user-attachments/assets/825a531f-02f6-4f41-be42-624aadb8c4fe" Width=400 />
 
 &nbsp;
 
