@@ -23,18 +23,18 @@ In some function in Chess Forge you need to set up a position and having FEN han
 
 When you run the `Create New Exercise` function, the system opens `Position Setup` dialog. Instead of manually setting up the position by dragging the desired pieces (blue below) onto the chess board, you can paste a FEN string into the FEN box (red below):
 
-<img src="https://github.com/user-attachments/assets/61ba0c04-d011-42d3-be14-5290c557fae1" Width=1000 />
+<img src="https://github.com/user-attachments/assets/61ba0c04-d011-42d3-be14-5290c557fae1" Width=600 />
 
 &nbsp;
 
 In our example, we copied to the clipboard the position of a Siberian Trap in the Smith-Morra Gambit. We run the `Create New Exercise` function and paste the FEN into the Position Setup dialog (red below). The system displays the position on the board (green below). When finished, we press `OK` (blue below): 
 
-<img src="https://github.com/user-attachments/assets/11340bdd-930b-466a-8386-b18ba1308e7a" Width=1000 />
+<img src="https://github.com/user-attachments/assets/11340bdd-930b-466a-8386-b18ba1308e7a" Width=600 />
 &nbsp;
 
 Once the Exercise Header is completed, the new exercise is created with the pasted position (red below):
 
-<img src="https://github.com/user-attachments/assets/12bdb9e6-a8d3-4634-9871-2fb6d0c5a6c8" Width=1000 />
+<img src="https://github.com/user-attachments/assets/12bdb9e6-a8d3-4634-9871-2fb6d0c5a6c8" Width=600 />
 
 &nbsp;
 
