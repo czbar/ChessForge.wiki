@@ -12,6 +12,10 @@ System inserts the diagram (green below) directly after the designated move (red
 
 &nbsp;
 
+In most cases you want to insert a diagram after the move, however when there are multiple variations at a specific move, inserting a diagram immediately after could be misleading. In such case use `Insert Diagram Before Move` instead.
+
+For example, after 1.e4 we have two variations: 1...c5 2.Nf3 and 1...d5 2.exd5. If a diagram is inserted after 1...c5, the move 1...d5 would be shown next, which can be misleading, since it cannot be played in that diagram position (1...c5 has already been made). Inserting the diagram before the move 1...d5 solves the problem, as it shows the position after 1.e4, and the following move 1...d5, can be played in that diagram position.
+
 ## Flipping Diagrams
 
 If you want to change the orientation of the inserted diagram, use `Flip Diagram` function from the right-click context menu. In our example, the inserted diagram is White-oriented (yellow below). To change this, select `Flip Diagram` from the context menu (green below):
