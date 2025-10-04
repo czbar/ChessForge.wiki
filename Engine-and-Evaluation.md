@@ -4,7 +4,7 @@ The distribution package of Chess Forge by default installs the Stockfish engine
 
 ### Activating the Engine
 
-In the Study, Games and Exercises views, you can turn on the engine analysis by clicking the `Engine` On/Off toggle (red below). 
+In Study, Games and Exercises views, you can turn on the engine analysis by clicking the `Engine` On/Off toggle (red below). 
 
 <img src="https://github.com/user-attachments/assets/bf789560-afba-4514-a108-6956da141e4b" Width=800 />
 
@@ -35,7 +35,7 @@ Note that a double click, instead of a right-click will immediately paste the to
 
 # Evaluation
 
-In the Study, Games or Exercise view (red below), you can use the Evaluation function to populate the `Ev` columns in the corresponding Scoresheet. The function can be applied to a specific position, an entire line, or multiple games, and it can also detect and flag bad moves.
+In Study, Games or Exercise views (red below), you can use the Evaluation function to populate the `Ev` columns in the corresponding Scoresheet. The function can be applied to a specific position, an entire line, or multiple games, and it can also detect and flag bad moves.
 
 ## Running Evaluation
 
