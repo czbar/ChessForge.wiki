@@ -1,4 +1,4 @@
-## Standard _installation_
+## Standard installation
 * Navigate to [the Source Forge site ](https://sourceforge.net/projects/chessforge/). Click the green Download button to download of the installer file `ChessForge.msi`. 
 
 <img src="https://github.com/user-attachments/assets/a1a91709-28f3-42c1-8152-4e10114160bf" Width=300 />
