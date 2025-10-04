@@ -1,4 +1,4 @@
-In Study, Games and Exercise windows, you can turn on the Explorers toggle to connect with Lichess (red below):
+In Study, Games and Exercise views, you can turn on the Explorers toggle to connect with Lichess (red below):
 
 <img src="https://github.com/user-attachments/assets/b9e25725-1725-4c65-b451-796085664577" Width=800 />
 
