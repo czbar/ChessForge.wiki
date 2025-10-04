@@ -2,7 +2,7 @@ By default, the Chess Forge distribution package installs the Stockfish engine. 
 
 **1. Save the engine files on your computer.**
 
-In our example, Leela Engine files are saved in **C:\Leela**
+In our example, Leela Engine files are saved in `C:\Leela`
 
 <img src="https://github.com/user-attachments/assets/9357f69d-eac1-46a5-bd53-8f1e50596d49" Width=500 />
 

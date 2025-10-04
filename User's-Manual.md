@@ -1,5 +1,6 @@
 ## Installation
 * [Download and Installation](Installation)
+
 ## Application
 * [User Interface](Graphical-User-Interface)
 * [Keyboard Navigation and Shortcuts](Keyboards-Navigation-and-Shortcuts)
@@ -7,6 +8,7 @@
 * [Engine Options](Engine-Options-Dialog)
 * [Connecting Chess Forge to Chess Engine](Connecting-Chess-Forge-to-Chess-Engine)
 * [Chessboard Colors](Chessboard-Selection-Dialog)
+
 ## Workbooks
 * [Workbook Structure: Chapters with Intro, Study Tree, Model Games, Exercises, Bookmarks](Workbook-Structure)
 * [Workbook Options](Workbook-Options)
@@ -38,13 +40,16 @@
 * [Sorting Games across Chapters](Sorting-Games-across-Chapters)
 * [Regenerating Chapter Study from Games](Regenerating-Study-from-Games)
 * [Chapter and Workbook Statistics](Statistics)
+
 ## Intro
 * [Creating Chapter Intro](Creating-Chapter-Intro)
 * [Intro Editor](Intro-Editor)
+
 ## Study Tree
 * [Creating Study Tree](Creating-Study-Tree)
 * [Importing Study Tree](Importing-Study-Tree)
 * [Self Indexing View](Self-Indexing-View)
+
 ## Games
 * [Games View](Games-View)
 * [Creating a New Game](Creating-a-New-Game)
@@ -53,6 +58,7 @@
 * [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Finding Games](Finding-Games)
 * [Deleting Games](Deleting-Games)
+
 ## Exercises
 * [Exercises View](Exercises-View)
 * [Creating a New Exercise](Creating-a-New-Exercise)
@@ -63,11 +69,13 @@
 * [Solving an Exercise](Solving-an-Exercise)
 * [Importing Exercises](Importing-Exercises)
 * [Deleting Exercises](Deleting-Exercises)
+
 ## Bookmarks
 * [Creating Bookmarks](Creating-Bookmarks)
 * [Deleting Bookmarks](Deleting-Bookmarks)
 * [Filtering Bookmarks](Filtering-Bookmarks)
 * [Working with Bookmarks](Working-with-Bookmarks)
+
 ## Training
 * [Starting Training](Starting-Training)
 * [Playing in Training Mode](Playing-in-Training-Mode)
