@@ -49,7 +49,7 @@
 
 `Ctrl` + `S` - saves the current Workbook
 
-`Ctrl` + `T` - creates a thumbnail for the current chapter, game or exercise. For more details see [Chapter Thumbnail](Assigning-Chapter-Thumbnail-and-Auto-Assigning-Game-Thumbnails-across-Chapters), [Game Thumbnail](Game-Thumbnail), [Exercise Thumbnail](Exercise-Thumbnail)
+`Ctrl` + `T` - creates a thumbnail for the current chapter, game or exercise. For more details see [Thumbnails](Thumbnails)
 
 `Ctrl` + `U` - in Chapters view, moves the chapter, game or exercise up the list
 
