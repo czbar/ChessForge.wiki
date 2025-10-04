@@ -4,10 +4,10 @@
 `←` - in the Study, Games and Exercises views, activates the previous move
 
 `↑` - in the Study, Games and Exercises views, when the cursor is on the move where a variation splits, activates the previous branch variation;
-      in `Chapters` View activates the previous chapter, game or exercise
+      in Chapters View activates the previous chapter, game or exercise
 
 `↓` - in the Study, Games and Exercises views, when the cursor is on the move where a variation splits, activates the next branch variation;
-      in `Chapters` View activates the next chapter, game or exercise
+      in Chapters View activates the next chapter, game or exercise
 
 `Home` - in the Study, Games and Exercises views, activates the starting position
                
