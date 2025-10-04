@@ -10,24 +10,24 @@ This dialog allows you to set application-wide configuration parameters.
 
 ## Language / Notation
 
-**Language list** (green above) - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
+**Language list** - allows you to select one of the supported languages. The application must be restarted for the change to take effect.
 
-**Use Figurines** (green above) - the program will use Unicode symbols for the pieces rather than letters: ♔♕♖♗♘♚♛♜♝♞
+**Use Figurines** - the program will use Unicode symbols for the pieces rather than letters: ♔♕♖♗♘♚♛♜♝♞
 
 ## Engine Options Button
 
-See [Engine Options](Engine-Options-Dialog) (yellow above)
+See [Engine Options](Engine-Options-Dialog)
 
 ## Interface
 
-**Large Menu Font** (blue above) - if checked, a larger font size will be used in the main menu bar and in the context menus.
+**Large Menu Font** - if checked, a larger font size will be used in the main menu bar and in the context menus.
 
-**Wide Scrollbar** (blue above) - if checked, a wider scrollbar will be used in the main view.
+**Wide Scrollbar** - if checked, a wider scrollbar will be used in the main view.
 
 <img src="https://github.com/user-attachments/assets/6adc125c-c098-4970-a3d7-bc79f5c56842" Width=350 />
 &nbsp;
 
-## Views (red above)
+## Views
 
 **Show Moves at Fork** - determines whether to display a helper table (also known as `Edytrix`) with options when multiple branches exist in the variation tree. The table is typically shown when there are three or more branches, but it can also appear with two branches that contain multiple sub-branches:
 
