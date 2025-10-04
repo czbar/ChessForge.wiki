@@ -1,14 +1,14 @@
 ### Adding Moves
 
-To add a move to the Study Tree, find the move that reaches the required position on the main board and play the move. The system adds it to the Study Tree, and if another move already exists at that point, the new move becomes an alternative variation.
+To add a move to the Study Tree, find the move that reaches the required position on the main board and play it. The system adds the move to the Study, and if another move already exists at that point, the new move becomes an alternative variation.
 
-In our example, after 3.c3 we have branches for: 3...Nf6, 3...d3 and 3...d5 (blue below). We want to add alternative variation 3...d6. Select 3.c3 (red below) and then play 3...d6 on the main board (green arrow below).
+In our example, after 3.c3 we have branches for: 3...Nf6, 3...d3 and 3...d5 (blue below). We want to add an alternative variation 3...d6. Select 3.c3 (red below) and then play 3...d6 on the main board (green arrow below).
 
 <img src="https://github.com/user-attachments/assets/339c0b07-2bfc-4a40-9e2a-592dcdb70872" Width=1000 />
 
 &nbsp;
 
-The system adds an alternative branch for 3...d6 (green below). Note that if there are alternatives, Chess Forge displays them in a table called Edytrix (purple above). In our example, the new alternative move is automatically visible in Edytrix (purple below):
+The system adds an alternative branch for 3...d6 (green below). When there are multiple branches, Chess Forge displays them in a table called Edytrix (purple above). In our example, the new alternative move is automatically visible in Edytrix (purple below):
 
 <img src="https://github.com/user-attachments/assets/ef691c07-e01b-40a2-9fb7-65a59a0432c0" Width=550 />
 
@@ -16,7 +16,7 @@ The system adds an alternative branch for 3...d6 (green below). Note that if the
 
 ### Deleting Moves
 
-To delete a move, select it and use the right-click menu `Delete the Selected Move and All Moves that Follow`.
+To delete a move, select it and use the right-click context menu `Delete the Selected Move and All Moves that Follow`.
 
 In our example, after 11.Be3 there is a main line of 11... Bd7 (dark green below) and alternative lines 11... Qa5 and 11... b5 (light green below). We want to delete the alternative line 11... b5. Right-click on 11...b5 to open the context menu and choose `Delete the Selected Move and All Moves that Follow` (red below):
 
@@ -31,16 +31,16 @@ The system deletes the selected move and all moves following it. In our example,
 ### Duplicate Move as Variation
 
 While variation branches are usually created for different moves, there may be situations where you want to create a subvariation for an already existing move, for example:
-* when a game ended on a specific move because one side resigned, and you want to add the winning moves that were never played,
+* when a game ended on a specific move because one side resigned, and you want to add the winning moves that were never played.
 * when you use the `Select Engine Lines to Paste` function and the move already exists in your lines but the following moves differ, so you want to paste the engine line as an alternative variation with a note that it comes from the engine.
 
-To use this functionality, open the relevant view, locate the move from which you want to duplicate variation, and use the right-click context menu to select `Duplicate Move as Variation`. In our example, the game ended with a draw after 42nd move. Select that move (red below) and, from the context menu, choose `Duplicate Move as Variation` (green below):
+To use this functionality, open the relevant view, locate the move from which you want to duplicate the variation, and use the right-click context menu to select `Duplicate Move as Variation`. In our example, the game ended with a draw after the 42nd move. Select that move (red below) and, from the context menu, choose `Duplicate Move as Variation` (green below):
 
 <img src="https://github.com/user-attachments/assets/9bb84511-699a-49fa-bfd7-65397215004d" Width=500 />
 
 &nbsp;
 
-The system creates an alternative variation (dark green below) starting with the already exists in the game's main line (light green below):
+The system creates an alternative variation (dark green below) starting with the move that already exists in the game's main line (light green below):
 
 <img src="https://github.com/user-attachments/assets/8ec6d658-355e-4661-a528-7283f20e5046" Width=500 />
 
@@ -138,6 +138,3 @@ The system creates a new Chapter (dark green below) with the _1.b4_ line moved t
 <img src="https://github.com/user-attachments/assets/29d88093-7058-465f-935d-d761124997e7" Width=400 />
 
 &nbsp;
-
-
-
