@@ -66,7 +66,7 @@ From the Identical Positions list, you can copy or move selected games or exerci
 
 ## Partial Match Positions
 
-This function can be accessed either from the Edit menu by selecting Find Positions (red below), or from the Study, Games, or Exercises view (dark green below) by selecting the desired position (blue below) and choosing Find Positions from the right-click context menu (light green below):”
+This function can be accessed either from the Edit menu by selecting Find Positions (red below), or from the Study, Games, and Exercises view (dark green below) by selecting the desired position (blue below) and choosing Find Positions from the right-click context menu (light green below):”
 
 <img src="https://github.com/user-attachments/assets/ed2a05cf-c8cb-4215-aa8d-71994b8b8491" Width=1000 />
 
@@ -75,7 +75,7 @@ This function can be accessed either from the Edit menu by selecting Find Positi
 In the dialog, set up the required position using the available parameters and press the `Search` button (yellow below). If the function was run from a specific position in the Study, Game, or Exercise, that position will already be displayed. You can adjust it as needed using the following tools:
 * Chess pieces outside the board - drag them onto the board to place them on the required (red below)
 * Chess pieces on the board - drag them off if they should not occupy their current square (red below)
-* Empty circle - drag it onto a square to indicate that that that square must be empty (purple below)
+* Empty circle - drag it onto a square to indicate that that square must be empty (purple below)
 * `Starting Position` button - sets the board to the beginning chess position (dark green below) which maybe useful if the board position differs significantly from the position you want to search for
 * `Clear Board` button - sets the board as empty (light green below) which maybe useful if the board position differs significantly from the position you want to search for
 * `Partial Match` tickbox - when unticked, the system searches for identical position. When ticked, it searches for any position containing the specified pieces on the specified square while allowing any pieces on other squares (blue below)
