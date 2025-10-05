@@ -26,7 +26,7 @@ New chapter was imported (green below) with the study (blue below) and 5 games (
 
 &nbsp;
 
-Click on the `Study` tree (blue above) to open Study window (blue below):
+Click on the `Study` tree (blue above) to open the `Study` view (blue below):
 
 <img src="https://github.com/user-attachments/assets/afcfa9c3-6db6-40bd-89ac-0c754e385343" Width=600 />
 
