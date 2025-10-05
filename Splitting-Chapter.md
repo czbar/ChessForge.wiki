@@ -1,4 +1,4 @@
-Use the `Split Chapter` function in `Chapter` menu to divide the current chapter into new chapters using specific criteria (red below):
+Use the `Split Chapter` function in the `Chapter` menu to divide the current chapter into new chapters using specific criteria (red below):
 
 <img src="https://github.com/user-attachments/assets/ff04aa11-7e4b-494a-bfda-416b3f4e8ef7" Width=300 />
 
@@ -6,7 +6,7 @@ Use the `Split Chapter` function in `Chapter` menu to divide the current chapter
 
 Populate the required options under `Split by` and `Granularity`. Note that these two parameters are related, and the available `Granularity` options change depending on the selection under `Split by`.
 
-### ECO
+## ECO
 
 Splits the chapter using the Encyclopedia of Chess Openings code (dark green below). The `Granularity` section (light green below) allows you to choose how detailed the split will be:
 
@@ -34,7 +34,7 @@ Press OK (blue above). System created 9 new chapters (dark green below), placing
 
 &nbsp;
 
-### Date
+## Date
 
 Splits the chapter using the date the game was played on (dark blue below). In the `Granularity` section (light blue below), you can choose whether newly created chapters will contain games from the same year, month or day:
 
@@ -42,7 +42,7 @@ Splits the chapter using the date the game was played on (dark blue below). In t
 
 &nbsp;
 
-### Round
+## Round
 
 Divides the chapter into chapters containing games and exercises from the same round.
 
