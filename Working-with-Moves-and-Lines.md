@@ -1,4 +1,4 @@
-### Adding Moves
+## Adding Moves
 
 To add a move to the Study Tree, find the move that reaches the required position on the main board and play it. The system adds the move to the Study, and if another move already exists at that point, the new move becomes an alternative variation.
 
@@ -14,7 +14,7 @@ The system adds an alternative branch for 3...d6 (green below). When there are m
 
 &nbsp;
 
-### Deleting Moves
+## Deleting Moves
 
 To delete a move, select it and use the right-click context menu `Delete the Selected Move and All Moves that Follow`.
 
@@ -28,7 +28,7 @@ The system deletes the selected move and all moves following it. In our example,
 
 <img src="https://github.com/user-attachments/assets/daf83fd5-7654-41d8-a9e9-01bf5ad4e8b6" Width=500 />
 
-### Duplicate Move as Variation
+## Duplicate Move as Variation
 
 While variation branches are usually created for different moves, there may be situations where you want to create a subvariation for an already existing move, for example:
 * when a game ended on a specific move because one side resigned, and you want to add the winning moves that were never played.
@@ -50,7 +50,7 @@ You can now continue the duplicated variation (green below) to reach a clearly d
 
 <img src="https://github.com/user-attachments/assets/f276963f-d0a1-4509-a9e9-0e16e9decd8a" Width=500 />
 
-### Insert Null Move
+## Insert Null Move
 
 In some cases, regardless of what move the opposing side plays, your plan remains the same. Instead of creating multiple variations for each possible opponent move, you can insert a null move and then continue with your specific plan.
 
@@ -70,7 +70,7 @@ We now illustrate that White can simply repeat two moves, and regardless of Blac
 
 <img src="https://github.com/user-attachments/assets/46920ddd-147b-4de5-a417-556717e5bdb1" Width=500 />
 
-### Promoting Line
+## Promoting Line
 
 If you want to make a specific alternative move the main line, select that move, and use the right-click menu to choose the `Promote Line` option. 
 
@@ -86,7 +86,7 @@ The system converts the sub-variation 2...d5 to the main line (red below) and de
 
 &nbsp;
 
-### Reordering Lines
+## Reordering Lines
 
 If you want to rearrange multiple lines (e.g. move the 5th alternative to the 3rd position and the 2nd alternative to the 4th, etc.), navigate to the move where the lines branch out and use the `Reorder Lines` function.
 
@@ -116,7 +116,7 @@ The system rearranges the lines in the requested order (green below):
 
 &nbsp;
 
-### Moving Line to another Chapter
+## Moving Line to another Chapter
 
 If you want to move a specific line into a new Chapter, navigate to the relevant move and use the `Create New Chapter from Line` function.
 
