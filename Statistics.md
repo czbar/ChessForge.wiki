@@ -1,4 +1,4 @@
-You can run Statistics for a Workbook or for a specific Chapter from the `Chapters` view (green below) by opening the right-click context menu and selecting `Workbook Stats`or `Chapter Stats` (red below):
+You can run Statistics for a Workbook or for a specific Chapter from the `Chapters` view (green below) using the right-click context menu and selecting `Workbook Stats`or `Chapter Stats` (red below):
 
 <img src="https://github.com/user-attachments/assets/ae667fa7-581f-4cbc-9405-f2e9e6154c30" Width=400 />
 
