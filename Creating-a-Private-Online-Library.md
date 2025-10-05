@@ -1,6 +1,6 @@
 To create a Private Library follow the steps below:
 
-## 1. Find or create an Http/Https location
+**1. Find or create an Http/Https location**
 
 To create a **Private Chess Forge Library**, you need access to a Web server where you can deploy files that can be accessed using the `http/https` protocol. If you already have a web site hosted somewhere, you can create a library there.
 
@@ -10,7 +10,7 @@ However, if you are not hosting any web sites yet, there are some options to do 
 
 _Unfortunately, shared locations on OneDrive or Google Drive will not work, as they do not offer access to the stored files by concatenating the shared location with the file name._
 
-## 2. Create the content listing
+**2. Create the content listing**
 
 The repository location needs to contain a plain text file named `LibraryContent.txt`. The file lists the content of the library, which is built of 3 tiers:
   1. `Bookcases` - each Bookcase contains one or more shelves.
@@ -55,11 +55,11 @@ Note that:
 * The `File` entry points to the relative location of the PGN workbook at the library's address. Chess Forge will concatenate the library's Http/Https address with the value in the `File` entry to locate the workbook.
 * All the indents are optional, and they are only used to improve human readability of the content. Chess Forge ignores them.
 
-## 3. Upload Workbooks
+**3. Upload Workbooks**
 
 Place your PGN workbooks in the repository of your private library, ensuring that the `File` values specified in each workbook's entry in the LibraryContent.txt file match the actual location of the workbook. 
 
-## 4. Set up a repository as a Chess Forge Private Library:
+**4. Set up a repository as a Chess Forge Private Library:**
 
 Use the `Online Library - Private` option from the `File` menu or the `Online Libraries` option from the `View` menu (red below):
 
