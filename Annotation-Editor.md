@@ -40,9 +40,7 @@ You can also use a Annotation shortcuts by highlighting a move (red below) and c
 
 ### References
 
-#### Inserting References
-
-**Games and Exercise References**
+#### Games and Exercise References
 
 You can insert a reference to a Game/Exercise in the `Study Tree`, `Games` and `Exercises` views. click anywhere in the `Game and Exercise References` section (green below).
 
@@ -68,7 +66,7 @@ References to both games have been inserted in the Study (red below). You can cl
 
 &nbsp;
 
-**Chapter References**
+#### Chapter References
 
 This can be useful when ideas relevant to your position in one chapter are already described in a different chapter. In such a case, in the `Annotations` dialog box for your position, click anywhere in the Chapter References section (blue below):
 
