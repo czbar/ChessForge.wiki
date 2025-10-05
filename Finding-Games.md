@@ -5,11 +5,11 @@ To find games meeting specific criteria, use the `Find Games` function (green be
 &nbsp;
 
 Specify the required criteria:
-* `Players` - use `White` or `Black` boxes (red below) to nominate player's names that played a specific side. If you are interested in player's game regardless of the side use `Ignore Colors` tick box (orange below). In our example we search for all games where Fischer played White (red below)
+* `Players` - use `White` or `Black` boxes (red below) to nominate players' names that played a specific side. If you are interested in player's game regardless of the side use `Ignore Colors` tick box (orange below). In our example we search for all games where Fischer played White (red below)
 * `Moves` - use `min` and `max` boxes to look for games that lasted for the specific moves range. In our example, we will search for games that lasted 20 moves or less (green below)
-* `Eco` - use `from` and `to` boxes to look for games with specific openings. In our example, we will search for games with opening that have ECO code starting from "B" (yellow below).
-* `Result` - specify if you want to see games ended in White's win, Black's win, draw and others. In our example we will search only for Fischer's wins (blue below)
-* `Years` - use `from` and `to` boxes to look for games played within specified year range. In our example, we will search for games played in 1964 or later (dark purple below). If some games have no year assigned you can use `Include unspecified` box to decide if such games are always included
+* `Eco` - use `from` and `to` boxes to look for games with specific openings. In our example, we will search for games with openings that have ECO codes starting from "B" (yellow below).
+* `Result` - specify if you want to see games that ended in White's win, Black's win, draw or others. In our example we will search only for Fischer's wins (blue below)
+* `Years` - use `from` and `to` boxes to look for games played within specified year range. In our example, we will search for games played in 1964 or later (dark purple below). If some games have no year assigned, you can use the `Include unspecified` box to decide if such games are always included
 
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/49689378-3651-4933-8c96-95fc40136a0d" Width=900 />
