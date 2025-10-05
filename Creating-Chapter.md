@@ -8,7 +8,7 @@ In the `Chapters` view (red below), open the right-click context menu and select
 
 &nbsp;
 
-The system creates new chapter (green below):
+The system creates q new chapter (green below):
 
 <img src="https://github.com/user-attachments/assets/645e8262-42d4-4033-baf0-bcde7ae3d700" Width=250 />
 
@@ -28,7 +28,7 @@ The system opens a dialog box and suggests a name for the new chapter, which the
 
 &nbsp;
 
-Once you press the OK button (purple above), the new `Chapter` is created (red below), the line is moved to its `Study` (green below), and deleted from the original chapter as per the option we selected in our example (blue below):
+Once you press the `OK` button (purple above), the new `Chapter` is created (red below), the line is moved to its `Study` (green below), and deleted from the original chapter as per the option we selected in our example (blue below):
 
 <img src="https://github.com/user-attachments/assets/5c5bf09f-287a-450a-8377-4a15cf8088a4" Width=300 />
    <img src="https://github.com/user-attachments/assets/8a05b971-563f-4569-bd1d-e1f076fac98d" Width=275 />
@@ -46,7 +46,7 @@ The `Select Target Chapter` dialog is used in multiple functions, for example `C
 
 ### Save Downloaded Games Dialog
 
-When you download games from an external source to Chess Forge, the dialog box provides you two options for creating new chapter (red below): one creates a single new chapter and downloads all the games there, while the other creates two new chapters, saving all games played by the selected player as White in one chapter and all games played as Black in the other.
+When you download games from an external source to Chess Forge, the dialog box provides you two options for creating a new chapter (red below): one creates a single new chapter and downloads all the games there, while the other creates two new chapters, saving all games played by the selected player as White in one chapter and all games played as Black in the other.
 
 <img src="https://github.com/user-attachments/assets/868888fe-338c-4682-8870-fb9e0011d2c5" Width=350 />
 
