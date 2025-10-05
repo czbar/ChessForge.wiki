@@ -10,21 +10,19 @@ Adjust various settings to optimize your learning experience:
 
 &nbsp;
 
-## Workbook Title
+**Workbook Title**
 
 Specify a title for your workbook. It will help you easily identify and categorize your workbooks, making it simpler to manage multiple studies.
 
-## Training Side
+**Training Side**
 
 Default orientation of the chessboard. The color declared as the Training Side, White or Black, will be shown at the bottom of the chessboard in all views unless different orientation is selected below
 
-## Initial Board Orientation
+**Initial Board Orientation**
 
-**Study** - sets the default orientation of the chessboard for studies. The available options are White and Black.
-
-**Games** - sets the default orientation of the chessboard for games. The available options are White and Black.
-
-**Exercise** - sets the default orientation of the chessboard for exercises. The available options are White, Black, and Side to Move. The last option ensures that the side to move at the beginning of the exercise is displayed at the bottom.
+* **Study** - sets the default orientation of the chessboard for studies. The available options are White and Black.
+* **Games** - sets the default orientation of the chessboard for games. The available options are White and Black.
+* **Exercise** - sets the default orientation of the chessboard for exercises. The available options are White, Black, and Side to Move. The last option ensures that the side to move at the beginning of the exercise is displayed at the bottom.
 
 &nbsp;
 
