@@ -59,7 +59,7 @@ The system moves the selected games and exercises from Chapter 6 (green arrow be
 
 ## Move Games and Exercises from Identical Positions
 
-Identify a relevant position (green below) and run `Find Identical Positions` function from `Edit` menu (red below)
+Identify a relevant position (green below) and run `Find Identical Positions` function from the `Edit` menu (red below)
 
 <img src="https://github.com/user-attachments/assets/69eb1995-825e-4bfe-9dc7-c283aaf4806d" Width=900 />
 
