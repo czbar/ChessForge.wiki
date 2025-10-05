@@ -1,6 +1,6 @@
 ## Deleting a single game
 
-In the Game view, use the right-click context menu, select `Game` and then choose `Delete This Game` (red below):
+In the `Game` view, use the right-click context menu, select `Game`, and then choose `Delete This Game` (red below):
 
 <img src="https://github.com/user-attachments/assets/f27d9c87-a8f8-43a8-b2a9-0a55458010ef" Width=1000 />
 
