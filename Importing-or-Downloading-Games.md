@@ -1,12 +1,12 @@
 You can add games to Chess Forge from external sources by:
 * importing games from an external PGN file
 * downloading games from the Lichess Top Master Games list
-* downloading games of a player from Lichess or Chess.com:
+* downloading games of a specific player from Lichess or Chess.com
 
 
 ## Importing Games from an External PGN File
 
-Go to `Chapters` list (dark green below), select the `Games` line of the relevant chapter (red below), and from the right-click context menu choose `Import Games from PGN` (dark blue below). Alternatively, open the `Games` view (light green below), right-click anywhere in the view (orange below), and select `Game > Import Games from PGN` (light blue below):
+Go to `Chapters` list (dark green below), select the `Games` line of the relevant chapter (red below), and from the right-click context menu, choose `Import Games from PGN` (dark blue below). Alternatively, open the `Games` view (light green below), right-click anywhere in the view (orange below), and select `Game > Import Games from PGN` (light blue below):
 
 <img src="https://github.com/user-attachments/assets/2ea77280-4d09-4b3b-b5c6-8070ac66e9ee" Width=325 />
    <img src="https://github.com/user-attachments/assets/16de28c9-9b9d-41ac-8e8d-e9cc794a9795" Width=475 />
@@ -73,7 +73,7 @@ Specify the filter options and click the `Download` button (purple below):
 * **Site** - drop-down list to select the platform: _lichess.org_ or _chess.com_ (green above)
 * **User** - the user name of the player on the selected platform (red above)
 * **Max Games** - the maximum number of games Chess Forge will return, maybe fewer if fewer games meet the criteria (blue above)
-* **Most Recent Games** - if checked, the system downloads the most recent games (yellow above), regardless on the dates they were played
+* **Most Recent Games** - if checked, the system downloads the most recent games (yellow above), regardless of the dates they were played
 * **Date Range** - editable only if `Most Recent Games` is not checked; specifies the date range of the games to download (dark purple above)
 * **Dates in UTC** - if checked, the `Start Date` and `End Date` are treated as Coordinated Universal Time (UTC) dates rather than your local time (light purple above)
 
