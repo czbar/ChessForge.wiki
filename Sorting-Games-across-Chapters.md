@@ -9,18 +9,14 @@ In our example, _Chapter 1_ contains 10 games (blue below) and _Chapter 2_ conta
 In the `Sort Games` dialog, populate the required options:
 
 <img src="https://github.com/user-attachments/assets/2b1151ec-266f-43e4-a231-7d3d5159f94d" Width=350 />
+   <img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=125 />
+   <img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=125 />
 
 &nbsp;
 
 **Sort By**
 
-Determines the criteria used to sort the games (light green below). In our case we select ECO (dark green above):
-
-<img src="https://github.com/user-attachments/assets/412f40ae-5669-4db0-a5b0-9d0fa41fa1e8" Width=125 />
-
-&nbsp;
-
-Note that the `Round` option can be used either as a simple number or as a decimal to represent multiple details. For example:
+Determines the criteria used to sort the games (light green above). In our case we select ECO (dark green above). Note that the `Round` option can be used either as a simple number or as a decimal to represent multiple details. For example:
 * Round 1, 2, … 6 – to indicate a specific round in a tournament with several rounds
 * Round 3.7 – to indicate a specific round and the board on which the game in that round was played (Round 3, Board 7)
 * Round 5.2 – to indicate a specific chapter and the game within that chapter (Chapter 5, Game 2)
@@ -29,9 +25,7 @@ Note that the `Round` option can be used either as a simple number or as a decim
 
 **Direction**
 
-Determines whether the sorting is in ascending or descending order (light blue below). In our case we select Ascending (dark blue above).
-
-<img src="https://github.com/user-attachments/assets/d9988fb5-b9d3-497a-93dc-69bc685161f9" Width=125 />
+Determines whether the sorting is in ascending or descending order (light blue above). In our case we select Ascending (dark blue above).
 
 &nbsp;
 
@@ -44,4 +38,3 @@ By default, games are sorted in the current chapter but selecting this option wi
 Once you confirm by pressing the `OK` button (red above), the system sorts all games in _Chapter 1_ by ECO codes (red below):
 
 <img src="https://github.com/user-attachments/assets/d638a4fb-3e1d-46ac-bf0a-1a25ffbc7831" Width=600 />
-
