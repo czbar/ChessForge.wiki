@@ -31,7 +31,7 @@ To expand a collapsed indexed variation, simply click on an index tag (red below
 
 &nbsp;
 
-You can use right click menu to expand or collapse indexed variation by hovering over any index number, in our example A2 (red below) and selecting the desired option:
+You can use the right-click context menu to expand or collapse an indexed variation by hovering over any index number, in our example A2 (red below) and selecting the desired option:
 
 <img src="https://github.com/user-attachments/assets/eea657ed-25e7-4387-a73d-9e4bd1d6808c" Width=550 />
 
