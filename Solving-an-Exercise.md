@@ -4,7 +4,7 @@ Select your preferred mode by clicking one of the `Select Solving Mode` buttons 
 
 <img src="https://github.com/user-attachments/assets/b926b93e-1902-4aba-8429-104ce6867cb0" Width=900 />
 
-## Guess the Next Move mode
+## Guess the next move mode
 
 Select this mode to play as the side on the move (blue above). Follow the system instructions (red below) and make your guesses directly on the main board. You can exit the exercise at any time by clicking the Exit button (blue below).
 
