@@ -6,7 +6,7 @@ The `Game Header` editor allows you to enter basic information about a game. You
 
 &nbsp;
 
-* **for an existing game** - double-click the game header area (red below) in the `Games` view (green below):
+* **for an existing game** - double-click the game header area (red below) within the `Games` view (green below):
 
 <img src="https://github.com/user-attachments/assets/529c7cab-66c5-4feb-8587-476d8f4c0b6f" Width=1000 />
 
