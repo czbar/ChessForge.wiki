@@ -1,3 +1,5 @@
+# Screen Components
+
 The main elements of Chess Forge's application window are shown in the picture below:
 
 <img src="https://github.com/user-attachments/assets/150151e1-a0d8-4ef8-a3b6-5156275360ba" Width=1500 />
