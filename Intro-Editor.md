@@ -16,14 +16,14 @@ Start typing on your keyboard and the text will appear in the chapter `Intro` (g
 
 ### Inserting a diagram
 
-Place a cursor where you want the diagram to be inserted (green below) and using right-click context menu run `Insert Diagram` function (red below):
+Place the cursor where you want the diagram to be inserted (green below), and using the right-click context menu, run the `Insert Diagram` function (red below):
 
 <img src="https://github.com/user-attachments/assets/1e379780-edc5-4c59-bdfd-f5f687448622" Width=900 />
 
 &nbsp;
 
 In the `Position Setup` dialog box:
-* select a piece and drag it to the square it is to be placed on (red below). If the required position is in the opening stage, it maybe faster to use the `Starting Position `button (blue below) and play the few moves to get the desired position. Note that the dialog box is similar to the one used in exercise creation, however there is no option to specify possible castling or en passant. This would be redundant here as no check on the legality of the move is being done.
+* select a piece and drag it to the square it is to be placed on (red below). If the required position is in the opening stage, it may be faster to use the `Starting Position` button (blue below) and play the few moves to get the desired position. Note that the dialog box is similar to the one used in exercise creation, however there is no option to specify possible castling or en passant. This would be redundant here as no check on the legality of the move is being done.
 * use the toggle button to select which side is to move (green below)
 * press OK (purple below)
 
@@ -59,7 +59,7 @@ System deletes the move number (red below):
 
 ### Using figurines
 
-Chess figurines can be use in the `Intro` chapter text or in the `Edit Move` dialog with the following shortcuts:
+Chess figurines can be used in the `Intro` chapter text or in the `Edit Move` dialog with the following shortcuts:
 
 * `Left Alt` + `K` for the White King
 * `Left Alt` + `Q` for the White Queen
