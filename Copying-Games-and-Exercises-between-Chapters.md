@@ -22,7 +22,7 @@ In the `Select Target Chapter` dialog, select the destination chapter (blue belo
 
 &nbsp;
 
-The system copies the selected games and exercise from Chapter 6 (green below) into Chapter 5 (green arrows below). 
+The system copies the selected games and exercises from Chapter 6 (green below) into Chapter 5 (green arrows below). 
 
 <img src="https://github.com/user-attachments/assets/612ffee9-9756-4922-806e-a741bc5a4032" Width=600 />
 
@@ -30,7 +30,7 @@ The system copies the selected games and exercise from Chapter 6 (green below) i
 
 ## Copy Games and Exercises from Identical Positions
 
-Identify a relevant position (green below) and run `Find Identical Positions` function from `Edit` menu (red below)
+Identify a relevant position (green below) and run `Find Identical Positions` function from the `Edit` menu (red below)
 
 <img src="https://github.com/user-attachments/assets/69eb1995-825e-4bfe-9dc7-c283aaf4806d" Width=900 />
 
