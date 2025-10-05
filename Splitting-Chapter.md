@@ -1,10 +1,10 @@
-Use the `Split Chapter` function to divide the current chapter into new chapters using specific criteria (red below):
+Use the `Split Chapter` function in `Chapter` menu to divide the current chapter into new chapters using specific criteria (red below):
 
 <img src="https://github.com/user-attachments/assets/ff04aa11-7e4b-494a-bfda-416b3f4e8ef7" Width=300 />
 
 &nbsp;
 
-Populate the required options under `Split by` and `Granularity`. Note that these two parameters are related, and the available `Granularity` options change depending on the selection under `Split by`
+Populate the required options under `Split by` and `Granularity`. Note that these two parameters are related, and the available `Granularity` options change depending on the selection under `Split by`.
 
 ### ECO
 
