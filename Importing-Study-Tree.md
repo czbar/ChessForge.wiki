@@ -12,7 +12,7 @@ In the dialog box, select the PGN file you want to import (green below) and open
 
 Depending on what type of PGN file is selected, the system opens one of the following dialogs:
 
-### Chapters dialog
+## Chapters dialog
 
 Opens if the selected file is a Chess Forge Workbook. All chapters in the file are listed, and you can select the ones to import into your workbook using the checkboxes on the left side of the window (red below). In our example, we select the chapter _King's Gambit Declined_ (green below):
 
@@ -30,7 +30,7 @@ Click on the `Study` tree (blue above) to open the `Study` view (blue below):
 
 <img src="https://github.com/user-attachments/assets/afcfa9c3-6db6-40bd-89ac-0c754e385343" Width=600 />
 
-### Import from PGN dialog
+## Import from PGN dialog
 
 Opens if the selected file is not a Chess Forge Workbook. All Games and Exercises found in the file are listed and you can select those you want to import into your workbook using tick boxes on the left hand side of the window (red below):
 
