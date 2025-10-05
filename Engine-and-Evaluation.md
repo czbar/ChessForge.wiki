@@ -1,4 +1,4 @@
-# Engine
+## Engine
 
 The distribution package of Chess Forge by default installs the Stockfish engine. If desired, the user can [connect Chess Forge to another engine](Connecting-Chess-Forge-to-Chess-Engine).
 
@@ -33,13 +33,13 @@ The lines will be pasted (added as variation) to the view (green below). Each li
 
 Note that a double click, instead of a right-click will immediately paste the top engine line, skipping the line selection dialog.
 
-# Evaluation
+## Evaluation
 
 In Study, Games or Exercise views (red below), you can use the Evaluation function to populate the `Ev` columns in the corresponding Scoresheet. The function can be applied to a specific position, an entire line, or multiple games, and it can also detect and flag bad moves.
 
-## Running Evaluation
+### Running Evaluation
 
-### Evaluate Position
+#### Evaluate Position
 
 This function evaluates the current position. Select the desired position (red below), open the right-click context menu to choose `Evaluate Position` (green below):
 
@@ -51,7 +51,7 @@ The system populates the `Ev` column in the Scoresheet for the current move (gre
 
 <img src="https://github.com/user-attachments/assets/8be51ffe-b40f-4884-8206-d74367ac0cbd" Width=200 />
 
-### Evaluate Line
+#### Evaluate Line
 
 This function evaluates the entire line starting from the current position. Select the desired position (red below), open the right-click context menu to choose `Evaluate Line` (blue below):
 
@@ -65,7 +65,7 @@ The system populates the `Ev` column for all moves starting from the current one
 
 &nbsp;
 
-### Evaluate Games
+#### Evaluate Games
 
 This function evaluates the main line of the selected games. To run it, open the `Chapter` menu (red below) and select the `Evaluate Games` function (green below):
 
@@ -90,7 +90,7 @@ The Scoresheet before the function was run (blue below) and after (green below) 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/ae9348ec-9696-4a78-ac3f-462595679ded" Width=900 />
 
 
-### Bad Move Detection
+#### Bad Move Detection
 
 In Game view only, if any evaluated move in the main line significantly worsens the position for the side to move, the system will flag it as a mistake `?` or blunder using `??` (red below), and indicate the best move in that position (green below):
 
@@ -117,13 +117,13 @@ Populate the relevant options:
 
 * No Detection Beyond - the threshold of the evaluation level, beyond which mistakes are not flagged even if the `Evaluation Drop` is exceeded. For example, if the `Evaluation Drop` is set to 100 and the detection threshold to 250, a Black move that changes the position from -3.5 to -2.51 will not be marked as a mistake. This is because the evaluation dropped by 101 (beyond the `Evaluation Drop` of 100), but the position is still clearly better for Black since -2.51 is beyond the detection threshold of 250.
 
-### Do Not Update Position Evaluation
+#### Do Not Update Position Evaluation
 
 In some cases, you may want to run the engine (red below) without updating the `Ev` columns. For example, a game may already have `Ev` columns populated after detailed, time-consuming analysis (blue below). You may still want to run the engine to see its suggested moves, some of which may not be included in the game lines. In such cases, use the right-click context menu to enable `Do Not Update Position Evaluation` (green below), and only then start the engine:
 
 <img src="https://github.com/user-attachments/assets/3f53e9cf-87b7-40ff-9895-6c6369d8181d" Width=800 />   
 
-## Deleting Evaluation
+### Deleting Evaluation
 
 To delete evaluations run `Clean Lines and Annotations` function (red below):
 
