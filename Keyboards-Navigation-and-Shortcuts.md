@@ -57,7 +57,7 @@
 
 `Ctrl` + `X` - in Study, Games and Exercises views cuts the highlighted moves to the clipboard
 
-***
+## Intro Shortcuts
 
 There are also 10 keyboards shortcuts that work only in the `Intro` section for inserting chess figurines. For more details see [Using Figurines section](Intro-Editor#Using-Figurines):
 
@@ -72,7 +72,7 @@ There are also 10 keyboards shortcuts that work only in the `Intro` section for 
 * `Shift` + `Left Alt` + `B` for the Black Bishop
 * `Shift` + `Left Alt` + `N` for the Black Knight
 
-***
+## Color Shortcuts
 
 There are also 6 keyboard shortcuts that can be used to nominate the specific color while drawing circles and arrows on the board with a mouse drag. For more details see [Drawing arrows and circles on the chessboard](Drawing-Arrows-and-Circles):
 * `LEFT SHIFT` for yellow
