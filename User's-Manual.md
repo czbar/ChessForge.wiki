@@ -28,6 +28,9 @@
 * [FEN](FEN)
 * [Diagrams](Diagrams)
 * [Thumbnails](Thumbnails)
+* [Importing or Downloading Games](Importing-or-Downloading-Games)
+* [Importing Exercises](Importing-Exercises)
+* [Exporting from Chess Forge](Exporting-from-Chess-Forge)
 
 ## Chapter
 * [Creating Chapter](Creating-Chapter)
@@ -55,7 +58,6 @@
 * [Creating a New Game](Creating-a-New-Game)
 * [Game Header Editor](Game-Header-Editor)
 * [Navigating Games](Navigating-Games)
-* [Importing or Downloading Games](Importing-or-Downloading-Games)
 * [Finding Games](Finding-Games)
 * [Deleting Games](Deleting-Games)
 
@@ -67,7 +69,6 @@
 * [Entering Solution for the Exercise](Entering-Solution-for-the-Exercise)
 * [Showing Exercise Solutions](Showing-Exercise-Solutions)
 * [Solving an Exercise](Solving-an-Exercise)
-* [Importing Exercises](Importing-Exercises)
 * [Deleting Exercises](Deleting-Exercises)
 
 ## Bookmarks
