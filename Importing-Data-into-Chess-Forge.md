@@ -1,10 +1,42 @@
+You can import the following into Chess Forge:
+* Chapters
+* Games
+* Exercises
+
+## Importing Chapters
+
+You can add a chapter to your workbook from another Chess Forge workbook by using the right-click context menu (red below) and selecting `Import Chapter` (green below):
+
+<img src="https://github.com/user-attachments/assets/10d1215a-ce8d-49d3-9cfb-80c72fcf2273" Width=275 />
+
+&nbsp;
+
+In the `Open` dialog, select the Chess Forge Workbook (green below) from which you want to import a chapter and press the `OK` button (red below):
+
+<img src="https://github.com/user-attachments/assets/6c9ec2f2-6836-45fe-b9dd-0fb0c7728655" Width=550 />
+
+&nbsp;
+
+In the `Chapters` dialog, use the checkboxes to select the chapters you want to import (green below) and press the `OK` button (red below):
+
+<img src="https://github.com/user-attachments/assets/c18a5749-93ac-4896-b022-50964c0e56c6" Width=500 />
+
+&nbsp;
+
+In our example, we had a workbook _Unconventional Openings_ with Chapter 1 about _Fried Liver Attack_ (blue above and below) and we imported four chapters from the _Kangaroo Defense_ workbook (green above). Our chapter list now shows the four newly imported chapters (green below):
+
+<img src="https://github.com/user-attachments/assets/ff4a85b2-3a40-4d3d-897e-e787f718aeb4" Width=250 />
+
+&nbsp;
+
+## Importing Games
+
 You can add games to Chess Forge from external sources by:
 * importing games from an external PGN file
 * downloading games from the Lichess Top Master Games list
 * downloading games of a specific player from Lichess or Chess.com
 
-
-## Importing Games from an External PGN File
+### Importing Games from an External PGN File
 
 Go to `Chapters` list (dark green below), select the `Games` line of the relevant chapter (red below), and from the right-click context menu, choose `Import Games from PGN` (dark blue below). Alternatively, open the `Games` view (light green below), right-click anywhere in the view (orange below), and select `Game > Import Games from PGN` (light blue below):
 
@@ -35,7 +67,7 @@ In our example, we selected Chapter 2 (blue above). All selected games are impor
 
 <img src="https://github.com/user-attachments/assets/c3c7dee5-a4fa-4c75-b927-48682d8c4658" Width=500 />
 
-## Downloading Games from the Lichess Top Master Games List
+### Downloading Games from the Lichess Top Master Games List
 
 To use this option, ensure that `Explorers` are enabled (red below), which makes the `Top Games` box visible (orange below):
 
@@ -56,7 +88,7 @@ The game is downloaded into the chapter from which you opened the Game Preview w
 
 &nbsp;
 
-## Downloading Games of a player from Lichess or Chess.com:
+### Downloading Games of a player from Lichess or Chess.com:
 
 From the Tools menu (green below), select `Download Games from Web Site` (red below):
 
@@ -94,3 +126,44 @@ In the `Save Downloaded Games` dialog choose how you want to save your games:
      * `Create Repertoire Chapters` - divides downloaded games into those played with White and those played with Black by the player. Two new chapters will be created: one for the White games and one for the Black games. In addition to saving the games, each chapter includes a Study Tree populated with the combined games and displays the moves as a branching tree, up to the move specified in the `Trim Study Tree after Move` box (red above).  This is particularly useful for analyzing a player's opening repertoire.
      * `Save Games to a new Chapter` - creates a new chapter and saves the downloaded games there.
      * `Append Games to the current Chapter` - adds the downloaded games to the current chapter.
+
+
+## Importing Exercises
+
+You can add exercises to Chess Forge from external sources by importing them from an external PGN file. To do this go to `Chapters` list (dark green below), select the Exercises line of the relevant chapter (red below), and from the right-click context menu choose `Import Exercises from PGN` (dark blue below). Alternatively, open the Exercises view (light green below), right-click anywhere in the view (orange below), and select `Exercise` > `Import Exercises from PGN` (light blue below):
+
+<img src="https://github.com/user-attachments/assets/79deb947-b55c-4225-90fc-8ad146d21e7a" Width=351 />
+   <img src="https://github.com/user-attachments/assets/87a2eaca-68df-40a7-a80d-3cf8bb7487fa" Width=475 />
+
+&nbsp;
+   
+In the dialog, select the PGN file containing your exercises (green below) and click Open (red below):
+
+<img src="https://github.com/user-attachments/assets/fb9c91e5-0b47-4f8a-969d-42d41f030310" Width=650 />
+
+&nbsp;
+
+Select the exercises to import using the checkboxes on the left side of the window (green below), then click `OK` (red below):
+
+<img src="https://github.com/user-attachments/assets/07e7a626-981a-42ed-a453-5101ed6c3e8c" Width=750 />
+
+&nbsp;
+
+Select the Chapter to import the selected exercises into or choose Create New Chapter (green below), then click `OK` (red below). By default, the system suggests the current chapter from which the `Import Exercises from PGN` function was run (blue below), but this can be modified if required here.
+
+<img src="https://github.com/user-attachments/assets/29ecc976-de97-427e-8f7c-dfb3843fb6da" Width=400 />
+
+&nbsp;
+
+In our example, we selected Chapter 2 (blue above). All three selected exercises are imported (green below):
+
+<img src="https://github.com/user-attachments/assets/6d917465-6274-47be-862c-961a0be23593" Width=350 />
+
+&nbsp;
+
+Note that if solutions are included in the exercises file, they will also be imported. In our example:
+* Exercise 1 (dark blue below): in Show Solution mode (indicated by the availability of the Hide Solution option, dark green below), the solution is visible (red below).
+* Exercise 2 (light blue below): in Show Solution mode (again indicated by the availability of the Hide Solution option, light green below), no solution is available (orange below).
+
+<img src="https://github.com/user-attachments/assets/9a01c0fa-1776-4154-9a40-c276dcdbceac" Width=440 />
+   <img src="https://github.com/user-attachments/assets/ecd68b45-8f86-4b16-a27a-5cde56480d1c" Width=440 />
