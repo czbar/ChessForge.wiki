@@ -88,7 +88,7 @@ The game is downloaded into the chapter from which you opened the Game Preview w
 
 &nbsp;
 
-### Downloading Games of a player from Lichess or Chess.com:
+### Downloading Games of a player from Lichess or Chess.com
 
 From the Tools menu (green below), select `Download Games from Web Site` (red below):
 
