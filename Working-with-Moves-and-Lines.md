@@ -14,6 +14,58 @@ The system adds an alternative branch for 3...d6 (green below). When there are m
 
 &nbsp;
 
+## Copying Moves
+
+There are 3 options for copying the moves in Chess Forge
+
+* **Copy Line function**
+
+Whenever you work with Chess Forge moves, clicking on a move (red below) makes the corresponding line current, which is then highlighted in yellow. To copy it, use the `Copy Highlighted Line` function from the `Edit` menu (green below):
+
+<img src="https://github.com/user-attachments/assets/a6552b16-85d3-4855-87f8-9e0e26a29748" Width=1000 />
+
+&nbsp;
+
+When you open a new chapter and paste the clipboard content, the copied line appears in the new chapter (green below):
+
+<img src="https://github.com/user-attachments/assets/7d872462-7b71-40bb-b50c-25c3f848387e" Width=450 />
+
+&nbsp;
+
+* **Copy Tree from current move**
+
+You can copy a move along with the entire tree that follows it using the `Copy Tree from Selected Move` function from the `Edit` menu (green below):
+
+<img src="https://github.com/user-attachments/assets/3a5e9322-64e4-45b1-8115-842586dfba0b" Width=1000 />
+
+&nbsp;
+
+The system highlights the copied moves (blue below):
+
+<img src="https://github.com/user-attachments/assets/a701fd1a-e6d0-4c7f-8770-c9065364b5af" Width=450 />
+
+&nbsp;
+
+When you go to a specific Chess Forge position and paste the clipboard content, the system inserts valid moves and ignores invalid ones. In our example, we have an exercise with a similar position, except there is a small difference: Black’s knight is on d6 (red below) instead of c6, as it was in the study. When pasting the clipboard content, the system copies 1.h3 (green below) but does not copy subsequent moves because 1...Nd4 is not valid (Black’s knight is on d6, not c6)
+
+<img src="https://github.com/user-attachments/assets/a9d8321a-f6bf-498a-8549-32d6d1474cb8" Width=450 />
+
+&nbsp;
+
+* **Copy Selected move range**
+
+You can manually copy a range of moves in a specific variation:
+   * Click on the first move you want to copy (in our example 12.Nd6+ (red below))
+   * Press Shift key
+   * Click on the last move you want to copy (in our example 16.Be5 (orange below))
+   * Use the Windows Copy to Clipboard shortcut (Ctrl + C)
+
+The system highlights the copied moves (blue below). You can then paste them at the desired position. As with the `Copy Tree from current move` function above, the system copies only legal moves and omits any illegal ones.
+
+<img src="https://github.com/user-attachments/assets/1cf676a9-028b-4294-bc20-93ec201ba81a" Width=450 />
+
+&nbsp;
+
 ## Deleting Moves
 
 To delete a move, select it and use the right-click context menu `Delete the Selected Move and All Moves that Follow`.
