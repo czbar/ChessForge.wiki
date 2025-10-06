@@ -28,9 +28,9 @@
 * [FEN](FEN)
 * [Diagrams](Diagrams)
 * [Thumbnails](Thumbnails)
-* [Importing or Downloading Games](Importing-or-Downloading-Games)
+* [Importing Data into Chess Forge](Importing-Data-into-Chess-Forge)
 * [Importing Exercises](Importing-Exercises)
-* [Exporting from Chess Forge](Exporting-from-Chess-Forge)
+* [Exporting Data from Chess Forge](Exporting-Data-from-Chess-Forge)
 
 ## Chapter
 * [Creating Chapter](Creating-Chapter)
