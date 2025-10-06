@@ -29,7 +29,6 @@
 * [Diagrams](Diagrams)
 * [Thumbnails](Thumbnails)
 * [Importing Data into Chess Forge](Importing-Data-into-Chess-Forge)
-* [Importing Exercises](Importing-Exercises)
 * [Exporting Data from Chess Forge](Exporting-Data-from-Chess-Forge)
 
 ## Chapter
