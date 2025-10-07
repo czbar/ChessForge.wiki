@@ -37,3 +37,23 @@ You can also click on any move, and the system restarts the training from that m
 &nbsp;
 
 To finish the Training session use Exit Training button (blue above). If required, you can save the training moves (See [Saving Training](Saving-Training)).
+
+## Training Lines
+
+When the workbook has multiple branches at a specific move, the Virtual Coach automatically follows the first branch during training. You can navigate between alternative branches using the `Next Training Line` and `Previous Training Line` options. Selecting Next Training Line moves the coach to the next branch at the current position, while Previous Training Line returns to the preceding branch, allowing you to explore all variations included in the workbook.
+
+In our example workbook, after the move _3.c3_ (red below) Black has five alternatives (dark green below). The main line _3...Nf6_ (dark blue below) is followed by the line _3...d3_ (light blue below):
+
+<img src="https://github.com/user-attachments/assets/eeda973a-81be-4788-a80b-c139f98709fe" Width=550 />
+
+&nbsp;
+
+When we start the training and play _3.c3_ (red below), the virtual coach responds with the main line _3...Nf6_ (dark blue below). You can use the `Next Training Line` function from the `Training` menu (green below) to have the coach play the next branch, _3...d3_ (light blue below):
+
+<img src="https://github.com/user-attachments/assets/3f7f4448-622c-4c93-8604-e8d591024db3" Width=1000 />
+
+&nbsp;
+
+The coach then switches to playing _3...d3_ (red below):
+
+<img src="https://github.com/user-attachments/assets/6ff1b947-4517-4c71-93cb-c2feaf76be25" Width=550 />
