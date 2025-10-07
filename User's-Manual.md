@@ -16,6 +16,7 @@
 * [Opening a Workbook](Opening-a-Workbook)
 * [Online Libraries](Online-Libraries)
 * [Creating a Private Online Library](Creating-a-Private-Online-Library)
+* [Workbook Backup](Workbook-Backup)
 
 ## Main Views
 * [Working with Moves and Lines: Adding, Deleting, Duplicating Moves; Inserting Null Moves; Promoting, Reordering and Moving Lines](Working-with-Moves-and-Lines)
