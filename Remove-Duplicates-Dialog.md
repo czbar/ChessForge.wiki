@@ -1,0 +1,1 @@
+Please see - [Deleting Games](Deleting-Games#removing-duplicates)
