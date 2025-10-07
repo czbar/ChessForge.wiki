@@ -1,0 +1,1 @@
+Please see - [Importing Data into Chess Forge](Importing-Data-into-Chess-Forge#downloading-games-of-a-player-from-lichess-or-chesscom)
