@@ -33,3 +33,28 @@ System displays the list of all games in the current chapter. Use Show `All Chap
 The selected games are deleted. You can see that Chapter 2 has no games now (red below):
 
 <img src="https://github.com/czbar/ChessForge/assets/110824781/43d9dcf2-3025-44de-8182-4a8f40b4e1f1" Width=300 />
+
+&nbsp;
+
+## Removing Duplicates
+
+You can remove duplicated games easily using the `Remove Duplicates` function from the `Tools` menu. In our example, the workbook contains 13 games of Fischer (green below). We run the `Remove Duplicates` function (red below).
+
+<img src="https://github.com/user-attachments/assets/3a8c7f1a-3806-4c21-ad0d-b48288eb99c4" Width=1000 />
+
+&nbsp;
+
+The system opens the Remove Duplicates dialog, which displays the following information:
+* The number of duplicates found — in our example, two duplicate entries were detected (green below).
+* A warning that the selected items will be deleted (orange below).
+* A list of all duplicated games — for each group, the first instance is shown in bold, while all duplicates appear in regular font. By default, the original has its checkbox unticked, while all duplicate entries have their checkboxes ticked, meaning the system suggests keeping the original and deleting the duplicates. In our example, _Game 2_ from _Chapter 1_ (dark blue below) is duplicated twice, so the system suggests removing two duplicates (light blue below). Similarly, Game 4 from Chapter 1 (dark purple below) is duplicated once, so the system suggests removing one duplicate (light purple below).
+
+The user can adjust the selections as desired, for example remove only some duplicates or remove all instances of that game entirely.
+
+<img src="https://github.com/user-attachments/assets/eaf586e9-24fe-4998-b645-7ede2d17539e" Width=600 />
+
+&nbsp;
+
+Once you are ready, press the `Delete` button (red above). The system removes 3 games: 2 duplicates of _Game 2_ and 1 duplicate of _Game 4_ from Chapter 1. After this, _Chapter 1_ contains 10 games (green below):
+
+<img src="https://github.com/user-attachments/assets/0d682fce-39a9-4fe4-9968-9701f91e7603" Width=550 />
