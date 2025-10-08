@@ -48,7 +48,7 @@ You can also automatically assign permanent thumbnails to games across chapters 
 
 In our example we will auto assign thumbnails to all games in Chapter 2 (blue below). Make sure that Chapter 2 is active (green below) and run `Set Game Thumbnails` function from the `Chapter` menu (red below):
 
-<img src="https://github.com/user-attachments/assets/eefe1991-88b8-4653-8a4c-8c8a7b030a26" Width=900 />
+<img src="https://github.com/user-attachments/assets/f03215d9-71b6-4a86-b844-fe44e823d43b" Width=950 />
 
 &nbsp;
 
@@ -62,11 +62,11 @@ In the dialog box populate the required parameters and press the `OK` button (re
 
 &nbsp;
 
-The system assigned permanent thumbnails for all games after White’s 10th move in Chapter 2. You can see the temporary thumbnail for Game 1 of Chapter 2 (red below), created after the 3rd move (dark green below) according to the Application Options setting before running the function, and the permanent thumbnail for the same game (orange below) after the 10th move (light green below) once the function has been applied.  
+The system assigned permanent thumbnails for all games after White’s 10th move in Chapter 2. You can see the temporary thumbnail for Game 1 of Chapter 2 (red below), created after the 3rd move (dark green below) according to the Application Options setting before running the function, and the permanent thumbnail for the same game (orange below) after the 10th move (light green below) once the function has been applied: 
 
-<img src="https://github.com/user-attachments/assets/75a6d281-4b73-4394-b9af-e026f918fc66" Width=350 />
+<img src="https://github.com/user-attachments/assets/3bd1226a-246c-4175-ae37-2627d5f43ae0" Width=425 />
 
-<img src="https://github.com/user-attachments/assets/eca0cf74-c115-4866-b5d6-7a74061ab1ef" Width=350 />
+<img src="https://github.com/user-attachments/assets/e579a828-a4ec-4da7-b1f0-c9d0e0bf640f" Width=435 />
 
 &nbsp;
 
