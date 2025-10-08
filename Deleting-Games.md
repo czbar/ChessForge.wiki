@@ -40,7 +40,7 @@ The selected games are deleted. You can see that Chapter 2 has no games now (red
 
 You can remove duplicated games easily using the `Remove Duplicates` function from the `Tools` menu. In our example, the workbook contains 13 games of Fischer (green below). We run the `Remove Duplicates` function (red below).
 
-<img src="https://github.com/user-attachments/assets/3a8c7f1a-3806-4c21-ad0d-b48288eb99c4" Width=1000 />
+<img src="https://github.com/user-attachments/assets/63144aaf-4fc8-4d36-a83e-922f70c56f9d" Width=1000 />
 
 &nbsp;
 
@@ -57,4 +57,4 @@ The user can adjust the selections as desired, for example remove only some dupl
 
 Once you are ready, press the `Delete` button (red above). The system removes 3 games: 2 duplicates of _Game 2_ and 1 duplicate of _Game 4_ from Chapter 1. After this, _Chapter 1_ contains 10 games (green below):
 
-<img src="https://github.com/user-attachments/assets/0d682fce-39a9-4fe4-9968-9701f91e7603" Width=550 />
+<img src="https://github.com/user-attachments/assets/27ff5e75-efa4-4d13-84bd-59d788817a3a" Width=550 />
