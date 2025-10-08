@@ -51,7 +51,7 @@ These settings apply only to games where the user has not manually set a thumbna
 
 **Made by White** – Specifies whether the automatic thumbnail shows the position after a White or Black move.
 
-<img src="https://github.com/user-attachments/assets/9151d90f-0671-4fbd-958c-85f7f841473e" Width=400 />
+<img src="https://github.com/user-attachments/assets/831997a1-740e-41ea-9ba1-27831d0ee50b" Width=400 />
 
 ## Move Replay
 
