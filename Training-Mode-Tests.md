@@ -1,16 +1,19 @@
 # General Notes
 
-All tests must be performed twice:
+In the Training context we refer to the view from which the training was started as the `source`. This can be a Study, a Game, an Exercise or a Bookmark.  
+
+Even when not explicitly stated, all tests must be performed twice:
 1. When White is to move in the starting position.
 2. When Black is to move in the starting position.
 
 # Entering the Training Mode
 
-Verify that the Training Mode can be entered by any of these methods:
-1. Selecting `Start Training` from the main menu when in the Study, Games or Exercises view. Training should not start if we are in the Games/Exercises view and there are no Games/Exercises.
-2. Pressing the `T` key should have the same effect as the above menu option.
-3. Right clicking on a move and selecting `Start Training` from the context menu should start Training from the clicked move.
-4. Right clicking on a bookmark and selecting `Start Training` should start Training from the bookmark's position.
+Verify that the Training Mode can be entered from one of the relevant main menu options, using the corresponding keyboard shortcut or from the move's context menu.
+1. Select `From Current Position` in the Training option of the main menu or press the `T` key when in the Study, Games or Exercises view. Training should not start if we are in the Games/Exercises view and there are no Games/Exercises. The training view should open with the main chessboard showing the current position. The moves leading to the position are shown at the top of the view.
+2. Select (click) a move in the current view. Right click it and choose `Start Training from Here` in the context menu. The effect should be identical to the above.
+3. In the Bookmarks view, right click on a bookmark and select `Start Training`.  The effect should be identical to the above.
+4. Select `From Starting Position` in the Training option of the main menu or press the `SHIFT+T` when in the Study, Games or Exercises view. The training view should open with the main chessboard showing the starting position if the Training Side is configured as White, or the position after White's first move if the Training Side is configured as Black. Note the special case when Black is the training side the source view has a choice in the first move. For example, it has 1.e4 and 1.d4 to choose from.
+5. Select `From Random Lines` in the Training option of the main menu or press the `SHIFT+R` when in the Study, Games or Exercises view. The training view will open with the main chessboard showing a random position from the source.
 
 # Start Training
 
