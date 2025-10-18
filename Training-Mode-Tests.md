@@ -13,11 +13,31 @@ Verify that the Training Mode can be entered from one of the relevant main menu 
 2. Select (click) a move in the current view. Right click it and choose `Start Training from Here` in the context menu. The effect should be identical to the above.
 3. In the Bookmarks view, right click on a bookmark and select `Start Training`.  The effect should be identical to the above.
 4. Select `From Starting Position` in the Training option of the main menu or press the `SHIFT+T` when in the Study, Games or Exercises view. The training view should open with the main chessboard showing the starting position if the Training Side is configured as White, or the position after White's first move if the Training Side is configured as Black. Note the special case when Black is the training side the source view has a choice in the first move. For example, it has 1.e4 and 1.d4 to choose from.
-5. Select `From Random Lines` in the Training option of the main menu or press the `SHIFT+R` when in the Study, Games or Exercises view. The training view will open with the main chessboard showing a random position from the source.
+5. Select `Random Lines` in the Training option of the main menu or press the `SHIFT+R` when in the Study, Games or Exercises view. The training view will open with the main chessboard showing a random position from the source.
 
 # Start Training
 
-Verify that after entering the Training Mode the user can make their first move as expected. Test this when starting from the starting position, a position in the middle of the tree, at fork, immediately before, or at, a null move etc.
+Verify that after entering the Training Mode the user can make their first move as expected unless no legal move is available.
+
+Test the behavior when beginning from:
+1. The starting position (for White and after White's first move).
+2. A random position in the middle of the tree. 
+3. At a fork. 
+4. At a leaf node at the end of a line.
+5. From the checkmating and stalemating move.
+6. Immediately before, or at a null move etc.
+
+# Line Selection Labels
+
+Other than when starting a testing session via the `Random Lines` main menu option (or `CTRL+R`), there will be 3 labels shown offering a choice to change to another training line:
+1. Next Line.
+2. Previous Line.
+3. Random Line.
+
+In the `Random Lines` mode only the last one is present.
+
+The exact same options are available from the training's context menu.
+
 
 # Handling of null moves
 
