@@ -1,6 +1,6 @@
 # General Notes
 
-In the Training context we refer to the view from which the training was started as the `source`. This can be a Study, a Game, an Exercise or a Bookmark.  
+In the Training context we refer to the view from which the training was started as the `source`. This can be a Study, a Game, an Exercise. If the training was started from a bookmark, the `source` is the item that the bookmark belongs to.
 
 Even when not explicitly stated, all tests must be performed twice:
 1. When White is to move in the starting position.
