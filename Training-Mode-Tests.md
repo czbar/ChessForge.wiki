@@ -2,6 +2,8 @@
 
 In the Training context we refer to the view from which the training was started as the `source`. This can be a Study, a Game, an Exercise. If the training was started from a bookmark, the `source` is the item that the bookmark belongs to.
 
+Whenever we refer to `coach's side`, we mean the non-training side.
+
 Even when not explicitly stated, all tests must be performed twice:
 1. When White is to move in the starting position.
 2. When Black is to move in the starting position.
