@@ -19,9 +19,9 @@ Verify that the Training Mode can be entered from one of the relevant main menu 
 
 Verify that after entering the Training Mode the user can make their first move as expected unless no legal move is available.
 
-Test the behavior when beginning from:
-1. The starting position (for White and after White's first move).
-2. A random position in the middle of the tree. 
+Test the behavior when beginning:
+1. From the starting position (for White and after White's first move).
+2. From a random position in the middle of the tree. 
 3. At a fork. 
 4. At a leaf node at the end of a line.
 5. From the checkmating and stalemating move.
@@ -37,6 +37,21 @@ Other than when starting a testing session via the `Random Lines` main menu opti
 In the `Random Lines` mode only the last one is present.
 
 The exact same options are available from the training's context menu.
+
+When a label is _enabled_, it is shown in blue, and the mouse icon changes to _Hand_ when hovering over the label. 
+When a label is _disabled_, it is shown in gray, and the mouse icon does not change when hovering over the label. 
+
+## Standard ("Methodic") Mode
+
+The `Next` and the `Previous` labels are enabled when there is a _next_ or a _previous_ line available, respectively. The `Random` should appear enabled except when there no forks for the "coach's" side in the source variation tree.
+
+Note that the presence of the next or previous line depends on where the training line is currently at. The next/previous line concept applies to the coach's side forks present above the current move in the training line. 
+
+As an example, consider the source where the variation tree begins with 1.e4 e5 followed by a fork 2.Nf3 / 2.d4. If the Black starts training at 1,e4 they will see the `Next` and the `Previous` labels disabled as there only was a single line up to this point. So, to remain within the source's tree, Black must respond with 1...e5. Now Chess Forge will respond with 2.Nf3 at which point we have a fork above the current position (the fork being the 2.Nf3/2.d4 alternative). The `Next` label will become enabled while the `Previous` label remains disabled. When the user presses `Next`, both labels' status will be inverted.
+
+## Random Lines Mode
+
+The `Next Random Line` should appear enabled except when there no forks for the "coach's" side in the source variation tree.
 
 
 # Handling of null moves
