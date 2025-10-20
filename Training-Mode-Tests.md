@@ -51,6 +51,8 @@ Note that the presence of the next or previous line depends on where the trainin
 
 As an example, consider the source where the variation tree begins with 1.e4 e5 followed by a fork 2.Nf3 / 2.d4. If the Black starts training at 1,e4 they will see the `Next` and the `Previous` labels disabled as there only was a single line up to this point. So, to remain within the source's tree, Black must respond with 1...e5. Now Chess Forge will respond with 2.Nf3 at which point we have a fork above the current position (the fork being the 2.Nf3/2.d4 alternative). The `Next` label will become enabled while the `Previous` label remains disabled. When the user presses `Next`, both labels' status will be inverted.
 
+For more details see [Training Line Selection Logic](Training-Line-Selection-Logic).
+
 ## Random Lines Mode
 
 The `Next Random Line` should appear enabled except when there no forks for the "coach's" side in the source variation tree.
