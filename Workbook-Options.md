@@ -6,7 +6,7 @@ To tailor the workbook to your preferences, you can utilize the `Workbook Option
 
 Adjust various settings to optimize your learning experience:
 
-<img src="https://user-images.githubusercontent.com/110824781/215365308-5d9b4ac4-b0df-4ada-ab97-191d2e22d330.png" Width=350 />
+<img src="https://github.com/user-attachments/assets/a755759d-5e0d-4b33-9e47-30aceca05b0f" Width=350 />
 
 &nbsp;
 
@@ -17,6 +17,10 @@ Specify a title for your workbook. It will help you easily identify and categori
 **Training Side**
 
 Default orientation of the chessboard. The color declared as the Training Side, White or Black, will be shown at the bottom of the chessboard in all views unless different orientation is selected below
+
+**Version**
+
+Set the version of the workbook. It must be in the form `X.Y` where both X and Y are non-negative numbers.
 
 **Initial Board Orientation**
 
