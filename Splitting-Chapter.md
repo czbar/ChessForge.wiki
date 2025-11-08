@@ -44,8 +44,10 @@ Splits the chapter using the date the game was played on (dark blue below). In t
 
 ## Round
 
-Divides the chapter into chapters containing games and exercises from the same round.
+Divides the chapter using the number of the round the game / exercise was played in (dark red below). In the `Granularity` section (brown below), you can choose whether to consider the entire content of the Round field as `round number` or just the part before the first dot.
 
-<img src="https://github.com/user-attachments/assets/643888a7-71f8-478d-b1ff-106a1b7f52b5" Width=300 />
+Selecting the right granularity is important if round numbers are given in the form `X.Y` e.g. `2.5` where `2` is the actual round number and `5` is the table. In such case, if you select the granularity option `1,2,3...` then games with rounds set as 2.1, 2.2 etc. will be placed in the same chapter after the split.
+
+<img src="https://github.com/user-attachments/assets/c8d7fed4-237c-437b-94d7-86b0aba14b04" Width=300 />
  
 &nbsp;
