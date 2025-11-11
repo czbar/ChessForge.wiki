@@ -59,9 +59,9 @@
 
 `Ctrl` + `X` - in Study, Games and Exercises views cuts the highlighted moves to the clipboard
 
-## Intro Shortcuts
+## Figurine Shortcuts
 
-There are also 10 keyboards shortcuts that work only in the `Intro` section for inserting chess figurines. For more details see [Using Figurines section](Intro-Editor#Using-Figurines):
+There are 10 keyboards shortcuts for inserting chess figurines in various text fields (including in the Intro). For more details see [Using Figurines section](Intro-Editor#Using-Figurines):
 
 * `Left Alt` + `K` for the White King
 * `Left Alt` + `Q` for the White Queen
