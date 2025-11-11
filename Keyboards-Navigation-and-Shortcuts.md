@@ -21,6 +21,8 @@
 
 `F3` - runs the `Find Identical Positions` function, which finds all occurrences of this position in the workbook."
 
+`F9` - inserts a null move
+
 `Shift` + `F3` - runs the 'Identical Positions' function, where the user enters a specific FEN, and the system finds all its occurrences in the workbook
 
 `Ctrl` + `A` - in Study, Games and Exercises views, highlights the tree from the selected move and copies it to the clipboard.
@@ -39,7 +41,7 @@
 
 `Ctrl` + `J` - in Study, Games and Exercises views, inserts a diagram before the move.
 
-`Ctrl` + `K` - When the Engine function is on, it enables or disables overwriting of the existing evaluations. This is helpful if you've previously run the 'Evaluate' function with a long time-per-move and now want to briefly check engine suggestions without losing the detailed evaluation. A message will appear below the main board: 'Position evaluation will no longer be updated' or 'Position evaluation will now be updated.
+`Ctrl` + `K` or `F8` - When the Engine function is on, it enables or disables overwriting of the existing evaluations. This is helpful if you've previously run the 'Evaluate' function with a long time-per-move and now want to briefly check engine suggestions without losing the detailed evaluation. A message will appear below the main board: 'Position evaluation will no longer be updated' or 'Position evaluation will now be updated.
 
 `Ctrl` + `L` - in Study, Games and Exercises views, highlights the whole line of the selected move and copies it to the clipboard.
 
