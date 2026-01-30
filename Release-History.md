@@ -1,3 +1,49 @@
+## Version 1.14.0
+To Be Released February 2026
+
+This a maintenance releases with a number of bug fixes and minor improvements.
+
+### New Features and Improvements
+
+* **Training with Random Line selection**
+
+The user can now traverse the training source tree (a Study, a Game or an Exercise) in a methodic order or selecting lines randomly.
+
+<img src="https://github.com/user-attachments/assets/dbe0f62f-3ade-4cbe-8af5-d6970d75ab68" Width=350 />
+
+* **Improved auto-scrolling**
+
+When replaying the line using keyboard arrows the view scrolls up before the cursor reaches the last line.
+  
+* **PGN Parsing improvements**
+
+> - More informative errors when syntax errors encountered.
+> - More tolerant handling of bad syntax.
+> - Handling of old ChessBase versions' coding for null moves and diagrams.
+
+* **Position Search Retains Last Position**
+
+After the first search in a session, when the user invokes the `Find Positions...` (SHIFT+F3) menu item again, the previous search position is remembered.
+
+There is a new button to replace it with the currently highlighted position (which was automatic, and the only option, in the previous version).
+
+* **Last Sort Criterion Remembered**
+
+Within a session, when sorting games, the last used criterion is remembered.
+
+* **Editable Workbook Version Number**
+
+The workbook's version number is now editable just as the other attributes. Previously it would only change after making a backup copy.
+
+* **Context Menu for Auto-Assessments**
+
+If error detection is configured, the program may produce move assessments (`error` / `blunder`) during a game evaluation.
+
+<img src="https://github.com/user-attachments/assets/216e7baa-03ff-4a57-a67a-2a477ccd9ce3" Width=300 />
+
+If not desired, they can now be conveniently removed via a new context menu.
+
+
 ## Version 1.13.0
 September 2025
 
