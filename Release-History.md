@@ -11,6 +11,12 @@ The user can now traverse the training source tree (a Study, a Game or an Exerci
 
 <img src="https://github.com/user-attachments/assets/dbe0f62f-3ade-4cbe-8af5-d6970d75ab68" Width=350 />
 
+* **Improved GUI responsiveness in large views**
+
+Faster screen repainting when adding a move in a large tree. 
+
+Much faster Undo Move. The wait cursor appearing much less frequently.
+
 * **Improved auto-scrolling**
 
 When replaying the line using keyboard arrows the view scrolls up before the cursor reaches the last line.
