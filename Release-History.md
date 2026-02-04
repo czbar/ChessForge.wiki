@@ -1,5 +1,5 @@
 ## Version 1.14.0
-To Be Released February 2026
+February 2026
 
 This a maintenance releases with a number of bug fixes and minor improvements.
 
