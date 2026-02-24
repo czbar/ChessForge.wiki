@@ -1,3 +1,24 @@
+## Version 1.14.2
+February 2026
+
+- Fixed setting User-Agent (was causing query size problems requiring restart of the app to get queries working again).
+
+- Reference usage finder.
+
+## Version 1.14.1 (update due to change in Lichess API)
+February 2026
+
+- Set User-Agent in Lichess Http queries as is required now.
+
+- Avoid scrolling back to selected move when adjusting index depth.
+
+- Include references in when copying/pasting moves.
+
+- Do not suppress "Too many requests" from Lichess API
+
+- Do not check who is on the move in SearchPositions.
+
+
 ## Version 1.14.0
 February 2026
 
