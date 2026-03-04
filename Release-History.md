@@ -1,3 +1,13 @@
+## Version 1.14.3 
+
+March 2026
+
+Addresses [a major breaking change in Lichess API](https://lichess.org/@/thibault/blog/the-opening-explorer-now-requires-authentication/FSWh9Zg3)
+
+- Prompts users to create a lichess token and set it in Chess Forge.
+
+- Ability to display a custom, web-controlled message to users upon start-up. 
+
 ## Version 1.14.2
 February 2026
 
@@ -5,7 +15,7 @@ February 2026
 
 - Reference usage finder.
 
-## Version 1.14.1 (update due to change in Lichess API)
+## Version 1.14.1
 February 2026
 
 - Set User-Agent in Lichess Http queries as is required now.
