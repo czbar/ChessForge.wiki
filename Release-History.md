@@ -1,3 +1,23 @@
+## Version 1.15.0 under development
+
+**TO BE RELEASED** June 2026
+
+- `Find Position` in PGN files across the selected directory and subdirectories.
+
+- References moved up the variation tree when moves/lines with references deleted.
+
+- Evaluation / comment icons enlarge when `Application Options -> Large Menu Font` selected.  
+
+- Fixed handling of decimal point versus decimal comma in `Evaluation Chart` and `Bad Move Detection`.
+
+**Pre-release version 1.14.6** available here:
+
+- [Windows Installer](https://chessforge.sourceforge.io/Releases/latest/ChessForge.msi)
+
+- [Portable Installation with Stockfish 16](https://chessforge.sourceforge.io/Releases/latest/ChessForgeFull.zip)
+
+- [Portable Installation without engine](https://chessforge.sourceforge.io/Releases/latest/ChessForge.zip)
+
 ## Version 1.14.3 
 
 March 2026
