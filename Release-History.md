@@ -6,7 +6,7 @@
 
 - References moved up the variation tree when moves/lines with references deleted.
 
-- Evaluation / comment icons enlarge when `Application Options -> Large Menu Font` selected.  
+- Evaluation / Comment icons are enlarged when `Application Options -> Large Menu Font` selected.  
 
 - Fixed handling of decimal point versus decimal comma in `Evaluation Chart` and `Bad Move Detection`.
 
