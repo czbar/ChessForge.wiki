@@ -10,7 +10,7 @@
 
 - Fixed handling of decimal point versus decimal comma in `Evaluation Chart` and `Bad Move Detection`.
 
-**Pre-release version 1.14.6** available here:
+**Pre-release version 1.14.7** available here:
 
 - [Windows Installer](https://chessforge.sourceforge.io/Releases/latest/ChessForge.msi)
 
