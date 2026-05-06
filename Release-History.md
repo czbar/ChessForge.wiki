@@ -2,15 +2,24 @@
 
 **TO BE RELEASED** June 2026
 
+- Resizing adjusted per app window width/height ratio i.e. no more unused/blank spaces at the edge.
+
+- Ability to change the height of the Explorer row (implemented horizontal "splitter" in addition to previously implemented vertical "splitter" for adjusting the chessboard's size).
+
 - `Find Position` in PGN files across the selected directory and subdirectories.
+
+- Fixed handling of decimal point versus decimal comma in `Evaluation Chart` and `Bad Move Detection` (e.g. one symptom was that on systems with a decimal comma, workbooks imported from the public library would show "dead" evaluation line).
+
+- Clicking on a reference opens the target on the current move.
 
 - References moved up the variation tree when moves/lines with references deleted.
 
 - Evaluation / Comment icons are enlarged when `Application Options -> Large Menu Font` selected.  
 
-- Fixed handling of decimal point versus decimal comma in `Evaluation Chart` and `Bad Move Detection`.
+- Ability to pre-edit the base name for chapters resulting from chapter splitting.
 
-**Pre-release version 1.14.7** available here:
+
+**Pre-release version 1.14.8** with the above functionality available here:
 
 - [Windows Installer](https://chessforge.sourceforge.io/Releases/latest/ChessForge.msi)
 
