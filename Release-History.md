@@ -19,7 +19,7 @@
 - Ability to pre-edit the base name for chapters resulting from chapter splitting.
 
 
-**Pre-release version 1.14.8** with the above functionality available here:
+**Pre-release version 1.14.10** with the above functionality available here:
 
 - [Windows Installer](https://chessforge.sourceforge.io/Releases/latest/ChessForge.msi)
 
