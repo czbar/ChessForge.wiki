@@ -1,6 +1,6 @@
-## Version 1.15.0 under development
+## Version 1.15.0
 
-**TO BE RELEASED** June 2026
+June 2026
 
 - Resizing adjusted per app window width/height ratio i.e. no more unused/blank spaces at the edge.
 
@@ -18,14 +18,6 @@
 
 - Ability to pre-edit the base name for chapters resulting from chapter splitting.
 
-
-**Pre-release version 1.14.10** with the above functionality available here:
-
-- [Windows Installer](https://chessforge.sourceforge.io/Releases/latest/ChessForge.msi)
-
-- [Portable Installation with Stockfish 16](https://chessforge.sourceforge.io/Releases/latest/ChessForgeFull.zip)
-
-- [Portable Installation without engine](https://chessforge.sourceforge.io/Releases/latest/ChessForge.zip)
 
 ## Version 1.14.3 
 
