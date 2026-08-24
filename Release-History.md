@@ -1,3 +1,9 @@
+## Version 1.15.1
+
+August 2026
+
+- Minor bug fixes and enhancements
+
 ## Version 1.15.0
 
 June 2026
