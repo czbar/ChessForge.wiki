@@ -1,3 +1,13 @@
+## Version 1.15.2
+
+To be released October 2026 
+
+- Fixed failures downloading "top games" (due to added restrictions on lichess).
+
+- Fixed error when editing after a variation was added and then removed using Undo.
+
+- Minor bug fixes and enhancements.
+
 ## Version 1.15.1
 
 August 2026
