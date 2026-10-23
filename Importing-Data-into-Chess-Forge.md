@@ -108,7 +108,7 @@ Specify the filter options and click the `Download` button (purple below):
 * **Most Recent Games** - if checked, the system downloads the most recent games (yellow above), regardless of the dates they were played
 * **Date Range** - editable only if `Most Recent Games` is not checked; specifies the date range of the games to download (dark purple above)
 * **Dates in UTC** - if checked, the `Start Date` and `End Date` are treated as Coordinated Universal Time (UTC) dates rather than your local time (light purple above)
-* **Timeout (s)** - determines how many seconds the program will wait for the web site to respond. If a large number of games were requested the communication with the server may timeout in which case the user may want to increase this value. The default is 100 seconds.
+* **Timeout (s)** - _only applicable to lichess.org_; determines how many seconds the program will wait for the web site to respond. If a large number of games were requested the communication with the server may timeout in which case the user has an option to increase this value. The default is 100 seconds, and the minimum value is 5 seconds.
 
 In the `Downloaded Games` window, deselect any games you do not want to download (green below) and press `OK` (red below):
 
