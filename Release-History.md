@@ -1,6 +1,6 @@
 ## Version 1.15.2
 
-To be released October 2026 
+October 2026 
 
 - Fixed failures downloading "top games" (due to added restrictions on lichess).
 
